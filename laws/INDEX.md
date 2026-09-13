@@ -4,13 +4,13 @@ Complete collection of Canadian federal laws and regulations in Markdown format.
 
 Collection complète des lois et règlements fédéraux du Canada en format Markdown.
 
-**11,702 documents total**
+**11,720 documents total**
 
 ## Contents / Table des matières
 
 | Category | Count | Index |
 | --- | --- | --- |
 | Federal Acts (English) | 971 | [en/acts/INDEX.md](en/acts/INDEX.md) |
-| Federal Regulations (English) | 4,880 | [en/regulations/INDEX.md](en/regulations/INDEX.md) |
+| Federal Regulations (English) | 4,889 | [en/regulations/INDEX.md](en/regulations/INDEX.md) |
 | Lois fédérales (Français) | 971 | [fr/lois/INDEX.md](fr/lois/INDEX.md) |
-| Règlements fédéraux (Français) | 4,880 | [fr/reglements/INDEX.md](fr/reglements/INDEX.md) |
+| Règlements fédéraux (Français) | 4,889 | [fr/reglements/INDEX.md](fr/reglements/INDEX.md) |

@@ -1,6 +1,6 @@
 # Federal Regulations
 
-_4880 documents_
+_4889 documents_
 
 | # | Title | Description |
 | --- | --- | --- |
@@ -1406,6 +1406,10 @@ _4880 documents_
 | SI/2026-28 | [SI-2026-28-SI-2026-28](SI-2026-28-SI-2026-28.md) | Remission Order for Certain Fees Under the Passport and Other Travel Document Services Fees Regulations (March 31, 2026 to April 29, 2026) |
 | SI/2026-29 | [SI-2026-29-SI-2026-29](SI-2026-29-SI-2026-29.md) | Proclamation by the Right Honourable Louise Arbour announcing the assumption of the powers and functions of Governor General and Commander-in-Chief of Canada |
 | SI/2026-3 | [SI-2026-3-SI-2026-3](SI-2026-3-SI-2026-3.md) | Order Acknowledging Receipt of the Assessments Done Under Subsection 23(1) of the Species at Risk Act (American Marten, Newfoundland Population and Six Other Wildlife Species) |
+| SI/2026-34 | [SI-2026-34-SI-2026-34](SI-2026-34-SI-2026-34.md) | Order Designating the President of the King’s Privy Council for Canada as the Minister Responsible for the Invest in Canada Act |
+| SI/2026-40 | [SI-2026-40-SI-2026-40](SI-2026-40-SI-2026-40.md) | Order Designating the Minister of Infrastructure and Communities to Be the Minister for the Purposes of the Build Canada Homes Act |
+| SI/2026-41 | [SI-2026-41-SI-2026-41](SI-2026-41-SI-2026-41.md) | Order Transferring from the Department of Public Safety and Emergency Preparedness to the Department of Employment and Social Development the Control and Supervision of the Supply Chains Act Taskforce |
+| SI/2026-42 | [SI-2026-42-SI-2026-42](SI-2026-42-SI-2026-42.md) | Order Transferring from the Department of Industry to the Department of Public Works and Government Services the Control and Supervision of the Industrial Technological Benefits Branch, Except for the Research and Analysis Directorate |
 | SI/2026-5 | [SI-2026-5-SI-2026-5](SI-2026-5-SI-2026-5.md) | Order Transferring from the Department of Transport to the Department of National Defence the Control and Supervision of the Aircraft Services Directorate |
 | SI/2026-7 | [SI-2026-7-SI-2026-7](SI-2026-7-SI-2026-7.md) | Fee Paid or Payable for the Acquisition of Permanent Resident Status (Afghanistan) Remission Order |
 | SI/2026-8 | [SI-2026-8-SI-2026-8](SI-2026-8-SI-2026-8.md) | Fees Paid or Payable for the Acquisition of Permanent Resident Status and for the Processing of a Sponsorship Application for Family Classes (Sudan) Remission Order |
@@ -3469,6 +3473,10 @@ _4880 documents_
 | SOR/2026-126 | [SOR-2026-126-SOR-2026-126](SOR-2026-126-SOR-2026-126.md) | CICEPA Tariff Preference Regulations |
 | SOR/2026-133 | [SOR-2026-133-SOR-2026-133](SOR-2026-133-SOR-2026-133.md) | Canadian Payments Association By-law No. 10 — RTR |
 | SOR/2026-135 | [SOR-2026-135-SOR-2026-135](SOR-2026-135-SOR-2026-135.md) | Certain Canned Vegetable Goods Surtax Order |
+| SOR/2026-141 | [SOR-2026-141-SOR-2026-141](SOR-2026-141-SOR-2026-141.md) | Railway Personnel Training and Qualifications Regulations |
+| SOR/2026-146 | [SOR-2026-146-SOR-2026-146](SOR-2026-146-SOR-2026-146.md) | Honda Canada Inc. Remission Order |
+| SOR/2026-152 | [SOR-2026-152-SOR-2026-152](SOR-2026-152-SOR-2026-152.md) | Foreign Influence Transparency and Accountability Regulations |
+| SOR/2026-162 | [SOR-2026-162-SOR-2026-162](SOR-2026-162-SOR-2026-162.md) | Order Providing for Reliance on Decisions of, or Documents Produced by, Foreign Regulatory Authorities in Respect of Certain Drugs |
 | SOR/2026-34 | [SOR-2026-34-SOR-2026-34](SOR-2026-34-SOR-2026-34.md) | Steel Derivative Goods Surtax Remission Order |
 | SOR/2026-4 | [SOR-2026-4-SOR-2026-4](SOR-2026-4-SOR-2026-4.md) | Critical Habitat of the Silver Chub (Macrhybopsis storeriana) Great Lakes – Upper St. Lawrence Populations Order |
 | SOR/2026-48 | [SOR-2026-48-SOR-2026-48](SOR-2026-48-SOR-2026-48.md) | Order Extending the Application of the Freezing Assets of Corrupt Foreign Officials (Tunisia) Regulations |
@@ -3879,6 +3887,7 @@ _4880 documents_
 | SOR/86-814 | [Farm Debt Secured Creditors Notice Regulations](SOR-86-814-farm-debt-secured-creditors-notice-regulations.md) | Regulations Respecting the Manner in which a Secured Creditor is to Give Notice to a Farmer of his Intention to Realize on a Security |
 | SOR/86-868 | [Inuk of Fort George Observer Regulations](SOR-86-868-inuk-of-fort-george-observer-regulations.md) | Regulations Respecting the Inuk of Fort George Observer |
 | SOR/86-872 | [Submission of Samples of Fabrics for Importation Regulations](SOR-86-872-submission-of-samples-of-fabrics-for-importation-regulations.md) | Regulations Respecting the Submission of Samples of Fabrics for Importation |
+| SOR/86-873 | [SOR-86-873-SOR-86-873](SOR-86-873-SOR-86-873.md) | Reporting of Imported Goods Regulations |
 | SOR/86-873 | [Reporting of Imported Goods Regulations](SOR-86-873-reporting-of-imported-goods-regulations.md) | Regulations Respecting the Reporting of Imported Goods |
 | SOR/86-876 | [Direct Shipment of Goods Regulations](SOR-86-876-direct-shipment-of-goods-regulations.md) | Regulations Prescribing the Terms and Conditions Subject to Which Goods Exported to Canada from any Country but that Pass in Transit Through Another Country Shall Be Deemed to Be Shipped Directly to Canada from the First Mentioned Country |
 | SOR/86-895 | [Telecommunication Programming Services Tax Regulations](SOR-86-895-telecommunication-programming-services-tax-regulations.md) | Regulations Respecting the Telecommunication Programming Services Tax |

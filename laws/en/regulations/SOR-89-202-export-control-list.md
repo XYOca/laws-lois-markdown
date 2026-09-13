@@ -77,10 +77,6 @@ The following goods and technology, when intended for export to the destinations
 
 ### Logs
 
-### Pulpwood
-
-### Red Cedar
-
 ### Softwood Lumber Products
 
 ### Agricultural and Food Products
@@ -159,5 +155,6 @@ The following goods and technology, when intended for export to the destinations
 - SOR/2024-112, s. 1(E)
 - SOR/2024-112, s. 2, err., Vol. 158, No. 14
 - SOR/2025-89, s. 1
+- SOR/2026-151, s. 8
 
 </details>

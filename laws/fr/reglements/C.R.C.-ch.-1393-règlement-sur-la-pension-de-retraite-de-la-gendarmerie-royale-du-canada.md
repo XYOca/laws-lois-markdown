@@ -84,7 +84,7 @@ Les définitions ci-après s’appliquent au présent règlement et aux disposit
 
 Chaque membre de la Gendarmerie, d’une catégorie ne détenant pas un grade dans la Gendarmerie, à l’exception du directeur général de la sécurité et des renseignements, est par la présente désigné comme étant membre de la Gendarmerie aux fins de la Partie I de la Loi.
 
-## Service dans la gendarmerie
+## Période de service
 
 ### 5
 
@@ -429,6 +429,7 @@ Cle montant du maximum des gains annuels ouvrant droit à pension pour l’anné
 <summary>Historical Note</summary>
 
 - DORS/93-219, art. 2; DORS/95-571, art. 1; DORS/2012-124, art. 4
+- DORS/2026-150, art. 2(A)
 
 </details>
 
@@ -455,26 +456,27 @@ Cle montant du maximum des gains annuels ouvrant droit à pension pour l’anné
 
 (1) Est en défaut de paiement le contributeur qui n’acquitte pas une mensualité à son échéance.
 
-(2) Avis lui est envoyé le plus tôt possible après le défaut.
+(2) Avis lui est envoyé après le défaut.
 
-(3) Toutefois, s’il est en congé non payé ou s’il a cessé d’être membre de la Gendarmerie et a droit à une allocation annuelle ou à une annuité différée dont le versement n’a pas encore débuté, l’avis lui est envoyé le plus tôt possible après la date de son retour au travail ou du début du versement de l’allocation ou de l’annuité.
+(3) Toutefois, s’il est en congé non payé ou s’il a cessé d’être membre de la Gendarmerie et a droit à une allocation annuelle ou à une annuité différée dont le versement n’a pas encore débuté, l’avis lui est envoyé après la date de son retour au travail ou du début du versement de l’allocation ou de l’annuité.
 
 <details>
 <summary>Historical Note</summary>
 
 - DORS/2012-124, art. 4; DORS/2013-125, art. 52(A)
+- DORS/2026-150, art. 3
 
 </details>
 
 ### 9.03
 
-(1) Dans les trente jours qui suivent la date d’envoi de l’avis de défaut, le contributeur :
+(1) Dans les trente jours qui suivent la date de l’avis de défaut, le contributeur :
 
 - a) soit rembourse les arriérés, y compris les intérêts, en une somme globale;
 
-- b) soit choisit de rembourser les arriérés par mensualités sur la période correspondant à la période débutant à la date du premier défaut de paiement et se terminant à celle de l’envoi de l’avis.
+- b) soit choisit de rembourser les arriérés par mensualités sur la période correspondant à la période débutant à la date du premier défaut de paiement et se terminant à celle de l’avis.
 
-(2) Les arriérés qui sont remboursés en une somme globale portent intérêts — composés annuellement — à partir de la date du défaut de paiement jusqu’à celle de l’envoi de l’avis de défaut, au taux correspondant au taux de rendement prévu de la Caisse de retraite de la Gendarmerie royale du Canada ayant servi à l’établissement du dernier rapport d’évaluation actuarielle déposé devant le Parlement, conformément à l’article 30 de la Loi, avant la date d’envoi de l’avis ou, si ce rapport a été déposé au cours du mois où tombe cette date ou du mois précédent, de l’avant-dernier rapport déposé devant le Parlement.
+(2) Les arriérés qui sont remboursés en une somme globale portent intérêt — composés annuellement — à partir de la date du défaut de paiement jusqu’à celle de l’avis de défaut, au taux correspondant au taux de rendement prévu de la Caisse de retraite de la Gendarmerie royale du Canada ayant servi à l’établissement du dernier rapport d’évaluation actuarielle déposé devant le Parlement, conformément à l’article 30 de la Loi, avant la date de l’avis ou, si ce rapport a été déposé au cours du mois où tombe cette date ou du mois précédent, de l’avant-dernier rapport déposé devant le Parlement.
 
 (3) Ceux qui sont remboursés par mensualités portent intérêts — composés annuellement — à partir de la date du défaut de paiement jusqu’à celle où le paiement parvient au commissaire, au taux correspondant au taux de rendement prévu de la Caisse de retraite de la Gendarmerie royale du Canada ayant servi à l’établissement du dernier rapport d’évaluation actuarielle déposé devant le Parlement, conformément à l’article 30 de la Loi, avant la date à laquelle le contributeur effectue le choix ou, si ce rapport a été déposé au cours du mois où tombe cette date ou du mois précédent, de l’avant-dernier rapport déposé devant le Parlement.
 
@@ -488,6 +490,7 @@ Cle montant du maximum des gains annuels ouvrant droit à pension pour l’anné
 <summary>Historical Note</summary>
 
 - DORS/2012-124, art. 4
+- DORS/2026-150, art. 4
 
 </details>
 
@@ -495,9 +498,9 @@ Cle montant du maximum des gains annuels ouvrant droit à pension pour l’anné
 
 Le contributeur qui n’effectue pas l’un des choix prévus au paragraphe 9.03(1) dans le délai imparti rembourse les arriérés, y compris les intérêts calculés selon le paragraphe 9.03(2), par mensualités; celles-ci :
 
-- a) sont calculées selon les taux de mortalité qui ont servi à l’établissement du dernier rapport d’évaluation actuarielle déposé devant le Parlement, conformément à l’article 30 de la Loi, avant la date d’envoi de l’avis de défaut ou, si ce rapport a été déposé au cours du mois où tombe cette date ou du mois précédent, de l’avant-dernier rapport déposé devant le Parlement, et portent intérêts — composés annuellement — au taux correspondant au taux de rendement prévu de la Caisse de retraite de la Gendarmerie royale du Canada ayant servi à l’établissement du rapport;
+- a) sont calculées selon les taux de mortalité qui ont servi à l’établissement du dernier rapport d’évaluation actuarielle déposé devant le Parlement, conformément à l’article 30 de la Loi, avant la date de l’avis de défaut ou, si ce rapport a été déposé au cours du mois où tombe cette date ou du mois précédent, de l’avant-dernier rapport déposé devant le Parlement, et portent intérêt — composés annuellement — au taux correspondant au taux de rendement prévu de la Caisse de retraite de la Gendarmerie royale du Canada ayant servi à l’établissement du rapport;
 
-- b) sont exigibles le premier jour du mois à compter du mois qui suit la date d’envoi de l’avis :
+- b) sont exigibles le premier jour du mois à compter de celui qui suit la date de l’avis :
   - (i) pendant le reste du délai fixé au titre de l’alinéa 9(2)a),
   - (ii) jusqu’au décès du contributeur, s’il décède avant la fin de ce délai.
 
@@ -505,6 +508,7 @@ Le contributeur qui n’effectue pas l’un des choix prévus au paragraphe 9.0
 <summary>Historical Note</summary>
 
 - DORS/2012-124, art. 4
+- DORS/2026-150, art. 5
 
 </details>
 
@@ -531,7 +535,7 @@ Le contributeur qui n’effectue pas l’un des choix prévus au paragraphe 9.0
 
 ### 9.06
 
-(1) Le contributeur qui établit que l’obligation de continuer à verser les mensualités lui causerait des embarras pécuniaires indus qui étaient imprévus lors du choix peut tripler le délai fixé au titre de l’alinéa 9(2)a), jusqu’à un maximum de quinze ans.
+(1) Le contributeur qui établit que l’obligation de continuer à verser les mensualités lui causerait des embarras pécuniaires qui étaient imprévus lors du choix peut prolonger le délai de remboursement, mais le total du délai fixé au titre de l’alinéa 9(2)a) et de la prolongation ne peut dépasser la moindre des périodes suivantes : trois fois le délai fixé au titre de cet alinéa ou quinze ans.
 
 (2) Les mensualités futures sont rajustées, conformément au paragraphe 9(3), le premier jour du mois qui suit la date de la demande, sauf que le dernier rapport d’évaluation actuarielle est celui qui a été déposé devant le Parlement, conformément à l’article 30 de la Loi, avant cette date ou, si ce rapport a été déposé au cours du mois où tombe cette date ou du mois précédent, l’avant-dernier rapport déposé devant le Parlement.
 
@@ -539,6 +543,7 @@ Le contributeur qui n’effectue pas l’un des choix prévus au paragraphe 9.0
 <summary>Historical Note</summary>
 
 - DORS/2012-124, art. 4
+- DORS/2026-150, art. 6
 
 </details>
 
@@ -552,12 +557,13 @@ Ne porte pas intérêts :
 
 - b) celle qui est acquittée dans les trente jours qui suivent la date où elle est devenue exigible;
 
-- c) celle, incluant les intérêts, qui fait l’objet d’un avis de défaut, si elle est acquittée dans les trente jours qui suivent la date d’envoi de l’avis.
+- c) celle, y compris les intérêts, qui fait l’objet d’un avis de défaut, si elle est acquittée dans les trente jours qui suivent la date de l’avis.
 
 <details>
 <summary>Historical Note</summary>
 
 - DORS/2012-124, art. 4
+- DORS/2026-150, art. 7
 
 </details>
 
@@ -607,12 +613,13 @@ Le montant impayé visé au paragraphe 8(7) de la Loi est recouvré, au choix d
 
 ### 9.091
 
-Le contributeur qui choisit de payer pour une période de service visée aux divisions 6b)(ii)(L), (N), (O) ou (P) de la Loi en une somme globale veille à ce que la somme à payer, malgré l’alinéa 8(5)a) de la Loi, parvienne au commissaire dans les trente jours qui suivent la date d’envoi par celui-ci de l’avis l’informant de la somme.
+Le contributeur qui choisit de payer pour une période de service visée aux divisions 6b)(ii)(L), (N), (O) ou (P) de la Loi en une somme globale veille à ce que la somme à payer, malgré l’alinéa 8(5)a) de la Loi, parvienne au commissaire dans les trente jours qui suivent la date de l’avis l’informant de la somme.
 
 <details>
 <summary>Historical Note</summary>
 
 - DORS/2012-124, art. 4
+- DORS/2026-150, art. 8
 
 </details>
 
@@ -729,42 +736,37 @@ L’article 9 dans sa version antérieure à la date d’entrée en vigueur des
 
 ### 10
 
-(1) Sous réserve des paragraphes (2) et (3), la contribution que le contributeur en congé non payé verse au compte de pension de retraite ou à la Caisse de retraite de la Gendarmerie royale du Canada correspond :
+(1) Sous réserve des paragraphes (2) et (3), la contribution que le contributeur absent de la Gendarmerie, en congé non payé, verse à la Caisse de retraite de la Gendarmerie royale du Canada correspond :
 
-- a) pour les trois premiers mois de la période de congé, à la somme visée au paragraphe (4);
+- a) pour les trois premiers mois de la période de congé, à la somme qu’il aurait été tenu de verser en application de l’article 5 de la Loi s’il n’avait pas été en congé non payé;
 
 - b) sous réserve du paragraphe 6.1(2) de la Loi, pour le reliquat de la période de congé, à deux fois et demie cette somme pour toute partie antérieure au 1^er^ janvier 2016 et à deux fois pour toute partie postérieure au 31 décembre 2015.
 
-(2) La contribution que le contributeur en congé non payé dans l’un des cas ci-après verse au compte de pension de retraite ou à la Caisse de retraite de la Gendarmerie royale du Canada correspond, sous réserve du paragraphe 6.1(2) de la Loi, à la somme visée au paragraphe (4) :
+(2) Sous réserve du paragraphe 6.1(2) de la Loi, si le contributeur est absent de la Gendarmerie, en congé non payé, que ce congé est l’un de ceux énumérés ci-après et que le commissaire a constaté par écrit que le contributeur est absent en raison d’un tel congé, la contribution que le contributeur verse à la Caisse de retraite de la Gendarmerie royale du Canada, à l’égard de la période de congé, correspond à la somme qu’il aurait été tenu de verser en application de l’article 5 de la Loi s’il n’avait pas été en congé non payé :
 
-- a) [Abrogé, DORS/2015-250, art. 1]
+- a) congé non payé pris pour donner des soins ou du soutien à une personne au cours d’une période pour laquelle des prestations de chômage doivent lui être payées au titre des articles 23.1, 23.2 ou 23.3 de la *Loi sur l’assurance-emploi*;
 
-- b) congé non payé — dont le commissaire est convaincu des raisons — que le contributeur prend, selon le cas :
-  - (i) afin de recevoir un entraînement ou une formation dont la Gendarmerie profitera,
-  - (ii) en raison d’une déficience physique ou mentale qui l’empêche d’accomplir les tâches de l’emploi qu’il occupait avant de souffrir de la déficience,
-  - (iii) en raison de sa grossesse.
-  - (iv) [Abrogé, DORS/2015-250, art. 1]
+- b) congé non payé pris afin de recevoir un entraînement ou une formation au profit de la Gendarmerie;
 
-(3) La contribution que le contributeur en congé non payé pour l’une des raisons ci-après verse au compte de pension de retraite ou à la Caisse de retraite de la Gendarmerie royale du Canada à l’égard de toute partie de la période de congé comprise dans la période de cinquante-deux semaines suivant le jour de la naissance ou de l’adoption de l’enfant correspond, sous réserve du paragraphe 6.1(2) de la Loi, à la somme visée au paragraphe (4) :
+- c) congé non payé pris en raison d’une déficience physique ou mentale qui l’empêche d’accomplir les fonctions de l’emploi qu’il occupait avant d’être atteint de la déficience;
+
+- d) congé non payé pris en raison de sa grossesse, notamment tout congé non payé pris pendant une période pour laquelle des prestations de chômage peuvent lui être payées au titre de l’article 22 de la *Loi sur l’assurance-emploi*.
+
+(3) Sous réserve du paragraphe 6.1(2) de la Loi, si le contributeur est absent de la Gendarmerie, en congé non payé, pour l’une des raisons ci-après, que le commissaire a constaté par écrit que le contributeur l’est pour l’une de ces raisons et que le congé est pris pendant une période pour laquelle peuvent lui être payées des prestations de chômage au titre de l’article 23 de la *Loi sur l’assurance-emploi* ou des prestations prévues par une loi provinciale pour les mêmes raisons que celles pour lesquelles des prestations de chômage peuvent être payées au titre de cet article, la contribution que le contributeur verse à la Caisse de retraite de la Gendarmerie royale du Canada, à l’égard de toute partie de la période de congé comprise dans la période de soixante-dix-huit semaines suivant le jour de la naissance de son enfant ou le jour où un enfant est placé chez lui en vue de son adoption, selon le cas, correspond à la somme qu’il aurait été tenu de verser en application de l’article 5 de la Loi s’il n’avait pas été en congé non payé :
 
 - a) naissance de son enfant;
 
-- b) responsabilités parentales à l’égard d’un enfant dont il a accepté la garde aux fins d’adoption;
+- b) responsabilités parentales à l’égard de son nouveau-né ou de l’enfant placé chez lui en vue de son adoption;
 
-- c) soin et garde de son enfant.
+- c) soins et éducation de son nouveau-né ou de l’enfant placé chez lui en vue de son adoption.
 
-(4) Pour l’application des paragraphes (1) à (3) :
-
-- a) à l’égard de la période de congé non payé ou de toute partie de celle-ci qui est postérieure à 1999 mais antérieure au 1^er^ janvier 2004, la somme est celle que le contributeur aurait été tenu de payer en application des paragraphes 5(1), (6) ou (7) de la Loi, dans sa version au 31 décembre 2003, s’il n’avait pas été en congé;
-
-- b) à l’égard de la période de congé non payé ou de toute partie de celle-ci qui est postérieure à 2003 mais antérieure au 1^er^ janvier 2013, la somme est celle que le contributeur aurait été tenu de payer en application du paragraphe 5(2) ou de l’alinéa 5(7)b) de la Loi, dans sa version au 31 décembre 2012, s’il n’avait pas été en congé;
-
-- c) à l’égard de la période de congé non payé ou de toute partie de celle-ci qui est postérieure à 2012, la somme est celle que le contributeur aurait été tenu de payer en application des paragraphes 5(1) ou (2) de la Loi s’il n’avait pas été en congé.
+(4) [Abrogé, DORS/2026-150, art. 9]
 
 <details>
 <summary>Historical Note</summary>
 
 - DORS/89-354, art. 1; DORS/93-219, art. 2; DORS/95-571, art. 3; DORS/2006-134, art. 4; DORS/2013-125, art. 17, 51(A) et 52(A); DORS/2015-250, art. 1
+- DORS/2026-150, art. 9
 
 </details>
 
@@ -781,7 +783,7 @@ Pour l’application des parties I et III de la Loi, le contributeur qui est abs
 
 ### 10.2
 
-Sous réserve des articles 10.3 à 10.6, le contributeur est tenu de verser le montant payable aux termes de l’article 10 :
+Sous réserve des articles 10.3 à 10.5, la somme que le contributeur est tenu de payer en application de l’article 10 est versée :
 
 - a) soit en un paiement forfaitaire dans les trente jours suivant son retour au travail à un poste où il est tenu de contribuer à la Caisse de retraite de la Gendarmerie royale du Canada selon l’article 5 de la Loi et qu’il occupe sans être en congé non payé d’un autre poste de la Gendarmerie;
 
@@ -791,6 +793,7 @@ Sous réserve des articles 10.3 à 10.6, le contributeur est tenu de verser le m
 <summary>Historical Note</summary>
 
 - DORS/95-571, art. 3; DORS/2013-125, art. 18
+- DORS/2026-150, art. 10
 
 </details>
 
@@ -809,12 +812,25 @@ Dans le cas où le contributeur qui verse un montant par retenues en conformité
 
 </details>
 
+### 10.31
+
+(1) Sous réserve des articles 10.4 et 10.5, le contributeur qui est absent de la Gendarmerie, en congé non payé, pour être le salarié à temps plein d’un agent négociateur de la Gendarmerie verse à la Caisse de retraite de la Gendarmerie royale du Canada, avant le début de chaque année ou de chaque trimestre compris dans sa période de congé, la somme à payer en application du paragraphe 10(1) pour cette année ou ce trimestre.
+
+(2) Si, à son retour au travail, le contributeur n’a pas versé la totalité de la somme à payer en application du paragraphe 10(1), il en verse le solde à la Caisse de retraite de la Gendarmerie royale du Canada soit par un paiement forfaitaire effectué dans les trente jours suivant son retour au travail, soit par des retenues égales sur sa solde effectuées dès son retour au travail, pendant une période n’excédant pas celle pour laquelle il aurait dû faire des versements anticipés conformément au paragraphe (1).
+
+<details>
+<summary>Historical Note</summary>
+
+- DORS/2026-150, art. 11
+
+</details>
+
 ### 10.4
 
 Si le contributeur n’a pas versé la totalité du montant payable en application de l’article 10 au moment où il cesse d’être membre de la Gendarmerie, le reliquat est prélevé sur toute prestation qui est ou devient payable à celui-ci ou à son égard aux termes de la Loi, de la façon suivante :
 
 - a) dans le cas d’une annuité, d’une allocation annuelle ou d’une prestation supplémentaire :
-  - (i) soit par la retenue, sur les mensualités de l’annuité, de l’allocation annuelle ou de la prestation supplémentaire, d’un montant égal au moindre du montant de toute retenue par ailleurs payable aux termes de l’alinéa 10.2b) ou de 30 pour cent du montant brut des mensualités,
+  - (i) soit par la retenue, sur les mensualités de l’annuité, de l’allocation annuelle ou de la prestation supplémentaire, d’un montant égal au moindre du montant de toute retenue devant par ailleurs être effectuée aux termes de l’alinéa 10.2b) ou du paragraphe 10.31(2), selon le cas, ou de 30 % du montant brut des mensualités,
   - (ii) soit, si le prestataire en fait le choix, par le prélèvement d’un montant forfaitaire dès que l’annuité, l’allocation annuelle ou la prestation supplémentaire devient payable;
 
 - b) dans le cas d’une prestation non visée à l’alinéa a), par le prélèvement d’un montant forfaitaire dès que la prestation devient payable.
@@ -823,6 +839,7 @@ Si le contributeur n’a pas versé la totalité du montant payable en applicati
 <summary>Historical Note</summary>
 
 - DORS/95-571, art. 3
+- DORS/2026-150, art. 12
 
 </details>
 
@@ -832,35 +849,45 @@ Si le contributeur n’a pas versé la totalité du montant payable en applicati
 
 - a) soit par le prélèvement d’un montant forfaitaire sur l’allocation dès qu’elle devient payable;
 
-- b) soit par la retenue, sur les mensualités de l’allocation, d’un montant égal au moindre du montant de toute retenue payable par le contributeur avant son décès aux termes de l’alinéa 10.2b) ou de 30 pour cent du montant brut des mensualités.
+- b) soit par la retenue, sur les mensualités de l’allocation, d’un montant égal au moindre du montant de toute retenue à payer par le contributeur avant son décès aux termes de l’alinéa 10.2b) ou du paragraphe 10.31(2), selon le cas, ou de 30 % du montant brut des mensualités.
 
 <details>
 <summary>Historical Note</summary>
 
 - DORS/95-571, art. 3; DORS/2013-125, art. 19
+- DORS/2026-150, art. 13
 
 </details>
 
 ### 10.6
 
-(1) Malgré les articles 10.2 à 10.5, dans le cas où le paiement selon l’un de ces articles le mettrait dans une situation financière difficile, le contributeur ou le prestataire peut choisir de payer :
+(1) Malgré les articles 10.2 à 10.5, dans le cas où le paiement exigé aux termes de l’un de ces articles le mettrait dans une situation financière difficile, le contributeur ou le prestataire peut choisir de payer :
 
-- a) si le versement est effectué selon l’article 10.2, par des retenues sensiblement égales sur la solde du contributeur pendant une période ne dépassant pas la moindre des périodes suivantes : le triple de la durée de son congé ou quinze ans;
+- a) si le versement est effectué selon les articles 10.2 ou 10.31, selon le cas, par des retenues sensiblement égales sur la solde du contributeur pendant une période ne dépassant pas la moindre des périodes suivantes : le triple de la durée de son congé ou quinze ans;
 
 - b) si le versement est effectué selon le sous-alinéa 10.4a)(i) ou l’alinéa 10.5b), par la retenue, sur les mensualités de l’annuité, de l’allocation annuelle, de la prestation supplémentaire ou de l’allocation, d’un montant représentant au moins 15 pour cent du montant brut de celles-ci.
 
-(2) Les articles 10.2 et 10.3 n’ont pas pour effet d’empêcher le remboursement avant échéance de tout ou partie du montant payable en application de l’article 10.
+(2) Les articles 10.2 à 10.31 n’ont pas pour effet d’empêcher le remboursement avant échéance de tout ou partie de la somme à payer en application de l’article 10.
 
 <details>
 <summary>Historical Note</summary>
 
 - DORS/95-571, art. 3; DORS/2013-125, art. 20(A)
+- DORS/2026-150, art. 14
 
 </details>
 
 ### 10.7
 
 (1) Le choix prévu au paragraphe 6.1(1) de la Loi est fait durant la période qui commence à l’expiration des trois mois suivant la date du début de la période du congé et se termine à l’expiration des trois mois suivant la date du retour au travail du contributeur à un poste où il est tenu de contribuer à la Caisse de retraite de la Gendarmerie royale du Canada selon l’article 5 de la Loi et qu’il occupe sans être en congé non payé d’un autre poste de la Gendarmerie.
+
+(1.1) Le contributeur qui effectue tout choix visé au paragraphe 6.1(1) de la Loi le fait par écrit et date et signe le document constatant ce choix.
+
+(1.2) Pour l’application du paragraphe (1), la date à laquelle un choix est effectué est celle de la signature du document le constatant.
+
+(1.3) Le contributeur envoie le document au commissaire dans le mois qui suit la date de sa signature.
+
+(1.4) La date d’envoi du document est celle de sa livraison ou, s’il est posté, celle de sa mise à la poste, la date du cachet en faisant foi.
 
 (2) Le contributeur peut révoquer le choix effectué en vertu du paragraphe 6.1(1) de la Loi s’il a reçu, d’un conseiller autorisé qui donne normalement des renseignements sur ces questions, des renseignements erronés ou trompeurs au sujet de ce qui suit :
 
@@ -874,12 +901,14 @@ Si le contributeur n’a pas versé la totalité du montant payable en applicati
 
 (3) La révocation effectuée en vertu du paragraphe (2) vaut pour toute la période de service visée par le choix.
 
-(4) La révocation visée au paragraphe (2) doit être faite dans les trois mois suivant la date où le contributeur a reçu un avis écrit l’informant que des renseignements faux ou trompeurs lui ont été donnés.
+(4) La révocation visée au paragraphe (2) doit être faite dans les trois mois suivant la date de l’avis d’un conseiller autorisé informant le contributeur que des renseignements erronés ou trompeurs visés à ce paragraphe lui ont été donnés.
 
 <details>
 <summary>Historical Note</summary>
 
 - DORS/95-571, art. 3; DORS/2012-124, art. 5; DORS/2013-125, art. 21
+- DORS/2026-150, art. 15
+- DORS/2026-150, art. 29(A)
 
 </details>
 
@@ -980,23 +1009,17 @@ Le choix visé à la division 6b)(ii)(O) de la Loi, en ce qui concerne une pér
 
 ### 11.4
 
-Le contributeur effectue le choix visé aux divisions 6b)(ii)(L), (O) ou (P) de la Loi au plus tard le jour où il cesse d’être membre de la Gendarmerie.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2012-124, art. 7
-
-</details>
+[Abrogé, DORS/2026-150, art. 16]
 
 ### 11.5
 
-Malgré le paragraphe 8(1) de la Loi, le contributeur qui n’est plus membre de la Gendarmerie, qui a reçu, d’un conseiller autorisé qui donne normalement des renseignements au sujet de ces questions, des renseignements erronés ou trompeurs au sujet de tout choix visé aux divisions 6b)(ii)(L) à (P) de la Loi et qui n’a pas effectué le choix pendant qu’il était membre, peut l’effectuer dans l’année qui suit la date où le conseiller lui a envoyé les renseignements corrigés ou, si elle se termine plus tard, dans celle qui suit la date d’entrée en vigueur du présent article.
+Malgré le paragraphe 8(1) de la Loi, le contributeur qui n’est plus membre de la Gendarmerie, qui a reçu, d’un conseiller autorisé qui donne normalement des renseignements au sujet de ces questions, des renseignements erronés ou trompeurs au sujet de tout choix visé aux divisions 6b)(ii)(L) à (P) de la Loi et qui n’a pas effectué le choix pendant qu’il était membre peut l’effectuer dans l’année qui suit la date de l’avis d’un tel conseiller lui donnant les renseignements corrigés.
 
 <details>
 <summary>Historical Note</summary>
 
 - DORS/2012-124, art. 7
+- DORS/2026-150, art. 16
 
 </details>
 
@@ -1049,18 +1072,21 @@ L’alinéa 8(2)c) de la Loi ne s’applique pas au choix effectué en vertu de 
 
 ### 11.9
 
-(1) Le choix visé aux divisions 6b)(ii)(L), (O) ou (P) de la Loi est effectué sur le formulaire qui figure à l’annexe IV; il n’a pas à être attesté.
+(1) Le contributeur qui effectue tout choix visé au sous-alinéa 6b)(ii) de la Loi date et signe le document constatant ce choix.
 
-(2) La date du choix est celle de la signature du formulaire.
+(2) Malgré le paragraphe 8(1) de la Loi, le choix visé aux divisions 6b)(ii)(L), (O) ou (P) de la Loi n’a pas à être attesté.
 
-(3) Malgré le paragraphe 8(1) de la Loi, le contributeur qui effectue le choix visé aux divisions 6b)(ii)(L), (O) ou (P) dans l’année qui suit soit la date d’entrée en vigueur du paragraphe 9.09(2), soit la date où il est devenu contributeur la dernière fois, s’il l’est devenu après cette date d’entrée en vigueur, l’envoie au commissaire dans le mois qui suit la date de la signature du formulaire.
+(3) La date du choix effectué en vertu du sous-alinéa 6b)(ii) de la Loi est celle de la signature du document le constatant.
 
-(4) La date d’envoi du choix est celle de sa livraison ou, s’il est posté, celle de sa mise à la poste, la date du cachet en faisant foi.
+(4) Malgré le paragraphe 8(1) de la Loi, le contributeur envoie le document constatant tout choix visé aux divisions 6b)(ii)(L), (O) ou (P) de la Loi au commissaire dans le mois qui suit la date de sa signature.
+
+(5) La date d’envoi du document constatant tout choix visé aux divisions 6b)(ii)(L), (O) ou (P) de la Loi est celle de sa livraison ou, s’il est posté, celle de sa mise à la poste, la date du cachet en faisant foi.
 
 <details>
 <summary>Historical Note</summary>
 
 - DORS/2012-124, art. 7
+- DORS/2026-150, art. 17
 
 </details>
 
@@ -1079,15 +1105,15 @@ L’alinéa 8(2)c) de la Loi ne s’applique pas au choix effectué en vertu de 
   - (ii) si, après avoir effectué le choix, il a acquis le droit de compter la période de service dans le calcul de prestations de pension autres que celles prévues par la Loi;
 
 - b) en ce qui concerne les paiements à effectuer pour toute période de service ou partie d’une période de service visée par le choix :
-  - (i) si l’obligation de continuer à effectuer les paiements lui causerait des embarras pécuniaires indus qui étaient imprévus lors du choix,
+  - (i) si l’obligation de continuer à effectuer les paiements lui causerait des embarras pécuniaires qui étaient imprévus lors du choix,
   - (ii) si, lorsqu’il commence à toucher son annuité, le montant de la mensualité qu’il verse dépasse l’augmentation, calculée selon l’article 10 de la Loi, de la prestation mensuelle qui découle du choix,
   - (iii) après que le contributeur a atteint l’âge de 60 ans, si le montant de la mensualité qu’il verse dépasse l’augmentation, calculée selon l’article 10 de la Loi, de la prestation mensuelle qui découlerait du choix s’il commençait à toucher son annuité;
 
 - c) en ce qui concerne soit les paiements effectués pour toute période de service visée par le choix, soit ceux à effectuer, soit encore les deux, à son choix, s’il a mentionné cette période de service par inadvertance;
 
-- d) s’il a reçu d’un conseiller autorisé qui donne normalement des renseignements au sujet de ces questions, des renseignements erronés ou trompeurs concernant tout choix visé au sous-alinéa 6b)(ii) de la Loi, a omis d’effectuer le choix et l’a ensuite effectué dans l’année après avoir reçu d’un tel conseiller des renseignements exacts et pendant qu’il était membre de la Gendarmerie.
+- d) s’il a reçu, d’un conseiller autorisé qui donne normalement des renseignements au sujet de ces questions, des renseignements erronés ou trompeurs au sujet de tout choix visé au sous-alinéa 6b)(ii) de la Loi, a omis d’effectuer le choix et l’a ensuite effectué dans l’année qui suit la date de l’avis d’un tel conseiller lui donnant les renseignements corrigés et pendant qu’il était membre de la Gendarmerie;
 
-- e) s’il a reçu, d’un conseiller autorisé qui donne normalement des renseignements au sujet de ces questions, des renseignements erronés ou trompeurs au sujet de tout choix visé aux divisions 6b)(ii)(L) à (P) de la Loi, a omis d’effectuer le choix pendant qu’il était membre de la Gendarmerie et l’a ensuite effectué après avoir reçu d’un tel conseiller des renseignements corrigés et avoir cessé d’être membre.
+- e) s’il a reçu, d’un conseiller autorisé qui donne normalement des renseignements au sujet de ces questions, des renseignements erronés ou trompeurs au sujet de tout choix visé aux divisions 6b)(ii)(L) à (P) de la Loi, a omis d’effectuer le choix pendant qu’il était membre de la Gendarmerie et l’a ensuite effectué après la date de l’avis d’un tel conseiller lui donnant les renseignements corrigés.
 
 (1.1) Le contributeur qui annule totalement un choix dans la circonstance prévue à l’alinéa (1)c) peut choisir de payer pour la période de service pour laquelle il avait l’intention de payer lors du choix initial.
 
@@ -1095,7 +1121,7 @@ L’alinéa 8(2)c) de la Loi ne s’applique pas au choix effectué en vertu de 
 
 (1.3) Le contributeur qui annule le choix dans les circonstances prévues aux alinéas (1)d) ou e) est réputé avoir effectué le même choix le lendemain du jour où il a reçu les renseignements erronés ou trompeurs.
 
-(2) Le contributeur qui annule un choix dans les circonstances prévues au sous-alinéa (1)a)(ii) ou à l’alinéa (1)b) verse une somme corrrespondant aux frais afférents au risque de décès qui se rattachent aux prestations acquises par suite du choix avant l’annulation, cette somme étant calculée selon les taux de mortalité qui ont servi à l’établissement du dernier rapport d’évaluation actuarielle déposé devant le Parlement, conformément à l’article 30 de la Loi, avant la date de l’annulation ou, si ce rapport a été déposé au cours du mois où tombe cette date ou du mois précédent, de l’avant-dernier rapport déposé devant le Parlement, et portant intérêts — composés annuellement — au taux correspondant au taux de rendement prévu de la Caisse de retraite de la Gendarmerie royale du Canada ayant servi à l’établissement du rapport.
+(2) Le contributeur qui annule un choix dans les circonstances prévues au sous-alinéa (1)a)(ii) ou à l’alinéa (1)b) verse, à l’égard des prestations acquises par suite du choix avant l’annulation, une somme correspondant aux mensualités exigibles avant cette annulation.
 
 (3) Tout montant qu’un contributeur doit payer en vertu du paragraphe (2) peut être recouvré au nom de Sa Majesté comme créance de la Couronne sur toute prestation payable, aux termes de la Loi, à un contributeur ou à son égard, sans préjudice de tout autre recours dont dispose Sa Majesté en ce qui a trait audit recouvrement.
 
@@ -1107,6 +1133,8 @@ L’alinéa 8(2)c) de la Loi ne s’applique pas au choix effectué en vertu de 
 <summary>Historical Note</summary>
 
 - DORS/2012-124, art. 9; DORS/2013-125, art. 26 et 50(A)
+- DORS/2026-150, art. 18
+- DORS/2026-150, art. 29(A)
 
 </details>
 
@@ -1136,7 +1164,7 @@ La révocation d’un choix en vertu du paragraphe 9(5) de la Loi ou du paragra
 - a) le contributeur a effectué ou omis d’effectuer le choix sur la foi des renseignements erronés ou trompeurs visés à l’article 14, sans lesquels il aurait choisi une autre prestation ou aurait effectué son choix plus tôt;
 
 - b) le contributeur rembourse les prestations découlant du choix qui lui ont été versées :
-  - (i) sous réserve de l’article 17, dans les trente jours qui suivent la date d’envoi de l’avis lui indiquant la somme à rembourser, s’il avait effectué le choix en vertu des alinéas 11(3)b) ou (9)b) ou du paragraphe 12(2) de la Loi ou était réputé, selon le paragraphe 9(4) de la Loi, l’avoir effectué,
+  - (i) sous réserve de l’article 17, dans les trente jours qui suivent la date de l’avis lui indiquant la somme à rembourser, s’il avait effectué le choix en vertu des alinéas 11(3)b) ou (9)b) ou du paragraphe 12(2) de la Loi ou était réputé, selon le paragraphe 9(4) de la Loi, l’avoir effectué,
   - (ii) dans les trois mois qui suivent cette date, s’il avait effectué le choix en vertu du paragraphe 12.1(1) de la Loi;
 
 - c) le contributeur rembourse au compte des régimes compensatoires établi en vertu de la *Loi sur les régimes de retraite particuliers*, dans le délai applicable prévu à l’alinéa b), les prestations découlant du choix qui lui ont été versées aux termes du *Règlement n^o^ 1 sur le régime compensatoire*;
@@ -1151,6 +1179,7 @@ La révocation d’un choix en vertu du paragraphe 9(5) de la Loi ou du paragra
 <summary>Historical Note</summary>
 
 - DORS/86-981, art. 1; DORS/93-219, art. 2; DORS/2012-124, art. 11
+- DORS/2026-150, art. 19
 
 </details>
 
@@ -1168,7 +1197,7 @@ La révocation d’un choix en vertu du paragraphe 9(5) de la Loi ou du paragra
 
 (2) Le contributeur qui a cessé d’être membre de la Gendarmerie et a été embauché par un employeur admissible peut, dans les circonstances prévues aux alinéas (1)a) et b), révoquer le choix qu’il a effectué en vertu du paragraphe 12(2) de la Loi et en effectuer un nouveau; il peut aussi, dans les mêmes circonstances, révoquer celui qu’il a effectué en vertu du paragraphe 12.1(1) de la Loi.
 
-(3) Il effectue le nouveau choix dans les trois mois qui suivent la date d’envoi de l’avis l’informant de l’impossibilité de transférer son service ouvrant droit à pension à l’employeur admissible.
+(3) Il effectue le nouveau choix dans les trois mois qui suivent la date de l’avis l’informant de l’impossibilité de transférer son service ouvrant droit à pension à l’employeur admissible.
 
 (4) Le nouveau choix prend effet à la date où son auteur a effectué le choix précédent ou est réputé l’avoir effectué.
 
@@ -1176,17 +1205,19 @@ La révocation d’un choix en vertu du paragraphe 9(5) de la Loi ou du paragra
 <summary>Historical Note</summary>
 
 - DORS/2012-124, art. 11
+- DORS/2026-150, art. 20
 
 </details>
 
 ### 17
 
-Le contributeur qui, par suite de l’exercice d’un nouveau choix en vertu du paragraphe 9(5) de la Loi ou des paragraphes 14(2) ou 16(2) a droit à une annuité, et à qui l’obligation d’effectuer le remboursement prévu au sous-alinéa 15b)(i) causerait des embarras pécuniaires indus qui étaient imprévus lors du choix, peut l’effectuer par retenues mensuelles sur l’annuité; celles-ci sont sensiblement égales et représentent chacune au moins 10 % du montant mensuel brut de l’annuité et de toute prestation supplémentaire qui s’y rattache.
+Le contributeur qui, par suite de l’exercice d’une nouvelle option en vertu du paragraphe 9(5) de la Loi ou par suite de l’exercice d’un choix en vertu des paragraphes 14(2) ou 16(2) du présent règlement, a droit à une annuité, et à qui l’obligation d’effectuer le remboursement prévu au sous-alinéa 15b)(i) du présent règlement causerait des embarras pécuniaires qui étaient imprévus lors du choix, peut effectuer le remboursement par retenues mensuelles sur l’annuité; celles-ci sont sensiblement égales et représentent chacune au moins 10 % du montant mensuel brut de l’annuité et de toute prestation supplémentaire qui s’y rattache.
 
 <details>
 <summary>Historical Note</summary>
 
 - DORS/95-571, art. 4; DORS/2012-124, art. 11
+- DORS/2026-150, art. 21
 
 </details>
 
@@ -1487,9 +1518,11 @@ Pour le calcul des prestations à payer au titre de la partie I de la Loi, l’�
 
 </details>
 
+### Examen visé aux alinéas 8(2)b) ou b.1) de la Loi ou au paragraphe 26.1(3)
+
 ### 26.2
 
-(1) Le contributeur subit l’examen médical visé à l’alinéa 8(2)b) de la Loi ou au paragraphe 26.1(3) dans les six mois qui précèdent ou qui suivent la date du choix.
+(1) Le contributeur subit l’examen médical visé aux alinéas 8(2)b) ou b.1) de la Loi ou au paragraphe 26.1(3) du présent règlement dans les six mois qui précèdent ou qui suivent la date du choix.
 
 (2) Si, pour des raisons indépendantes de sa volonté, il est dans l’impossibilité de subir l’examen dans ce délai, celui-ci est prorogé de six mois.
 
@@ -1497,7 +1530,7 @@ Pour le calcul des prestations à payer au titre de la partie I de la Loi, l’�
 
 (4) Le contributeur a subi l’examen avec succès si le médecin atteste par écrit qu’il jouit d’une espérance de vie d’au moins cinq ans.
 
-(5) Le contributeur auquel s’appliquent les paragraphes 26.1(1), (2) ou (3) et qui échoue à l’examen médical verse la somme à payer pour la période de service visée par le choix dans les trente jours qui suivent la date d’envoi de l’avis la lui indiquant.
+(5) Le contributeur auquel s’applique l’un des paragraphes 26.1(1) à (3) et qui échoue à l’examen médical verse la somme à payer pour la période de service visée par le choix dans les trente jours qui suivent la date de l’avis la lui indiquant.
 
 (6) Si le contributeur verse intégralement la somme à payer dans ce délai, la période de service visée par le choix est comptée comme service ouvrant droit à pension.
 
@@ -1509,6 +1542,7 @@ Pour le calcul des prestations à payer au titre de la partie I de la Loi, l’�
 <summary>Historical Note</summary>
 
 - DORS/2012-124, art. 13
+- DORS/2026-150, art. 23
 
 </details>
 
@@ -1727,12 +1761,14 @@ Pour l’application de l’article 14.1 de la Loi, le contributeur peut choisir
 
 - b) soit sensiblement faux ou trompeurs au sujet du montant de la réduction de son annuité ou de son allocation annuelle ou au sujet du montant de l’allocation annuelle immédiate à laquelle aurait droit son conjoint.
 
-(2) Le choix visé au paragraphe (1) se fait dans les trois mois suivant la date à laquelle un avis écrit indiquant les renseignements exacts est envoyé au contributeur.
+(2) Le choix visé au paragraphe (1) se fait dans les trois mois suivant la date de l’avis donnant au contributeur les renseignements corrigés.
 
 <details>
 <summary>Historical Note</summary>
 
 - DORS/94-347, art. 1; DORS/2012-124, art. 16
+- DORS/2026-150, art. 24
+- DORS/2026-150, art. 29(A)
 
 </details>
 
@@ -1938,7 +1974,7 @@ Les taux d’intérêt à utiliser dans les calculs prévus à l'article 42 sont
 
 (4) Sous peine de nullité, le document constatant la révision est envoyé au ministre ou à la personne qu’il a désignée :
 
-- a) dans les trois mois suivant la date à laquelle l’avis écrit indiquant les renseignements exacts est envoyé au contributeur;
+- a) dans les trois mois suivant la date de l’avis d’un conseiller autorisé donnant au contributeur les renseignements corrigés;
 
 - b) dans les trois mois suivant la date à laquelle la pension a été révisée en application de la *Loi sur le partage des prestations de retraite*.
 
@@ -1950,6 +1986,8 @@ Les taux d’intérêt à utiliser dans les calculs prévus à l'article 42 sont
 <summary>Historical Note</summary>
 
 - DORS/94-347, art. 1; DORS/98-531, art. 6; DORS/2012-124, art. 18; DORS/2013-125, art. 43
+- DORS/2026-150, art. 25
+- DORS/2026-150, art. 29(A)
 
 </details>
 
@@ -2110,12 +2148,13 @@ Malgré le sous-alinéa 11(9)b)(iii) de la Loi, le montant de l’allocation ann
 
 ### 56
 
-Sous réserve de l’article 58, le contributeur qui cesse d’être membre de la Gendarmerie à la date d’entrée en vigueur du présent article ou après cette date et qui désire exercer un choix en faveur de la valeur de transfert le fait dans le délai d’un an qui suit la date où il cesse d’être membre de la Gendarmerie.
+Sous réserve de l’article 58, le contributeur qui cesse d’être membre de la Gendarmerie et qui désire exercer un choix en faveur de la valeur de transfert le fait dans le délai d’un an qui suit la date où il cesse d’en être membre.
 
 <details>
 <summary>Historical Note</summary>
 
 - DORS/2003-232, art. 2; DORS/2012-124, art. 31
+- DORS/2026-150, art. 26
 
 </details>
 
@@ -2125,18 +2164,23 @@ Sous réserve de l’article 58, le contributeur qui cesse d’être membre de l
 
 - a) la date qui suit d’un an la date d’entrée en vigueur du présent article;
 
-- b) la date qui suit de six mois la date d’envoi par le ministre d’un avis écrit l’informant de son droit d’exercer un choix en faveur de la valeur de transfert.
+- b) la date qui suit de six mois la date de l’avis l’informant de son droit d’exercer un choix en faveur de la valeur de transfert.
 
-(2) Le contributeur peut exercer son choix après la date limite prévue au paragraphe (1), sans toutefois dépasser le délai fixé au paragraphe (4), s’il établit qu’il n’a pas reçu l’avis visé à l’alinéa (1)b).
+(2) Si le contributeur établit qu’il n’a pas reçu l’avis visé à l’alinéa (1)b), les règles suivantes s’appliquent :
 
-(3) Si le contributeur établit qu’il n’a pas reçu l’avis visé à l’alinéa (1)b), le ministre lui envoie sans délai un avis écrit l’informant de son droit d’exercer un choix en faveur de la valeur de transfert.
+- a) un avis l’informant de son droit d’exercer un choix en faveur de la valeur de transfert lui est envoyé;
 
-(4) Le contributeur peut alors exercer son choix dans les trois mois suivant la date d’envoi de l’avis visé au paragraphe (3), sauf s’il a commencé à recevoir une annuité ou une allocation annuelle en vertu de la Loi à l’égard de son service ouvrant droit à pension.
+- b) sauf s’il a commencé à recevoir une annuité ou une allocation annuelle en vertu de la Loi, il lui est permis d’exercer ce choix après la date limite prévue au paragraphe (1) mais au plus tard trois mois suivant la date de l’avis visé à l’alinéa a).
+
+(3) [Abrogé, DORS/2026-150, art. 27]
+
+(4) [Abrogé, DORS/2026-150, art. 27]
 
 <details>
 <summary>Historical Note</summary>
 
 - DORS/2003-232, art. 2; DORS/2012-124, art. 31 et 32(E)
+- DORS/2026-150, art. 27
 
 </details>
 
@@ -2507,36 +2551,8 @@ Pour l’application de l’alinéa 10(4)b) de la Loi, le taux de solde annuel 
 
 ## ANNEXE III
 
-### Option en vue de payer pour du service antérieur ouvrant droit à pension
 
-### Option et mode de paiement
-
-### Attestation
-
-### Option de renoncer à la rente ou à l’allocation annuelle payable ou devenant payable à un ancien contributeur sous le régime de la loi sur la pension de la fonction publique ou de la loi sur la pension de retraite des forces canadiennes
-
-### Option et mode de paiement
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/93-219, art. 2 et 3(F); DORS/2012-124, art. 33; DORS/2013-125, art. 48 et 55(A)
-
-</details>
-
-
-## SCHEDULE IV / ANNEXE IV  Election referred to in clause 6(b)(ii)(L), (O) or (P) of the Act / Choix visé aux divisions 6b)(ii)(L), (O) ou (P) de la Loi
-
-(Subsection 11.9(1) / (paragraphe 11.9(1))
-
-*SERVICE BUYBACK FORM – FORMULAIRE DE RACHAT DE SERVICE*Royal Canadian Mounted Police (RCMP) Pension PlanRégime de pension de retraite de la Gendarmerie royale du Canada (GRC)Complete this form to purchase the following types of service:Veuillez remplir le présent formulaire pour racheter les types de service suivants :Service with another Canadian pension plan registered under the *Income Tax Act* (other than federal public sector pension plans).Service assujetti à un autre régime de pension canadien agréé en vertu de la *Loi de l’impôt sur le revenu* (mis à part les régimes de pension du secteur public fédéral).Service for which you received a transfer value or a commuted value under the *Royal Canadian Mounted Police Superannuation Act* (RCMPSA), the *Canadian Forces Superannuation Act* (CFSA) or the *Public Service Superannuation Act* (PSSA).Service pour lequel vous avez reçu une valeur de transfert ou une valeur escomptée en vertu de la *Loi sur la pension de retraite de la Gendarmerie royale du Canada* (LPRGRC), de la *Loi sur la pension de retraite des Forces canadiennes* (LPRFC) ou de la *Loi sur la pension de la fonction publique* (LPFP).RCMP service previously transferred out under a pension transfer agreement that is no longer to your credit under the plan to which it was transferred.Service accompli à la GRC ayant été transféré à un autre régime en vertu d’un accord de transfert de pension et qui n’est plus à votre crédit selon cet autre régime.This information is being collected for the purpose of the administration of the RCMPSA. Failure to provide the required information will result in the pension administrator being unable to process this form. Personal information provided on this form is protected under the provisions of the *Privacy Act* and will be included in Personal Information Banks RCMP PPE 802 and 806.Ces renseignements sont recueillis pour l’application de la LPRGRC. Le refus de fournir les renseignements demandés empêchera l’administrateur du régime de pension de traiter ce formulaire. Les renseignements personnels fournis sont protégés en vertu de la *Loi sur la protection des renseignements personnels* et seront versés dans les fichiers de renseignements personnels RCMP PPE 802 et 806....Contributor’s Personal Information – Renseignements personnels au sujet du contributeur...Surname – NomRegimental No. – N^o^ matricule...Given Names – Prénoms...Date of Birth (YYYY-MM-DD) – Date de naissance (AAAA-MM-JJ)Sex – Sexe...Preferred Language (√)English – AnglaisFrench – FrançaisLangue préférée (√)Preferred Telephone No.N^o^ de téléphone préféréHome Address – Adresse du domicile.........City – VilleProvincePostal Code – Code postalCountry – PaysCarefully read the instructions before completing the following part of this form.Lire attentivement les directives avant de remplir la partie ci-après du formulaire.*I choose to pay for the following service for pension purposes.**Je choisis de racheter les périodes de service ci-dessous en vue de ma pension.*...Service with another Canadian pension plan registered under the *Income Tax Act* (other than federal public sector pension plans):Service assujetti à un autre régime de pension canadien agréé en vertu de la *Loi de l’impôt sur le revenu* (mis à part les régimes de pension du secteur public fédéral) :...Employer (Name and Address)From/DuTo/AuEmployeur (nom et adresse)(YYYY-MM-DD/AAAA-MM-JJ)(YYYY-MM-DD/AAAA-MM-JJ)............Service for which I received a transfer value or a commuted value under the *Royal Canadian Mounted Police Superannuation Act* (RCMPSA), the *Canadian Forces Superannuation Act* (CFSA) or the *Public Service Superannuation Act* (PSSA):Service pour lequel j’ai reçu une valeur de transfert ou une valeur escomptée en vertu de la *Loi sur la pension de retraite de la Gendarmerie royale du Canada* (LPRGRC), de la *Loi sur la pension de retraite des Forces canadiennes* (LPRFC) ou de la *Loi sur la pension de la fonction publique* (LPFP) :...Date of Discharge/Date de libérationFrom/DuTo/Au(YYYY-MM-DD/AAAA-MM-JJ)(YYYY-MM-DD/AAAA-MM-JJ)(YYYY-MM-DD/AAAA-MM-JJ)RCMP/GRCCF/FCPS/FP...RCMP service previously transferred out under a pension transfer agreement that is no longer to my credit under the plan to which it was transferred :Service accompli à la GRC ayant été transféré à un autre régime en vertu d’un accord de transfert de pension et qui n’est plus à mon crédit selon cet autre régime :...Date of Discharge/Date de libérationFrom/DuTo/Au(YYYY-MM-DD/AAAA-MM-JJ)(YYYY-MM-DD/AAAA-MM-JJ)(YYYY-MM-DD/AAAA-MM-JJ)............Method of payment – mode de paiement...Payment may be made in a lump sum or by monthly instalments, or both :Vous pouvez payer en une somme globale ou par mensualités, ou les deux :*OPTION 1*□I elect to pay a lump sum of $  ... .Je choisis de verser une somme globale de  ... $.ChequeBank DraftMoney Order□□□ChèqueTraiteMandatCheques, bank drafts and money orders shall be made payable to the Receiver General.Les chèques, traites et mandats sont faits à l’ordre du receveur général.Transfer from a Registered Retirement Savings Plan (RRSP)□Transfert d’un régime enregistré d’épargne-retraite (REER)Transfer from a Registered Pension Plan (RPP)□Transfert d’un régime de pension agréé (RPA)*OPTION 2*□I elect to pay by monthly instalments of $  ... .Je choisis de payer par mensualités de  ... $.Minimum Monthly DeductionORMonthly Deduction of $ ...□□Retenue mensuelle minimaleOURetenue mensuelle de  ... $AcknowledgementDéclaration officielleI have read and fully understand the above and the attached instructions. I understand that in most circumstances an election for prior service is a binding and irrevocable agreement. I understand that the original form must be sent to the address provided in the instructions within one month after the day on which it is signed.J’ai pris connaissance des dispositions ci-dessus et des directives ci-jointes, et je les comprends parfaitement. Je sais que, dans la plupart des cas, un choix exercé à l’égard d’une période de service antérieure constitue un engagement contraignant et irrévocable. Je sais que l’original du formulaire doit être envoyé à l’adresse indiquée dans les directives au plus tard un mois après la date de ma signature.____________ ... ____________Retain a copy of this form for your records.Conservez une copie du présent formulaire dans vos dossiers.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2012-124, art. 34
-
-</details>
+## SCHEDULE IV / ANNEXE IV
 
 
 ## MODIFICATIONS NON EN VIGUEUR

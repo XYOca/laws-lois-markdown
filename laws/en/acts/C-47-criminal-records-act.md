@@ -630,6 +630,8 @@ Any person who contravenes any provision of this Act is guilty of an offence pun
 
 - 2010, c. 5, s. 9; 2012, c. 1, ss. 49, 131 to 133; 2014, c. 25, s. 35; 2018, c. 29, s. 76
 - 2024, c. 23, s. 12
+- 2026, c. 19, s. 94
+- 2026, c. 19, s. 95(F)
 
 </details>
 
@@ -642,6 +644,7 @@ Any person who contravenes any provision of this Act is guilty of an offence pun
 <summary>Historical Note</summary>
 
 - R.S., 1985, c. C-47, Sch.; 1992, c. 22, s. 10; 2000, c. 1, s. 8.1; 2008, c. 6, s. 58; 2010, c. 5, s. 8; 2012, c. 1, s. 134; 2018, c. 29, s. 77
+- 2026, c. 19, s. 95(F)
 
 </details>
 
@@ -769,24 +772,3 @@ A reference to a record suspension in the following provisions, as enacted by th
 **Report to Parliament**
 
 (2) The committee referred to in subsection (1) must, within one year after the review is undertaken under that subsection, submit a report to the House or Houses of Parliament of which it is a committee, including a statement setting out any changes to the provisions that the committee recommends.
-
-
-## AMENDMENTS NOT IN FORCE
-
-### — 2026, c. 19, par. 94(b)
-
-### 94 Replacement — references to section 152 of *Criminal Code*
-
-Every reference to “sexual touching” is replaced by a reference to “sexual touching or exposure” in the following provisions:
-
-- (b) in subparagraph 1(a)(ii) in Schedule 1 to the *Criminal Records Act*;
-
-### — 2026, c. 19, par. 95(b)
-
-### 95 Replacement — references to section 153.1 of *Criminal Code*
-
-In the following provisions, the references to “exploitation d’une personne handicapée à des fins sexuelles”, “personne en situation d’autorité par rapport à une personne ayant une déficience” and “personnes en situation d’autorité” are replaced by “exploitation sexuelle d’une personne handicapée”:
-
-- (b) in the French version of the *Criminal Records Act*:
-  - (i) subparagraph 2(a)(i) of Schedule 1, and
-  - (ii) subparagraph 1(a)(i) of Schedule 2; and

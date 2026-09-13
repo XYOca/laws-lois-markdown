@@ -1,6 +1,6 @@
 # Règlements fédéraux
 
-_4880 documents_
+_4889 documents_
 
 | # | Title | Description |
 | --- | --- | --- |
@@ -2222,6 +2222,10 @@ _4880 documents_
 | DORS/2026-126 | [DORS-2026-126-DORS-2026-126](DORS-2026-126-DORS-2026-126.md) | Règlement sur la préférence tarifaire (APÉGCI) |
 | DORS/2026-133 | [DORS-2026-133-DORS-2026-133](DORS-2026-133-DORS-2026-133.md) | Règlement administratif n^o^ 10 de l’Association canadienne des paiements — PTR |
 | DORS/2026-135 | [DORS-2026-135-DORS-2026-135](DORS-2026-135-DORS-2026-135.md) | Décret imposant une surtaxe sur certaines conserves de légumes |
+| DORS/2026-141 | [DORS-2026-141-DORS-2026-141](DORS-2026-141-DORS-2026-141.md) | Règlement sur la formation et la qualification du personnel ferroviaire |
+| DORS/2026-146 | [DORS-2026-146-DORS-2026-146](DORS-2026-146-DORS-2026-146.md) | Décret de remise visant Honda Canada inc. |
+| DORS/2026-152 | [DORS-2026-152-DORS-2026-152](DORS-2026-152-DORS-2026-152.md) | Règlement sur la transparence et la responsabilité en matière d’influence étrangère |
+| DORS/2026-162 | [DORS-2026-162-DORS-2026-162](DORS-2026-162-DORS-2026-162.md) | Arrêté prévoyant le recours à des décisions d’autorités réglementaires étrangères, ou à des documents émanant de celles-ci, à l’égard de certaines drogues |
 | DORS/2026-34 | [DORS-2026-34-DORS-2026-34](DORS-2026-34-DORS-2026-34.md) | Décret de remise de la surtaxe sur les marchandises dérivées de l’acier |
 | DORS/2026-4 | [DORS-2026-4-DORS-2026-4](DORS-2026-4-DORS-2026-4.md) | Arrêté visant l’habitat essentiel du méné à grandes écailles (Macrhybopsis storeriana) populations des Grands Lacs et du haut Saint-Laurent |
 | DORS/2026-48 | [DORS-2026-48-DORS-2026-48](DORS-2026-48-DORS-2026-48.md) | Décret prolongeant la période de validité du Règlement sur le blocage des biens de dirigeants étrangers corrompus (Tunisie) |
@@ -2632,6 +2636,7 @@ _4880 documents_
 | DORS/86-814 | [Règlement sur les préavis des créanciers garantis](DORS-86-814-règlement-sur-les-préavis-des-créanciers-garantis.md) | Règlement concernant la façon dont le créancier garanti doit aviser l’agriculteur de son intention de réaliser sa sûreté |
 | DORS/86-868 | [Règlement sur l’observateur inuk de Fort George](DORS-86-868-règlement-sur-lobservateur-inuk-de-fort-george.md) | Règlement concernant les modalités de sélection et le mandat de l’observateur inuk de fort george |
 | DORS/86-872 | [Règlement sur les échantillons de tissus devant être importés](DORS-86-872-règlement-sur-les-échantillons-de-tissus-devant-être-importés.md) | Règlement concernant la présentation d’échantillons de tissus devant être importés |
+| DORS/86-873 | [DORS-86-873-DORS-86-873](DORS-86-873-DORS-86-873.md) | Règlement sur la déclaration des marchandises importées |
 | DORS/86-873 | [Règlement sur la déclaration des marchandises importées](DORS-86-873-règlement-sur-la-déclaration-des-marchandises-importées.md) | Règlement concernant la déclaration des marchandises importées |
 | DORS/86-876 | [Règlement sur l’expédition directe](DORS-86-876-règlement-sur-lexpédition-directe.md) | Règlement concernant les modalités réglementaires selon lesquelles les marchandises, provenant d’un pays étranger et exportées au Canada, qui passent en transit par un autre pays, sont considérées comme ayant été expédiées directement au Canada à partir du premier pays |
 | DORS/86-895 | [Règlement sur les déclarations et le paiement de la taxe imposée sur les services de programmation fournis par voie de télécommunication](DORS-86-895-règlement-sur-les-déclarations-et-le-paiement-de-la-taxe-imposée-sur-les-service.md) | Règlement concernant les déclarations et le paiement de la taxe sur les services de programmation fournis par voie de télécommunication |
@@ -4462,6 +4467,10 @@ _4880 documents_
 | TR/2026-28 | [TR-2026-28-TR-2026-28](TR-2026-28-TR-2026-28.md) | Décret de remise visant certains droits prévus par le Règlement sur les droits pour les services de passeports et autres documents de voyage (du 31 mars 2026 au 29 avril 2026) |
 | TR/2026-29 | [TR-2026-29-TR-2026-29](TR-2026-29-TR-2026-29.md) | Proclamation de Son Excellence la très honorable Louise Arbour annonçant qu’elle assume les attributions de gouverneure générale et commandante en chef du Canada |
 | TR/2026-3 | [TR-2026-3-TR-2026-3](TR-2026-3-TR-2026-3.md) | Décret accusant réception des évaluations faites conformément au paragraphe 23(1) de la Loi sur les espèces en péril (martre d’Amérique, population de Terre-Neuve, et six autres espèces sauvages) |
+| TR/2026-34 | [TR-2026-34-TR-2026-34](TR-2026-34-TR-2026-34.md) | Décret désignant le président du Conseil privé du Roi pour le Canada à titre de ministre chargé de l’application de la Loi sur Investir au Canada |
+| TR/2026-40 | [TR-2026-40-TR-2026-40](TR-2026-40-TR-2026-40.md) | Décret désignant le ministre de l’Infrastructure et des Collectivités à titre de ministre chargé de l’application de la Loi sur Maisons Canada |
+| TR/2026-41 | [TR-2026-41-TR-2026-41](TR-2026-41-TR-2026-41.md) | Décret transférant du ministère de la Sécurité publique et de la Protection civile au ministère de l’Emploi et du Développement social la responsabilité à l’égard de l’équipe spéciale sur la Loi sur les chaînes d’approvisionnement |
+| TR/2026-42 | [TR-2026-42-TR-2026-42](TR-2026-42-TR-2026-42.md) | Décret transférant du ministère de l’Industrie au ministère des Travaux publics et des Services gouvernementaux la responsabilité à l’égard de la Direction générale des retombées industrielles et technologiques à l’exception de la Direction de la recherche et de l’analyse |
 | TR/2026-5 | [TR-2026-5-TR-2026-5](TR-2026-5-TR-2026-5.md) | Décret transférant du ministère des Transports au ministère de la Défense nationale la responsabilité à l’égard de la Direction générale des services des aéronefs |
 | TR/2026-7 | [TR-2026-7-TR-2026-7](TR-2026-7-TR-2026-7.md) | Décret de remise des frais payés ou à payer pour l’acquisition du statut de résident permanent (Afghanistan) |
 | TR/2026-8 | [TR-2026-8-TR-2026-8](TR-2026-8-TR-2026-8.md) | Décret de remise des frais payés ou à payer pour l’acquisition du statut de résident permanent et pour l’examen d’une demande de parrainage relative aux regroupements familiaux (Soudan) |

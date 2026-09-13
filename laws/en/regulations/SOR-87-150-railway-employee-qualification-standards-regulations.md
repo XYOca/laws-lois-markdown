@@ -205,3 +205,12 @@ An employee or officer of a railway company who is an on-job training instructor
 | 7 | Train Handling | X |  |  |  |
 | 8 | Freight Car and Train Inspection | X |  | X | X |
 | 9 | Passenger Evacuation Procedures |  |  | X |  |
+
+
+## AMENDMENTS NOT IN FORCE
+
+### — SOR/2026-142, s. 1
+
+### 1
+
+The *Railway Employee Qualification Standards Regulations*[^] are repealed.

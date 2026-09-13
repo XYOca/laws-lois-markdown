@@ -205,3 +205,12 @@ L’employé ou le cadre d’une compagnie de chemin de fer qui agit comme monit
 | 7 | Conduite des trains | X |  |  |  |
 | 8 | Inspection des wagons et des trains | X |  | X | X |
 | 9 | Marche à suivre pour l’évacuation des voyageurs |  |  | X |  |
+
+
+## MODIFICATIONS NON EN VIGUEUR
+
+### — DORS/2026-142, art. 1
+
+### 1
+
+Le *Règlement sur les normes de compétence des employés ferroviaires*[^] est abrogé.

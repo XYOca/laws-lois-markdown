@@ -84,7 +84,7 @@ In these Regulations and in those provisions of the Act that are adapted by thes
 
 Every member of the Force of a class not holding a rank in the Force other than the Director General of Security and Intelligence is hereby designated to be a member of the Force for the purposes of Part I of the Act.
 
-## Service in the Force
+## Period of Service
 
 ### 5
 
@@ -409,7 +409,7 @@ Cis the Year’s Maximum Pensionable Earnings determined for that year in accord
 
 (2) The instalments shall be payable on the first day of each month after the day on which the contributor elects to pay for the period of service until the earlier of
 
-- (a) the end of the period that is chosen by the contributor, which must be no later than the later of 20 years and the participant’s 65th birthday, and
+- (a) the end of the period that is chosen by the contributor, which must be not later than the later of 20 years and the contributor’s 65th birthday, and
 
 - (b) the contributor’s death.
 
@@ -419,6 +419,7 @@ Cis the Year’s Maximum Pensionable Earnings determined for that year in accord
 <summary>Historical Note</summary>
 
 - SOR/93-219, s. 2; SOR/95-571, s. 1; SOR/2012-124, s. 4
+- SOR/2026-150, s. 2(E)
 
 </details>
 
@@ -445,26 +446,27 @@ Cis the Year’s Maximum Pensionable Earnings determined for that year in accord
 
 (1) A contributor who does not pay an instalment before or on the day on which it is due is in default of payment.
 
-(2) Notice shall be sent to the contributor as soon as feasible after the default.
+(2) Notice must be sent to the contributor after the default.
 
-(3) However, if the contributor is on leave of absence without pay or if the contributor has ceased to be a member of the Force and is entitled to an annual allowance or a deferred annuity that has not yet become payable, the notice shall be sent to the contributor as soon as feasible after the day on which the contributor returns to work or the payment of the allowance or annuity begins.
+(3) However, if the contributor is on leave of absence without pay or if the contributor has ceased to be a member of the Force and is entitled to an annual allowance or a deferred annuity that has not yet become payable, the notice must be sent to them after the day on which they return to work or the payment of the allowance or annuity begins.
 
 <details>
 <summary>Historical Note</summary>
 
 - SOR/2012-124, s. 4; SOR/2013-125, s. 52(E)
+- SOR/2026-150, s. 3
 
 </details>
 
 ### 9.03
 
-(1) The contributor shall, within 30 days after the day on which the notice of default is sent,
+(1) The contributor must, within 30 days after the date of the notice of default,
 
 - (a) pay the arrears, together with interest, in a lump sum; or
 
-- (b) opt to pay the arrears in monthly instalments over a period that corresponds to the period beginning on the day on which the contributor first defaults on the payment and ending on the day on which the notice is sent.
+- (b) opt to pay the arrears in monthly instalments over a period that corresponds to the period beginning on the day on which they first default on the payment and ending on the date of the notice.
 
-(2) Arrears that are paid in a lump sum shall bear interest, compounded annually, beginning on the day of the payment default and ending on the day on which the notice of default is sent, at a rate equal to the projected rate of return of the Royal Canadian Mounted Police Pension Fund that was used in the preparation of the actuarial valuation report that was most recently laid before Parliament, in accordance with section 30 of the Act, before the day on which the notice is sent or, if that report was laid before Parliament in the month in which that day falls or in the preceding month, of the report that was laid before Parliament immediately before that report.
+(2) Arrears that are paid in a lump sum bear interest, compounded annually, beginning on the day of the payment default and ending on the date of the notice of default, at a rate equal to the projected rate of return of the Royal Canadian Mounted Police Pension Fund that was used in the preparation of the actuarial valuation report that was most recently laid before Parliament, in accordance with section 30 of the Act, before the date of the notice or, if that report was laid before Parliament in the month in which that date falls or in the preceding month, of the report that was laid before Parliament immediately before that report.
 
 (3) Arrears that are paid in monthly instalments shall bear interest, compounded annually, beginning on the day of the payment default and ending on the day on which the payment is received by the Commissioner, at a rate equal to the projected rate of return of the Royal Canadian Mounted Police Pension Fund that was used in the preparation of the actuarial valuation report that was most recently laid before Parliament, in accordance with section 30 of the Act, before the day on which the contributor exercises the option or, if that report was laid before Parliament in the month in which that day falls or in the preceding month, of the report that was laid before Parliament immediately before that report.
 
@@ -478,6 +480,7 @@ Cis the Year’s Maximum Pensionable Earnings determined for that year in accord
 <summary>Historical Note</summary>
 
 - SOR/2012-124, s. 4
+- SOR/2026-150, s. 4
 
 </details>
 
@@ -485,9 +488,9 @@ Cis the Year’s Maximum Pensionable Earnings determined for that year in accord
 
 A contributor who does not choose one of the options set out in subsection 9.03(1) within the time limit shall pay the arrears, together with interest calculated in accordance with subsection 9.03(2), in monthly instalments that shall be
 
-- (a) calculated using the mortality rates used in the preparation of the actuarial valuation report that was most recently laid before Parliament, in accordance with section 30 of the Act, before the day on which the notice of default is sent or, if that report was laid before Parliament in the month in which that day falls or in the preceding month, of the report that was laid before Parliament immediately before that report, and shall bear interest, compounded annually, at a rate equal to the projected rate of return of the Royal Canadian Mounted Police Pension Fund that was used in the preparation of the report; and
+- (a) calculated using the mortality rates used in the preparation of the actuarial valuation report that was most recently laid before Parliament, in accordance with section 30 of the Act, before the date of the notice of default or, if that report was laid before Parliament in the month in which that date falls or in the preceding month, of the report that was laid before Parliament immediately before that report, and shall bear interest, compounded annually, at a rate equal to the projected rate of return of the Royal Canadian Mounted Police Pension Fund that was used in the preparation of the report; and
 
-- (b) payable on the first day of each month after the day on which the notice is sent, until the earlier of
+- (b) payable on the first day of each month after the date of the notice, until the earlier of
   - (i) the end of the remainder of the period that was chosen under paragraph 9(2)(a), and
   - (ii) the contributor’s death.
 
@@ -495,6 +498,7 @@ A contributor who does not choose one of the options set out in subsection 9.03
 <summary>Historical Note</summary>
 
 - SOR/2012-124, s. 4
+- SOR/2026-150, s. 5
 
 </details>
 
@@ -521,7 +525,7 @@ A contributor who does not choose one of the options set out in subsection 9.03
 
 ### 9.06
 
-(1) A contributor who establishes that undue financial hardship, which was unforeseen at the time the election was made, will be caused if the contributor is required to continue to pay the instalments may triple the length of the period that was chosen under paragraph 9(2)(a), up to a maximum of 15 years.
+(1) A contributor who establishes that financial hardship, that was unforeseen at the time the election was made will be caused if the contributor is required to continue to pay the instalments may extend the period of instalments, but the total of the period chosen under paragraph 9(2)(a) and the extension must not exceed three times the period chosen under that paragraph or 15 years, whichever is the lesser.
 
 (2) The remaining instalments shall be adjusted, in accordance with subsection 9(3), on the first day of the month after the day on which the request is made, except that the actuarial valuation report is the one that was most recently laid before Parliament, in accordance with section 30 of the Act, before the day on which the request is made or, if that report was laid before Parliament in the month in which that day falls or in the preceding month, of the report that was laid before Parliament immediately before that report.
 
@@ -529,6 +533,7 @@ A contributor who does not choose one of the options set out in subsection 9.03
 <summary>Historical Note</summary>
 
 - SOR/2012-124, s. 4
+- SOR/2026-150, s. 6
 
 </details>
 
@@ -542,12 +547,13 @@ An amount shall not bear interest if
 
 - (b) it is paid within 30 days after the day on which it became payable; or
 
-- (c) a notice of default has been sent in respect of the amount, together with interest, and it is paid within 30 days after the day on which the notice is sent.
+- (c) a notice of default has been sent in respect of the amount, together with interest, and it is paid within 30 days after the date of the notice.
 
 <details>
 <summary>Historical Note</summary>
 
 - SOR/2012-124, s. 4
+- SOR/2026-150, s. 7
 
 </details>
 
@@ -597,12 +603,13 @@ The unpaid amount referred to in subsection 8(7) of the Act shall be recovered,
 
 ### 9.091
 
-A contributor who opts to pay for a period of service referred to in clause 6(b)(ii)(L), (N), (O) or (P) of the Act in a lump sum shall ensure that the amount to be paid, despite paragraph 8(5)(a) of the Act, is received by the Commissioner within 30 days after the day on which the Commissioner sends a notice to the contributor of the amount to be paid.
+A contributor who opts to pay for a period of service referred to in clause 6(b)(ii)(L), (N), (O) or (P) of the Act in a lump sum must ensure that the amount to be paid, despite paragraph 8(5)(a) of the Act, is received by the Commissioner within 30 days after the date of the notice informing the contributor of the amount.
 
 <details>
 <summary>Historical Note</summary>
 
 - SOR/2012-124, s. 4
+- SOR/2026-150, s. 8
 
 </details>
 
@@ -719,46 +726,39 @@ Section 9 as it read before the day on which sections 9 to 9.095 came into forc
 
 ### 10
 
-(1) Subject to subsections (2) and (3), the contribution that a contributor who is on leave of absence without pay shall pay to the Superannuation Account or the Royal Canadian Mounted Police Pension Fund is
+(1) Subject to subsections (2) and (3), the contribution that a contributor who is absent from the Force on leave of absence without pay must pay to the Royal Canadian Mounted Police Pension Fund is
 
-- (a) in respect of the first three months of the leave, the amount referred to in subsection (4); and
+- (a) in respect of the first three months of the leave, the amount that the contributor would have been required to contribute under section 5 of the Act had they not been on leave of absence without pay; and
 
 - (b) subject to subsection 6.1(2) of the Act, in respect of the remainder of the leave, two and one-half times that amount in respect of any portion of that remainder that is before January 1, 2016 and two times that amount in respect of any portion of that remainder that is after December 31, 2015.
 
-(2) Subject to subsection 6.1(2) of the Act, where a contributor is absent from the Force on leave of absence without pay
+(2) Subject to subsection 6.1(2) of the Act, if a contributor is absent from the Force on leave of absence without pay, the leave is one of the following and the Commissioner confirms in writing that the contributor is absent for such a leave, the contribution that the contributor must pay to the Royal Canadian Mounted Police Pension Fund for that period of leave is the amount that they would have been required to contribute under section 5 of the Act had they not been on leave of absence without pay:
 
-- (a) [Repealed, SOR/2015-250, s. 1]
+- (a) a leave of absence without pay taken for the purpose of providing care or support to a person during a period for which unemployment benefits are payable to the contributor under section 23.1, 23.2 or 23.3 of the *Employment Insurance Act*;
 
-- (b) where the Commissioner is satisfied that the contributor is absent
-  - (i) in order to undergo training or instruction to the advantage of the Force,
-  - (ii) because of a physical or mental impairment that prevents the contributor from performing the duties of the employment in which they were engaged before the commencement of the impairment, or
-  - (iii) because of the pregnancy of the contributor,
-  - (iv) [Repealed, SOR/2015-250, s. 1]
+- (b) a leave of absence without pay taken to undergo training or instruction to the advantage of the Force;
 
-the contribution that the contributor shall pay to the Superannuation Account or the Royal Canadian Mounted Police Pension Fund is the amount referred to in subsection (4).
+- (c) a leave of absence without pay taken because of a physical or mental impairment that prevents the contributor from performing the duties of the employment in which they were engaged before having the impairment; or
 
-(3) Subject to subsection 6.1(2) of the Act, where a contributor is absent from the Force on leave of absence without pay
+- (d) a leave of absence without pay taken because of the contributor’s pregnancy, including any leave without pay taken during a period for which unemployment benefits may be payable to the contributor under section 22 of the *Employment Insurance Act*.
 
-- (a) because of the birth of a child of the contributor,
+(3) Subject to subsection 6.1(2) of the Act, if a contributor is absent from the Force on leave of absence without pay for one of the following reasons, the Commissioner confirms in writing that they are absent for one of those reasons and the leave is taken during a period for which unemployment benefits may be payable to the contributor under section 23 of the *Employment Insurance Act* or benefits may be payable to them under a provincial law for the same reasons as those for which unemployment benefits might be payable to them under that section, the contribution that the contributor must pay into the Royal Canadian Mounted Police Pension Fund, for any portion of the leave that falls within the 78-week period following the day of the birth of their child or the day on which a child is placed with the contributor for the purpose of adoption, as the case may be, is the amount that the contributor would have been required to contribute under section 5 of the Act had they not been on leave of absence without pay:
 
-- (b) in order to carry out parental responsibilities in respect of the acceptance of custody of a child for adoption, or
+- (a) because of the birth of their child;
 
-- (c) to provide a child of the contributor with care and custody,
+- (b) to carry out parental responsibilities to their newborn child or the child placed with them for the purpose of adoption; or
+
+- (c) to provide care and nurturing to their newborn child or the child placed with them for the purpose of adoption.
 
 the contribution that the contributor shall pay into the Superannuation Account or the Royal Canadian Mounted Police Pension Fund, in respect of any portion of the leave that falls within the 52-week period following the day of the birth of the child of the contributor or the day of adoption of the child by the contributor, is the amount referred to in subsection (4).
 
-(4) For the purposes of subsections (1) to (3),
-
-- (a) if the period of leave of absence without pay or any portion of it was after 1999 but before January 1, 2004, the amount in respect of that period or portion is the amount that would have been payable under subsection 5(1), (6) or (7) of the Act as it read on December 31, 2003, if the contributor had not been on leave;
-
-- (b) if the period of leave of absence without pay or any portion of it was after 2003 but before January 1, 2013, the amount in respect of that period or portion is the amount that would have been payable under subsection 5(2) or paragraph 5(7)(b) of the Act, as it read on December 31, 2012, if the contributor had not been on leave; and
-
-- (c) if the period of leave of absence without pay or any portion of it was after 2012, the amount in respect of that period or portion is the amount that would have been payable under subsection 5(1) or (2) of the Act, if the contributor had not been on leave.
+(4) [Repealed, SOR/2026-150, s. 9]
 
 <details>
 <summary>Historical Note</summary>
 
 - SOR/89-354, s. 1; SOR/93-219, s. 2; SOR/95-571, s. 3; SOR/2006-134, s. 4; SOR/2013-125, ss. 17, 51(E), 52(E); SOR/2015-250, s. 1
+- SOR/2026-150, s. 9
 
 </details>
 
@@ -775,7 +775,7 @@ For the purposes of Parts I and III of the Act, a contributor who is absent from
 
 ### 10.2
 
-Subject to sections 10.3 to 10.6, an amount payable by a contributor under section 10 shall be paid
+Subject to sections 10.3 to 10.5, an amount payable by a contributor under section 10 must be paid
 
 - (a) in a lump sum, within 30 days after the contributor’s return to duty in a position in respect of which they are required under section 5 of the Act to contribute to the Royal Canadian Mounted Police Pension Fund and in a capacity other than on leave of absence without pay from another position in the Force; or
 
@@ -785,6 +785,7 @@ Subject to sections 10.3 to 10.6, an amount payable by a contributor under secti
 <summary>Historical Note</summary>
 
 - SOR/95-571, s. 3; SOR/2013-125, s. 18
+- SOR/2026-150, s. 10
 
 </details>
 
@@ -803,12 +804,25 @@ Where a contributor who is paying an amount in instalments pursuant to paragraph
 
 </details>
 
+### 10.31
+
+(1) Subject to sections 10.4 and 10.5, a contributor who is absent from the Force on leave of absence without pay to serve as a full-time paid official of a bargaining agent of the Force must pay to the Royal Canadian Mounted Police Pension Fund, in advance of each year or quarter of their period of leave, the amount that is required to be paid under subsection 10(1) for that year or quarter.
+
+(2) If, on returning to duty, the contributor has not paid all of the amount that is required to be paid under subsection 10(1), the contributor must pay the balance remaining to the Royal Canadian Mounted Police Pension Fund in a lump sum within 30 days after their return to duty or by reservation from their pay in equal instalments for a period beginning on their return to duty and not exceeding the period for which advance payments were to have been made under subsection (1).
+
+<details>
+<summary>Historical Note</summary>
+
+- SOR/2026-150, s. 11
+
+</details>
+
 ### 10.4
 
 Where an amount payable by a contributor pursuant to section 10 is unpaid at the time the contributor ceases to be a member of the Force, that amount shall be paid out of any benefit that is or becomes payable under the Act to or in respect of the contributor
 
 - (a) where the benefit is an annuity, annual allowance or supplementary benefit,
-  - (i) by reservation from the monthly instalment of the benefit of an amount equal to the amount of any instalment otherwise payable under paragraph 10.2(b) or 30 per cent of the gross amount of the monthly instalment, whichever is the lesser, or
+  - (i) by reservation from the monthly instalment of the benefit of an amount equal to the amount of any instalment otherwise payable under paragraph 10.2(b) or subsection 10.31(2), as the case may be, or 30% of the gross amount of the monthly instalment, whichever is the lesser, or
   - (ii) if the recipient so elects, in a lump sum immediately on the benefit becoming payable; or
 
 - (b) in the case of a benefit other than a benefit referred to in paragraph (a), in a lump sum immediately on the benefit becoming payable.
@@ -817,6 +831,7 @@ Where an amount payable by a contributor pursuant to section 10 is unpaid at the
 <summary>Historical Note</summary>
 
 - SOR/95-571, s. 3
+- SOR/2026-150, s. 12
 
 </details>
 
@@ -826,29 +841,31 @@ Where an amount payable by a contributor pursuant to section 10 is unpaid at the
 
 - (a) by reservation of a lump sum immediately on the allowance becoming payable; or
 
-- (b) by reservation from the monthly instalment of the allowance of an amount equal to the amount of any instalment payable by the contributor under paragraph 10.2(b) prior to the death of the contributor or 30 per cent of the gross amount of the monthly instalment, whichever is the lesser.
+- (b) by reservation from the monthly instalment of the allowance of an amount equal to the amount of any instalment payable by the contributor prior to their death, under paragraph 10.2(b) or subsection 10.31(2), as the case may be, or 30% of the gross amount of the monthly instalment, whichever is the lesser.
 
 <details>
 <summary>Historical Note</summary>
 
 - SOR/95-571, s. 3; SOR/2013-125, s. 19
+- SOR/2026-150, s. 13
 
 </details>
 
 ### 10.6
 
-(1) Notwithstanding sections 10.2 to 10.5, where payment of an amount referred to in any of those sections would cause financial hardship to the contributor or a recipient, the contributor or recipient may choose to pay the amount payable
+(1) Despite sections 10.2 to 10.5, if payment of an amount required under any of those sections would cause financial hardship to the contributor or a recipient, the contributor or recipient may choose to pay the amount payable
 
-- (a) in respect of payment under section 10.2, by reservation from the contributor’s pay in approximately equal instalments over a period not exceeding three times the leave of absence without pay of the contributor or 15 years, whichever is the lesser; and
+- (a) in respect of payment under section 10.2 or 10.31, as the case may be, by reservation from the contributor’s pay in approximately equal instalments over a period not exceeding three times the leave of absence without pay of the contributor or 15 years, whichever is the lesser; and
 
 - (b) in respect of payment under subparagraph 10.4(a)(i) or paragraph 10.5(b), by reservation from the monthly instalment of the annuity, annual allowance, supplementary benefit or allowance of an amount not less than 15 per cent of the gross amount of the instalment.
 
-(2) Nothing in section 10.2 or 10.3 prohibits the payment at any time before the time for payment specified in that section of all or part of an amount payable pursuant to section 10.
+(2) Nothing in sections 10.2 to 10.31 prohibits the payment at any time before the time for payment specified in one of those sections of all or part of an amount payable under section 10.
 
 <details>
 <summary>Historical Note</summary>
 
 - SOR/95-571, s. 3; SOR/2013-125, s. 20(E)
+- SOR/2026-150, s. 14
 
 </details>
 
@@ -856,7 +873,15 @@ Where an amount payable by a contributor pursuant to section 10 is unpaid at the
 
 (1) An election under subsection 6.1(1) of the Act may be made during the period that begins three months after the period of leave of absence without pay commenced and ends three months after the day on which the contributor returns to duty in a position in respect of which they are required under section 5 of the Act to contribute to the Royal Canadian Mounted Police Pension Fund and in a capacity other than on leave without pay from another position in the Force.
 
-(2) A contributor may revoke an election made under subsection 6.1(1) of the Act if the contributor received, from an authorized advisor who normally gives information about these matters, erroneous or misleading information regarding
+(1.1) A contributor who makes an election referred to in subsection 6.1(1) of the Act must do so in writing and must date and sign the document evidencing that election.
+
+(1.2) For the purposes of subsection (1), the day on which an election is made is the day on which the document evidencing it is signed.
+
+(1.3) The contributor must send the document to the Commissioner within one month after the day on which it is signed.
+
+(1.4) The day on which the document is sent is the day on which it is delivered or, if it is sent by mail, the day on which it is mailed, with the date of the postmark being evidence of that day.
+
+(2) A contributor may revoke an election made under subsection 6.1(1) of the Act if the contributor received, from an authorized advisor who normally gives information about such matters, erroneous or misleading information regarding
 
 - (a) the amount that would otherwise have been required to be contributed in respect of the period in relation to which the election was made;
 
@@ -868,12 +893,14 @@ Where an amount payable by a contributor pursuant to section 10 is unpaid at the
 
 (3) A revocation under subsection (2) applies to the entire period of service in respect of which the election was made.
 
-(4) A revocation under subsection (2) shall be made within three months after the day on which the contributor received written acknowledgement that the information referred to in that subsection was erroneous or misleading.
+(4) A revocation under subsection (2) must be made within three months after the date of the notice from an authorized advisor informing the contributor that erroneous or misleading information referred to in that subsection was given to them.
 
 <details>
 <summary>Historical Note</summary>
 
 - SOR/95-571, s. 3; SOR/2012-124, s. 5; SOR/2013-125, s. 21
+- SOR/2026-150, s. 15
+- SOR/2026-150, s. 29(E)
 
 </details>
 
@@ -974,23 +1001,17 @@ An election referred to in clause 6(b)(ii)(O) of the Act for a period of servic
 
 ### 11.4
 
-A contributor shall make the election referred to in clause 6(b)(ii)(L), (O) or (P) of the Act no later than the day on which the contributor ceases to be a member of the Force.
-
-<details>
-<summary>Historical Note</summary>
-
-- SOR/2012-124, s. 7
-
-</details>
+[Repealed, SOR/2026-150, s. 16]
 
 ### 11.5
 
-Despite subsection 8(1) of the Act, a contributor who is no longer a member of the Force who received, from an authorized advisor who normally gives information about these matters, erroneous or misleading information in respect of any election referred to in clauses 6(b)(ii)(L) to (P) of the Act and who did not make the election while a member, may make the election within one year after the day on which the advisor sent the contributor the corrected information or, if it is later, within one year after the day on which this section comes into force.
+Despite subsection 8(1) of the Act, a contributor who is no longer a member of the Force, who received, from an authorized advisor who normally gives information about such matters, erroneous or misleading information in respect of any election referred to in clauses 6(b)(ii)(L) to (P) of the Act and who failed to make the election while a member may make the election within one year after the date of the notice from such an advisor providing them with the corrected information.
 
 <details>
 <summary>Historical Note</summary>
 
 - SOR/2012-124, s. 7
+- SOR/2026-150, s. 16
 
 </details>
 
@@ -1043,18 +1064,21 @@ Paragraph 8(2)(c) of the Act does not apply to the election made under any of c
 
 ### 11.9
 
-(1) An election referred to in clause 6(b)(ii)(L), (O) or (P) of the Act shall be made on the Form set out in Schedule IV, and that election need not be witnessed.
+(1) A contributor who makes an election referred to in subparagraph 6(b)(ii) of the Act must date and sign the document evidencing the election.
 
-(2) The election is made on the day on which the form is signed.
+(2) Despite subsection 8(1) of the Act, an election referred to in clause 6(b)(ii)(L), (O) or (P) of the Act need not be witnessed.
 
-(3) Despite subsection 8(1) of the Act, a contributor who makes the election referred to in clause 6(b)(ii)(L), (O) or (P) within one year after the day on which subsection 9.09(2) comes into force or, if the contributor most recently became a contributor after that day, within one year after the day on which the contributor most recently became a contributor shall send the election to the Commissioner within one month after the day on which the form is signed.
+(3) An election under subparagraph 6(b)(ii) of the Act is made on the day on which the document evidencing the election is signed.
 
-(4) The day on which the election is sent is the day on which it is delivered or, if it is sent by mail, the day on which it is mailed, with the date of the postmark being evidence of that day.
+(4) Despite subsection 8(1) of the Act, the contributor must send the document evidencing an election under clause 6(b)(ii)(L), (O) or (P) of the Act to the Commissioner within one month after the day on which it is signed.
+
+(5) The day on which the document evidencing an election under clause 6(b)(ii)(L), (O) or (P) of the Act is sent is the day on which it is delivered or, if it is sent by mail, the day on which it is mailed, with the date of the postmark being evidence of that day.
 
 <details>
 <summary>Historical Note</summary>
 
 - SOR/2012-124, s. 7
+- SOR/2026-150, s. 17
 
 </details>
 
@@ -1069,19 +1093,19 @@ Paragraph 8(2)(c) of the Act does not apply to the election made under any of c
 (1) A contributor who elected to pay for a period of service under Part I of the Act may revoke the election
 
 - (a) as to payments made and to be made for any period of service, or any part of a period of service, in respect of which the election was made,
-  - (i) if the contributor received, from an authorized advisor who normally gives information about these matters, erroneous or misleading information about the amount to be paid or the consequences of the election on the contributor’s benefits and, in making the election, acted on that information, or
+  - (i) if the contributor received, from an authorized advisor who normally gives information about such matters, erroneous or misleading information about the amount to be paid or the consequences of the election on the contributor’s benefits and, in making the election, acted on that information, or
   - (ii) if, after having made the election, the contributor became entitled to count the period of service in the calculation of pension benefits other than those provided for under the Act;
 
 - (b) as to payments to be made for any period of service, or any part of a period of service, in respect of which the election was made,
-  - (i) if undue financial hardship that was unforeseen at the time the election was made will be caused if the contributor is required to continue to make the payments,
+  - (i) if financial hardship that was unforeseen at the time the election was made will be caused if the contributor is required to continue to make the payments,
   - (ii) if, at the commencement date of the contributor’s annuity, the monthly instalments that the contributor pays are greater than the increase, calculated in accordance with section 10 of the Act, in the monthly amount of the benefits payable that results from the election, or
   - (iii) after the contributor has attained 60 years of age, if the monthly instalments that the contributor pays are greater than the increase, calculated in accordance with section 10 of the Act, in the monthly amount of the benefits payable that would result from the election if the contributor were to begin to receive an annuity;
 
 - (c) as to payments made for any period of service in respect of which the election was made, or those to be made, or both, at the contributor’s option, if that period of service was mentioned by the contributor inadvertently;
 
-- (d) if the contributor received, from an authorized advisor who normally gives information about these matters, erroneous or misleading information in respect of any election referred to in subparagraph 6(b)(ii) of the Act, failed to make the election and then made it within one year after having received the corrected information from an authorized advisor and while a member of the Force; or
+- (d) if the contributor received, from an authorized advisor who normally gives information about such matters, erroneous or misleading information in respect of any election referred to in subparagraph 6(b)(ii) of the Act, failed to make the election and then made it within one year after the date of the notice from such an advisor providing them with the corrected information, while they were a member of the Force; or
 
-- (e) if the contributor received, from an authorized advisor who normally gives information about these matters, erroneous or misleading information in respect of any election referred to in clauses 6(b)(ii)(L) to (P) of the Act, failed to make the election while a member of the Force and then made the election after having received the corrected information from such an advisor and having ceased to be a member.
+- (e) if the contributor received, from an authorized advisor who normally gives information about such matters, erroneous or misleading information in respect of any election referred to in clauses 6(b)(ii)(L) to (P) of the Act, failed to make the election while they were a member of the Force and then made it after the date of the notice from such an advisor providing them with the corrected information.
 
 (1.1) A contributor who wholly revokes an election in the circumstance set out in paragraph (1)(c) may elect to pay for the period of service for which the contributor intended to pay in the initial election.
 
@@ -1089,7 +1113,7 @@ Paragraph 8(2)(c) of the Act does not apply to the election made under any of c
 
 (1.3) A contributor who revokes an election in the circumstances set out in paragraph (1)(d) or (e) is deemed to have made the same election on the day after the day on which the contributor received the erroneous or misleading information.
 
-(2) A contributor who revokes an election in the circumstances set out in subparagraph (1)(a)(ii) or paragraph (1)(b) shall pay an amount equal to the mortality charges that relate to the benefits that have accrued as a result of the election before it was revoked, that amount being calculated using the mortality rates used in the preparation of the actuarial valuation report that was most recently laid before Parliament, in accordance with section 30 of the Act, before the day on which the election was revoked or, if that report was laid before Parliament in the month in which that day falls or in the preceding month, of the report that was laid before Parliament immediately before that report, and bearing interest, compounded annually, at a rate equal to the projected rate of return of the Royal Canadian Mounted Police Pension Fund that was used in the preparation of the report.
+(2) A contributor who revokes an election in the circumstances set out in subparagraph (1)(a)(ii) or paragraph (1)(b) must pay, in respect of the benefits that have accrued as a result of the election before it was revoked, an amount equal to the instalments that were payable before the revocation.
 
 (3) Any amount required to be paid by a contributor under subsection (2) may be recovered on behalf of Her Majesty as a debt due to the Crown from any benefit payable under the Act to or in respect of the contributor, without prejudice to any other recourse available to Her Majesty with respect to the recovery thereof.
 
@@ -1101,6 +1125,8 @@ Paragraph 8(2)(c) of the Act does not apply to the election made under any of c
 <summary>Historical Note</summary>
 
 - SOR/2012-124, s. 9; SOR/2013-125, ss. 26, 50(E)
+- SOR/2026-150, s. 18
+- SOR/2026-150, s. 29(E)
 
 </details>
 
@@ -1130,7 +1156,7 @@ An option shall not be revoked under subsection 9(5) of the Act or subsection 
 - (a) the contributor exercised or failed to exercise the option on the basis of the erroneous or misleading information referred to in section 14 but would have made a different choice of benefit or would have exercised the option at an earlier time had there been no erroneous or misleading information given;
 
 - (b) the contributor repays the benefits that resulted from the option and that were paid to the contributor
-  - (i) subject to section 17, within 30 days after the day on which the notice that advises the contributor of the amount to be repaid is sent, if the contributor exercised the option under paragraph 11(3)(b) or (9)(b) or subsection 12(2) of the Act or was deemed under subsection 9(4) of the Act to have exercised the option, or
+  - (i) subject to section 17, within 30 days after the date of the notice informing them of the amount to be repaid, if they exercised the option under paragraph 11(3)(b) or (9)(b) or subsection 12(2) of the Act or were deemed under subsection 9(4) of the Act to have exercised the option, or
   - (ii) within three months after that day, if the contributor exercised the option under subsection 12.1(1) of the Act;
 
 - (c) any benefits that resulted from the option and that were paid to the contributor under the *Retirement Compensation Arrangements Regulations, No. 1* are repaid by the contributor to the Retirement Compensation Arrangements Account established under the *Special Retirement Arrangements Act* within the same time limits as provided for the repayment of the benefits under paragraph (b);
@@ -1145,6 +1171,7 @@ An option shall not be revoked under subsection 9(5) of the Act or subsection 
 <summary>Historical Note</summary>
 
 - SOR/86-981, s. 1; SOR/93-219, s. 2; SOR/2012-124, s. 11
+- SOR/2026-150, s. 19
 
 </details>
 
@@ -1162,7 +1189,7 @@ An option shall not be revoked under subsection 9(5) of the Act or subsection 
 
 (2) A contributor who ceased to be a member of the Force and was employed by an eligible employer may, in the circumstances set out in paragraphs (1)(a) and (b), revoke an option that the contributor has exercised under subsection 12(2) of the Act and exercise a new option; a contributor may also, in the same circumstances, revoke an option that the contributor has exercised under subsection 12.1(1) of the Act.
 
-(3) The contributor shall exercise the new option within three months after the day on which the notice, which advises the contributor that the transfer of the contributor’s pensionable service to the eligible employer was not possible, is sent.
+(3) The contributor must exercise the new option within three months after the date of the notice informing them that the transfer of their pensionable service to the eligible employer was not possible.
 
 (4) The new option shall be effective on the day on which the contributor exercised, or was deemed to have exercised, the previous option.
 
@@ -1170,17 +1197,19 @@ An option shall not be revoked under subsection 9(5) of the Act or subsection 
 <summary>Historical Note</summary>
 
 - SOR/2012-124, s. 11
+- SOR/2026-150, s. 20
 
 </details>
 
 ### 17
 
-A contributor who, as a result of the exercise of a new option under subsection 9(5) of the Act or subsection 14(2) or 16(2), is entitled to an annuity, and to whom undue financial hardship that was unforeseen at the time the option was exercised will be caused if the contributor is required to make the repayment referred to in subparagraph 15(b)(i), may make the repayment in approximately equal monthly instalments, by reservation from the annuity, of an amount not less than 10% of the gross monthly amount of the annuity and any supplementary benefit that relates to it.
+A contributor who is entitled to an annuity as a result of the exercise of a new option under subsection 9(5) of the Act or as a result of the exercise of an option under subsection 14(2) or 16(2) of these Regulations and to whom financial hardship that was unforeseen at the time the option was exercised will be caused if they are required to make the repayment referred to in subparagraph 15(b)(i) of these Regulations may make the repayment in approximately equal monthly instalments, by reservation from the annuity, of an amount not less than 10% of the gross monthly amount of the annuity and any supplementary benefit that relates to it.
 
 <details>
 <summary>Historical Note</summary>
 
 - SOR/95-571, s. 4; SOR/2012-124, s. 11
+- SOR/2026-150, s. 21
 
 </details>
 
@@ -1481,9 +1510,11 @@ For the purpose of calculating benefit entitlements under Part I of the Act, the
 
 </details>
 
+### Examination referred to in paragraphs 8(2)(b) or (b.1) of the Act or subsection 26.1(3)
+
 ### 26.2
 
-(1) A contributor shall undergo the medical examination referred to in paragraph 8(2)(b) of the Act or in subsection 26.1(3) within six months before or after the day on which the election is made.
+(1) A contributor must undergo the medical examination referred to in paragraph 8(2)(b) or (b.1) of the Act or in subsection 26.1(3) of these Regulations within six months before or after the day on which the election is made.
 
 (2) If, through no fault on the part of the contributor, the contributor is unable to undergo the medical examination before the end of that period, the period shall be extended by six months.
 
@@ -1491,7 +1522,7 @@ For the purpose of calculating benefit entitlements under Part I of the Act, the
 
 (4) The contributor shall have passed the medical examination if the physician certifies in writing that the contributor has a life expectancy of at least five years.
 
-(5) A contributor to whom subsection 26.1(1), (2) or (3) applies who does not pass the medical examination shall pay the amount to be paid for the period of service in respect of which the election was made within 30 days after the day on which the notice that advises the contributor of the amount is sent.
+(5) A contributor to whom any one of subsections 26.1(1) to (3) applies and who does not pass the medical examination must pay the amount to be paid for the period of service for which the election was made within 30 days after the date of the notice informing them of the amount.
 
 (6) If the contributor pays the amount to be paid in full within that time limit, the period of service in respect of which the election was made shall be counted as pensionable service.
 
@@ -1503,6 +1534,7 @@ For the purpose of calculating benefit entitlements under Part I of the Act, the
 <summary>Historical Note</summary>
 
 - SOR/2012-124, s. 13
+- SOR/2026-150, s. 23
 
 </details>
 
@@ -1715,18 +1747,20 @@ For the purpose of section 14.1 of the Act, a contributor may make an election t
 
 ### 35
 
-(1) Despite section 34, a contributor may make an election after the end of the period set out in that section if the contributor received, from an authorized advisor who normally gives information about these matters,
+(1) Despite section 34, a contributor may make an election after the end of the period set out in that section if the contributor received, from an authorized advisor who normally gives information about such matters,
 
 - (a) erroneous or misleading information regarding the period during which the contributor could make an election; or
 
 - (b) materially erroneous or misleading information regarding the amount of the reduction of the contributor’s annuity or annual allowance or the amount of the immediate annual allowance to which the spouse would be entitled.
 
-(2) An election may be made under subsection (1) not later than three months after the day on which a written notice containing the correct information is sent to the contributor.
+(2) An election may be made under subsection (1) not later than three months after the date of the notice providing the contributor with the corrected information.
 
 <details>
 <summary>Historical Note</summary>
 
 - SOR/94-347, s. 1; SOR/2012-124, s. 16
+- SOR/2026-150, s. 24
+- SOR/2026-150, s. 29(E)
 
 </details>
 
@@ -1918,7 +1952,7 @@ For the purposes of the determinations referred to in section 42, the rates of i
 
 (1) A contributor who has made an election may revise the level of reduction where
 
-- (a) the contributor, before making the election, received, from an authorized advisor who normally gives information about these matters, materially erroneous or misleading information regarding the amount of the reduction of the contributor’s annuity or annual allowance or the amount of the immediate annual allowance to which the spouse would be entitled; or
+- (a) the contributor, before making the election, received, from an authorized advisor who normally gives information about such matters, materially erroneous or misleading information regarding the amount of the reduction of the contributor’s annuity or annual allowance or the amount of the immediate annual allowance to which the spouse would be entitled; or
 
 - (b) the amount of the annuity or annual allowance that is payable to the contributor is adjusted in accordance with the *Pension Benefits Division Act* after the day on which the election was made.
 
@@ -1932,7 +1966,7 @@ For the purposes of the determinations referred to in section 42, the rates of i
 
 (4) The revision is valid only if it is sent to the Minister, or to a person designated by the Minister,
 
-- (a) within three months after the day on which a written notice containing the corrected information is sent to the contributor; or
+- (a) within three months after the date of the notice from an authorized advisor providing them with the corrected information; or
 
 - (b) within three months after the day on which the pension is adjusted in accordance with the *Pension Benefits Division Act*.
 
@@ -1944,6 +1978,8 @@ For the purposes of the determinations referred to in section 42, the rates of i
 <summary>Historical Note</summary>
 
 - SOR/94-347, s. 1; SOR/98-531, s. 6; SOR/2012-124, s. 18; SOR/2013-125, s. 43
+- SOR/2026-150, s. 25
+- SOR/2026-150, s. 29(E)
 
 </details>
 
@@ -2104,12 +2140,13 @@ Despite subparagraph 11(9)(b)(iii) of the Act, the amount of an annual allowance
 
 ### 56
 
-Subject to section 58, a contributor who ceases to be a member of the Force on or after the day on which this section comes into force and who wishes to exercise an option for a transfer value must do so within one year after the day on which the contributor ceases to be a member of the Force.
+Subject to section 58, a contributor who ceases to be a member of the Force and who wishes to exercise an option for a transfer value must do so within one year after the day on which they cease to be a member of the Force.
 
 <details>
 <summary>Historical Note</summary>
 
 - SOR/2003-232, s. 2; SOR/2012-124, s. 31
+- SOR/2026-150, s. 26
 
 </details>
 
@@ -2119,18 +2156,23 @@ Subject to section 58, a contributor who ceases to be a member of the Force on o
 
 - (a) one year after the day on which this section comes into force, and
 
-- (b) the day that is six months after the day on which the Minister sends a written notice to the contributor stating that the contributor is entitled to exercise an option for a transfer value.
+- (b) the day that is six months after the date of the notice informing the contributor that they are entitled to exercise an option for a transfer value.
 
-(2) A contributor described in subsection (1) may exercise an option for a  transfer value after the day provided for in that subsection, but within the period prescribed by subsection (4), if the contributor establishes that the notice referred to in paragraph (1)(b) was not received.
+(2) If the contributor establishes that they have not received the notice referred to in paragraph (1)(b), the following rules apply:
 
-(3) If a contributor establishes that the notice referred to in paragraph (1)(b) was not received, the Minister shall immediately send a written notice to the contributor stating that the contributor is entitled to exercise an option for a transfer value.
+- (a) a notice must be sent to the contributor informing them that they are entitled to exercise an option for a transfer value; and
 
-(4) An option may be exercised within three months after the day on which the notice referred to in subsection (3) is sent, but in no case may an option be exercised after the contributor has commenced to receive an annuity or an annual allowance under the Act in respect of the contributor’s pensionable service.
+- (b) except if they have started receiving an annuity or an annual allowance under the Act, the contributor may exercise that option after the day provided for in subsection (1) but not later than three months after the date of the notice referred to in paragraph (a).
+
+(3) [Repealed, SOR/2026-150, s. 27]
+
+(4) [Repealed, SOR/2026-150, s. 27]
 
 <details>
 <summary>Historical Note</summary>
 
 - SOR/2003-232, s. 2; SOR/2012-124, ss. 31, 32(E)
+- SOR/2026-150, s. 27
 
 </details>
 
@@ -2501,36 +2543,8 @@ For the purposes of paragraph 10(4)(b) of the Act, the annual rate of pay that 
 
 ## SCHEDULE III
 
-### Election to Pay for Prior Pensionable Service
 
-### Election and Manner of Payment
-
-### Certification
-
-### Election to Surrender Annuity or Annual Allowance Which Is Payable or Becomes Payable to a Former Contributor Under the Public Service Superannuation Act or the Canadian Forces Superannuation Act
-
-### Election and Manner of Payment
-
-<details>
-<summary>Historical Note</summary>
-
-- SOR/93-219, ss. 2, 3(F); SOR/2012-124, s. 33; SOR/2013-125, ss. 48, 55(E)
-
-</details>
-
-
-## SCHEDULE IV / ANNEXE IV  Election referred to in clause 6(b)(ii)(L), (O) or (P) of the Act / Choix visé aux divisions 6b)(ii)(L), (O) ou (P) de la Loi
-
-(Subsection 11.9(1) / (paragraphe 11.9(1))
-
-*SERVICE BUYBACK FORM – FORMULAIRE DE RACHAT DE SERVICE*Royal Canadian Mounted Police (RCMP) Pension PlanRégime de pension de retraite de la Gendarmerie royale du Canada (GRC)Complete this form to purchase the following types of service:Veuillez remplir le présent formulaire pour racheter les types de service suivants :Service with another Canadian pension plan registered under the *Income Tax Act* (other than federal public sector pension plans).Service assujetti à un autre régime de pension canadien agréé en vertu de la *Loi de l’impôt sur le revenu* (mis à part les régimes de pension du secteur public fédéral).Service for which you received a transfer value or a commuted value under the *Royal Canadian Mounted Police Superannuation Act* (RCMPSA), the *Canadian Forces Superannuation Act* (CFSA) or the *Public Service Superannuation Act* (PSSA).Service pour lequel vous avez reçu une valeur de transfert ou une valeur escomptée en vertu de la *Loi sur la pension de retraite de la Gendarmerie royale du Canada* (LPRGRC), de la *Loi sur la pension de retraite des Forces canadiennes* (LPRFC) ou de la *Loi sur la pension de la fonction publique* (LPFP).RCMP service previously transferred out under a pension transfer agreement that is no longer to your credit under the plan to which it was transferred.Service accompli à la GRC ayant été transféré à un autre régime en vertu d’un accord de transfert de pension et qui n’est plus à votre crédit selon cet autre régime.This information is being collected for the purpose of the administration of the RCMPSA. Failure to provide the required information will result in the pension administrator being unable to process this form. Personal information provided on this form is protected under the provisions of the *Privacy Act* and will be included in Personal Information Banks RCMP PPE 802 and 806.Ces renseignements sont recueillis pour l’application de la LPRGRC. Le refus de fournir les renseignements demandés empêchera l’administrateur du régime de pension de traiter ce formulaire. Les renseignements personnels fournis sont protégés en vertu de la *Loi sur la protection des renseignements personnels* et seront versés dans les fichiers de renseignements personnels RCMP PPE 802 et 806....Contributor’s Personal Information – Renseignements personnels au sujet du contributeur...Surname – NomRegimental No. – N^o^ matricule...Given Names – Prénoms...Date of Birth (YYYY-MM-DD) – Date de naissance (AAAA-MM-JJ)Sex – Sexe...Preferred Language (√)English – AnglaisFrench – FrançaisLangue préférée (√)Preferred Telephone No.N^o^ de téléphone préféréHome Address – Adresse du domicile.........City – VilleProvincePostal Code – Code postalCountry – PaysCarefully read the instructions before completing the following part of this form.Lire attentivement les directives avant de remplir la partie ci-après du formulaire.*I choose to pay for the following service for pension purposes.**Je choisis de racheter les périodes de service ci-dessous en vue de ma pension.*...Service with another Canadian pension plan registered under the *Income Tax Act* (other than federal public sector pension plans):Service assujetti à un autre régime de pension canadien agréé en vertu de la *Loi de l’impôt sur le revenu* (mis à part les régimes de pension du secteur public fédéral) :...Employer (Name and Address)From/DuTo/AuEmployeur (nom et adresse)(YYYY-MM-DD/AAAA-MM-JJ)(YYYY-MM-DD/AAAA-MM-JJ)............Service for which I received a transfer value or a commuted value under the *Royal Canadian Mounted Police Superannuation Act* (RCMPSA), the *Canadian Forces Superannuation Act* (CFSA) or the *Public Service Superannuation Act* (PSSA):Service pour lequel j’ai reçu une valeur de transfert ou une valeur escomptée en vertu de la *Loi sur la pension de retraite de la Gendarmerie royale du Canada* (LPRGRC), de la *Loi sur la pension de retraite des Forces canadiennes* (LPRFC) ou de la *Loi sur la pension de la fonction publique* (LPFP) :...Date of Discharge/Date de libérationFrom/DuTo/Au(YYYY-MM-DD/AAAA-MM-JJ)(YYYY-MM-DD/AAAA-MM-JJ)(YYYY-MM-DD/AAAA-MM-JJ)RCMP/GRCCF/FCPS/FP...RCMP service previously transferred out under a pension transfer agreement that is no longer to my credit under the plan to which it was transferred :Service accompli à la GRC ayant été transféré à un autre régime en vertu d’un accord de transfert de pension et qui n’est plus à mon crédit selon cet autre régime :...Date of Discharge/Date de libérationFrom/DuTo/Au(YYYY-MM-DD/AAAA-MM-JJ)(YYYY-MM-DD/AAAA-MM-JJ)(YYYY-MM-DD/AAAA-MM-JJ)............Method of Payment – Mode De Paiement...Payment may be made in a lump sum or by monthly instalments, or both :Vous pouvez payer en une somme globale ou par mensualités, ou les deux :*OPTION 1*□I elect to pay a lump sum of $  ... .Je choisis de verser une somme globale de  ... $.ChequeBank DraftMoney Order□□□ChèqueTraiteMandatCheques, bank drafts and money orders shall be made payable to the Receiver General.Les chèques, traites et mandats sont faits à l’ordre du receveur général.Transfer from a Registered Retirement Savings Plan (RRSP)□Transfert d’un régime enregistré d’épargne-retraite (REER)Transfer from a Registered Pension Plan (RPP)□Transfert d’un régime de pension agréé (RPA)*OPTION 2*□I elect to pay by monthly instalments of $  ... .Je choisis de payer par mensualités de  ... $.Minimum Monthly DeductionORMonthly Deduction of $ ...□□Retenue mensuelle minimaleOURetenue mensuelle de  ... $AcknowledgementDéclaration officielleI have read and fully understand the above and the attached instructions. I understand that in most circumstances an election for prior service is a binding and irrevocable agreement. I understand that the original form must be sent to the address provided in the instructions within one month after the day on which it is signed.J’ai pris connaissance des dispositions ci-dessus et des directives ci-jointes, et je les comprends parfaitement. Je sais que, dans la plupart des cas, un choix exercé à l’égard d’une période de service antérieure constitue un engagement contraignant et irrévocable. Je sais que l’original du formulaire doit être envoyé à l’adresse indiquée dans les directives au plus tard un mois après la date de ma signature.____________ ... ____________Retain a copy of this form for your records.Conservez une copie du présent formulaire dans vos dossiers.
-
-<details>
-<summary>Historical Note</summary>
-
-- SOR/2012-124, s. 34
-
-</details>
+## SCHEDULE IV / ANNEXE IV
 
 
 ## AMENDMENTS NOT IN FORCE

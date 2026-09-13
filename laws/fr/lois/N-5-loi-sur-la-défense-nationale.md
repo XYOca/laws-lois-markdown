@@ -108,10 +108,10 @@ type: "act"
 **infraction grave** Toute infraction prévue à la présente loi ou tout acte criminel prévu à une autre loi fédérale, passibles d’un emprisonnement maximal de cinq ans ou plus, ou toute autre infraction désignée par règlement pris en vertu du paragraphe 467.1(4) du *Code criminel*. (**serious offence**)
 
 **infraction grave contre la personne** S’entend, selon le cas :
-  - a) d’une infraction grave, ou d’une infraction prévue aux articles 77, 86, 87, 92, 95, 113, 120, 124 ou 127, mettant en cause :
-    - (i) soit la violence ou la tentative d’utiliser la violence contre une autre personne,
-    - (ii) soit un comportement qui met ou risque de mettre en danger la vie ou la sécurité d’une autre personne ou qui inflige ou risque d’infliger des dommages psychologiques graves à une autre personne;
-  - b) d’une infraction punissable en vertu de l’article 130 qui constitue une infraction visée aux articles 151, 152, 153, 153.1, 155, 160, 170, 171, 172, 271, 272 ou 273 du *Code criminel*, ou de la tentative de perpétration d’une telle infraction. (**serious personal injury offence**)
+  - a) d’une infraction grave, ou d’une infraction prévue aux articles 77, 86, 87, 92, 95, 113, 120, 124 ou 127, mettant en cause :
+    - (i) soit l’emploi, ou une tentative d’emploi, de la violence contre une autre personne, notamment le partenaire intime de l’accusé ou un membre de la famille du partenaire intime ou de l’accusé;
+    - (ii) soit un comportement qui met ou risque de mettre en danger la vie ou la sécurité de cette personne ou qui lui inflige ou risque de lui infliger des dommages psychologiques graves;
+  - b) d’une infraction punissable en vertu de l’article 130 qui constitue une infraction visée aux articles 151, 152, 153, 153.1, 155, 160, 170, 171, 171.1, 172, 172.1, 172.2, 271, 272 ou 273 du *Code criminel*, ou de la tentative de perpétration d’une telle infraction. (**serious personal injury offence**)
 
 **juge militaire** S’entend notamment de tout juge militaire de la force de réserve. (**military judge**)
 
@@ -143,6 +143,8 @@ type: "act"
   - c) légalement affectée en cette qualité aux Forces canadiennes ou détachée à ce titre auprès de celles-ci. (**officer**)
 
 **organisation criminelle** S’entend au sens du paragraphe 467.1(1) du *Code criminel*. (**criminal organization**)
+
+**partenaire intime** S’entend au sens de l’article 2 du *Code criminel*. (**intimate partner**)
 
 **pénitencier**
   - a) Pénitencier régi par la partie I de la *Loi sur le système correctionnel et la mise en liberté sous condition*;
@@ -233,6 +235,7 @@ type: "act"
 - 2019, ch. 15, art. 2
 - 2019, ch. 15, art. 64
 - 2019, ch. 15, art. 65
+- 2026, ch. 19, art. 144
 
 </details>
 
@@ -1955,28 +1958,57 @@ Pour l’application de la présente section, **système de justice militaire** 
 
 #### Droits
 
+#### Droit au respect
+
+### 71.011 Respect, courtoisie, compassion et équité
+
+Toute victime a le droit d’être traitée avec respect, courtoisie, compassion et équité par les autorités compétentes du système de justice militaire.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 145
+
+</details>
+
+#### Droit à la justice en temps utile
+
+### 71.012 Procès et résolution en temps utile
+
+Toute victime a le droit de voir à ce que soit pris en considération son intérêt à l’instruction du procès en temps utile et à la résolution en temps utile des affaires relatives à l’infraction d’ordre militaire.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 145
+
+</details>
+
 #### Droit à l’information
 
 ### 71.02 Renseignements généraux
 
-Toute victime a le droit d’obtenir, sur demande, des renseignements en ce qui concerne :
+Toute victime a le droit d’obtenir des renseignements en ce qui concerne :
 
 - a) le système de justice militaire et le rôle que les victimes sont appelées à y jouer;
 
 - b) les services et les programmes auxquels elle a accès en tant que victime;
 
-- c) son droit de déposer une plainte pour la violation ou la négation d’un droit qui lui est conféré par la présente section.
+- c) son droit de déposer une plainte pour la violation ou la négation d’un droit qui lui est conféré par la présente section;
+
+- d) les droits qui lui sont conférés par la présente section.
 
 <details>
 <summary>Historical Note</summary>
 
 - 2019, ch. 15, art. 7
+- 2026, ch. 19, art. 146
 
 </details>
 
 ### 71.03 Enquête et procédures
 
-Toute victime a le droit d’obtenir, sur demande, des renseignements en ce qui concerne :
+Toute victime a le droit d’obtenir des renseignements en ce qui concerne :
 
 - a) l’état d’avancement et l’issue de l’enquête relative à l’infraction d’ordre militaire;
 
@@ -1986,12 +2018,24 @@ Toute victime a le droit d’obtenir, sur demande, des renseignements en ce qui 
 <summary>Historical Note</summary>
 
 - 2019, ch. 15, art. 7
+- 2026, ch. 19, art. 147
+
+</details>
+
+### 71.031 Mesures de protection
+
+Toute victime a le droit d’obtenir des renseignements en ce qui concerne les mesures de protection auxquelles elle a accès dans le système de justice militaire.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 148
 
 </details>
 
 ### 71.04 Renseignements concernant le contrevenant ou l’accusé
 
-(1) Toute victime a le droit d’obtenir, sur demande, des renseignements en ce qui concerne :
+(1) Toute victime a le droit d’obtenir des renseignements en ce qui concerne :
 
 - a) le contrevenant incarcéré dans une prison militaire ou une caserne disciplinaire;
 
@@ -2012,6 +2056,35 @@ Toute victime a le droit d’obtenir, sur demande, des renseignements en ce qui 
 
 - 2019, ch. 15, art. 7
 - 2019, ch. 15, art. 64
+- 2026, ch. 19, art. 149
+
+</details>
+
+### 71.041 Autorités du système de justice militaire
+
+Les autorités du système de justice militaire auprès desquelles les victimes ont le droit d’obtenir les renseignements visés aux articles 71.02 à 71.04 sont notamment les suivantes :
+
+- a) le directeur des poursuites militaires;
+
+- b) le grand prévôt;
+
+- c) un commandant, notamment celui d’une prison militaire ou d’une caserne disciplinaire.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 150
+
+</details>
+
+### 71.042 Renseignements au sujet des droits
+
+Les autorités compétentes du système de justice militaire, notamment celles mentionnées à l’article 71.041, veillent à ce que les renseignements en ce qui concerne les droits conférés aux victimes par la présente section soient facilement accessibles.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 150
 
 </details>
 
@@ -2052,12 +2125,21 @@ Toute victime a le droit à ce que sa vie privée soit prise en considération p
 
 ### 71.08 Confidentialité de son identité
 
-Toute victime, qu’elle soit un plaignant ou un témoin dans une procédure relative à l’infraction d’ordre militaire, a le droit de demander à ce que son identité soit protégée.
+Toute victime, qu’elle soit un plaignant ou un témoin dans une procédure relative à l’infraction d’ordre militaire, a le droit :
+
+- a) qu’on lui demande si elle souhaite que son identité soit protégée;
+
+- b) de demander à ce que son identité soit protégée;
+
+- c) lorsqu’une ordonnance qui protège son identité est rendue, d’en être informée;
+
+- d) d’être informée de son droit de demander la révocation ou la modification de toute ordonnance qui protège son identité.
 
 <details>
 <summary>Historical Note</summary>
 
 - 2019, ch. 15, art. 7
+- 2026, ch. 19, art. 151
 
 </details>
 
@@ -3206,6 +3288,19 @@ Quiconque, lors d’un interrogatoire sous serment ou sur affirmation solennelle
 
 </details>
 
+#### Infraction relative à l’ordonnance de non-communication
+
+### 119.01 Omission de se conformer — article 203.73
+
+Quiconque, sans excuse raisonnable, omet de se conformer à l’ordonnance rendue en application de l’article 203.73 commet une infraction et encourt comme peine maximale, sur déclaration de culpabilité, un emprisonnement de moins de deux ans.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 152
+
+</details>
+
 #### Infraction relative à la *Loi sur l’enregistrement de renseignements sur les délinquants sexuels*
 
 ### 119.1 Omission de se conformer à une ordonnance ou à une obligation
@@ -4285,7 +4380,7 @@ Lorsque aucune accusation n’est portée dans les soixante-douze heures suivant
 
 **Copie à la victime**
 
-(1.2) Sur demande d’une victime de l’infraction reprochée, l’officier réviseur lui fait remettre une copie de l’ordonnance rendue.
+(1.2) L’officier réviseur fait remettre une copie de l’ordonnance rendue à la victime de l’infraction reprochée qui souhaite la recevoir.
 
 **Révision**
 
@@ -4300,6 +4395,7 @@ Lorsque aucune accusation n’est portée dans les soixante-douze heures suivant
 
 - 1998, ch. 35, art. 42; 2013, ch. 24, art. 30(F)
 - 2019, ch. 15, art. 19
+- 2026, ch. 19, art. 153
 
 </details>
 
@@ -4476,13 +4572,14 @@ Le juge militaire peut ajourner l’audition d’office ou sur demande; l’ajou
 
 **Copie à la victime**
 
-(3) Sur demande d’une victime de l’infraction reprochée, le juge militaire lui fait remettre une copie de l’ordonnance rendue.
+(3) Le juge militaire fait remettre une copie de l’ordonnance rendue à la victime de l’infraction reprochée qui souhaite la recevoir.
 
 <details>
 <summary>Historical Note</summary>
 
 - 1998, ch. 35, art. 42
 - 2019, ch. 15, art. 23
+- 2026, ch. 19, art. 154
 
 </details>
 
@@ -5922,104 +6019,368 @@ La cour martiale permanente ne peut infliger à la personne qui n’est pas offi
 
 </details>
 
-#### Communication de certains dossiers
+#### Admissibilité — preuve d’activité sexuelle
 
-### 180.01 Définition de **dossier**
+### 180.001 Preuve concernant l’activité sexuelle du plaignant
 
-Pour l’application des articles 180.02 à 180.07, **dossier** s’entend de toute forme de document contenant des renseignements personnels pour lesquels il existe une attente raisonnable en matière de protection de la vie privée, notamment : le dossier médical, psychiatrique ou thérapeutique, le dossier tenu par les services d’aide à l’enfance, les services sociaux ou les services de consultation, le dossier relatif aux antécédents professionnels et à l’adoption, le journal intime et le document, contenant des renseignements personnels, protégé par une autre loi fédérale ou une loi provinciale. N’est pas visé par la présente définition le dossier qui est produit par un responsable de l’enquête ou de la poursuite relativement à l’infraction d’ordre militaire qui fait l’objet de la procédure.
+(1) Dans les poursuites relatives à une infraction punissable aux termes de l’article 130 qui constitue une infraction prévue aux articles 151, 152, 153, 153.1 ou 155, aux paragraphes 160(2) ou (3) ou aux articles 170, 171, 172, 173, 271, 272 ou 273 du *Code criminel*, ou pour toute autre infraction prévue par cette loi, ou par toute autre loi fédérale, qui est de nature sexuelle ou qui est commise dans un but sexuel, la preuve que le plaignant a eu une activité sexuelle avec l’accusé ou un tiers est inadmissible pour permettre de déduire du caractère sexuel de cette activité qu’il est :
+
+- a) soit plus susceptible d’avoir consenti à l’activité à l’origine de l’accusation;
+
+- b) soit moins digne de foi.
+
+**Conditions de l’admissibilité**
+
+(2) Dans les poursuites visées au paragraphe (1), la preuve que le plaignant a eu une activité sexuelle avec l’accusé ou un tiers autre que celle à l’origine de l’accusation ne peut être présentée sauf si le juge militaire décide, conformément aux articles 180.002, 180.003, 180.005, 180.007, 180.17 ou 180.2, selon le cas, que cette preuve n’est pas présentée afin de permettre les déductions visées au paragraphe (1), qu’elle est en rapport avec un élément de la cause, qu’elle porte sur des cas particuliers d’activité sexuelle, et :
+
+- a) lorsque l’accusé souhaite présenter la preuve, que cette preuve a une valeur probante importante et que le risque d’effet préjudiciable à la bonne administration de la justice militaire qu’elle présente ne l’emporte pas sensiblement sur cette valeur probante;
+
+- b) lorsque le procureur de la poursuite souhaite présenter la preuve, que le risque d’effet préjudiciable à la bonne administration de la justice militaire de cette preuve ne l’emporte pas sur sa valeur probante.
+
+**Facteurs à considérer**
+
+(3) Pour décider si la preuve est admissible au titre du paragraphe (2), le juge militaire prend en considération :
+
+- a) l’intérêt de la justice militaire, y compris le droit de l’accusé à une défense pleine et entière;
+
+- b) l’intérêt de la société à encourager la dénonciation des agressions sexuelles;
+
+- c) la perspective raisonnable de parvenir, grâce à elle, à une décision juste;
+
+- d) le besoin d’écarter de la procédure de recherche des faits toute opinion ou préjugé discriminatoire;
+
+- e) le risque de susciter abusivement, au sein du comité de la cour martiale, des préjugés, de la sympathie ou de l’hostilité;
+
+- f) le risque d’atteinte à la dignité du plaignant et à son droit à la vie privée;
+
+- g) le droit du plaignant et de chacun à la sécurité de leur personne, ainsi qu’à la plénitude de la protection et du bénéfice de la loi;
+
+- h) tout autre facteur qu’il estime applicable en l’espèce.
+
+**Précision**
+
+(4) Il est entendu que, pour l’application du présent article, **activité sexuelle** s’entend notamment de toute communication effectuée dans un but sexuel ou dont le contenu est de nature sexuelle.
+
+**Précision**
+
+(5) Il est entendu que, pour l’application du présent article, la preuve d’activité sexuelle s’entend notamment de la preuve concernant l’inactivité sexuelle.
 
 <details>
 <summary>Historical Note</summary>
 
-- 2019, ch. 15, art. 27
+- 2026, ch. 19, art. 155
 
 </details>
 
-### 180.02 Communication d’un dossier à l’accusé
+#### Procédure pour l’accusé
 
-(1) Dans les procédures relatives à l’une des infractions ci-après, ou à plusieurs infractions dont l’une est mentionnée ci-après, un dossier se rapportant à un plaignant ou à un témoin ne peut être communiqué à l’accusé que conformément aux articles 180.03 à 180.08 :
+### 180.002 Demande d’audience
 
-- a) une infraction punissable en vertu de l’article 130 qui constitue une infraction visée aux articles 151, 152, 153, 153.1, 155, 160, 170, 171, 172, 173, 210, 211, 213, 271, 272, 273, 279.01, 279.011, 279.02, 279.03, 286.1, 286.2 ou 286.3 du *Code criminel*;
-
-- b) une infraction prévue au *Code criminel*, dans toute version antérieure à la date d’entrée en vigueur du présent alinéa, dans le cas où l’acte reproché constituant l’infraction portait atteinte à l’intégrité sexuelle du plaignant et où il constituerait une infraction visée à l’alinéa a) s’il était commis à cette date ou par la suite.
-
-**Application**
-
-(2) L’article 180.01, le présent article et les articles 180.03 à 180.08 et 303 s’appliquent même si le dossier est en la possession ou sous le contrôle du procureur de la poursuite, sauf si le plaignant ou le témoin auquel il se rapporte a expressément renoncé à l’application de ces articles.
-
-**Obligation d’informer**
-
-(3) Le procureur de la poursuite qui a en sa possession ou sous son contrôle un dossier auquel s’applique le présent article doit en informer l’accusé mais il ne peut, ce faisant, communiquer le contenu du dossier.
-
-<details>
-<summary>Historical Note</summary>
-
-- 2019, ch. 15, art. 27
-
-</details>
-
-### 180.03 Demande de communication de dossiers
-
-(1) L’accusé qui veut obtenir la communication d’un dossier peut en faire la demande à tout juge militaire ou, si la cour martiale a déjà été convoquée, au juge militaire la présidant.
+(1) L’accusé peut demander à un juge militaire ou, si la cour martiale a déjà été convoquée, au juge militaire la présidant, de tenir une audience conformément à l’article 180.003 en vue de décider si la preuve est admissible au titre du paragraphe 180.001(2).
 
 **Forme et contenu**
 
-(2) La demande de communication est formulée par écrit et donne :
+(2) La demande d’audience est formulée par écrit et il doit y être joint un affidavit qui énonce toutes précisions utiles au sujet de la preuve en cause et le rapport de celle-ci avec un élément de la cause; une copie de la demande et de l’affidavit est donnée au procureur de la poursuite et est déposée auprès de l’administrateur de la cour martiale.
 
-- a) les précisions utiles pour reconnaître le dossier en cause et le nom de la personne qui l’a en sa possession ou sous son contrôle;
+**Exclusion du comité et du public**
 
-- b) les motifs qu’invoque l’accusé pour démontrer que le dossier est vraisemblablement pertinent quant à un point en litige ou à l’habileté d’un témoin à témoigner.
+(3) Le comité de la cour martiale et le public sont exclus de l’audition de la demande.
 
-**Insuffisance des motifs**
+**Audience**
 
-(3) Les affirmations ci-après, individuellement ou collectivement, ne suffisent pas en soi à démontrer que le dossier est vraisemblablement pertinent quant à un point en litige ou à l’habileté d’un témoin à témoigner :
+(4) Une fois convaincu que la demande a été établie conformément au paragraphe (2), qu’une copie en a été donnée au procureur de la poursuite et déposée auprès de l’administrateur de la cour martiale au moins soixante jours auparavant, ou dans le délai inférieur autorisé par lui dans l’intérêt de la justice militaire, et qu’il y a des possibilités que la preuve en cause soit admissible, le juge militaire accorde la demande et tient l’audience prévue à l’article 180.003 pour décider de l’admissibilité de la preuve au titre du paragraphe 180.001(2).
 
-- a) le dossier existe;
+**Copie au plaignant**
 
-- b) le dossier se rapporte à un traitement médical ou psychiatrique ou une thérapie suivis par le plaignant ou le témoin ou à des services de consultation auxquels il a recours ou a eu recours;
+(5) Si le juge militaire accorde la demande et accepte de tenir l’audience, l’accusé fait en sorte qu’une copie de la demande est donnée au plaignant par une personne autre que lui-même.
 
-- c) le dossier porte sur l’événement qui fait l’objet du litige;
+<details>
+<summary>Historical Note</summary>
 
-- d) le dossier est susceptible de contenir une déclaration antérieure incompatible faite par le plaignant ou le témoin;
+- 2026, ch. 19, art. 155
 
-- e) le dossier pourrait se rapporter à la crédibilité du plaignant ou du témoin;
+</details>
 
-- f) le dossier pourrait se rapporter à la véracité du témoignage du plaignant ou du témoin étant donné que celui-ci suit ou a suivi un traitement psychiatrique ou une thérapie, ou a recours ou a eu recours à des services de consultation;
+### 180.003 Audience — exclusion du comité et du public
 
-- g) le dossier est susceptible de contenir des allégations quant à des abus sexuels commis contre le plaignant par d’autres personnes que l’accusé;
+(1) Le comité de la cour martiale et le public sont exclus de l’audience tenue pour décider de l’admissibilité de la preuve au titre du paragraphe 180.001(2).
 
-- h) le dossier se rapporte à l’activité sexuelle du plaignant avec l’accusé ou un tiers;
+**Non-contraignabilité**
 
-- i) le dossier se rapporte à l’existence ou à l’absence d’une plainte spontanée;
+(2) Le plaignant peut comparaître et présenter ses arguments à l’audience, mais ne peut être contraint à témoigner.
 
-- j) le dossier se rapporte à la réputation sexuelle du plaignant;
+**Droit à un avocat**
 
-- k) le dossier a été produit peu après la plainte ou l’événement qui fait l’objet du litige.
+(3) Le juge militaire est tenu d’aviser dans les meilleurs délais le plaignant qui participe à l’audience de son droit d’être représenté par un avocat.
 
-**Signification de la demande**
+**Décision et motifs**
 
-(4) L’accusé signifie la demande au procureur de la poursuite, à la personne qui a le dossier en sa possession ou sous son contrôle, au plaignant ou au témoin, selon le cas, et à toute autre personne à laquelle, à sa connaissance, le dossier se rapporte, au moins quatorze jours avant l’audience prévue au paragraphe 180.04(1) ou dans le délai inférieur autorisé par le juge militaire dans l’intérêt de la justice militaire.
+(4) Le juge militaire rend une décision, qu’il est tenu de motiver par écrit, à la suite de l’audience sur l’admissibilité de tout ou partie de la preuve au titre du paragraphe 180.001(2), en précisant les points suivants :
 
-**Signification à d’autres personnes**
+- a) les éléments de la preuve retenus;
 
-(5) Le juge militaire peut ordonner à tout moment que la demande soit signifiée à toute personne à laquelle, à son avis, le dossier se rapporte.
+- b) les facteurs mentionnés au paragraphe 180.001(3) ayant fondé sa décision;
+
+- c) la façon dont tout ou partie de la preuve à admettre est en rapport avec un élément de la cause.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 155
+
+</details>
+
+### 180.004 Instructions au comité : utilisation de la preuve
+
+Au procès devant une cour martiale, le juge militaire donne des instructions au comité de la cour martiale quant à l’utilisation que celui-ci peut faire ou non de la preuve admise au titre du paragraphe 180.003(4).
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 155
+
+</details>
+
+#### Procédure pour le procureur de la poursuite
+
+### 180.005 Demande
+
+(1) Le procureur de la poursuite peut demander à un juge militaire ou, si la cour martiale a déjà été convoquée, au juge militaire la présidant, de décider si la preuve est admissible au titre du paragraphe 180.001(2).
+
+**Forme et contenu**
+
+(2) La demande est formulée par écrit et énonce toutes précisions utiles au sujet de la preuve en cause et le rapport de celle-ci avec un élément de la cause.
+
+**Précision**
+
+(3) La demande n’a pas à être appuyée par un affidavit ou un témoignage de vive voix du plaignant ou d’une autre personne ayant connaissance du passé sexuel du plaignant, ni par des déclarations sous serment à la police ou à la police militaire.
+
+**Copie de la demande**
+
+(4) Une copie de la demande est donnée à l’accusé et déposée auprès de l’administrateur de la cour martiale au moins soixante jours avant l’audience, ou dans le délai inférieur autorisé par le juge militaire dans l’intérêt de la justice militaire.
+
+**Exclusion du comité et du public**
+
+(5) Le comité de la cour martiale et le public sont exclus de l’audience.
+
+**Non-contraignabilité**
+
+(6) Le plaignant ne peut être contraint à témoigner.
+
+**Décision et motifs**
+
+(7) Le juge militaire rend une décision, qu’il est tenu de motiver par écrit, à la suite de l’audience sur l’admissibilité de tout ou partie de la preuve au titre du paragraphe 180.001(2), en précisant les points suivants :
+
+- a) les éléments de la preuve retenus;
+
+- b) les facteurs mentionnés aux paragraphes 180.001(3) ayant fondé sa décision;
+
+- c) la façon dont tout ou partie de la preuve à admettre est en rapport avec un élément de la cause.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 155
+
+</details>
+
+### 180.006 Instructions au comité : utilisation de la preuve
+
+Au procès devant une cour martiale, le juge militaire donne des instructions au comité de la cour martiale quant à l’utilisation que celui-ci peut faire ou non de la preuve admise au titre du paragraphe 180.005(7).
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 155
+
+</details>
+
+#### Demandes conjointes
+
+### 180.007 Admissibilité de la preuve de l’activité sexuelle
+
+(1) Le procureur de la poursuite, l’accusé et le plaignant peuvent présenter une demande conjointe à un juge militaire ou, si la cour martiale a déjà été convoquée, au juge militaire la présidant, pour qu’il prenne une décision sur l’admissibilité au titre du paragraphe 180.001(2) d’un élément de preuve visé au paragraphe 180.001(1), sans la tenue de l’audience prévue à l’article 180.003.
+
+**Forme et contenu**
+
+(2) La demande, qui est formulée par écrit et signée par les demandeurs, énonce toutes précisions utiles au sujet de la preuve en cause et contient les renseignements suivants :
+
+- a) le rapport de la preuve avec un élément de la cause;
+
+- b) la façon dont les conditions d’admissibilité énoncées au paragraphe 180.001(2) sont remplies;
+
+- c) tout autre renseignement que les parties estiment utile pour que le juge militaire puisse prendre en considération les facteurs énoncés au paragraphe 180.001(3).
+
+**Copie à l’administrateur de la cour martiale**
+
+(3) Une copie de la demande est déposée auprès de l’administrateur de la cour martiale au moins soixante jours avant le procès.
+
+**Décision et motifs**
+
+(4) Le juge militaire examine la demande en l’absence des demandeurs, sans tenir une audience. Au plus tard trente jours après la date à laquelle la demande est présentée, il rend une décision qu’il est tenu de motiver par écrit sur l’admissibilité de tout ou partie de la preuve au titre du paragraphe 180.001(2), en précisant les points suivants :
+
+- a) les éléments de la preuve retenus;
+
+- b) les facteurs mentionnés au paragraphe 180.001(3) ayant fondé sa décision;
+
+- c) la façon dont tout ou partie de la preuve à admettre est en rapport avec un élément de la cause.
+
+**Approbation de la demande ou tenue d’une audience**
+
+(5) Si le juge militaire est convaincu que la preuve de l’activité sexuelle du plaignant est admissible en vertu du paragraphe 180.001(2), compte tenu des facteurs mentionnés au paragraphe 180.001(3), il accorde la demande. S’il ne l’est pas, il tient l’audience prévue à l’article 180.003 pour décider de l’admissibilité de la preuve au titre du paragraphe 180.001(2).
+
+**Utilisation de la preuve**
+
+(6) Le juge militaire qui accorde la demande donne des instructions aux demandeurs quant à l’utilisation que ceux-ci peuvent faire ou non de la preuve.
+
+**Droit à un avocat**
+
+(7) Il est entendu que le plaignant a le droit d'être représenté par un avocat.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 155
+
+</details>
+
+### 180.008 Instructions au comité : utilisation de la preuve
+
+Au procès devant une cour martiale, le juge militaire donne des instructions au comité de la cour martiale quant à l’utilisation que celui-ci peut faire ou non de la preuve admise au titre du paragraphe 180.007(4).
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 155
+
+</details>
+
+### 180.009 Preuve de réputation
+
+Dans les poursuites pour une infraction punissable aux termes de l’article 130 qui constitue une infraction prévue aux articles 151, 152, 153, 153.1 ou 155, aux paragraphes 160(2) ou (3) ou aux articles 170, 171, 172, 173, 271, 272 ou 273 du *Code criminel*, une preuve de réputation sexuelle visant à attaquer ou à défendre la crédibilité du plaignant est inadmissible.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 155
+
+</details>
+
+#### Communication et admissibilité de dossiers et de dossiers thérapeutiques
+
+#### Définitions
+
+### 180.01 Définitions
+
+Les définitions qui suivent s’appliquent aux articles 180.02 à 180.2.
+
+**dossier** Toute forme de document contenant des renseignements personnels pour lesquels il existe une attente raisonnable en matière de protection de la vie privée, notamment : le dossier médical, le dossier scolaire, le dossier tenu par les services d’aide à l’enfance ou les services sociaux, le dossier relatif aux antécédents professionnels et à l’adoption, le journal intime et le document contenant des renseignements personnels et protégé par une autre loi fédérale ou une loi provinciale. N’est pas visé par la présente définition le dossier qui est produit par un responsable de l’enquête ou de la poursuite relativement à l’infraction d’ordre militaire qui fait l’objet de la procédure. (**record**)
+
+**dossier thérapeutique** Toute forme de document, quel qu’en soit le contenu, créé dans le cadre d’un traitement psychiatrique, d’une thérapie ou de services de consultation fournis par un professionnel de la santé qui est autorisé par le droit d’une province ou d’un État étranger à fournir ce traitement, cette thérapie ou ces services. (**therapeutic record**)
 
 <details>
 <summary>Historical Note</summary>
 
 - 2019, ch. 15, art. 27
+- 2026, ch. 19, art. 155
+
+</details>
+
+#### Communication à l’accusé — dossier ou dossier thérapeutique en la possession d’un tiers
+
+### 180.02 Dossier ou dossier thérapeutique en la possession d’un tiers
+
+(1) Dans les poursuites relatives à l’une des infractions ci-après, ou à plusieurs infractions dont l’une est mentionnée ci-après, un dossier ou un dossier thérapeutique qu’un tiers a en sa possession ou sous son contrôle et qui se rapportent à un plaignant ou à un témoin ne peut être communiqué à l’accusé que conformément aux articles 180.03 à 180.08 :
+
+- a) une infraction punissable aux termes de l’article 130 qui constitue une infraction prévue aux articles 151, 152, 153, 153.1, 155, 160, 170, 171, 172, 173, 213, 271, 272, 273, 279.01, 279.011, 279.02, 279.03, 286.1, 286.2 ou 286.3 du *Code criminel* ou toute autre infraction prévue par cette loi, ou par toute autre loi fédérale, qui est de nature sexuelle ou qui est commise dans un but sexuel;
+
+- b) une infraction prévue au *Code criminel*, dans toute version antérieure à la date d’entrée en vigueur du présent alinéa, dans le cas où l’acte reproché constituerait une infraction visée à l’alinéa a) s’il était commis à cette date ou par la suite.
+
+**Définition de **tiers****
+
+(2) Pour l’application du paragraphe (1), **tiers** s’entend d’une personne autre que le procureur de la poursuite ou l’accusé.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2019, ch. 15, art. 27
+- 2026, ch. 19, art. 155
+
+</details>
+
+### 180.03 Demande de communication
+
+(1) L’accusé qui veut obtenir la communication d’un dossier ou d’un dossier thérapeutique visés à l’article 180.02 doit en faire la demande à un juge militaire ou, si la cour martiale a déjà été convoquée, au juge militaire la présidant.
+
+**Précision**
+
+(2) Il demeure entendu que la demande visée au paragraphe (1) ne peut être faite dans le cadre d’une autre procédure.
+
+**Forme et contenu**
+
+(3) La demande de communication est formulée par écrit et donne :
+
+- a) les précisions utiles pour reconnaître le dossier ou le dossier thérapeutique en cause et le nom de la personne qui l’a en sa possession ou sous son contrôle;
+
+- b) dans le cas d’un dossier, les motifs qu’invoque l’accusé pour démontrer qu’il est vraisemblablement pertinent quant à un point en litige ou à l’habileté d’un témoin à témoigner;
+
+- c) dans le cas d’un dossier thérapeutique, les motifs qu’invoque l’accusé pour démontrer qu’il contient des éléments de preuve qui pourraient susciter un doute raisonnable quant à sa culpabilité.
+
+**Insuffisance des motifs**
+
+(4) Les affirmations ci-après, individuellement ou collectivement, ne suffisent pas en soi à démontrer que le dossier est vraisemblablement pertinent quant à un point en litige ou à l’habileté d’un témoin à témoigner, ou que le dossier thérapeutique contient des éléments de preuve qui pourraient susciter un doute raisonnable quant à la culpabilité de l’accusé :
+
+- a) le dossier ou le dossier thérapeutique existe;
+
+- b) le dossier ou le dossier thérapeutique se rapporte à un traitement médical ou psychiatrique ou une thérapie suivis par le plaignant ou le témoin ou à des services de consultation auxquels il a recours ou a eu recours;
+
+- c) le dossier ou le dossier thérapeutique porte sur l’événement qui fait l’objet du litige;
+
+- d) le dossier ou le dossier thérapeutique est susceptible de contenir une déclaration antérieure incompatible faite par le plaignant ou le témoin;
+
+- e) le dossier ou le dossier thérapeutique pourrait se rapporter à la crédibilité du plaignant ou du témoin;
+
+- f) le dossier ou le dossier thérapeutique pourrait se rapporter à la véracité du témoignage du plaignant ou du témoin étant donné que celui-ci suit ou a suivi un traitement psychiatrique ou une thérapie, ou a recours ou a eu recours à des services de consultation;
+
+- g) le dossier ou le dossier thérapeutique est susceptible de contenir des allégations quant à des abus sexuels commis contre le plaignant par d’autres personnes que l’accusé;
+
+- h) le dossier ou le dossier thérapeutique se rapporte à l’activité sexuelle du plaignant avec toute personne, y compris l’accusé;
+
+- i) le dossier ou le dossier thérapeutique se rapporte à l’existence ou à l’absence d’une plainte déposée récemment;
+
+- j) le dossier ou le dossier thérapeutique se rapporte à la réputation sexuelle du plaignant;
+
+- k) le dossier ou le dossier thérapeutique a été produit peu après la plainte ou l’événement qui fait l’objet du litige.
+
+**Signification de la demande et citation à comparaître**
+
+(5) L’accusé signifie la demande au procureur de la poursuite, à la personne qui a le dossier ou le dossier thérapeutique en sa possession ou sous son contrôle, au plaignant ou au témoin, selon le cas, et à toute autre personne à laquelle, à sa connaissance, le dossier ou le dossier thérapeutique se rapporte, au moins soixante jours avant l’audience prévue au paragraphe 180.04(1) ou dans le délai inférieur autorisé par le juge militaire dans l’intérêt de la justice militaire. Dans le cas de la personne qui a le dossier ou le dossier thérapeutique en sa possession ou sous son contrôle, une citation à comparaître doit lui être signifiée en même temps que la demande.
+
+**Signification à d’autres personnes**
+
+(6) Le juge militaire peut ordonner à tout moment que la demande soit signifiée à toute personne à laquelle, à son avis, le dossier ou le dossier thérapeutique se rapporte.
+
+**Copie au plaignant**
+
+(7) L’exigence de signification au plaignant prévue au paragraphe (5) n’est pas remplie si l’accusé signifie la demande ou la citation à comparaître en personne au plaignant.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2019, ch. 15, art. 27
+- 2026, ch. 19, art. 155
 
 </details>
 
 ### 180.04 Audience à huis clos
 
-(1) Le juge militaire tient une audience à huis clos pour décider si le dossier devrait lui être communiqué pour qu’il puisse l’examiner.
+(1) Le juge militaire tient une audience à huis clos pour décider s’il devrait ordonner à la personne qui a le dossier ou le dossier thérapeutique en sa possession ou sous son contrôle de le lui communiquer pour qu’il puisse l’examiner.
 
 **Comparution**
 
-(2) La personne qui a le dossier en sa possession ou sous son contrôle, le plaignant ou le témoin, selon le cas, et toute autre personne à laquelle le dossier se rapporte peuvent comparaître et présenter leurs arguments à l’audience mais ne peuvent être contraints à témoigner.
+(2) La personne qui a le dossier ou le dossier thérapeutique en sa possession ou sous son contrôle, le plaignant ou le témoin, selon le cas, et toute autre personne à laquelle le dossier ou le dossier thérapeutique se rapporte peuvent comparaître et présenter leurs arguments à l’audience mais ne peuvent être contraints à témoigner.
 
-**Droit à un conseiller juridique**
+**Droit à un avocat**
 
 (3) Le juge militaire est tenu d’aviser dans les meilleurs délais toute personne visée au paragraphe (2) qui participe à l’audience de son droit d’être représentée par un avocat.
 
@@ -6031,30 +6392,31 @@ Pour l’application des articles 180.02 à 180.07, **dossier** s’entend de to
 <summary>Historical Note</summary>
 
 - 2019, ch. 15, art. 27
+- 2026, ch. 19, art. 155
 
 </details>
 
-### 180.05 Ordonnance
+### 180.05 Ordonnance : communication au juge militaire
 
-(1) Le juge militaire peut ordonner à la personne qui a le dossier en sa possession ou sous son contrôle de le lui communiquer, en tout ou en partie, pour son propre examen si, après l’audience, il est convaincu de ce qui suit :
+(1) Le juge militaire peut ordonner à la personne qui a le dossier ou le dossier thérapeutique en sa possession ou sous son contrôle de le lui communiquer, en tout ou en partie, pour son propre examen si, après l’audience prévue à l’article 180.04, il est convaincu de ce qui suit :
 
-- a) la demande répond aux exigences formulées aux paragraphes 180.03(2) à (5);
+- a) la demande répond aux exigences formulées aux paragraphes 180.03(2) à (7);
 
-- b) l’accusé a démontré que le dossier est vraisemblablement pertinent quant à un point en litige ou à l’habileté d’un témoin à témoigner;
+- b) dans le cas d’un dossier, que l’accusé a démontré qu’il est vraisemblablement pertinent quant à un point en litige ou à l’habileté d’un témoin à témoigner ou, dans le cas d’un dossier thérapeutique, que l’accusé a démontré qu’il contient des éléments de preuve qui pourraient susciter un doute raisonnable quant à sa culpabilité;
 
-- c) la communication du dossier sert les intérêts de la justice militaire.
+- c) la communication du dossier ou du dossier thérapeutique, en tout ou en partie, sert les intérêts de la justice militaire.
 
 **Facteurs à considérer**
 
-(2) Pour décider s’il doit rendre l’ordonnance, le juge militaire prend en considération les effets bénéfiques et préjudiciables qu’entraînera sa décision, d’une part, sur le droit de l’accusé à une défense pleine et entière et, d’autre part, sur le droit à la vie privée, à l’égalité du plaignant ou du témoin, selon le cas, et à la sécurité de leur personne, ainsi que de toute autre personne à laquelle le dossier se rapporte et, en particulier, tient compte des facteurs suivants :
+(2) Pour décider s’il doit rendre l’ordonnance, le juge militaire prend en considération les effets bénéfiques et préjudiciables qu’entraînera sa décision, d’une part, sur le droit de l’accusé à une défense pleine et entière et, d’autre part, sur le droit à la vie privée et à l’égalité du plaignant ou du témoin, selon le cas, et à la sécurité de leur personne, ainsi qu’à celui de toute autre personne à laquelle le dossier ou le dossier thérapeutique se rapporte et, en particulier, tient compte des facteurs suivants :
 
-- a) la mesure dans laquelle le dossier est nécessaire pour permettre à l’accusé de présenter une défense pleine et entière;
+- a) la mesure dans laquelle le dossier ou le dossier thérapeutique est nécessaire pour permettre à l’accusé de présenter une défense pleine et entière;
 
-- b) la valeur probante du dossier;
+- b) la valeur probante du dossier ou du dossier thérapeutique;
 
 - c) la nature et la portée de l’attente raisonnable au respect de son caractère privé;
 
-- d) la question de savoir si sa communication repose sur une croyance ou un préjugé discriminatoire;
+- d) la question de savoir si sa communication reposerait sur une croyance ou un préjugé discriminatoire;
 
 - e) le préjudice possible à la dignité ou à la vie privée de toute personne à laquelle il se rapporte;
 
@@ -6068,14 +6430,15 @@ Pour l’application des articles 180.02 à 180.07, **dossier** s’entend de to
 <summary>Historical Note</summary>
 
 - 2019, ch. 15, art. 27
+- 2026, ch. 19, art. 155
 
 </details>
 
 ### 180.06 Examen du dossier par le juge militaire
 
-(1) Dans les cas où il a rendu l’ordonnance visée au paragraphe 180.05(1), le juge militaire examine le dossier ou la partie en cause en l’absence des parties pour décider si le dossier devrait, en tout ou en partie, être communiqué à l’accusé.
+(1) Dans les cas où il a rendu l’ordonnance visée au paragraphe 180.05(1), le juge militaire examine le dossier ou le dossier thérapeutique, ou la partie en cause, en l’absence des parties pour décider s’il devrait, en tout ou en partie, être communiqué à l’accusé.
 
-**Possibilité d’une audience à huis clos**
+**Audience à huis clos**
 
 (2) Le juge militaire peut tenir une audience à huis clos s’il l’estime utile pour en arriver à la décision visée au paragraphe (1).
 
@@ -6087,60 +6450,492 @@ Pour l’application des articles 180.02 à 180.07, **dossier** s’entend de to
 <summary>Historical Note</summary>
 
 - 2019, ch. 15, art. 27
+- 2026, ch. 19, art. 155
 
 </details>
 
-### 180.07 Communication du dossier
+### 180.07 Communication du dossier à l’accusé
 
-(1) S’il est convaincu que le dossier est en tout ou en partie vraisemblablement pertinent quant à un point en litige ou à l’habileté d’un témoin à témoigner et que sa communication sert les intérêts de la justice militaire, le juge militaire peut ordonner que le dossier — ou la partie de celui-ci qui est vraisemblablement pertinente — soit, aux conditions qu’il fixe éventuellement en vertu du paragraphe (3), communiqué à l’accusé.
+(1) S’il est convaincu que le dossier est en tout ou en partie vraisemblablement pertinent quant à un point en litige ou à l’habileté d’un témoin à témoigner et que sa communication sert les intérêts de la justice militaire, le juge militaire peut ordonner que le dossier — ou la partie de celui-ci qui est vraisemblablement pertinente — soit, aux conditions qu’il fixe éventuellement en vertu du paragraphe (4), communiqué à l’accusé.
+
+**Communication du dossier thérapeutique à l’accusé**
+
+(2) S’il est convaincu que le dossier thérapeutique ou une partie de celui-ci contient des éléments de preuve qui susciteront probablement un doute raisonnable quant à la culpabilité de l’accusé et qui ne peuvent être obtenus ailleurs, le juge militaire peut ordonner que le dossier thérapeutique — ou la partie de celui-ci qui contient ces éléments de preuve — soit, aux conditions qu’il fixe éventuellement en vertu du paragraphe (4), communiqué à l’accusé.
 
 **Facteurs à considérer**
 
-(2) Pour décider s’il doit rendre l’ordonnance, le juge militaire prend en considération les effets bénéfiques et préjudiciables qu’entraînera sa décision, d’une part, sur le droit de l’accusé à une défense pleine et entière et, d’autre part, sur le droit à la vie privée et à l’égalité du plaignant ou du témoin, selon le cas, et à la sécurité de leur personne, ainsi qu’à celui de toute autre personne à laquelle le dossier se rapporte et, en particulier, tient compte des facteurs mentionnés aux alinéas 180.05(2)a) à h).
+(3) Pour décider s’il doit rendre l’ordonnance de communication du dossier ou du dossier thérapeutique, le juge militaire prend en considération les effets bénéfiques et préjudiciables qu’entraînera sa décision, d’une part, sur le droit de l’accusé à une défense pleine et entière et, d’autre part, sur le droit à la vie privée et à l’égalité du plaignant ou du témoin, selon le cas, et à la sécurité de leur personne, ainsi qu’à celui de toute autre personne à laquelle le dossier ou le dossier thérapeutique se rapporte et, en particulier, tient compte des facteurs mentionnés au paragraphe 180.05(2).
 
 **Conditions**
 
-(3) Le juge militaire peut assortir l’ordonnance de communication des conditions qu’il estime indiquées pour protéger l’intérêt de la justice militaire et, dans la mesure du possible, les intérêts en matière de droit à la vie privée et d’égalité du plaignant ou du témoin, selon le cas, et de sécurité de leur personne, ainsi que ceux de toute autre personne à laquelle le dossier se rapporte, notamment :
+(4) Le juge militaire peut assortir l’ordonnance de communication des conditions qu’il estime indiquées pour protéger l’intérêt de la justice militaire et, dans la mesure du possible, les intérêts en matière de droit à la vie privée et d’égalité du plaignant ou du témoin, selon le cas, et de sécurité de leur personne, ainsi que ceux de toute autre personne à laquelle le dossier ou le dossier thérapeutique se rapporte, notamment :
 
-- a) l’établissement, selon les instructions du juge militaire, d’une version révisée du dossier;
+- a) l’établissement, selon les instructions du juge militaire, d’une version révisée du dossier ou du dossier thérapeutique;
 
-- b) la communication d’une copie, plutôt que de l’original, du dossier;
+- b) la communication d’une copie, plutôt que de l’original, du dossier ou du dossier thérapeutique;
 
-- c) l’interdiction pour l’accusé et l’avocat qui le représente de divulguer le contenu du dossier à quiconque, sauf autorisation du juge militaire;
+- c) l’interdiction pour l’accusé et son avocat de divulguer le contenu du dossier ou du dossier thérapeutique à quiconque, sauf autorisation du juge militaire;
 
-- d) l’interdiction d’examiner le contenu du dossier en dehors du lieu précisé par le juge militaire;
+- d) l’interdiction d’examiner le contenu du dossier ou du dossier thérapeutique en dehors du lieu précisé par le juge militaire;
 
-- e) l’interdiction de la production d’une copie du dossier ou une restriction quant au nombre de copies qui peuvent en être faites;
+- e) l’interdiction de la production d’une copie du dossier ou du dossier thérapeutique ou une restriction quant au nombre de copies qui peuvent en être faites;
 
-- f) la suppression de renseignements sur toute personne dont le nom figure dans le dossier, tels l’adresse, le numéro de téléphone et le lieu de travail.
+- f) la suppression de renseignements sur toute personne dont le nom figure dans le dossier ou le dossier thérapeutique, tels l’adresse, le numéro de téléphone et le lieu de travail.
 
 **Copie au procureur de la poursuite**
 
-(4) Dans les cas où il ordonne la communication d’un dossier en tout ou en partie à l’accusé, le juge militaire ordonne qu’une copie du dossier ou de la partie soit donnée au procureur de la poursuite, sauf s’il estime que cette mesure serait contraire aux intérêts de la justice militaire.
+(5) Dans les cas où il ordonne la communication d’un dossier ou d’un dossier thérapeutique en tout ou en partie à l’accusé, le juge militaire ordonne qu’une copie du dossier ou du dossier thérapeutique, ou de la partie de l’un ou l’autre, soit donnée au procureur de la poursuite, sauf s’il estime que cette mesure serait contraire aux intérêts de la justice militaire.
 
-**Restriction quant à l’usage des dossiers**
+**Restriction quant à l’usage**
 
-(5) Les dossiers — ou parties de dossier — communiqués à l’accusé dans le cadre du paragraphe (1) ne peuvent être utilisés devant une juridiction disciplinaire, criminelle, administrative ou civile.
+(6) Le dossier ou le dossier thérapeutique — ou la partie de l’un ou l’autre — communiqué à l’accusé dans le cadre du paragraphe (1) ne peut être utilisé dans d’autres procédures.
 
-**Garde des dossiers non communiqués à l’accusé**
+**Garde des dossiers ou dossiers thérapeutiques non communiqués à l’accusé**
 
-(6) Sauf ordre contraire du juge militaire, tout dossier — ou toute partie d’un dossier — dont le juge militaire refuse la communication à l’accusé est scellé et reste en la possession du juge militaire jusqu’à l’épuisement des voies de recours dans la procédure contre l’accusé; une fois les voies de recours épuisées, le dossier — ou la partie — est remis à la personne qui a droit à la possession légitime de celui-ci.
+(7) Sauf ordre contraire du juge militaire, tout dossier ou dossier thérapeutique — ou toute partie de l’un ou l’autre — dont le juge militaire refuse la communication à l’accusé est scellé et reste en la possession du juge militaire jusqu’à l’épuisement des voies de recours dans la procédure contre l’accusé; une fois les voies de recours épuisées, le dossier ou le dossier thérapeutique, en tout ou en partie, est remis à la personne qui a droit à la possession légitime de celui-ci.
 
 <details>
 <summary>Historical Note</summary>
 
 - 2019, ch. 15, art. 27
+- 2026, ch. 19, art. 155
 
 </details>
 
 ### 180.08 Motifs
 
-Le juge militaire est tenu de motiver par écrit sa décision de rendre ou non l’ordonnance visée aux paragraphes 180.05(1) ou 180.07(1).
+Le juge militaire est tenu de motiver par écrit sa décision de rendre ou non l’ordonnance visée aux paragraphes 180.05(1) ou 180.07(1) ou (2).
 
 <details>
 <summary>Historical Note</summary>
 
 - 2019, ch. 15, art. 27
+- 2026, ch. 19, art. 155
+
+</details>
+
+#### Communication à l’accusé — dossier ou dossier thérapeutique en la possession du procureur de la poursuite
+
+### 180.09 Dossier ou dossier thérapeutique en la possession du procureur de la poursuite
+
+(1) Dans les poursuites pour une infraction mentionnée ci-après, ou pour plusieurs infractions dont l’une est une infraction mentionnée ci-après, un dossier ou un dossier thérapeutique que le procureur de la poursuite a en sa possession ou sous son contrôle et qui se rapporte à un plaignant ou à un témoin ne peut être communiqué à l’accusé que conformément aux articles 180.1 à 180.15 :
+
+- a) une infraction punissable aux termes de l’article 130 qui constitue une infraction prévue aux articles 151, 152, 153, 153.1, 155, 160, 170, 171, 172, 173, 213, 271, 272, 273, 279.01, 279.011, 279.02, 279.03, 286.1, 286.2 ou 286.3 du *Code criminel*, ou toute autre infraction prévue par cette loi, ou par toute autre loi fédérale, qui est de nature sexuelle ou qui est commise dans un but sexuel;
+
+- b) une infraction prévue au *Code criminel*, dans toute version antérieure à la date d’entrée en vigueur du présent alinéa, dans le cas où l’acte reproché constituerait une infraction visée à l’alinéa a) s’il était commis à cette date ou par la suite.
+
+**Communication permise**
+
+(2) Le procureur de la poursuite peut communiquer à l’accusé :
+
+- a) un dossier, en tout ou en partie, s’il se rapporte directement à l’activité qui est à l’origine de l’accusation ou si le procureur de la poursuite se dispose à le présenter en preuve au procès;
+
+- b) un dossier ou un dossier thérapeutique, en tout ou en partie, si le plaignant ou le témoin auquel il se rapporte consent à ce qu’il soit communiqué à l’accusé;
+
+- c) toute communication entre l’accusé et le plaignant.
+
+**Obligation d’informer**
+
+(3) Sous réserve du paragraphe (2), le procureur de la poursuite qui a en sa possession ou sous son contrôle un dossier ou un dossier thérapeutique auquel s’applique le présent article doit en informer l’accusé mais il ne peut, ce faisant, communiquer le contenu du dossier ou du dossier thérapeutique.
+
+**Application de certaines dispositions**
+
+(4) La communication du procureur de la poursuite faite en vertu du paragraphe (2) ne porte pas atteinte à l’application de l’un des articles 180.16 à 180.21, des alinéas 230i.01) ou i.1) ou 230.1j.01) ou j.1), ou de l’article 303.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 155
+
+</details>
+
+### 180.1 Demande de communication de dossiers
+
+(1) L’accusé qui veut obtenir la communication d’un dossier ou d’un dossier thérapeutique visé au paragraphe 180.09(1) doit en faire la demande à un juge militaire ou, si la cour martiale a déjà été convoquée, au juge militaire la présidant.
+
+**Précision**
+
+(2) Il demeure entendu que la demande visée au paragraphe (1) ne peut être faite au juge militaire qui préside une autre procédure.
+
+**Forme et contenu**
+
+(3) La demande de communication est formulée par écrit et donne :
+
+- a) les précisions utiles pour reconnaître le dossier ou le dossier thérapeutique en cause;
+
+- b) dans le cas d’un dossier, les motifs qu’invoque l’accusé pour démontrer qu’il est vraisemblablement pertinent quant à un point en litige ou à l’habileté d’un témoin à témoigner;
+
+- c) dans le cas d’un dossier thérapeutique, les motifs qu’invoque l’accusé pour démontrer qu’il contient des éléments de preuve qui pourraient susciter un doute raisonnable quant à sa culpabilité.
+
+**Insuffisance des motifs**
+
+(4) Les affirmations ci-après, individuellement ou collectivement, ne suffisent pas en soi à démontrer que le dossier est vraisemblablement pertinent quant à un point en litige ou à l’habileté d’un témoin à témoigner, ni à démontrer que le dossier thérapeutique contient des éléments de preuve qui pourraient susciter un doute raisonnable quant à la culpabilité de l’accusé :
+
+- a) le dossier ou le dossier thérapeutique existe;
+
+- b) le dossier ou le dossier thérapeutique se rapporte à un traitement médical ou psychiatrique ou une thérapie suivis par le plaignant ou le témoin ou à des services de consultation auxquels il a recours ou a eu recours;
+
+- c) le dossier ou le dossier thérapeutique porte sur l’événement qui fait l’objet du litige;
+
+- d) le dossier ou le dossier thérapeutique est susceptible de contenir une déclaration antérieure incompatible faite par le plaignant ou le témoin;
+
+- e) le dossier ou le dossier thérapeutique pourrait se rapporter à la crédibilité du plaignant ou du témoin;
+
+- f) le dossier ou le dossier thérapeutique pourrait se rapporter à la véracité du témoignage du plaignant ou du témoin étant donné que celui-ci suit ou a suivi un traitement psychiatrique ou une thérapie, ou a recours ou a eu recours à des services de consultation;
+
+- g) le dossier ou le dossier thérapeutique est susceptible de contenir des allégations quant à des abus sexuels commis contre le plaignant par d’autres personnes que l’accusé;
+
+- h) le dossier ou le dossier thérapeutique se rapporte à l’activité sexuelle du plaignant avec toute personne, y compris l’accusé;
+
+- i) le dossier ou le dossier thérapeutique se rapporte à l’existence ou à l’absence d’une plainte déposée récemment;
+
+- j) le dossier ou le dossier thérapeutique se rapporte à la réputation sexuelle du plaignant;
+
+- k) le dossier ou le dossier thérapeutique a été produit peu après la plainte ou l’événement qui fait l’objet du litige.
+
+**Signification de la demande**
+
+(5) L’accusé signifie la demande au procureur de la poursuite, au plaignant ou au témoin, selon le cas, et à toute autre personne à laquelle, à sa connaissance, le dossier ou le dossier thérapeutique se rapporte, au moins soixante jours avant l’audience prévue au paragraphe 180.11(1) ou dans le délai inférieur autorisé par le juge militaire dans l’intérêt de la justice militaire.
+
+**Signification à d’autres personnes**
+
+(6) Le juge militaire peut ordonner à tout moment que la demande soit signifiée à toute personne à laquelle, à son avis, le dossier ou le dossier thérapeutique se rapporte.
+
+**Signification au plaignant**
+
+(7) L’exigence de signification au plaignant prévue au paragraphe (5) n’est pas remplie si l’accusé signifie la demande en personne au plaignant.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 155
+
+</details>
+
+### 180.11 Audience à huis clos
+
+(1) Le juge militaire tient une audience à huis clos pour décider si le procureur de la poursuite doit lui communiquer le dossier ou le dossier thérapeutique pour qu’il puisse l’examiner.
+
+**Comparution**
+
+(2) Le plaignant ou le témoin, selon le cas, et toute autre personne à laquelle le dossier ou le dossier thérapeutique se rapporte peuvent comparaître et présenter leurs arguments à l’audience mais ne peuvent être contraints à témoigner.
+
+**Droit à un avocat**
+
+(3) Le juge militaire est tenu d’aviser dans les meilleurs délais toute personne visée au paragraphe (2) qui participe à l’audience de son droit d’être représentée par un avocat.
+
+**Dépens**
+
+(4) Aucune ordonnance de dépens ne peut être rendue contre une personne visée au paragraphe (2) en raison de sa participation à l’audience.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 155
+
+</details>
+
+### 180.12 Ordonnance : communication au juge militaire
+
+(1) Le juge militaire peut ordonner au procureur de la poursuite de lui communiquer le dossier ou le dossier thérapeutique, en tout ou en partie, pour son propre examen si, après l’audience prévue à l’article 180.11, il est convaincu de ce qui suit :
+
+- a) la demande répond aux exigences formulées aux paragraphes 180.1(2) à (6);
+
+- b) dans le cas d’un dossier, que l’accusé a démontré que le dossier est vraisemblablement pertinent quant à un point en litige ou à l’habileté d’un témoin à témoigner ou, dans le cas d’un dossier, que l’accusé a démontré qu’il contient des éléments de preuve qui pourraient susciter un doute raisonnable quant à sa culpabilité;
+
+- c) la communication du dossier ou du dossier thérapeutique, en tout ou en partie, sert les intérêts de la justice militaire.
+
+**Facteurs à considérer**
+
+(2) Pour décider s’il doit rendre l’ordonnance prévue au paragraphe (1), le juge militaire prend en considération les effets bénéfiques et préjudiciables qu’entraînera sa décision, d’une part, sur le droit de l’accusé à une défense pleine et entière et, d’autre part, sur le droit à la vie privée et à l’égalité du plaignant ou du témoin, selon le cas, et à la sécurité de leur personne, ainsi qu’à celui de toute autre personne à laquelle le dossier ou le dossier thérapeutique se rapporte et, en particulier, tient compte des facteurs suivants :
+
+- a) la mesure dans laquelle le dossier ou le dossier thérapeutique est nécessaire pour permettre à l’accusé de présenter une défense pleine et entière;
+
+- b) la valeur probante du dossier ou du dossier thérapeutique;
+
+- c) la nature et la portée de l’attente raisonnable au respect de son caractère privé;
+
+- d) la question de savoir si sa communication reposerait sur une croyance ou un préjugé discriminatoire;
+
+- e) le préjudice possible à la dignité ou à la vie privée de toute personne à laquelle il se rapporte;
+
+- f) l’intérêt qu’a la société à ce que les infractions d’ordre sexuel soient signalées;
+
+- g) l’intérêt qu’a la société à ce que les plaignants, dans les cas d’infraction d’ordre sexuel, suivent des traitements;
+
+- h) l’effet de la décision sur l’intégrité du processus judiciaire.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 155
+
+</details>
+
+### 180.13 Examen par le juge militaire
+
+(1) Dans les cas où il a rendu l’ordonnance visée au paragraphe 180.12(1), le juge militaire examine le dossier ou le dossier thérapeutique, ou la partie de l’un ou l’autre, en l’absence des parties pour décider s’il devrait, en tout ou en partie, être communiqué à l’accusé.
+
+**Audience à huis clos**
+
+(2) Le juge militaire peut tenir une audience à huis clos s’il l’estime utile pour en arriver à la décision visée au paragraphe (1).
+
+**Application de certaines dispositions**
+
+(3) Les paragraphes 180.11(2) à (4) s’appliquent à toute audience tenue en vertu du paragraphe (2).
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 155
+
+</details>
+
+### 180.14 Communication du dossier à l’accusé
+
+(1) S’il est convaincu que le dossier est en tout ou en partie vraisemblablement pertinent quant à un point en litige ou à l’habileté d’un témoin à témoigner et que sa communication sert les intérêts de la justice militaire, le juge militaire peut ordonner que le dossier — ou la partie de celui-ci qui est vraisemblablement pertinente — soit, aux conditions qu’il fixe éventuellement en vertu du paragraphe (4), communiqué à l’accusé.
+
+**Communication du dossier thérapeutique à l’accusé**
+
+(2) S’il est convaincu que le dossier thérapeutique, ou une partie de celui-ci, contient des éléments de preuve qui susciteront probablement un doute raisonnable quant à la culpabilité de l’accusé et qui ne peuvent être obtenus ailleurs, le juge militaire peut ordonner que le dossier thérapeutique — ou la partie de celui-ci qui contient ces éléments de preuve — soit, aux conditions qu’il fixe éventuellement en vertu du paragraphe (4), communiqué à l’accusé.
+
+**Facteurs à considérer**
+
+(3) Pour décider s’il doit rendre l’ordonnance de communication du dossier ou du dossier thérapeutique ou une partie de l’un ou l’autre, le juge militaire prend en considération les effets bénéfiques et préjudiciables qu’entraînera sa décision, d’une part, sur le droit de l’accusé à une défense pleine et entière et, d’autre part, sur le droit à la vie privée et à l’égalité du plaignant ou du témoin, selon le cas, et à la sécurité de leur personne, ainsi qu’à celui de toute autre personne à laquelle le dossier ou le dossier thérapeutique se rapporte et, en particulier, tient compte des facteurs mentionnés au paragraphe 180.12(2).
+
+**Conditions**
+
+(4) Le juge militaire peut assortir l’ordonnance de communication des conditions qu’il estime indiquées pour protéger l’intérêt de la justice militaire et, dans la mesure du possible, les intérêts en matière de droit à la vie privée et d’égalité du plaignant ou du témoin, selon le cas, et de sécurité de leur personne, ainsi que ceux de toute autre personne à laquelle le dossier ou le dossier thérapeutique se rapporte, notamment :
+
+- a) l’établissement, selon ses instructions, d’une version révisée du dossier ou du dossier thérapeutique;
+
+- b) la communication d’une copie, plutôt que de l’original, du dossier ou du dossier thérapeutique;
+
+- c) l’interdiction pour l’accusé et son avocat de divulguer le contenu du dossier ou du dossier thérapeutique à quiconque, sauf autorisation du juge militaire;
+
+- d) l’interdiction d’examiner le contenu du dossier ou du dossier thérapeutique en dehors du lieu précisé par le juge militaire;
+
+- e) l’interdiction de la production d’une copie du dossier ou du dossier thérapeutique ou la restriction quant au nombre de copies qui peuvent en être faites;
+
+- f) la suppression de renseignements sur toute personne dont le nom figure dans le dossier ou le dossier thérapeutique, tels l’adresse, le numéro de téléphone et le lieu de travail.
+
+**Restriction quant à l’usage**
+
+(5) Le dossier ou le dossier thérapeutique — ou la partie de l’un ou l’autre — communiqué à l’accusé dans le cadre du paragraphe (1) ne peut être utilisé dans d’autres procédures.
+
+**Garde des dossiers ou dossiers thérapeutiques non communiqués à l’accusé**
+
+(6) Sauf ordre contraire du juge militaire, tout dossier ou dossier thérapeutique — ou toute partie de l’un ou l’autre — dont le juge militaire refuse la communication à l’accusé est scellé et reste en la possession du juge militaire jusqu’à l’épuisement des voies de recours dans la procédure contre l’accusé; une fois les voies de recours épuisées, le dossier ou le dossier thérapeutique, en tout ou en partie, est remis au procureur de la poursuite ou à la personne qui a droit à la possession ou au contrôle légitime de celui-ci.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 155
+
+</details>
+
+### 180.15 Motifs
+
+Le juge militaire est tenu de motiver par écrit sa décision de rendre ou non l’ordonnance visée aux paragraphes 180.12(1) ou 180.14(1) ou (2).
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 155
+
+</details>
+
+#### Admissibilité — dossier ou dossier thérapeutique en la possession de l’accusé
+
+### 180.16 Admissibilité
+
+(1) Dans les poursuites pour une infraction mentionnée ci-après, ou pour plusieurs infractions dont l’une est une infraction mentionnée ci-après, un dossier ou un dossier thérapeutique se rapportant à un plaignant que l’accusé a en sa possession ou sous son contrôle et que ce dernier se dispose à présenter en preuve ne peut être admissible qu’en conformité avec le présent article :
+
+- a) une infraction punissable aux termes de l’article 130 qui constitue une infraction prévue aux articles 151, 152, 153, 153.1, 155, 160, 170, 171, 172, 173, 213, 271, 272, 273, 279.01, 279.011, 279.02, 279.03, 286.1, 286.2 ou 286.3 du *Code criminel* ou toute autre infraction prévue par cette loi, ou par toute autre loi fédérale, qui est de nature sexuelle ou qui est commise dans un but sexuel;
+
+- b) une infraction prévue au *Code criminel*, dans toute version antérieure à la date d’entrée en vigueur du présent alinéa, dans le cas où l’acte reproché constituerait une infraction visée à l’alinéa a) s’il était commis à cette date ou par la suite.
+
+**Conditions de l’admissibilité**
+
+(2) Le dossier ou le dossier thérapeutique n’est admissible, en tout ou en partie, que si le juge militaire décide, conformément aux articles 180.17, 180.18 ou 180.2, à la fois :
+
+- a) dans le cas où l’admissibilité du dossier ou du dossier thérapeutique, ou d’une partie de l’un ou l’autre, est assujettie à l’article 180.001, que cette preuve répond aux conditions prévues au paragraphe 180.001(2), compte tenu toutefois des facteurs visés au paragraphe (3);
+
+- b) que le dossier ou une partie de celui-ci est en rapport avec un élément de la cause, qu’il a une valeur probante importante et que le risque d’effet préjudiciable à la bonne administration de la justice militaire qu’il présente ne l’emporte pas sensiblement sur cette valeur probante;
+
+- c) que le dossier thérapeutique ou une partie de celui-ci contient des éléments de preuve qui susciteront probablement un doute raisonnable quant à la culpabilité de l’accusé, et qu’il n’existe pas d’autres éléments de preuve pouvant susciter un doute raisonnable quant à sa culpabilité.
+
+**Facteurs à considérer**
+
+(3) Pour décider si le dossier ou le dossier thérapeutique, ou une partie de l’un ou l’autre, est admissible au titre du paragraphe (2), le juge militaire prend en considération :
+
+- a) l’intérêt de la justice militaire, y compris le droit de l’accusé à une défense pleine et entière;
+
+- b) l’intérêt de la société à encourager la dénonciation des agressions sexuelles;
+
+- c) l’intérêt qu’a la société à ce que les plaignants, dans les cas d’infraction d’ordre sexuel, suivent des traitements;
+
+- d) la perspective raisonnable de parvenir, grâce à ce dossier ou ce dossier thérapeutique, ou une partie de l’un ou l’autre, à une décision juste;
+
+- e) le besoin d’écarter de la procédure de recherche des faits tout préjugé ou opinion discriminatoire;
+
+- f) le risque de susciter abusivement, au sein du comité de la cour martiale, des préjugés, de la sympathie ou de l’hostilité;
+
+- g) le risque d’atteinte à la dignité du plaignant et à son droit à la vie privée;
+
+- h) le droit du plaignant et de chacun à la sécurité de leur personne, ainsi qu’à la plénitude de la protection et du bénéfice de la loi;
+
+- i) tout autre facteur qu’il estime applicable en l’espèce.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 155
+
+</details>
+
+### 180.17 Demande d’audience
+
+(1) L’accusé peut demander à un juge militaire ou, si la cour martiale a déjà été convoquée, au juge militaire la présidant, de tenir une audience conformément à l’article 180.18 en vue de décider si le dossier ou le dossier thérapeutique, ou une partie de l’un ou l’autre, est admissible au titre du paragraphe 180.16(2).
+
+**Forme et contenu**
+
+(2) La demande d’audience est formulée par écrit et il doit y être joint un affidavit qui énonce :
+
+- a) toutes précisions utiles au sujet du dossier ou du dossier thérapeutique que l’accusé souhaite présenter en preuve;
+
+- b) dans le cas d’un dossier ou d’une partie de celui-ci, son rapport avec un élément de la cause;
+
+- c) dans le cas d’un dossier thérapeutique ou d’une partie de celui-ci, la façon dont cet élément de preuve suscitera probablement un doute raisonnable quant à la culpabilité de l’accusé.
+
+**Copie de la demande**
+
+(3) Une copie de la demande et de l’affidavit est donnée au procureur de la poursuite et déposée auprès de l’administrateur de la cour martiale.
+
+**Exclusion du comité et du public**
+
+(4) Le comité de la cour martiale et le public sont exclus de l’audition de la demande.
+
+**Audience**
+
+(5) Une fois convaincu que la demande a été établie conformément au paragraphe (2), qu’une copie en a été donnée au procureur de la poursuite et déposée à l’administrateur de la cour martiale au moins soixante jours auparavant, ou dans le délai inférieur autorisé par lui dans l’intérêt de la justice militaire, et qu’il y a des possibilités que le dossier ou le dossier thérapeutique en cause, ou une partie de l’un ou l’autre, soit admissible, le juge militaire accorde la demande et tient l’audience prévue à l’article 180.18 pour décider de l’admissibilité de la preuve au titre du paragraphe 180.16(2).
+
+**Copie au plaignant**
+
+(6) Si le juge militaire accorde la demande et accepte de tenir l’audience, l’accusé fait en sorte qu’une copie de la demande est donnée au plaignant par une personne autre que lui-même.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 155
+
+</details>
+
+### 180.18 Audience — exclusion du comité et du public
+
+(1) Le comité de la cour martiale et le public sont exclus de l’audience tenue pour décider de l’admissibilité du dossier ou du dossier thérapeutique, ou d’une partie de l’un ou l’autre, au titre du paragraphe 180.16(2).
+
+**Non-contraignabilité**
+
+(2) Le plaignant peut comparaître et présenter ses arguments à l’audience, mais ne peut être contraint à témoigner.
+
+**Droit à un avocat**
+
+(3) Le juge militaire est tenu d’aviser dans les meilleurs délais le plaignant qui participe à l’audience de son droit d’être représenté par un avocat.
+
+**Décision et motifs**
+
+(4) Le juge militaire rend une décision, qu’il est tenu de motiver par écrit, à la suite de l’audience sur l’admissibilité de tout ou partie du dossier ou du dossier thérapeutique au titre du paragraphe 180.16(2), en précisant les points suivants :
+
+- a) les éléments du dossier ou du dossier thérapeutique retenus;
+
+- b) les facteurs mentionnés au paragraphe 180.16(3) ayant fondé sa décision;
+
+- c) la façon dont tout ou partie du dossier à admettre est en rapport avec un élément de la cause;
+
+- d) la façon dont tout ou partie du dossier thérapeutique à admettre suscitera probablement un doute raisonnable quant à la culpabilité de l’accusé et les raisons pour lesquelles il est d’avis qu’il n’existe pas d’autres éléments de preuve pouvant susciter un doute raisonnable quant à sa culpabilité.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 155
+
+</details>
+
+### 180.19 Instructions au comité : utilisation de la preuve
+
+Au procès, le juge militaire donne des instructions au comité de la cour martiale quant à l’utilisation que celui-ci peut faire ou non de la preuve admise au titre du paragraphe 180.18(4).
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 155
+
+</details>
+
+#### Demandes conjointes d’admissibilité — dossiers
+
+### 180.2 Demande conjointe d’admissibilité
+
+(1) Le procureur de la poursuite et l’accusé, ainsi que tout plaignant ou témoin à qui le dossier, ou une partie de celui-ci, se rapporte, peuvent présenter une demande conjointe à un juge militaire ou, si la cour martiale a déjà été convoquée, au juge militaire la présidant, pour qu’il prenne une décision sur l’admissibilité d’un dossier, ou d’une partie de celui-ci, au titre du paragraphe 180.16(2), sans la tenue de l’audience prévue à l’article 180.18.
+
+**Forme et contenu**
+
+(2) La demande, qui est formulée par écrit et signée par les demandeurs, énonce toutes précisions utiles au sujet du dossier, ou d’une partie de celui-ci, et contient les renseignements suivants :
+
+- a) le rapport du dossier, ou d’une partie de celui-ci, avec un élément de la cause;
+
+- b) dans le cas où l’admissibilité du dossier ou d’une partie de celui-ci est assujettie à l’article 180.001, la façon dont il répond aux conditions prévues au paragraphe 180.001(2), compte tenu toutefois des facteurs visés au paragraphe 180.16(3);
+
+- c) une indication que le dossier ou une partie de celui-ci a une valeur probante importante et que le risque d’effet préjudiciable à la bonne administration de la justice militaire qu’il présente ne l’emporte pas sensiblement sur cette valeur probante;
+
+- d) tout autre renseignement que les parties estiment utile pour que le juge militaire puisse prendre en considération les facteurs énoncés au paragraphe 180.16(3).
+
+**Copie à l’administrateur de la cour martiale**
+
+(3) Une copie de la demande est déposée auprès de l’administrateur de la cour martiale au moins soixante jours avant le procès.
+
+**Décision et motifs**
+
+(4) Le juge militaire examine la demande en l’absence des demandeurs, sans tenir une audience. Au plus tard trente jours après la date à laquelle la demande est présentée, il rend une décision qu’il est tenu de motiver par écrit sur l’admissibilité de tout ou partie de la preuve au titre du paragraphe 180.16(2), en précisant les points suivants :
+
+- a) les éléments de la preuve retenus;
+
+- b) les facteurs mentionnés aux paragraphes 180.001(3) ou 180.16(3) ayant fondé sa décision;
+
+- c) la façon dont tout ou partie de la preuve à admettre est en rapport avec un élément de la cause.
+
+**Approbation de la demande ou tenue d’une audience**
+
+(5) Si le juge militaire est convaincu que le dossier est admissible, en tout ou en partie, en vertu du paragraphe 180.16(2), il accorde la demande. S’il ne l’est pas, il tient l’audience prévue à l’article 180.18 pour décider de l’admissibilité de la preuve au titre du paragraphe 180.16(2).
+
+**Utilisation de la preuve**
+
+(6) Lorsque le dossier, ou une partie de celui-ci, est déclaré admissible, le juge militaire donne des instructions aux demandeurs quant à l’utilisation que ceux-ci peuvent en faire ou non.
+
+**Précision — dossier thérapeutique**
+
+(7) Il est entendu que le présent article ne s’applique pas à l’égard d’un dossier thérapeutique.
+
+**Précision — droit à un avocat**
+
+(8) Il est entendu que tout plaignant ou témoin a le droit d'être représenté par un avocat.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 155
+
+</details>
+
+### 180.21 Instructions au comité : utilisation de la preuve
+
+Au procès, le juge militaire donne des instructions au comité de la cour martiale quant à l’utilisation que celui-ci peut faire ou non de la preuve admise au titre du paragraphe 180.2(4).
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 155
 
 </details>
 
@@ -6211,13 +7006,21 @@ Le juge militaire est tenu de motiver par écrit sa décision de rendre ou non l
 
 </details>
 
-### 183.1 Personne de confiance — personnes âgées de moins de dix-huit ans ou ayant une déficience
+### 183.1 Personne de confiance ou animal de soutien — témoins âgés de moins de dix-huit ans ou ayant une déficience
 
-(1) Dans les procédures dirigées contre l’accusé relativement à une infraction d’ordre militaire, le juge militaire ou, si la cour martiale a déjà été convoquée, le juge militaire la présidant ordonne, sur demande du procureur de la poursuite à l’égard d’un témoin qui est âgé de moins de dix-huit ans ou a une déficience physique ou mentale ou sur demande d’un tel témoin, qu’une personne de confiance choisie par ce dernier puisse être présente à ses côtés pendant qu’il témoigne, sauf si le juge militaire est d’avis que cela nuirait à la bonne administration de la justice militaire.
+(1) Dans les procédures dirigées contre l’accusé relativement à une infraction d’ordre militaire, le juge militaire ou, si la cour martiale a déjà été convoquée, le juge militaire la présidant ordonne, sur demande du procureur de la poursuite à l’égard d’un témoin qui est âgé de moins de dix-huit ans ou a une déficience physique ou mentale ou sur demande d’un tel témoin, qu’une personne de confiance choisie par ce dernier ou un animal de soutien puissent être présents à ses côtés pendant qu’il témoigne, sauf si le juge militaire est d’avis que cela nuirait à la bonne administration de la justice militaire.
+
+**Victimes de certaines infractions**
+
+(1.1) Dans les procédures dirigées contre l’accusé relativement à une infraction punissable en vertu de l’article 130 qui constitue une infraction au *Code criminel* et qui est de nature sexuelle ou qui est commise dans un but sexuel, qui est relative au harcèlement criminel ou à la traite de personnes ou qui est perpétrée contre son partenaire intime, le juge militaire ou, si la cour martiale a déjà été convoquée, le juge militaire la présidant ordonne, sur demande du procureur de la poursuite à l’égard d’un témoin qui est une victime d’une telle infraction ou sur demande d’un tel témoin, qu’une personne de confiance choisie par ce dernier ou un animal de soutien puissent être présents à ses côtés pendant qu’il témoigne, sauf si le juge militaire est d’avis que cela nuirait à la bonne administration de la justice militaire.
+
+**Obligation de s’enquérir**
+
+(1.2) Si aucune demande n’est faite au titre des paragraphes (1) ou (1.1), le juge militaire est tenu de s’enquérir auprès du procureur de la poursuite si des mesures raisonnables ont été prises pour informer le témoin qu’une telle demande peut être faite.
 
 **Autres témoins**
 
-(2) Dans les procédures dirigées contre l’accusé relativement à une infraction d’ordre militaire, le juge militaire ou, si la cour martiale a déjà été convoquée, le juge militaire la présidant peut, sur demande du procureur de la poursuite à l’égard d’un témoin ou sur demande d’un témoin, ordonner qu’une personne de confiance choisie par ce dernier puisse être présente à ses côtés pendant qu’il témoigne, s’il est d’avis que l’ordonnance faciliterait l’obtention, de la part du témoin, d’un récit complet et franc des faits sur lesquels est fondée l’accusation ou qu’elle serait, par ailleurs, dans l’intérêt de la bonne administration de la justice militaire.
+(2) Dans les procédures dirigées contre l’accusé relativement à une infraction d’ordre militaire, le juge militaire ou, si la cour martiale a déjà été convoquée, le juge militaire la présidant peut, sur demande du procureur de la poursuite à l’égard d’un témoin ou sur demande d’un témoin, ordonner qu’une personne de confiance choisie par ce dernier ou un animal de soutien puissent être présents à ses côtés pendant qu’il témoigne, si le juge militaire est d’avis que l’ordonnance faciliterait l’obtention, de la part du témoin, d’un récit complet et franc des faits sur lesquels est fondée l’accusation ou qu’elle serait, par ailleurs, dans l’intérêt de la bonne administration de la justice militaire.
 
 **Facteurs à considérer**
 
@@ -6247,22 +7050,31 @@ Le juge militaire est tenu de motiver par écrit sa décision de rendre ou non l
 
 **Conclusion défavorable**
 
-(6) Le fait qu’une ordonnance prévue au paragraphe (2) soit ou non rendue ne peut donner lieu à des conclusions défavorables.
+(6) Le fait qu’une ordonnance prévue au présent article soit ou non rendue ne peut donner lieu à des conclusions défavorables.
 
 <details>
 <summary>Historical Note</summary>
 
 - 2019, ch. 15, art. 28
+- 2026, ch. 19, art. 156
 
 </details>
 
 ### 183.2 Exclusion — témoins âgés de moins de dix-huit ans ou ayant une déficience
 
-(1) Dans les procédures dirigées contre l’accusé relativement à une infraction d’ordre militaire, le juge militaire ou, si la cour martiale a déjà été convoquée, le juge militaire la présidant ordonne, sur demande du procureur de la poursuite à l’égard d’un témoin qui est âgé de moins de dix-huit ans ou d’un témoin qui est capable de communiquer les faits dans son témoignage tout en pouvant éprouver de la difficulté à le faire en raison d’une déficience mentale ou physique, ou sur demande d’un tel témoin, que ce dernier témoigne à l’extérieur de la salle d’audience ou derrière un écran ou un dispositif lui permettant de ne pas voir l’accusé, sauf si le juge militaire est d’avis que cela nuirait à la bonne administration de la justice militaire.
+(1) Dans les procédures dirigées contre l’accusé relativement à une infraction d’ordre militaire, le juge militaire ou, si la cour martiale a déjà été convoquée, le juge militaire la présidant ordonne, sur demande du procureur de la poursuite à l’égard d’un témoin qui est âgé de moins de dix-huit ans ou d’un témoin qui est capable de communiquer les faits dans son témoignage tout en pouvant éprouver de la difficulté à le faire en raison d’une déficience mentale ou physique, ou sur demande d’un tel témoin, que ce dernier témoigne, à son choix, soit à l’extérieur de la salle d’audience, soit derrière un écran ou un dispositif lui permettant de ne pas voir l’accusé, sauf si le juge militaire est d’avis que cela nuirait à la bonne administration de la justice militaire.
+
+**Victimes de certaines infractions**
+
+(1.1) Dans les procédures dirigées contre l’accusé relativement à une infraction punissable en vertu de l’article 130 qui constitue une infraction au *Code criminel* et qui est de nature sexuelle ou qui est commise dans un but sexuel, qui est relative au harcèlement criminel ou à la traite de personnes ou qui est perpétrée contre son partenaire intime, le juge militaire ou, si la cour martiale a déjà été convoquée, le juge militaire la présidant ordonne, sur demande du procureur de la poursuite à l’égard d’un témoin qui est une victime d’une telle infraction ou sur demande d’un tel témoin, que ce dernier témoigne, à son choix, soit à l’extérieur de la salle d’audience, soit derrière un écran ou un dispositif permettant à celui-ci de ne pas voir l’accusé, sauf si le juge militaire est d’avis que cela nuirait à la bonne administration de la justice militaire.
+
+**Obligation de s’enquérir**
+
+(1.2) Si aucune demande n’est faite au titre des paragraphes (1) ou (1.1), le juge militaire est tenu de s’enquérir auprès du procureur de la poursuite si des mesures raisonnables ont été prises pour informer le témoin qu’une telle demande peut être faite.
 
 **Autres témoins**
 
-(2) Dans les procédures dirigées contre l’accusé relativement à une infraction d’ordre militaire, le juge militaire ou, si la cour martiale a déjà été convoquée, le juge militaire la présidant peut, sur demande du procureur de la poursuite à l’égard d’un témoin ou sur demande d’un témoin, ordonner que ce dernier témoigne à l’extérieur de la salle d’audience ou derrière un écran ou un dispositif lui permettant de ne pas voir l’accusé, s’il est d’avis que l’ordonnance faciliterait l’obtention, de la part du témoin, d’un récit complet et franc des faits sur lesquels est fondée l’accusation ou qu’elle serait, par ailleurs, dans l’intérêt de la bonne administration de la justice militaire.
+(2) Dans les procédures dirigées contre l’accusé relativement à une infraction d’ordre militaire, le juge militaire ou, si la cour martiale a déjà été convoquée, le juge militaire la présidant peut, sur demande du procureur de la poursuite à l’égard d’un témoin ou sur demande d’un témoin, ordonner que ce dernier témoigne, à son choix, soit à l’extérieur de la salle d’audience, soit derrière un écran ou un dispositif lui permettant de ne pas voir l’accusé, s’il est d’avis que l’ordonnance faciliterait l’obtention, de la part du témoin, d’un récit complet et franc des faits sur lesquels est fondée l’accusation ou qu’elle serait, par ailleurs, dans l’intérêt de la bonne administration de la justice militaire.
 
 **Facteurs à considérer**
 
@@ -6292,16 +7104,17 @@ Le juge militaire est tenu de motiver par écrit sa décision de rendre ou non l
 
 **Conditions**
 
-(5) L’ordonnance rendue au titre des paragraphes (1) ou (2) n’autorise le témoin à témoigner à l’extérieur de la salle d’audience que si la possibilité est donnée à l’accusé ainsi qu’au juge militaire et au comité de la cour martiale générale, si une telle cour est convoquée, d’assister au témoignage par télévision en circuit fermé ou par un autre moyen et que si l’accusé peut communiquer avec son avocat pendant le témoignage.
+(5) L’ordonnance rendue au titre des paragraphes (1), (1.1) ou (2) n’autorise le témoin à témoigner à l’extérieur de la salle d’audience que si la possibilité est donnée à l’accusé ainsi qu’au juge militaire et au comité de la cour martiale générale, si une telle cour est convoquée, d’assister au témoignage par télévision en circuit fermé ou par un autre moyen et que si l’accusé peut communiquer avec son avocat pendant le témoignage.
 
 **Conclusion défavorable**
 
-(6) Le fait qu’une ordonnance visée au paragraphe (2) soit ou non rendue ne peut donner lieu à des conclusions défavorables.
+(6) Le fait qu’une ordonnance prévue au présent article soit ou non rendue ne peut donner lieu à des conclusions défavorables.
 
 <details>
 <summary>Historical Note</summary>
 
 - 2019, ch. 15, art. 28
+- 2026, ch. 19, art. 157
 
 </details>
 
@@ -6309,9 +7122,13 @@ Le juge militaire est tenu de motiver par écrit sa décision de rendre ou non l
 
 (1) Dans les procédures dirigées contre l’accusé relativement à une infraction d’ordre militaire, le juge militaire ou, si la cour martiale a déjà été convoquée, le juge militaire la présidant rend une ordonnance interdisant à l’accusé, sur demande du procureur de la poursuite à l’égard d’un témoin qui est âgé de moins de dix-huit ans ou sur demande d’un tel témoin, de procéder lui-même au contre-interrogatoire de ce dernier, sauf si le juge militaire est d’avis que la bonne administration de la justice militaire l’exige. S’il rend une telle ordonnance, le juge militaire ordonne au directeur du service d’avocats de la défense de fournir les services d’un avocat pour procéder au contre-interrogatoire.
 
-**Interdiction pour l’accusé de contre-interroger le plaignant — certaines infractions**
+**Interdiction pour l’accusé de contre-interroger la victime de certaines infractions**
 
-(2) Dans les procédures dirigées contre l’accusé relativement à une infraction punissable en vertu de l’article 130 qui constitue une infraction visée aux articles 264, 271, 272 ou 273 du *Code criminel*, le juge militaire rend une ordonnance interdisant à l’accusé, sur demande du procureur de la poursuite à l’égard d’un témoin qui est une victime ou sur demande d’un tel témoin, de procéder lui-même au contre-interrogatoire de ce dernier, sauf si le juge militaire est d’avis que la bonne administration de la justice militaire l’exige. S’il rend une telle ordonnance, le juge militaire ordonne au directeur du service d’avocats de la défense de fournir les services d’un avocat pour procéder au contre-interrogatoire.
+(2) Dans les procédures dirigées contre l’accusé relativement à une infraction punissable en vertu de l’article 130 qui constitue une infraction au *Code criminel* et qui est de nature sexuelle ou qui est commise dans un but sexuel, qui est relative au harcèlement criminel ou à la traite de personnes ou qui est perpétrée contre son partenaire intime, le juge militaire rend une ordonnance interdisant à l’accusé, sur demande du procureur de la poursuite à l’égard d’un témoin qui est une victime ou sur demande d’un tel témoin, de procéder lui-même au contre-interrogatoire de ce dernier, sauf si le juge militaire est d’avis que la bonne administration de la justice militaire l’exige. S’il rend une telle ordonnance, le juge militaire ordonne au directeur du service d’avocats de la défense de fournir les services d’un avocat pour procéder au contre-interrogatoire.
+
+**Obligation de s’enquérir**
+
+(2.1) Si aucune demande n’est faite au titre des paragraphes (1) ou (2), le juge militaire est tenu de s’enquérir auprès du procureur de la poursuite si des mesures raisonnables ont été prises pour informer le témoin qu’une telle demande peut être faite.
 
 **Autres témoins**
 
@@ -6343,6 +7160,7 @@ Le juge militaire est tenu de motiver par écrit sa décision de rendre ou non l
 <summary>Historical Note</summary>
 
 - 2019, ch. 15, art. 28
+- 2026, ch. 19, art. 158
 
 </details>
 
@@ -6654,12 +7472,17 @@ Copie du document visé au paragraphe 184(2) doit être fournie à l’accusé, 
 
 ### 189 Ajournement
 
-La cour martiale peut ajourner les procédures chaque fois qu’elle le juge souhaitable.
+(1) La cour martiale peut ajourner les procédures chaque fois qu’elle le juge souhaitable.
+
+**Considérations**
+
+(2) Pour décider si les procédures devraient être ajournées, la cour martiale prend en considération l’intérêt de la justice militaire, notamment, si les renseignements à ce sujet sont à sa disposition, l’intérêt de toute victime de l’infraction d’ordre militaire en cause.
 
 <details>
 <summary>Historical Note</summary>
 
 - L.R. (1985), ch. N-5, art. 189; 1998, ch. 35, art. 46
+- 2026, ch. 19, art. 159
 
 </details>
 
@@ -6917,6 +7740,207 @@ Le jugement de la cour martiale doit être prononcé en audience publique, en pr
 <summary>Historical Note</summary>
 
 - 1998, ch. 35, art. 47; 2008, ch. 29, art. 16
+
+</details>
+
+### Délai déraisonnable
+
+#### Définition
+
+### 196.101 Définition de **délai déraisonnable**
+
+Pour l’application de la présente section, **délai déraisonnable** s’entend d’un délai qui excède le délai raisonnable pour juger une personne inculpée visé à l’alinéa 11b) de la *Charte canadienne des droits et libertés*.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 160
+
+</details>
+
+#### Compétence
+
+### 196.102 Compétence de la cour martiale
+
+La compétence de la cour martiale à l’égard de l’infraction d’ordre militaire, de l’accusé ou du contrevenant n’est pas atteinte du fait qu’elle a conclu que le délai associé aux procédures est un délai déraisonnable.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 160
+
+</details>
+
+#### Application
+
+### 196.103 Arrêt des procédures
+
+La cour martiale n’ordonne un arrêt des procédures pour cause de délai déraisonnable qu’en conformité avec la présente section.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 160
+
+</details>
+
+### 196.104 Règles et principes de la common law
+
+Les règles et les principes de la common law en lien avec la prise de décision concernant un délai déraisonnable demeurent en vigueur et s’appliquent, sauf dans la mesure où ils sont modifiés par la présente section ou sont incompatibles avec elle.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 160
+
+</details>
+
+#### Avis aux victimes
+
+### 196.105 Mesures raisonnables pour informer
+
+(1) Dans les meilleurs délais suivant la présentation d’une demande portant sur la question du délai déraisonnable auprès de la cour martiale, le procureur de la poursuite prend les mesures raisonnables pour en informer toute victime de l’infraction.
+
+**Obligation de s’enquérir**
+
+(2) La cour martiale est tenue, lors de l’audience sur la demande, de s’enquérir auprès du procureur de la poursuite si des mesures raisonnables ont été prises pour informer toute victime qu’une demande a été présentée.
+
+**Avis de la décision**
+
+(3) Le procureur de la poursuite prend, dans les meilleurs délais après la décision de la cour martiale à l’égard de la demande, les mesures raisonnables pour en aviser toute victime.
+
+**Prise de décision au sujet de la demande**
+
+(4) L’omission par le procureur de la poursuite de prendre des mesures raisonnables pour informer toute victime qu’une demande a été présentée n’empêche pas la prise de décision à l’égard de celle-ci.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 160
+
+</details>
+
+#### Complexité
+
+### 196.106 Complexité : facteurs
+
+(1) La cour martiale prend en compte l’existence de tout facteur pertinent ayant contribué ou qui contribuera à rendre l’affaire complexe lorsqu’elle décide si le délai est devenu ou deviendra un délai déraisonnable.
+
+**Demandes et requêtes : facteurs**
+
+(2) Lorsque des demandes ou des requêtes ont été ou seront présentées avant, pendant ou après le procès, la cour martiale prend également en compte les facteurs ci-après pour décider si l’affaire est complexe :
+
+- a) le nombre de demandes ou de requêtes;
+
+- b) le fait qu’une audience ait été ou sera nécessaire pour examiner toute demande ou requête avant les dates prévues pour la tenue du procès et séparément de celui-ci;
+
+- c) le fait que toute demande ou requête ait dû ou devra être ajournée pour permettre de terminer les étapes requises par celle-ci;
+
+- d) le fait que le traitement de toute demande ou requête ait exigé ou exigera plus d’une décision judiciaire pour permettre de terminer les étapes requises par celle-ci;
+
+- e) le temps total requis pour rendre une décision judiciaire sur les demandes et les requêtes;
+
+- f) le fait que des dates de prolongation aient été prévues parce que le traitement d’une demande ou d’une requête a exigé plus de temps que prévu;
+
+- g) le fait que des dates de prolongation aient été prévues en raison du fait qu’une date pour l’audience d’une demande ou d’une requête n’avait pas été fixée avant le procès;
+
+- h) tout facteur que la cour martiale estime pertinent pour déterminer la complexité d’une demande ou d’une requête.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 160
+
+</details>
+
+#### Jours à exclure
+
+### 196.107 Exclusions — procédures en matière d’infractions sexuelles
+
+Sous réserve de l’article 196.1091, pour décider si le délai est devenu ou deviendra un délai déraisonnable, la cour martiale ne tient pas compte des jours compris dans les périodes suivantes :
+
+- a) dans le cas d’une demande faite sous le régime de l’article 180.002, lorsqu’une copie de celle-ci n’est pas déposée auprès de l’administrateur de la cour martiale au moins soixante jours avant l’audience prévue à l’article 180.003 :
+  - (i) la période qui comprend le nombre total de jours requis pour l’audition de la demande,
+  - (ii) toute autre période qui, de l’avis de la cour martiale, est attribuable au fait que la demande n’a pas été déposée auprès de l’administrateur de la cour martiale au moins soixante jours avant l’audition de la demande, y compris tout retard causé par l’ajournement d’une procédure en raison du dépôt tardif de la demande;
+
+- b) dans le cas d’une demande faite sous le régime des articles 180.03 ou 180.1, lorsqu’une copie de celle-ci n’est pas signifiée aux personnes mentionnées aux paragraphes 180.03(5) ou 180.1(5) au moins soixante jours avant l’audience prévue aux paragraphes 180.04(1) ou 180.11(1) :
+  - (i) la période qui comprend le nombre total de jours requis pour l’audition de la demande,
+  - (ii) toute autre période qui, de l’avis de la cour martiale, est attribuable au fait que la demande n’a pas été signifiée au moins soixante jours avant l’audition de la demande, y compris tout retard causé par l’ajournement d’une procédure en raison de la signification tardive de la demande;
+
+- c) dans le cas d’une demande faite sous le régime de l’article 180.17, lorsqu’une copie de celle-ci n’est pas déposée auprès de l’administrateur de la cour martiale au moins soixante jours avant l’audience prévue à l’article 180.18 :
+  - (i) la période qui comprend le nombre total de jours requis pour l’audition de la demande,
+  - (ii) toute autre période qui, de l’avis de la cour martiale, est attribuable au fait que la demande n’a pas été déposée auprès de l’administrateur de la cour martiale au moins soixante jours avant l’audition de la demande, y compris tout retard causé par l’ajournement d’une procédure en raison du dépôt tardif de la demande.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 160
+
+</details>
+
+### 196.108 Exclusions — *Loi sur la preuve au Canada*
+
+Sous réserve de l’article 196.1091, pour décider si le délai est devenu ou deviendra un délai déraisonnable, la cour martiale ne tient pas compte des jours compris dans les périodes suivantes :
+
+- a) dans le cas d’une opposition portée devant la cour martiale au titre du paragraphe 37(1) de la *Loi sur la preuve au Canada*, et lorsque cette opposition fait l’objet d’une demande au titre du paragraphe 37(3) de cette loi, la période qui commence à la date où l’opposition est portée et prend fin à la date où il est définitivement statué sur la demande;
+
+- b) dans le cas d’une demande déposée au titre des paragraphes 38.04(1) ou (2) de cette loi à l’égard d’un avis donné au titre de l’un des paragraphes 38.01(1) à (4) de cette loi, la période qui commence à la date où la demande est déposée et prend fin à la date où il est définitivement statué sur celle-ci.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 160
+
+</details>
+
+### 196.109 Exclusion — *Loi sur le Service canadien du renseignement de sécurité*
+
+Sous réserve de l’article 196.1091, pour décider si le délai est devenu ou deviendra un délai déraisonnable, la cour martiale ne tient pas compte des jours compris dans la période qui commence à la date où est faite une demande en vertu du paragraphe 18.1(4) de la *Loi sur le Service canadien du renseignement de sécurité* et prend fin à la date où il est définitivement statué sur celle-ci.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 160
+
+</details>
+
+### 196.1091 Gestes de mauvaise foi
+
+Il est entendu qu’afin de décider si elle doit exclure du calcul du délai tout jour en lien avec une demande ou une opposition mentionnées à l’un des articles 196.107 à 196.109, la cour martiale prend en compte tout geste frivole, dilatoire ou entaché de mauvaise foi posé par le procureur de la poursuite, par l’avocat qui représente le procureur général du Canada ou par toute personne agissant pour le compte du poursuivant ou du procureur général du Canada.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 160
+
+</details>
+
+#### Réparations autres que l’arrêt des procédures
+
+### 196.1092 Autres réparations
+
+(1) La cour martiale n’ordonne l’arrêt des procédures en raison d’une décision selon laquelle un délai est un délai déraisonnable que si elle est convaincue qu’aucune autre réparation n’est convenable et juste eu égard aux circonstances.
+
+**Facteurs à considérer**
+
+(2) Pour décider si une réparation autre que l’arrêt des procédures est convenable et juste, la cour martiale prend en compte les facteurs suivants :
+
+- a) l’étape des procédures au cours de laquelle la cour martiale conclut que le délai est un délai déraisonnable ou au cours de laquelle le délai est devenu un délai déraisonnable;
+
+- b) les répercussions que pourrait avoir un arrêt des procédures sur toute victime;
+
+- c) le préjudice subi par l’accusé ou le contrevenant, ou le préjudice qui serait subi par l’accusé ou le contrevenant, du fait du délai déraisonnable;
+
+- d) la confiance du public envers l’administration de la justice militaire;
+
+- e) le maintien de la discipline, de l’efficacité et du moral des Forces canadiennes;
+
+- f) l’intérêt de la société à ce qu’une décision finale soit rendue sur le fond.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 160
 
 </details>
 
@@ -8421,6 +9445,10 @@ La peine est infligée en conformité avec les autres principes suivants :
   - (ii) est motivée par des préjugés ou de la haine fondés sur des facteurs tels que la race, l’origine nationale ou ethnique, la langue, la couleur, la religion, le sexe, l’âge, la déficience mentale ou physique, l’orientation sexuelle ou l’identité ou l’expression de genre,
   - (iii) comporte des mauvais traitements infligés par le contrevenant à son époux ou conjoint de fait,
   - (iv) comporte des mauvais traitements infligés par le contrevenant à une personne âgée de moins de dix-huit ans,
+  - (iv.1) a été commise à l’encontre d’une personne qui, dans l’exercice de ses attributions, fournissait des services à titre de premier répondant,
+  - (iv.2) a été commise avec usage, tentative ou menace de violence contre autrui par un contrevenant qui, au cours des cinq années précédentes, a été condamné pour une ou plusieurs infractions de cette nature,
+  - (iv.3) est visée aux articles 114 ou 115 et a été commise avec l’intention de vendre ou de troquer tout bien volé ou encore de l’échanger frauduleusement chez un marchand au détail,
+  - (iv.4) est visée à l’un des articles 113 à 116 et a gêné l’accès à une **infrastructure essentielle**, au sens du paragraphe 52.1(2) du *Code criminel*, a gêné son fonctionnement ou l’a rendue dangereuse ou impropre à l’usage,
   - (v) a eu un effet nuisible important sur la conduite d’une opération militaire,
   - (vi) a été commise sur un théâtre d’hostilités,
   - (vii) a été commise au profit ou sous la direction d’une organisation criminelle, ou en association avec elle,
@@ -8441,6 +9469,7 @@ La peine est infligée en conformité avec les autres principes suivants :
 
 - 2013, ch. 24, art. 62
 - 2019, ch. 15, art. 63
+- 2026, ch. 11, art. 79
 
 </details>
 
@@ -8453,6 +9482,17 @@ La cour martiale qui détermine la peine à infliger pour une infraction qui con
 
 - 2013, ch. 24, art. 62
 - 2019, ch. 15, art. 63
+
+</details>
+
+### 203.41 Objectifs — infraction au profit d’une organisation criminelle
+
+La cour martiale qui détermine la peine à infliger pour une infraction commise au profit ou sous la direction d’une organisation criminelle, ou en association avec elle, accorde une attention particulière aux objectifs de dénonciation et de dissuasion de l’agissement à l’origine de l’infraction.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 11, art. 80
 
 </details>
 
@@ -8499,7 +9539,7 @@ La cour martiale qui détermine la peine à infliger pour une infraction qui con
 
 - a) en la lisant;
 
-- b) en la lisant avec une personne de confiance de son choix à ses côtés;
+- b) en la lisant avec une personne de confiance de son choix ou un animal de soutien à ses côtés;
 
 - c) sous réserve du paragraphe 203.7(4), en la lisant à l’extérieur de la salle d’audience ou derrière un écran ou un dispositif lui permettant de ne pas voir le contrevenant;
 
@@ -8514,6 +9554,7 @@ La cour martiale qui détermine la peine à infliger pour une infraction qui con
 
 - 2013, ch. 24, art. 62
 - 2019, ch. 15, art. 63
+- 2026, ch. 19, art. 161
 
 </details>
 
@@ -8555,6 +9596,14 @@ La cour martiale qui détermine la peine à infliger pour une infraction qui con
 
 (1) Pour déterminer la peine à infliger au contrevenant ou pour décider si celui-ci devrait être absous inconditionnellement, la cour martiale prend en considération la déclaration faite au nom des Forces canadiennes décrivant les dommages qui ont été causés à la discipline, à l’efficacité ou au moral, ainsi que les répercussions que l’infraction d’ordre militaire a eues sur ces choses.
 
+**Obligation de s’enquérir**
+
+(1.1) Dans les meilleurs délais après la déclaration de culpabilité et, en tout état de cause, avant la détermination de la peine, la cour martiale est tenue de s’enquérir auprès du procureur de la poursuite si des mesures raisonnables ont été prises pour permettre la rédaction de la déclaration.
+
+**Ajournement**
+
+(1.2) La cour martiale peut, de sa propre initiative ou à la demande du procureur de la poursuite ou d’une personne agissant au nom des Forces canadiennes, ajourner l’instance pour permettre la rédaction de la déclaration ou de présenter tout élément de preuve en conformité avec le paragraphe (5), si elle est convaincue que cela ne nuira pas à la bonne administration de la justice militaire.
+
 **Dépôt de la déclaration**
 
 (2) L’officier ou militaire du rang autorisé par règlement du gouverneur en conseil rédige la déclaration, et celle-ci est déposée conformément aux règlements du gouverneur en conseil.
@@ -8567,10 +9616,15 @@ La cour martiale qui détermine la peine à infliger pour une infraction qui con
 
 (4) Dans les meilleurs délais suivant la déclaration de culpabilité, la cour martiale fait parvenir une copie de la déclaration au procureur de la poursuite et au contrevenant ou à son avocat.
 
+**Appréciation de la cour martiale**
+
+(5) Qu’il y ait ou non rédaction et dépôt d’une déclaration en conformité avec le présent article, la cour martiale peut prendre en considération tout élément de preuve qui concerne les Forces canadiennes afin de déterminer la sentence à infliger au contrevenant ou de décider si celui-ci devrait être absous inconditionnellement.
+
 <details>
 <summary>Historical Note</summary>
 
 - 2019, ch. 15, art. 63
+- 2026, ch. 19, art. 162
 
 </details>
 
@@ -8580,17 +9634,25 @@ La cour martiale qui détermine la peine à infliger pour une infraction qui con
 
 (1) Pour déterminer la peine à infliger au contrevenant ou pour décider si celui-ci devrait être absous inconditionnellement, la cour martiale prend en considération la déclaration faite par un particulier au nom d’une collectivité, décrivant les dommages ou les pertes qui ont été causés à la collectivité par suite de la perpétration de l’infraction d’ordre militaire ainsi que les répercussions que l’infraction a eues sur elle.
 
+**Obligation de s’enquérir**
+
+(1.1) Dans les meilleurs délais après la déclaration de culpabilité et, en tout état de cause, avant la détermination de la sentence, la cour martiale est tenue de s’enquérir auprès du procureur de la poursuite si des mesures raisonnables ont été prises pour permettre la rédaction de la déclaration.
+
+**Ajournement**
+
+(1.2) La cour martiale peut, de sa propre initiative ou à la demande de la collectivité ou du procureur de la poursuite, ajourner l’instance pour permettre la rédaction de la déclaration ou de présenter tout élément de preuve en conformité avec le paragraphe (6), si elle est convaincue que cela ne nuira pas à la bonne administration de la justice militaire.
+
 **Dépôt de la déclaration**
 
 (2) La déclaration est déposée conformément aux règlements du gouverneur en conseil.
 
 **Présentation de la déclaration**
 
-(3) La cour martiale permet, sur demande du particulier ayant fait la déclaration, de présenter la déclaration de l’une des façons suivantes :
+(3) Sauf si elle est d’avis que cette mesure nuirait à la bonne administration de la justice militaire, la cour martiale permet, sur demande du particulier ayant fait la déclaration, de présenter la déclaration de l’une des façons suivantes :
 
 - a) en la lisant;
 
-- b) en la lisant avec une personne de confiance de son choix à ses côtés;
+- b) en la lisant avec une personne de confiance de son choix ou un animal de soutien à ses côtés;
 
 - c) sous réserve du paragraphe (4), en la lisant à l’extérieur de la salle d’audience ou derrière un écran ou un dispositif lui permettant de ne pas voir le contrevenant;
 
@@ -8604,10 +9666,48 @@ La cour martiale qui détermine la peine à infliger pour une infraction qui con
 
 (5) Dans les meilleurs délais suivant la déclaration de culpabilité, la cour martiale fait parvenir une copie de la déclaration au procureur de la poursuite et au contrevenant ou à son avocat.
 
+**Appréciation de la cour martiale**
+
+(6) Qu’il y ait ou non rédaction et dépôt d’une déclaration en conformité avec le présent article, la cour martiale peut prendre en considération tout élément de preuve qui concerne la collectivité afin de déterminer la sentence à infliger au contrevenant ou de décider si celui-ci devrait être absous inconditionnellement.
+
 <details>
 <summary>Historical Note</summary>
 
 - 2019, ch. 15, art. 63
+- 2026, ch. 19, art. 163
+
+</details>
+
+#### Ordonnance de non-communication
+
+### 203.73 Ordonnance de non-communication
+
+(1) Dans le cas où un contrevenant est condamné d’une infraction punissable en vertu de l’article 130 qui constitue une infraction au *Code criminel* et qui est de nature sexuelle ou qui est commise dans un but sexuel, qui est relative au harcèlement criminel ou à la traite de personnes ou qui est perpétrée contre son partenaire intime, la cour martiale qui inflige la peine peut rendre une ordonnance lui interdisant d’avoir des contacts, notamment communiquer par quelque moyen que ce soit, avec toute personne — victime, témoin ou autre — identifiée dans l’ordonnance si ce n’est en conformité avec les conditions qui y sont prévues et que la cour martiale estime nécessaires.
+
+**Durée de l’interdiction**
+
+(2) L’interdiction peut être perpétuelle ou pour la période que la cour martiale juge souhaitable.
+
+**Demande de modification**
+
+(3) Le procureur de la poursuite ou la personne identifiée dans l’ordonnance peut, à tout moment, demander de modifier l’ordonnance.
+
+**Juridiction**
+
+(4) La demande est présentée au juge militaire en chef dans les cas où le contrevenant est justiciable du code de discipline militaire ou officier ou militaire du rang de la première réserve au moment de la demande. Elle est présentée au tribunal compétent en vertu de l’article 729.2 du *Code criminel* dans les autres cas.
+
+**Cour martiale**
+
+(5) Dès réception de la demande, le juge militaire en chef fait convoquer une cour martiale permanente par l’administrateur de la cour martiale afin qu’elle se saisisse de la demande.
+
+**Modification de l’ordonnance**
+
+(6) La cour martiale peut requérir le contrevenant de comparaître devant elle et, après avoir donné aux intéressés l’occasion de présenter leurs observations, modifier l’ordonnance si, à son avis, cela est souhaitable en raison d’un changement de circonstances depuis que les conditions ont été prescrites.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 164
 
 </details>
 
@@ -8833,7 +9933,7 @@ Dans un procès intenté sous le régime du code de discipline militaire, une se
 
 **Copie à la victime**
 
-(1.2) Sur demande d’une victime de l’infraction, la cour martiale ou la Cour d’appel de la cour martiale lui fait remettre une copie de sa décision.
+(1.2) La cour martiale ou la Cour d’appel de la cour martiale fait remettre une copie de sa décision à la victime de l’infraction qui souhaite la recevoir.
 
 **Conditions obligatoires**
 
@@ -8855,6 +9955,7 @@ Dans un procès intenté sous le régime du code de discipline militaire, une se
 - L.R. (1985), ch. N-5, art. 215; 1998, ch. 35, art. 60; 2013, ch. 24, art. 64
 - 2019, ch. 15, art. 34
 - 2019, ch. 15, art. 63
+- 2026, ch. 19, art. 165
 
 </details>
 
@@ -9871,7 +10972,9 @@ Toute personne assujettie au code de discipline militaire peut, sous réserve du
 
 - i) la légalité de toute ordonnance rendue au titre de l’article 148 ou la légalité de toute condition imposée au titre de cet article ou, avec l’autorisation de la Cour d’appel ou de l’un de ses juges, sa sévérité;
 
-- i.1) la légalité de la décision de ne pas rendre l’ordonnance visée au paragraphe 180.05(1) ou de rendre ou non l’ordonnance visée au paragraphe 180.07(1);
+- i.01) la légalité de la décision visée aux paragraphes 180.003(4), 180.005(7), 180.007(4) ou (5), 180.18(4) ou 180.2(4) ou (5);
+
+- i.1) la légalité de la décision de ne pas rendre l’ordonnance visée aux paragraphes 180.05(1) ou 180.12(1), ou de rendre ou non l’ordonnance visée aux paragraphes 180.07(1) ou (2) ou 180.14(1) ou (2);
 
 - j) la légalité de toute ordonnance de dédommagement rendue au titre de l’article 203.9 ou, avec l’autorisation de la Cour d’appel ou de l’un de ses juges, sa sévérité, ou la légalité de toute ordonnance de restitution rendue au titre de l’article 249.25;
 
@@ -9884,6 +10987,7 @@ Toute personne assujettie au code de discipline militaire peut, sous réserve du
 - 2014, ch. 6, art. 29
 - 2019, ch. 15, art. 37
 - 2019, ch. 15, art. 63
+- 2026, ch. 19, art. 166
 
 </details>
 
@@ -9917,7 +11021,9 @@ Le ministre ou un avocat à qui il a donné des instructions à cette fin peut, 
 
 - j) la légalité de toute ordonnance rendue au titre de l’article 148 ou la légalité de toute condition imposée au titre de cet article ou, avec l’autorisation de la Cour d’appel ou de l’un de ses juges, sa sévérité;
 
-- j.1) la légalité de la décision de rendre l’ordonnance visée aux paragraphes 180.05(1) ou 180.07(1);
+- j.01) la légalité de la décision visée aux paragraphes 180.003(4), 180.005(7), 180.007(4) ou (5), 180.18(4) ou 180.2(4) ou (5);
+
+- j.1) la légalité de la décision de rendre l’ordonnance visée aux paragraphes 180.05(1), 180.07(1) ou (2), 180.12(1) ou 180.14(1) ou (2);
 
 - k) la légalité de toute ordonnance de dédommagement rendue au titre de l’article 203.9 ou, avec l’autorisation de la Cour d’appel ou de l’un de ses juges, sa sévérité, ou la légalité de toute ordonnance de restitution rendue au titre de l’article 249.25;
 
@@ -9930,6 +11036,7 @@ Le ministre ou un avocat à qui il a donné des instructions à cette fin peut, 
 - 2014, ch. 6, art. 30
 - 2019, ch. 15, art. 38
 - 2019, ch. 15, art. 63
+- 2026, ch. 19, art. 167
 
 </details>
 
@@ -10482,13 +11589,14 @@ Toute personne condamnée à une période de détention ou d’emprisonnement pa
 
 **Copie aux victimes**
 
-(3) Sur demande d’une victime de l’infraction reprochée, la cour martiale, le juge militaire ou le juge de la Cour d’appel de la cour martiale, selon le cas, lui fait remettre une copie de l’ordonnance rendue.
+(3) La cour martiale, le juge militaire ou le juge de la Cour d’appel de la cour martiale, selon le cas, fait remettre une copie de l’ordonnance rendue à la victime de l’infraction reprochée qui souhaite la recevoir.
 
 <details>
 <summary>Historical Note</summary>
 
 - L.R. (1985), ch. 31 (1^er^ suppl.), art. 57; 1998, ch. 35, art. 75
 - 2019, ch. 15, art. 40
+- 2026, ch. 19, art. 168
 
 </details>
 
@@ -12748,7 +13856,7 @@ Commet une infraction et encourt, sur déclaration de culpabilité par procédur
 
 ### 302 Outrage
 
-Commet une infraction et encourt, sur déclaration de culpabilité, par procédure sommaire, une amende maximale de cinq cents dollars et un emprisonnement maximal de six mois, ou l’une de ces peines, quiconque :
+Commet une infraction et encourt, sur déclaration de culpabilité par procédure sommaire, une amende maximale de cinq mille dollars et un emprisonnement maximal de moins de deux ans, ou l’une de ces peines, quiconque :
 
 - a) étant dûment cité à comparaître comme témoin sous le régime des parties II, III ou IV, omet de se présenter;
 
@@ -12768,32 +13876,50 @@ Commet une infraction et encourt, sur déclaration de culpabilité, par procédu
 
 - L.R. (1985), ch. N-5, art. 302; 1998, ch. 35, art. 90; 2013, ch. 24, art. 104 et 106(A)
 - 2019, ch. 15, art. 44
+- 2026, ch. 11, art. 81
 
 </details>
 
 ### 303 Publication interdite
 
-(1) Il est interdit de publier ou de diffuser de quelque façon que ce soit :
+(1) Il est interdit de publier ou de diffuser de quelque façon que ce soit :
 
-- a) le contenu de la demande présentée en vertu de l’article 180.03;
+- a) le contenu d’une demande présentée en application des paragraphes 180.002(1), 180.005(1), 180.007(1), 180.03(1), 180.1(1), 180.17(1) ou 180.2(1);
 
-- b) tout ce qui a été dit ou présenté en preuve à l’occasion de toute audience tenue en vertu des paragraphes 180.04(1) ou 180.06(2);
+- b) tout ce qui a été dit ou présenté en preuve à l’occasion de l’examen d’une demande en vertu des paragraphes 180.002(1), 180.005(1), 180.007(1), 180.17(1) ou 180.2(1), ou à une audience tenue en vertu du paragraphe 180.003(1), de l’article 180.005, des paragraphes 180.04(1), 180.06(2), 180.11(1) ou 180.13(2) ou de l’article 180.18;
 
-- c) la décision rendue sur la demande dans le cadre des paragraphes 180.05(1) ou 180.07(1) et les motifs visés à l’article 180.08, sauf si le juge militaire rend une ordonnance en autorisant la publication ou la diffusion après avoir pris en considération l’intérêt de la justice militaire et le droit à la vie privée de la personne à laquelle le dossier se rapporte.
+- c) la décision rendue sur la demande d’audience au titre des paragraphes 180.002(4) ou 180.17(5), sauf si le juge militaire rend une ordonnance en autorisant la publication ou la diffusion après avoir pris en considération le droit du plaignant à la vie privée et l’intérêt de la justice militaire;
+
+- d) la décision et les motifs mentionnés aux paragraphes 180.003(4) ou 180.005(7) ou à l’article 180.007, sauf si la preuve est déclarée admissible ou si le juge militaire rend une ordonnance en autorisant la publication ou la diffusion après avoir pris en considération le droit du plaignant à la vie privée et l’intérêt de la justice militaire;
+
+- e) la décision rendue sur la demande au titre des paragraphes 180.05(1), 180.07(1) ou (2), 180.12(1) ou 180.14(1) ou (2) et les motifs visés aux articles 180.08 ou 180.15, sauf si le juge militaire rend une ordonnance en autorisant la publication ou la diffusion après avoir pris en considération le droit à la vie privée de la personne à laquelle le dossier ou le dossier thérapeutique se rapporte et l’intérêt de la justice militaire;
+
+- f) la décision rendue et les motifs mentionnés au paragraphe 180.18(4) ou à l’article 180.2, sauf si la preuve est déclarée admissible ou si le juge militaire rend une ordonnance en autorisant la publication ou la diffusion après avoir pris en considération le droit du plaignant à la vie privée et l’intérêt de la justice militaire.
+
+**Restriction**
+
+(1.1) Le paragraphe (1) ne s’applique pas dans l’un ou l’autre des cas suivants :
+
+- a) la communication de renseignements mentionnés aux alinéas (1)a) à f) est faite dans le cours de l’administration de la justice militaire si la communication ne vise pas à renseigner la collectivité;
+
+- b) les renseignements mentionnés à ces alinéas sont communiqués par le plaignant ou un témoin dans tout forum et pour quelque fin et concernent cette personne ou ses détails, et la communication n’a pas été faite pour révéler, intentionnellement ou avec insouciance, l’identité de toute autre personne dont l’identité est protégée par le présent article, ou des détails qui pourraient permettre d’en établir l’identité;
+
+- c) la communication de renseignements mentionnés à ces alinéas est faite par le plaignant ou un témoin si la communication ne vise pas à faire connaître les renseignements au public, notamment lorsque la communication est faite à un professionnel du droit, à un professionnel de la santé ou à une personne dans une relation de confiance avec le plaignant ou le témoin.
 
 **Infraction**
 
 (2) Quiconque contrevient au paragraphe (1) commet une infraction punissable sur déclaration de culpabilité par procédure sommaire.
 
-**Définition de **dossier****
+**Définitions**
 
-(3) Au présent article, **dossier** s’entend au sens de l’article 180.01.
+(3) Au présent article, **dossier** et **dossier thérapeutique** s’entendent au sens de l’article 180.01.
 
 <details>
 <summary>Historical Note</summary>
 
 - L.R. (1985), ch. N-5, art. 303; L.R. (1985), ch. 22 (4e suppl.), art. 78
 - 2019, ch. 15, art. 45
+- 2026, ch. 19, art. 169
 
 </details>
 
@@ -12809,6 +13935,21 @@ Commet une infraction et encourt, sur déclaration de culpabilité, par procédu
 <summary>Historical Note</summary>
 
 - 2019, ch. 15, art. 45
+
+</details>
+
+### 303.2 Omission de se conformer — article 203.73
+
+Quiconque omet, sans excuse légitime, de se conformer à une ordonnance rendue en vertu de l’article 203.73 est coupable :
+
+- a) soit d’un acte criminel passible d’un emprisonnement maximal de deux ans;
+
+- b) soit d’une infraction punissable sur déclaration de culpabilité par procédure sommaire.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 170
 
 </details>
 
@@ -13144,6 +14285,52 @@ Il ne peut être donné suite, à la date d’entrée en vigueur de l’article 
 
 (6) Si le rapport indique que le ministre de la Défense nationale est d’avis que les alinéas 70d) à h) et les articles 70.1 à 70.3 de la *Loi sur la défense nationale* devraient être abrogés, ce dernier peut faire déposer auprès du président du Sénat et du président de la Chambre des communes une motion visant l’adoption par chaque chambre du Parlement d’une résolution portant que la chambre partage l’avis du ministre et demande au gouvernement de déposer un projet de loi visant à abroger ces alinéas et articles.
 
+### — 2026, ch. 19, art. 171
+
+### 171 Définitions
+
+Les définitions qui suivent s’appliquent aux articles 172 à 177.
+
+**date de référence** Le trentième jour suivant la date de sanction de la présente loi. (**commencement day**)
+
+**Loi** La *Loi sur la défense nationale*. (**Act**)
+
+### — 2026, ch. 19, art. 172
+
+### 172 Communication et admissibilité
+
+Les articles 180.001 à 180.21 de la Loi, édictés par l’article 155, les alinéas 230i.01) et i.1) de la Loi, dans leur version modifiée par l’article 166, les alinéas 230.1j.01) et j.1) de la Loi, dans leur version modifiée par l’article 167, et les paragraphes 303(1) et (3) de la Loi, dans leur version modifiée par l’article 169, ne s’appliquent qu’à l’égard d’une infraction d’ordre militaire pour laquelle une accusation est portée à la date de référence ou après celle-ci.
+
+### — 2026, ch. 19, art. 173
+
+### 173 Mesures visant à faciliter le témoignage
+
+Il est entendu que les articles 183.1, 183.2 et 183.3 de la Loi, modifiés respectivement par les articles 156, 157 et 158, s’appliquent à l’égard de toute affaire ou procédure qui est en cours à la date de référence.
+
+### — 2026, ch. 19, art. 174
+
+### 174 Ajournement
+
+Il est entendu que le paragraphe 189(2) de la Loi s’applique à l’égard de toute affaire ou procédure qui est en cours à la date de référence.
+
+### — 2026, ch. 19, art. 175
+
+### 175 Section 6.01
+
+Il est entendu que la section 6.01 de la Loi ne s’applique qu’à l’égard des infractions commises à la date de référence ou après celle-ci.
+
+### — 2026, ch. 19, art. 176
+
+### 176 Déclarations de la victime et de la collectivité et celle sur les répercussions militaires
+
+Il est entendu que l’alinéa 203.6(3)b), édicté par l’article 161, et les articles 203.71 et 203.72, modifiés respectivement par les articles 162 et 163, s’appliquent à l’égard de toute affaire ou procédure qui est en cours à la date de référence.
+
+### — 2026, ch. 19, art. 177
+
+### 177 Ordonnance de non-communication
+
+Il est entendu que l’article 203.73 de la Loi ne s’applique que relativement à des infractions commises à la date de référence ou après celle-ci.
+
 
 ## MODIFICATIONS NON EN VIGUEUR
 
@@ -13164,24 +14351,6 @@ Le paragraphe 35(1) de la même loi est remplacé par ce qui suit :
 ### 46
 
 La même loi est modifiée par adjonction, après l’article 165.37, de ce qui suit :
-
-### — 2026, ch. 11, art. 79
-
-### 79
-
-L’alinéa 203.3a) de la *Loi sur la défense nationale* est modifié par adjonction, après le sous-alinéa (iv), de ce qui suit :
-
-### — 2026, ch. 11, art. 80
-
-### 80
-
-La même loi est modifiée par adjonction, après l’article 203.4, de ce qui suit :
-
-### — 2026, ch. 11, art. 81
-
-### 81
-
-Le passage de l’article 302 de la même loi précédant l’alinéa a) est remplacé par ce qui suit :
 
 ### — 2026, ch. 16, art. 2
 
@@ -13608,232 +14777,6 @@ Dès le premier jour où les articles 35 et 47 de la présente loi sont tous deu
 ### 68 2024, ch. 23
 
 Dès le premier jour où le paragraphe 1(1) de la *Loi modifiant le Code criminel et d’autres lois en conséquence (matériel d’abus et d’exploitation pédosexuels)*, chapitre 23 des Lois du Canada (2024), et l’article 7 de la présente loi sont tous deux en vigueur, le sous-alinéa 70d)(xi) de la *Loi sur la défense nationale* est remplacé par ce qui suit :
-
-### — 2026, ch. 19, art. 144
-
-### 144
-
-(1) Les alinéas a) et b) de la définition de **infraction grave contre la personne**, au paragraphe 2(1) de la *Loi sur la défense nationale*, sont remplacés par ce qui suit :
-
-(2) Le paragraphe 2(1) de la même loi est modifié par adjonction, selon l’ordre alphabétique, de ce qui suit :
-
-### — 2026, ch. 19, art. 145
-
-### 145
-
-La même loi est modifiée par adjonction, après l’intertitre « Droits » suivant l’article 71.01, de ce qui suit :
-
-### — 2026, ch. 19, art. 146
-
-### 146
-
-(1) Le passage de l’article 71.02 de la même loi précédant l’alinéa a) est remplacé par ce qui suit :
-
-(2) L’article 71.02 de la même loi est modifié par adjonction, après l’alinéa c), de ce qui suit :
-
-### — 2026, ch. 19, art. 147
-
-### 147
-
-Le passage de l’article 71.03 de la même loi précédant l’alinéa a) est remplacé par ce qui suit :
-
-### — 2026, ch. 19, art. 148
-
-### 148
-
-La même loi est modifiée par adjonction, après l’article 71.03, de ce qui suit :
-
-### — 2026, ch. 19, art. 149
-
-### 149
-
-Le passage du paragraphe 71.04(1) de la même loi précédant l’alinéa a) est remplacé par ce qui suit :
-
-### — 2026, ch. 19, art. 150
-
-### 150
-
-La même loi est modifiée par adjonction, après l’article 71.04, de ce qui suit :
-
-### — 2026, ch. 19, art. 151
-
-### 151
-
-L’article 71.08 de la même loi est remplacé par ce qui suit :
-
-### — 2026, ch. 19, art. 152
-
-### 152
-
-La même loi est modifiée par adjonction, après l’article 119, de ce qui suit :
-
-### — 2026, ch. 19, art. 153
-
-### 153
-
-Le paragraphe 158.6(1.2) de la même loi est remplacé par ce qui suit :
-
-### — 2026, ch. 19, art. 154
-
-### 154
-
-Le paragraphe 159.7(3) de la même loi est remplacé par ce qui suit :
-
-### — 2026, ch. 19, art. 155
-
-### 155
-
-L’intertitre précédant l’article 180.01 et les articles 180.01 à 180.08 de la même loi sont remplacés par ce qui suit :
-
-### — 2026, ch. 19, art. 156
-
-### 156
-
-(1) Les paragraphes 183.1(1) et (2) de la même loi sont remplacés par ce qui suit :
-
-(2) Le paragraphe 183.1(6) de la même loi est remplacé par ce qui suit :
-
-### — 2026, ch. 19, art. 157
-
-### 157
-
-(1) Les paragraphes 183.2(1) et (2) de la même loi sont remplacés par ce qui suit :
-
-(2) Les paragraphes 183.2(5) et (6) de la même loi sont remplacés par ce qui suit :
-
-### — 2026, ch. 19, art. 158
-
-### 158
-
-Le paragraphe 183.3(2) de la même loi est remplacé par ce qui suit :
-
-### — 2026, ch. 19, art. 159
-
-### 159
-
-L’article 189 de la même loi devient le paragraphe 189(1) et est modifié par adjonction de ce qui suit :
-
-### — 2026, ch. 19, art. 160
-
-### 160
-
-La même loi est modifiée par adjonction, après l’article 196.1, de ce qui suit :
-
-### — 2026, ch. 19, art. 161
-
-### 161
-
-L’alinéa 203.6(3)b) de la même loi est remplacé par ce qui suit :
-
-### — 2026, ch. 19, art. 162
-
-### 162
-
-(1) L’article 203.71 de la même loi est modifié par adjonction, après le paragraphe (1), de ce qui suit :
-
-(2) L’article 203.71 de la même loi est modifié par adjonction, après le paragraphe (4), de ce qui suit :
-
-### — 2026, ch. 19, art. 163
-
-### 163
-
-(1) L’article 203.72 de la même loi est modifié par adjonction, après le paragraphe (1), de ce qui suit :
-
-(2) Le passage du paragraphe 203.72(3) de la même loi précédant l’alinéa a) est remplacé par ce qui suit :
-
-(3) L’alinéa 203.72(3)b) de la même loi est remplacé par ce qui suit :
-
-(4) L’article 203.72 de la même loi est modifié par adjonction, après le paragraphe (5), de ce qui suit :
-
-### — 2026, ch. 19, art. 164
-
-### 164
-
-La même loi est modifiée par adjonction, après l’article 203.72, de ce qui suit :
-
-### — 2026, ch. 19, art. 165
-
-### 165
-
-Le paragraphe 215(1.2) de la même loi est remplacé par ce qui suit :
-
-### — 2026, ch. 19, art. 166
-
-### 166
-
-L’alinéa 230i.1) de la même loi est remplacé par ce qui suit :
-
-### — 2026, ch. 19, art. 167
-
-### 167
-
-L’alinéa 230.1j.1) de la même loi est remplacé par ce qui suit :
-
-### — 2026, ch. 19, art. 168
-
-### 168
-
-Le paragraphe 248.3(3) de la même loi est remplacé par ce qui suit :
-
-### — 2026, ch. 19, art. 169
-
-### 169
-
-(1) Le paragraphe 303(1) de la même loi est remplacé par ce qui suit :
-
-(2) Le paragraphe 303(3) de la même loi est remplacé par ce qui suit :
-
-### — 2026, ch. 19, art. 170
-
-### 170
-
-La même loi est modifiée par adjonction, après l’article 303.1, de ce qui suit :
-
-### — 2026, ch. 19, art. 171
-
-### 171 Définitions
-
-Les définitions qui suivent s’appliquent aux articles 172 à 177.
-
-**date de référence** Le trentième jour suivant la date de sanction de la présente loi. (**commencement day**)
-
-**Loi** La *Loi sur la défense nationale*. (**Act**)
-
-### — 2026, ch. 19, art. 172
-
-### 172 Communication et admissibilité
-
-Les articles 180.001 à 180.21 de la Loi, édictés par l’article 155, les alinéas 230i.01) et i.1) de la Loi, dans leur version modifiée par l’article 166, les alinéas 230.1j.01) et j.1) de la Loi, dans leur version modifiée par l’article 167, et les paragraphes 303(1) et (3) de la Loi, dans leur version modifiée par l’article 169, ne s’appliquent qu’à l’égard d’une infraction d’ordre militaire pour laquelle une accusation est portée à la date de référence ou après celle-ci.
-
-### — 2026, ch. 19, art. 173
-
-### 173 Mesures visant à faciliter le témoignage
-
-Il est entendu que les articles 183.1, 183.2 et 183.3 de la Loi, modifiés respectivement par les articles 156, 157 et 158, s’appliquent à l’égard de toute affaire ou procédure qui est en cours à la date de référence.
-
-### — 2026, ch. 19, art. 174
-
-### 174 Ajournement
-
-Il est entendu que le paragraphe 189(2) de la Loi s’applique à l’égard de toute affaire ou procédure qui est en cours à la date de référence.
-
-### — 2026, ch. 19, art. 175
-
-### 175 Section 6.01
-
-Il est entendu que la section 6.01 de la Loi ne s’applique qu’à l’égard des infractions commises à la date de référence ou après celle-ci.
-
-### — 2026, ch. 19, art. 176
-
-### 176 Déclarations de la victime et de la collectivité et celle sur les répercussions militaires
-
-Il est entendu que l’alinéa 203.6(3)b), édicté par l’article 161, et les articles 203.71 et 203.72, modifiés respectivement par les articles 162 et 163, s’appliquent à l’égard de toute affaire ou procédure qui est en cours à la date de référence.
-
-### — 2026, ch. 19, art. 177
-
-### 177 Ordonnance de non-communication
-
-Il est entendu que l’article 203.73 de la Loi ne s’applique que relativement à des infractions commises à la date de référence ou après celle-ci.
 
 ### — 2026, ch. 19, art. 202
 

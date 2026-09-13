@@ -77,10 +77,6 @@ Les marchandises et technologies ci-après, lorsqu’elles sont destinées à l�
 
 ### Billes
 
-### Bois à pâtes
-
-### Cèdre rouge
-
 ### Produits de bois d’œuvre résineux
 
 ### Produits agricoles et de nourriture
@@ -159,5 +155,6 @@ Les marchandises et technologies ci-après, lorsqu’elles sont destinées à l�
 - DORS/2024-112, art. 1(A)
 - DORS/2024-112, art. 2, err., Vol. 158, n^o^ 14
 - DORS/2025-89, art. 1
+- DORS/2026-151, art. 8
 
 </details>

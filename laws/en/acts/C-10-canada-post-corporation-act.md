@@ -38,7 +38,7 @@ This Act may be cited as the *Canada Post Corporation Act*.
 
 **Corporation** means the Canada Post Corporation established by section 4; (**Société**)
 
-**library material** means books, magazines, records, CDs, CD-ROMs, audiocassettes, videocassettes, DVDs and other audiovisual materials and other similar library materials. (**document de bibliothèque**)
+**library material**[Repealed, 2026, c. 3, s. 195]
 
 **mail** means mailable matter from the time it is posted to the time it is delivered to the addressee thereof; (**envois** ou **courrier**)
 
@@ -90,6 +90,7 @@ according to the usual manner of delivering mail to that addressee, is deemed to
 <summary>Historical Note</summary>
 
 - R.S., 1985, c. C-10, s. 2; 2006, c. 9, s. 234(E); 2013, c. 10, s. 1
+- 2026, c. 3, s. 195
 
 </details>
 
@@ -391,6 +392,53 @@ The Corporation may employ such officers and employees and may engage the servic
 
 </details>
 
+### 16.1 Postage
+
+(1) The Corporation may establish rates of postage and the terms and conditions related to the payment of the postage.
+
+**Fair and reasonable rates**
+
+(2) In establishing rates of postage, the Corporation must have regard to whether they are fair and reasonable and consistent so far as possible with providing a revenue that, together with any revenue from other sources, is sufficient to defray the costs incurred by the Corporation in carrying out its objects under this Act.
+
+**Exception — fair and reasonable rates**
+
+(3) Despite subsection (2), the Corporation is not required to have regard to whether a rate is fair and reasonable and consistent so far as possible with providing a revenue that, together with any revenue from other sources, is sufficient to defray the costs incurred by the Corporation in carrying out its objects under this Act, for rates that it establishes for a person who has entered into an agreement with the Corporation for
+
+- (a) the variation of rates of postage on the mailable matter of that person in consideration of their mailing it in bulk, preparing it in a manner that facilitates its processing or receiving additional services in relation to it; or
+
+- (b) the provision of experimental services related to the business of the Corporation for any period not exceeding three years.
+
+**Exceptions — rates**
+
+(3.1) The Corporation must provide for
+
+- (a) the transmission by post, free of postage, of letters, books, tapes, records and other similar material for the use of the blind; and
+
+- (b) a reduced rate of postage for library materials lent by a library to a borrower, including by means of an interlibrary loan.
+
+**Publicly available**
+
+(4) The Corporation must make any rates and terms and conditions that it establishes under subsection (1) publicly available as soon as feasible after establishing them.
+
+**Exception — publicly available**
+
+(5) Despite subsection (4), the Corporation is not required to make publicly available rates and terms and conditions that it establishes for a person who has entered into an agreement with the Corporation for
+
+- (a) the variation of rates of postage on the mailable matter of that person in consideration of their mailing it in bulk, preparing it in a manner that facilitates its processing or receiving additional services in relation to it; or
+
+- (b) the provision of experimental services related to the business of the Corporation for any period not exceeding three years.
+
+**Refund**
+
+(6) The Corporation may refund postage.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 3, s. 196
+
+</details>
+
 ### 17 Administration of oaths
 
 The Corporation may, in any case or class of cases approved by the Governor in Council, empower any officer of the Corporation to administer oaths and take and receive affidavits, declarations and affirmations for any purpose relating or incidental to the administration or enforcement of this Act or the regulations.
@@ -425,17 +473,15 @@ The Corporation may designate any employee of the Corporation as a postal inspec
 
 - (c) prescribing the conditions under which mailable matter may be transmitted by post;
 
-- (d) prescribing rates of postage and the terms and conditions and method of payment thereof;
+- (d) [Repealed, 2026, c. 3, s. 197]
 
-- (e) providing for the reduction of rates of postage on mailable matter prepared in the manner prescribed by the regulations;
+- (e) [Repealed, 2026, c. 3, s. 197]
 
-- (f) providing for the refund of postage;
+- (f) [Repealed, 2026, c. 3, s. 197]
 
-- (g) providing for the transmission by post, free of postage, of
-  - (i) letters, books, tapes, records and other similar material for the use of the blind, and
-  - (ii) mailable matter relating solely to the business of the Corporation and addressed to or sent by a person engaged in that business;
+- (g) [Repealed, 2026, c. 3, s. 197]
 
-- (g.1) providing for a reduced rate of postage for library materials lent by a library to a borrower, including by means of an interlibrary loan;
+- (g.1) [Repealed, 2026, c. 3, s. 197]
 
 - (h) providing for the holding of mail by the Corporation at the request of the sender or addressee thereof or in any other circumstances specified in the regulations;
 
@@ -461,18 +507,15 @@ The Corporation may designate any employee of the Corporation as a postal inspec
 
 - (s) providing for the operation of any services or systems established pursuant to this Act.
 
-**Fair and reasonable**
+(2) [Repealed, 2026, c. 3, s. 197]
 
-(2) The rates of postage prescribed pursuant to subsection (1) shall be fair and reasonable and consistent so far as possible with providing a revenue, together with any revenue from other sources, sufficient to defray the costs incurred by the Corporation in the conduct of its operations under this Act.
-
-**Compensation**
-
-(3) The Governor in Council may make regulations providing for the payment of compensation to the Corporation in respect of materials for the use of the blind transmitted in accordance with regulations made pursuant to subparagraph (1)(g)(i).
+(3) [Repealed, 2026, c. 3, s. 197]
 
 <details>
 <summary>Historical Note</summary>
 
 - R.S., 1985, c. C-10, s. 19; 1992, c. 1, s. 34; 2013, c. 10, s. 2
+- 2026, c. 3, s. 197
 
 </details>
 
@@ -503,56 +546,17 @@ The Corporation may designate any employee of the Corporation as a postal inspec
 
 </details>
 
-### 21 Setting of postage otherwise than by regulation
+### 21
 
-Notwithstanding subsection 19(1) or any regulation made pursuant to that subsection, the Corporation may prescribe rates of postage otherwise than by regulation for any person who has entered into an agreement with the Corporation for
+[Repealed, 2026, c. 3, s. 198]
 
-- (a) the variation of rates of postage on the mailable matter of that person in consideration of his mailing in bulk, preparing the mailable matter in a manner that facilitates the processing thereof or receiving additional services in relation thereto; or
+### 21.1
 
-- (b) the provision of experimental services related to the business of the Corporation for any period not exceeding three years.
+[Repealed, 2026, c. 3, s. 198]
 
-<details>
-<summary>Historical Note</summary>
+### 21.2
 
-- R.S., 1985, c. C-10, s. 21; 1994, c. 26, s. 18
-
-</details>
-
-### 21.1 Library book rate
-
-The Corporation may, with the approval of the Governor in Council, enter into an agreement with Her Majesty in right of Canada to continue the reduced rate of postage for library books.
-
-<details>
-<summary>Historical Note</summary>
-
-- 2013, c. 10, s. 3
-
-</details>
-
-### Reports
-
-### 21.2 Ten-year review
-
-(1) Five years after this Act comes into force, and every ten years thereafter, the Minister must have a review undertaken of the definition **library material** and of the operation of paragraph 19(1)(g.1).
-
-**Report to Parliament**
-
-(2) Within one year after the review is undertaken, the Minister must submit to Parliament a report on the review.
-
-**Reference to parliamentary committee**
-
-(3) The report stands referred to the committee of the House of Commons, or of both Houses of Parliament, that is designated or established for that purpose, which shall
-
-- (a) as soon as possible thereafter, review the report; and
-
-- (b) report to the House of Commons, or to both Houses of Parliament, within one year after the laying of the report of the Minister or any further time that the House of Commons, or both Houses of Parliament, may authorize.
-
-<details>
-<summary>Historical Note</summary>
-
-- 2013, c. 10, s. 3
-
-</details>
+[Repealed, 2026, c. 3, s. 198]
 
 ### Directives
 
@@ -1350,32 +1354,3 @@ Paragraph 19(1)(j) and section 39 shall come into force on a day to be fixed by 
 
 
 
-
-
-## AMENDMENTS NOT IN FORCE
-
-### — 2026, c. 3, s. 195
-
-### 195
-
-The definition **library material** in subsection 2(1) of the *Canada Post Corporation Act* is repealed.
-
-### — 2026, c. 3, s. 196
-
-### 196
-
-The Act is amended by adding the following after section 16:
-
-### — 2026, c. 3, s. 197
-
-### 197
-
-(1) Paragraphs 19(1)(d) to (g.1) of the Act are repealed.
-
-(2) Subsections 19(2) and (3) of the Act are repealed.
-
-### — 2026, c. 3, s. 198
-
-### 198
-
-Sections 21 to 21.2 of the Act are repealed.

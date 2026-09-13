@@ -109,9 +109,9 @@ destiné à être employé comme argent ou comme équivalent d’argent, dès so
 **cour supérieure de juridiction criminelle**
   - a) Dans la province d’Ontario, la Cour d’appel ou la Cour supérieure de justice;
   - b) dans la province de Québec, la Cour supérieure;
-  - c) dans les provinces de la Nouvelle-Écosse, de la Colombie-Britannique et de l’Île-du-Prince-Édouard, la Cour d’appel ou la Cour suprême;
+  - c) dans les provinces de la Nouvelle-Écosse, de la Colombie-Britannique, de l’Île-du-Prince-Édouard et de Terre-Neuve-et-Labrador, la Cour d’appel ou la Cour suprême;
   - d) dans les provinces du Nouveau-Brunswick, du Manitoba, de la Saskatchewan et d’Alberta, la Cour d’appel ou la Cour du Banc de la Reine;
-  - e) dans la province de Terre-Neuve-et-Labrador, au Yukon et dans les Territoires du Nord-Ouest, la Cour suprême;
+  - e) au Yukon et dans les Territoires du Nord-Ouest, la Cour suprême;
   - f) au Nunavut, la Cour de justice du Nunavut. (**superior court of criminal jurisdiction**)
   - g) et h) [Abrogés, 2015, ch. 3, art. 44]
 
@@ -321,6 +321,7 @@ destiné à être employé comme argent ou comme équivalent d’argent, dès so
 - 2019, ch. 13, art. 140
 - 2019, ch. 25, art. 1
 - 2022, ch. 17, art. 1
+- 2026, ch. 11, art. 2
 
 </details>
 
@@ -415,6 +416,44 @@ Dans la présente loi, les mots entre parenthèses qui, dans un but purement des
 <summary>Historical Note</summary>
 
 - 1976-77, ch. 53, art. 2
+
+</details>
+
+### 3.01 Violence lors de la perpétration d’une infraction, notamment à l’égard d’un partenaire intime
+
+(1) Aux dispositions mentionnées au paragraphe (2), la mention, selon le cas, d’infraction perpétrée avec usage, tentative ou menace de violence contre toute personne ou catégorie de personnes vise également :
+
+- a) une infraction qui est de nature sexuelle ou qui est commise dans un but sexuel;
+
+- b) l’infraction prévue à l’article 264 (harcèlement criminel);
+
+- c) l’infraction prévue à l’article 279.01 (traite de personnes);
+
+- d) l’infraction prévue à l’article 279.011 (traite de personnes âgées de moins de dix-huit ans).
+
+**Dispositions**
+
+(2) Les dispositions sont les suivantes :
+
+- a) le paragraphe 109(1);
+
+- b) les paragraphes 110(1) et (2.1);
+
+- b.1) le paragraphe 263.1(1);
+
+- c) les paragraphes 515(3), (4.1), (4.3) et (6);
+
+- d) le paragraphe 718.3(8);
+
+- e) l’article 726.21;
+
+- f) le paragraphe 810.03(4).
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 2
+- 2026, ch. 12, art. 19
 
 </details>
 
@@ -843,7 +882,7 @@ est réputé avoir commis cette action ou omission au Canada s’il y est trouv�
 
 **Infraction relative aux infractions d’ordre sexuel impliquant des enfants**
 
-(4.1) Malgré les autres dispositions de la présente loi ou toute autre loi, le citoyen canadien ou le **résident permanent** au sens du paragraphe 2(1) de la *Loi sur l’immigration et la protection des réfugiés* qui, à l’étranger, est l’auteur d’un fait — acte ou omission — qui, s’il était commis au Canada, constituerait une infraction aux articles 151, 152, 153 ou 155, aux paragraphes 160(2) ou (3), aux articles 163.1, 170, 171, 171.1, 172.1, 172.2 ou 173 ou au paragraphe 286.1(2) est réputé l’avoir commis au Canada.
+(4.1) Malgré les autres dispositions de la présente loi ou toute autre loi, le citoyen canadien ou le **résident permanent** au sens du paragraphe 2(1) de la *Loi sur l’immigration et la protection des réfugiés* qui, à l’étranger, commet contre une personne âgée de moins de dix-huit ans un acte par action ou omission qui, s’il était commis au Canada, constituerait une infraction aux articles 151, 152, 153 ou 155, aux paragraphes 160(2) ou (3), aux articles 163.1, 170, 171, 171.1, 172.1, 172.2, 173, 271, 272 ou 273 ou au paragraphe 286.1(2) est réputé l’avoir commis au Canada.
 
 **Infraction relative à la traite des personnes**
 
@@ -912,6 +951,7 @@ s’appliquent aux procédures engagées dans une circonscription territoriale e
 - 2019, ch. 25, art. 4
 - 2022, ch. 10, art. 296
 - 2022, ch. 18, art. 1
+- 2026, ch. 19, art. 3
 
 </details>
 
@@ -994,6 +1034,17 @@ Aucun recours civil pour un acte ou une omission n’est suspendu ou atteint du 
 <summary>Historical Note</summary>
 
 - S.R., ch. C-34, art. 10
+
+</details>
+
+### 11.1 Accord de non-divulgation — sans effet
+
+Il est entendu qu’un accord ne peut avoir pour effet d’empêcher ou de restreindre la communication, par quiconque, de renseignements relatifs à la perpétration d’une infraction à un policier.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 3.1
 
 </details>
 
@@ -4533,8 +4584,8 @@ La peine — sauf une peine d’emprisonnement à perpétuité — infligée à 
   - a) En Ontario, la Cour supérieure de justice de l’Ontario dans la région, le district ou le comté ou groupe de comtés où le jugement a été prononcé;
   - b) au Québec, la Cour supérieure;
   - c) au Nouveau-Brunswick, au Manitoba, en Saskatchewan et en Alberta, la Cour du Banc de la Reine;
-  - d) en Nouvelle-Écosse, en Colombie-Britannique, à l’Île-du-Prince-Édouard et dans les territoires, la Cour suprême;
-  - e) à Terre-Neuve-et-Labrador, la Section de première instance de la Cour suprême. (**superior court**)
+  - d) en Nouvelle-Écosse, en Colombie-Britannique, à l’Île-du-Prince-Édouard, à Terre-Neuve-et-Labrador et dans les territoires, la Cour suprême. (**superior court**)
+  - e) [Abrogé, 2026, ch. 11, art. 3]
 
 **directeur** Le directeur de l’enregistrement des armes à feu nommé en vertu de l’article 82 de la *Loi sur les armes à feu*. (**Registrar**)
 
@@ -4624,6 +4675,7 @@ Toutefois, il n’est pas tenu compte des condamnations précédant de plus de d
 - 2019, ch. 9, art. 16
 - 2022, ch. 15, art. 1
 - 2023, ch. 32, art. 1
+- 2026, ch. 11, art. 3
 
 </details>
 
@@ -5664,7 +5716,7 @@ Le juge de la cour provinciale peut, sur demande de la personne visée par une o
 
 **Quand l’ordonnance peut être rendue**
 
-(4) Il demeure entendu que l’ordonnance peut être rendue lorsque des procédures sont engagées en application des paragraphes 109(1), 110(1), 110.1(3), 111(5), 117.05(4) ou 515(2), de l’alinéa 732.1(3)d) ou du paragraphe 810(3).
+(4) Il demeure entendu que l’ordonnance peut être rendue lorsque des procédures sont engagées en application des paragraphes 109(1), 110(1), 110.1(3), 111(5), 117.05(4) ou 515(2), de l’alinéa 732.1(3)d) ou des articles 810 ou 810.03.
 
 **Sens de **juridiction compétente****
 
@@ -5675,6 +5727,7 @@ Le juge de la cour provinciale peut, sur demande de la personne visée par une o
 
 - L.R. (1985), ch. C-46, art. 113; 1991, ch. 40, art. 27(A); 1995, ch. 22, art. 10, ch. 39, art. 139 et 190
 - 2023, ch. 32, art. 7
+- 2026, ch. 19, art. 5
 
 </details>
 
@@ -7036,7 +7089,7 @@ Est coupable d’un acte criminel passible d’un emprisonnement maximal de dix 
 
 - a) étant en liberté aux termes d’une ordonnance de mise en liberté, omet, sans excuse légitime, de se conformer à une condition de cette ordonnance, autre que celle d’être présent au tribunal;
 
-- b) étant tenu de se conformer à une ordonnance rendue en vertu des paragraphes 515(12), 516(2) ou 522(2.1), omet, sans excuse légitime, de se conformer à cette ordonnance.
+- b) étant tenu de se conformer à une ordonnance rendue en vertu des paragraphes 515(12), 516.1(1) ou 522(2.1), omet, sans excuse légitime, de se conformer à cette ordonnance.
 
 (5.1) [Abrogé, 2019, ch. 25, art. 47]
 
@@ -7076,6 +7129,7 @@ Est coupable d’un acte criminel passible d’un emprisonnement maximal de dix 
 - L.R. (1985), ch. C-46, art. 145; L.R. (1985), ch. 27 (1^er^ suppl.), art. 20; 1992, ch. 47, art. 68; 1994, ch. 44, art. 8; 1996, ch. 7, art. 38; 1997, ch. 18, art. 3; 2008, ch. 18, art. 3; 2018, ch. 29, art. 9
 - 2019, ch. 25, art. 47
 - 2022, ch. 17, art. 4
+- 2026, ch. 11, art. 4
 
 </details>
 
@@ -7156,6 +7210,8 @@ Les définitions qui suivent s’appliquent à la présente partie.
 
 **endroit public** Tout lieu auquel le public a accès de droit ou sur invitation, expresse ou implicite. (**public place**)
 
+**organes sexuels** S’entend notamment des organes génitaux, des seins et de la région anale. (**sexual organs**)
+
 **théâtre** Tout endroit ouvert au public, où se donnent des divertissements, que l’entrée y soit gratuite ou non. (**theatre**)
 
 **tuteur** Toute personne qui a, en droit ou de fait, la garde ou le contrôle d’une autre personne. (**guardian**)
@@ -7163,7 +7219,8 @@ Les définitions qui suivent s’appliquent à la présente partie.
 <details>
 <summary>Historical Note</summary>
 
-- S.R., ch. C-34, art. 138
+- L.R. (1985), ch. C-46, art. 150
+- 2026, ch. 19, art. 6
 
 </details>
 
@@ -7211,7 +7268,7 @@ Les définitions qui suivent s’appliquent à la présente partie.
 
 **Idem**
 
-(5) Le fait que l’accusé croyait que le plaignant était âgé de dix-huit ans au moins au moment de la perpétration de l’infraction reprochée ne constitue un moyen de défense contre une accusation portée en vertu des articles 153, 170, 171 ou 172 ou des paragraphes 286.1(2), 286.2(2) ou 286.3(2) que si l’accusé a pris toutes les mesures raisonnables pour s’assurer de l’âge du plaignant.
+(5) Le fait que l’accusé croyait que le plaignant était âgé de dix-huit ans au moins au moment de la perpétration de l’infraction reprochée ne constitue un moyen de défense contre une accusation portée en vertu des articles 153, 170, 171, 172 ou 279.011 ou des paragraphes 279.02(2), 279.03(2), 286.1(2), 286.2(2) ou 286.3(2) que si l’accusé a pris toutes les mesures raisonnables pour s’assurer de l’âge du plaignant.
 
 **Inadmissibilité de l’erreur**
 
@@ -7222,12 +7279,13 @@ Les définitions qui suivent s’appliquent à la présente partie.
 
 - L.R. (1985), ch. 19 (3^e^ suppl.), art. 1; 2005, ch. 32, art. 2; 2008, ch. 6, art. 13 et 54; 2014, ch. 25, art. 4; 2015, ch. 29, art. 6
 - 2019, ch. 25, art. 51
+- 2026, ch. 19, art. 7
 
 </details>
 
 ### 151 Contacts sexuels
 
-Toute personne qui, à des fins d’ordre sexuel, touche directement ou indirectement, avec une partie de son corps ou avec un objet, une partie du corps d’un enfant âgé de moins de seize ans est coupable :
+Toute personne qui, dans un but sexuel, touche directement ou indirectement, avec une partie de son corps ou avec un objet, une partie du corps d’un enfant âgé de moins de seize ans est coupable :
 
 - a) soit d’un acte criminel passible d’un emprisonnement maximal de quatorze ans, la peine minimale étant de un an;
 
@@ -7237,12 +7295,21 @@ Toute personne qui, à des fins d’ordre sexuel, touche directement ou indirect
 <summary>Historical Note</summary>
 
 - L.R. (1985), ch. C-46, art. 151; L.R. (1985), ch. 19 (3^e^ suppl.), art. 1; 2005, ch. 32, art. 3; 2008, ch. 6, art. 54; 2012, ch. 1, art. 11; 2015, ch. 23, art. 2
+- 2026, ch. 19, art. 8(F)
 
 </details>
 
-### 152 Incitation à des contacts sexuels
+### 152 Incitation à des contacts sexuels ou à s’exhiber
 
-Toute personne qui, à des fins d’ordre sexuel, invite, engage ou incite un enfant âgé de moins de seize ans à la toucher, à se toucher ou à toucher un tiers, directement ou indirectement, avec une partie du corps ou avec un objet est coupable :
+(1) Commet une infraction toute personne qui, dans un but sexuel, invite, engage ou incite un enfant âgé de moins de seize ans, selon le cas :
+
+- a) à la toucher, à se toucher ou à toucher un tiers, directement ou indirectement, avec une partie du corps ou avec un objet;
+
+- b) à exhiber ses organes sexuels.
+
+**Peine**
+
+(2) Quiconque commet l’infraction prévue au paragraphe (1) est coupable :
 
 - a) soit d’un acte criminel passible d’un emprisonnement maximal de quatorze ans, la peine minimale étant de un an;
 
@@ -7252,6 +7319,7 @@ Toute personne qui, à des fins d’ordre sexuel, invite, engage ou incite un en
 <summary>Historical Note</summary>
 
 - L.R. (1985), ch. C-46, art. 152; L.R. (1985), ch. 19 (3^e^ suppl.), art. 1; 2005, ch. 32, art. 3; 2008, ch. 6, art. 54; 2012, ch. 1, art. 12; 2015, ch. 23, art. 3
+- 2026, ch. 19, art. 9
 
 </details>
 
@@ -7259,9 +7327,11 @@ Toute personne qui, à des fins d’ordre sexuel, invite, engage ou incite un en
 
 (1) Commet une infraction toute personne qui est en situation d’autorité ou de confiance vis-à-vis d’un adolescent, à l’égard de laquelle l’adolescent est en situation de dépendance ou qui est dans une relation où elle exploite l’adolescent et qui, selon le cas :
 
-- a) à des fins d’ordre sexuel, touche, directement ou indirectement, avec une partie de son corps ou avec un objet, une partie du corps de l’adolescent;
+- a) dans un but sexuel, touche, directement ou indirectement, avec une partie de son corps ou avec un objet, une partie du corps de l’adolescent;
 
-- b) à des fins d’ordre sexuel, invite, engage ou incite un adolescent à la toucher, à se toucher ou à toucher un tiers, directement ou indirectement, avec une partie du corps ou avec un objet.
+- b) dans un but sexuel, invite, engage ou incite un adolescent à la toucher, à se toucher ou à toucher un tiers, directement ou indirectement, avec une partie du corps ou avec un objet;
+
+- c) dans un but sexuel, invite, engage ou incite un adolescent à exhiber ses organes sexuels.
 
 **Peine**
 
@@ -7291,12 +7361,21 @@ Toute personne qui, à des fins d’ordre sexuel, invite, engage ou incite un en
 <summary>Historical Note</summary>
 
 - L.R. (1985), ch. C-46, art. 153; L.R. (1985), ch. 19 (3^e^ suppl.), art. 1; 2005, ch. 32, art. 4; 2008, ch. 6, art. 54; 2012, ch. 1, art. 13; 2015, ch. 23, art. 4
+- 2026, ch. 19, art. 10
 
 </details>
 
-### 153.1 Personnes en situation d’autorité
+### 153.1 Exploitation sexuelle d’une personne handicapée
 
-(1) Toute personne qui est en situation d’autorité ou de confiance vis-à-vis d’une personne ayant une déficience mentale ou physique ou à l’égard de laquelle celle-ci est en situation de dépendance et qui, à des fins d’ordre sexuel, engage ou incite la personne handicapée à la toucher, à se toucher ou à toucher un tiers, sans son consentement, directement ou indirectement, avec une partie du corps ou avec un objet est coupable :
+(1) Commet une infraction toute personne qui est en situation d’autorité ou de confiance vis-à-vis d’une personne ayant une déficience mentale ou physique ou à l’égard de laquelle celle-ci est en situation de dépendance et qui, dans un but sexuel, engage ou incite la personne handicapée, selon le cas :
+
+- a) à la toucher, à se toucher ou à toucher un tiers, sans son consentement, directement ou indirectement, avec une partie du corps ou avec un objet;
+
+- b) à exhiber ses organes sexuels sans son consentement.
+
+**Peine**
+
+(1.1) Quiconque commet l’infraction prévue au paragraphe (1) est coupable :
 
 - a) soit d’un acte criminel passible d’un emprisonnement maximal de dix ans;
 
@@ -7357,6 +7436,7 @@ Toute personne qui, à des fins d’ordre sexuel, invite, engage ou incite un en
 - 1998, ch. 9, art. 2; 2018, ch. 29, art. 10
 - 2019, ch. 25, art. 52
 - 2023, ch. 28, art. 1
+- 2026, ch. 19, art. 11
 
 </details>
 
@@ -7423,9 +7503,33 @@ Nul ne peut être déclaré coupable d’une infraction d’ordre sexuel à la p
 
 - b) soit d’une infraction punissable sur déclaration de culpabilité par procédure sommaire et passible d’un emprisonnement maximal de deux ans moins un jour, la peine minimale étant de six mois.
 
+**Représentation d’un acte de bestialité**
+
+(3.1) Commet une infraction toute personne qui, sciemment, publie, distribue, transmet, vend ou rend accessible une représentation visuelle d’une personne commettant un acte de bestialité, cette représentation visuelle étant un enregistrement visuel — photographique, filmé, vidéo ou autre — ou une représentation susceptible d’être confondue avec un tel enregistrement, ou en fait la publicité.
+
+**Moyen de défense fondé sur le bien public**
+
+(3.2) Nul ne peut être déclaré coupable de l’infraction prévue au paragraphe (3.1) si les actes qui constitueraient l’infraction ont servi le bien public et n’ont pas outrepassé ce qui a servi celui-ci.
+
+**Question de droit et de fait et motifs**
+
+(3.3) Pour l’application du paragraphe (3.2) :
+
+- a) la question de savoir si un acte a servi le bien public et s’il y a preuve que l’acte reproché a outrepassé ce qui a servi le bien public est une question de droit, mais celle de savoir si l’acte a ou n’a pas outrepassé ce qui a servi le bien public est une question de fait;
+
+- b) les motifs du prévenu ne sont pas pertinents.
+
+**Peine — représentation d’un acte de bestialité**
+
+(3.4) Quiconque commet l’infraction prévue au paragraphe (3.1) est coupable :
+
+- a) soit d’un acte criminel passible d’un emprisonnement maximal de cinq ans;
+
+- b) soit d’une infraction punissable sur déclaration de culpabilité par procédure sommaire.
+
 **Ordonnance d’interdiction ou de dédommagement**
 
-(4) Le tribunal peut, en plus de toute autre peine infligée en vertu de l’un des paragraphes (1) à (3) :
+(4) Le tribunal peut, en plus de toute autre peine infligée en vertu de l’un des paragraphes (1) à (3) et (3.4) :
 
 - a) rendre une ordonnance interdisant au prévenu, pour la période qu’il estime indiquée, d’être propriétaire d’un animal, d’en avoir la garde ou le contrôle ou d’habiter un lieu où se trouve un animal, la durée de celle-ci étant, en cas de récidive, d’au moins cinq ans;
 
@@ -7448,20 +7552,21 @@ Nul ne peut être déclaré coupable d’une infraction d’ordre sexuel à la p
 
 - L.R. (1985), ch. C-46, art. 160; L.R. (1985), ch. 19 (3^e^ suppl.), art. 3; 2008, ch. 6, art. 54; 2012, ch. 1, art. 15; 2015, ch. 23, art. 5
 - 2019, ch. 17, art. 1
+- 2026, ch. 19, art. 12
 
 </details>
 
 ### 161 Ordonnance d’interdiction
 
-(1) Dans le cas où un contrevenant est déclaré coupable, ou absous en vertu de l’article 730 aux conditions prévues dans une ordonnance de probation, d’une infraction mentionnée au paragraphe (1.1) à l’égard d’une personne âgée de moins de seize ans, le tribunal qui lui inflige une peine ou ordonne son absolution, en plus de toute autre peine ou de toute autre condition de l’ordonnance d’absolution applicables en l’espèce, sous réserve des conditions ou exemptions qu’il indique, peut interdire au contrevenant :
+(1) Dans le cas où un contrevenant est déclaré coupable, ou absous en vertu de l’article 730 aux conditions prévues dans une ordonnance de probation, d’une infraction mentionnée au paragraphe (1.1) à l’égard d’une personne âgée de moins de dix-huit ans, le tribunal qui lui inflige une peine ou ordonne son absolution, en plus de toute autre peine ou de toute autre condition de l’ordonnance d’absolution applicables en l’espèce, sous réserve des conditions ou exemptions qu’il indique, peut interdire au contrevenant :
 
-- a) de se trouver dans un parc public ou une zone publique où l’on peut se baigner s’il y a des personnes âgées de moins de seize ans ou s’il est raisonnable de s’attendre à ce qu’il y en ait, une garderie, un terrain d’école, un terrain de jeu ou un centre communautaire;
+- a) de se trouver dans un parc public ou une zone publique où l’on peut se baigner s’il y a des personnes âgées de moins de dix-huit ans ou s’il est raisonnable de s’attendre à ce qu’il y en ait, ou dans une garderie, un terrain d’école, un terrain de jeu ou un centre communautaire;
 
 - a.1) de se trouver à moins de deux kilomètres  —  ou à moins de toute autre distance prévue dans l’ordonnance  —  de toute maison d’habitation où réside habituellement la victime identifiée dans l’ordonnance ou de tout autre lieu mentionné dans l’ordonnance;
 
-- b) de chercher, d’accepter ou de garder un emploi — rémunéré ou non — ou un travail bénévole qui le placerait en relation de confiance ou d’autorité vis-à-vis de personnes âgées de moins de seize ans;
+- b) de chercher, d’accepter ou de garder un emploi — rémunéré ou non — ou un travail bénévole qui le placerait en relation de confiance ou d’autorité vis-à-vis de personnes âgées de moins de dix-huit ans;
 
-- c) d’avoir des contacts — notamment communiquer par quelque moyen que ce soit — avec une personne âgée de moins de seize ans, à moins de le faire sous la supervision d’une personne que le tribunal estime convenir en l’occurrence;
+- c) d’avoir des contacts — notamment communiquer par quelque moyen que ce soit — avec une personne âgée de moins de dix-huit ans, à moins de le faire sous la supervision d’une personne que le tribunal estime convenir en l’occurrence;
 
 - d) d’utiliser Internet ou tout autre réseau numérique, à moins de le faire en conformité avec les conditions imposées par le tribunal.
 
@@ -7471,7 +7576,7 @@ Le tribunal doit dans tous les cas considérer l’opportunité de rendre une te
 
 (1.1) Les infractions visées par le paragraphe (1) sont les suivantes :
 
-- a) les infractions prévues aux articles 151, 152 ou 155, aux paragraphes 160(2) ou (3), aux articles 163.1, 170, 171, 171.1, 172.1 ou 172.2, au paragraphe 173(2), aux articles 271, 272,  273 ou 279.011, aux paragraphes 279.02(2) ou 279.03(2), aux articles 280 ou 281 ou aux paragraphes 286.1(2), 286.2(2) ou 286.3(2);
+- a) les infractions prévues aux articles 151, 152, 153 ou 155, aux paragraphes 160(2) ou (3), aux articles 163.1, 170, 171, 171.1, 172.1 ou 172.2, au paragraphe 173(2), aux articles 271, 272, 273 ou 279.011, aux paragraphes 279.02(2) ou 279.03(2), aux articles 280 ou 281 ou aux paragraphes 286.1(2), 286.2(2) ou 286.3(2);
 
 - b) les infractions prévues aux articles 144 (viol), 145 (tentative de viol), 149 (attentat à la pudeur d’une personne de sexe féminin), 156 (attentat à la pudeur d’une personne de sexe masculin) ou 245 (voies de fait ou attaque) ou au paragraphe 246(1) (voies de fait avec intention) du *Code criminel*, chapitre C-34 des Statuts revisés du Canada de 1970, dans leur version antérieure au 4 janvier 1983;
 
@@ -7500,6 +7605,7 @@ Le tribunal doit dans tous les cas considérer l’opportunité de rendre une te
 
 - L.R. (1985), ch. C-46, art. 161; L.R. (1985), ch. 19 (3^e^ suppl.), art. 4; 1993, ch. 45, art. 1; 1995, ch. 22, art. 18; 1997, ch. 18, art. 4; 1999, ch. 31, art. 67; 2002, ch. 13, art. 4; 2005, ch. 32, art. 5; 2008, ch. 6, art. 54; 2012, ch. 1, art. 16; 2014, ch. 21, art. 1, ch. 25, art. 5; 2015, ch. 23, art. 6
 - 2019, ch. 25, art. 55
+- 2026, ch. 19, art. 13
 
 </details>
 
@@ -7507,9 +7613,9 @@ Le tribunal doit dans tous les cas considérer l’opportunité de rendre une te
 
 (1) Commet une infraction quiconque, subrepticement, observe, notamment par des moyens mécaniques ou électroniques, une personne — ou produit un enregistrement visuel d’une personne — se trouvant dans des circonstances pour lesquelles il existe une attente raisonnable de protection en matière de vie privée, dans l’un des cas suivants :
 
-- a) la personne est dans un lieu où il est raisonnable de s’attendre à ce qu’une personne soit nue, expose ses seins, ses organes génitaux ou sa région anale ou se livre à une activité sexuelle explicite;
+- a) la personne est dans un lieu où il est raisonnable de s’attendre à ce qu’une personne soit nue ou presque nue, expose ses organes sexuels ou se livre à une activité sexuelle explicite;
 
-- b) la personne est nue, expose ses seins, ses organes génitaux ou sa région anale ou se livre à une activité sexuelle explicite, et l’observation ou l’enregistrement est fait dans le dessein d’ainsi observer ou enregistrer une personne;
+- b) la personne est nue ou presque nue, expose ses organes sexuels ou se livre à une activité sexuelle explicite, et l’observation ou l’enregistrement est fait dans le dessein d’ainsi observer ou enregistrer une personne;
 
 - c) l’observation ou l’enregistrement est fait dans un but sexuel.
 
@@ -7529,7 +7635,7 @@ Le tribunal doit dans tous les cas considérer l’opportunité de rendre une te
 
 (5) Quiconque commet une infraction prévue aux paragraphes (1) ou (4) est coupable :
 
-- a) soit d’un acte criminel passible d’un emprisonnement maximal de cinq ans;
+- a) soit d’un acte criminel passible d’un emprisonnement maximal de dix ans;
 
 - b) soit d’une infraction punissable sur déclaration de culpabilité par procédure sommaire.
 
@@ -7549,6 +7655,7 @@ Le tribunal doit dans tous les cas considérer l’opportunité de rendre une te
 <summary>Historical Note</summary>
 
 - L.R. (1985), ch. C-46, art. 162; L.R. (1985), ch. 19 (3^e^ suppl.), art. 4; 2005, ch. 32, art. 6
+- 2026, ch. 19, art. 14
 
 </details>
 
@@ -7556,19 +7663,30 @@ Le tribunal doit dans tous les cas considérer l’opportunité de rendre une te
 
 (1) Quiconque sciemment publie, distribue, transmet, vend ou rend accessible une image intime d’une personne, ou en fait la publicité, sachant que cette personne n’y a pas consenti ou sans se soucier de savoir si elle y a consenti ou non, est coupable :
 
-- a) soit d’un acte criminel passible d’un emprisonnement maximal de cinq ans;
+- a) soit d’un acte criminel passible d’un emprisonnement maximal :
+  - (i) de dix ans,
+  - (ii) de quatorze ans, dans le cas où l’accusé savait ou aurait dû savoir que, au moment de la réalisation de l'image intime, une agression sexuelle grave était en train d’être commise contre la personne, ou venait de l’être;
+
+- b) soit d’une infraction punissable sur déclaration de culpabilité par procédure sommaire.
+
+**Menace de publier, etc.**
+
+(1.1) Quiconque, avec l’intention d’intimider ou d’être pris au sérieux, sciemment menace de publier, de distribuer, de transmettre, de vendre ou de rendre accessible une image intime d’une personne, ou d’en faire la publicité, sachant que cette personne n’y consentirait pas ou sans se soucier de savoir si elle y consentirait ou non, est coupable :
+
+- a) soit d’un acte criminel passible d’un emprisonnement maximal de dix ans;
 
 - b) soit d’une infraction punissable sur déclaration de culpabilité par procédure sommaire.
 
 **Définition de **image intime****
 
-(2) Au présent article, **image intime** s’entend d’un enregistrement visuel  —  photographique, filmé, vidéo ou autre  —  d’une personne, réalisé par tout moyen, où celle-ci :
+(2) Au présent article, **image intime** s’entend :
 
-- a) y figure nue, exposant ses seins, ses organes génitaux ou sa région anale ou se livrant à une activité sexuelle explicite;
+- a) d’un enregistrement visuel — photographique, filmé, vidéo ou autre — d’une personne, réalisé par tout moyen, où celle-ci, à la fois :
+  - (i) y figure nue, presque nue, exposant ses organes sexuels ou se livrant à une activité sexuelle explicite,
+  - (ii) se trouvait, lors de la réalisation de cet enregistrement, dans des circonstances pour lesquelles il existe une attente raisonnable de protection en matière de vie privée,
+  - (iii) a toujours cette attente raisonnable de protection en matière de vie privée à l’égard de l’enregistrement au moment de la perpétration de l’infraction;
 
-- b) se trouvait, lors de la réalisation de cet enregistrement, dans des circonstances pour lesquelles il existe une attente raisonnable de protection en matière de vie privée;
-
-- c) a toujours cette attente raisonnable de protection en matière de vie privée à l’égard de l’enregistrement au moment de la perpétration de l’infraction.
+- b) d’une représentation visuelle, réalisée par des moyens mécaniques ou électroniques, y compris au moyen d'un logiciel d’intelligence artificielle, où figure une personne identifiable présentée comme nue, presque nue, exposant ses organes sexuels ou se livrant à une activité sexuelle explicite et où l’image de cette personne est susceptible d’être confondue avec un enregistrement visuel de celle-ci.
 
 **Moyen de défense**
 
@@ -7586,12 +7704,13 @@ Le tribunal doit dans tous les cas considérer l’opportunité de rendre une te
 <summary>Historical Note</summary>
 
 - 2014, ch. 31, art. 3
+- 2026, ch. 19, art. 15
 
 </details>
 
 ### 162.2 Ordonnance d’interdiction
 
-(1) Dans le cas où un contrevenant est condamné, ou absous en vertu de l’article 730 aux conditions prévues dans une ordonnance de probation, d’une infraction mentionnée au paragraphe 162.1(1), le tribunal qui lui inflige une peine ou prononce son absolution, en plus de toute autre peine ou de toute autre condition de l’ordonnance d’absolution applicables en l’espèce, sous réserve des conditions ou exemptions qu’il indique, peut interdire au contrevenant d’utiliser Internet ou tout autre réseau numérique, à moins de le faire en conformité avec les conditions imposées par le tribunal.
+(1) Dans le cas où un contrevenant est condamné, ou absous en vertu de l’article 730 aux conditions prévues dans une ordonnance de probation, d’une infraction prévue au paragraphe 160(3.1) ou à l’article 162.1, le tribunal qui lui inflige une peine ou prononce son absolution, en plus de toute autre peine ou de toute autre condition de l’ordonnance d’absolution applicables en l’espèce, sous réserve des conditions ou exemptions qu’il indique, peut interdire au contrevenant d’utiliser Internet ou tout autre réseau numérique, à moins de le faire en conformité avec les conditions imposées par le tribunal.
 
 **Durée de l’interdiction**
 
@@ -7614,6 +7733,7 @@ Le tribunal doit dans tous les cas considérer l’opportunité de rendre une te
 
 - 2014, ch. 31, art. 3; 2015, ch. 23, art. 33
 - 2019, ch. 25, art. 56
+- 2026, ch. 19, art. 16
 
 </details>
 
@@ -7666,7 +7786,7 @@ Le tribunal doit dans tous les cas considérer l’opportunité de rendre une te
 
 - a) de toute représentation photographique, filmée, vidéo ou autre, réalisée ou non par des moyens mécaniques ou électroniques :
   - (i) soit où figure une personne âgée de moins de dix-huit ans ou présentée comme telle et se livrant ou présentée comme se livrant à une activité sexuelle explicite,
-  - (ii) soit dont la caractéristique dominante est la représentation, dans un but sexuel, d’organes sexuels ou de la région anale d’une personne âgée de moins de dix-huit ans;
+  - (ii) soit dont la caractéristique dominante est la représentation, dans un but sexuel, d’organes sexuels d’une personne âgée de moins de dix-huit ans;
 
 - b) de tout écrit, de toute représentation ou de tout enregistrement sonore qui préconise ou conseille une activité sexuelle avec une personne âgée de moins de dix-huit ans qui constituerait une infraction à la présente loi;
 
@@ -7702,6 +7822,14 @@ Le tribunal doit dans tous les cas considérer l’opportunité de rendre une te
 
 (4.2) Pour l’application du paragraphe (4.1), accède à du matériel d’abus et d’exploitation pédosexuels quiconque, sciemment, agit de manière à en regarder ou fait en sorte que lui en soit transmis.
 
+**Menace de publier, etc.**
+
+(4.21) Quiconque, avec l’intention d’intimider ou d’être pris au sérieux, sciemment menace de publier, de distribuer, de transmettre, de vendre ou de rendre accessible du matériel d’abus et d’exploitation pédosexuels, ou d’en faire la publicité, est coupable :
+
+- a) soit d’un acte criminel passible d’un emprisonnement maximal de dix ans, la peine minimale étant de un an;
+
+- b) soit d’une infraction punissable sur déclaration de culpabilité par procédure sommaire et passible d’un emprisonnement maximal de deux ans moins un jour, la peine minimale étant de six mois.
+
 **Circonstance aggravante**
 
 (4.3) Le tribunal qui détermine la peine à infliger à une personne déclarée coupable d’infraction au présent article est tenu de considérer comme circonstance aggravante le fait que cette personne a commis l’infraction dans le dessein de réaliser un profit.
@@ -7727,40 +7855,33 @@ Le tribunal doit dans tous les cas considérer l’opportunité de rendre une te
 
 - 1993, ch. 46, art. 2; 2002, ch. 13, art. 5; 2005, ch. 32, art. 7; 2012, ch. 1, art. 17; 2015, ch. 23, art. 7
 - 2024, ch. 23, art. 1
+- 2026, ch. 19, art. 17
 
 </details>
 
 ### 164 Mandat de saisie
 
-(1) Le juge peut décerner un mandat autorisant la saisie des exemplaires d’une publication ou des copies d’une représentation, d’un écrit ou d’un enregistrement s’il est convaincu, par une dénonciation sous serment, qu’il existe des motifs raisonnables de croire :
+(1) Le juge peut décerner un mandat autorisant la saisie des exemplaires d’une publication ou des copies d’une représentation, d’un écrit, d’un enregistrement ou de tout autre matériel, s’il est convaincu, par une dénonciation sous serment, qu’il existe des motifs raisonnables de croire que, à la fois :
 
-- a) soit que l’enregistrement, dont des copies sont tenues, pour vente ou distribution, dans un local du ressort du tribunal, constitue un enregistrement voyeuriste;
+- a) la publication ou le matériel en cause constitue du matériel illicite;
 
-- b) soit que l’enregistrement, dont des copies sont tenues, pour vente ou distribution, dans un local du ressort du tribunal, constitue une image intime;
-
-- c) soit que la publication, dont des exemplaires sont tenus, pour vente ou distribution, dans un local du ressort du tribunal, est **obscène**, au sens du paragraphe 163(8);
-
-- d) soit que la représentation, l’écrit ou l’enregistrement, dont des copies sont tenues dans un local du ressort du tribunal, constitue du **matériel d’abus et d’exploitation pédosexuels** au sens de l’article 163.1;
-
-- e) soit que la représentation, l’écrit ou l’enregistrement, dont des copies sont tenues dans un local du ressort du tribunal, constitue de la publicité de services sexuels;
-
-- f) soit que la représentation, l’écrit ou l’enregistrement, dont des copies sont tenues dans un local du ressort du tribunal, constitue de la publicité de thérapie de conversion.
+- b) des exemplaires ou des copies sont tenus dans un local du ressort du tribunal et, dans le cas de ce qui est allégué être du matériel illicite visé à l’un des alinéas a) à d) de la définition de **matériel illicite** au paragraphe (8), ils y sont tenus pour vente ou distribution.
 
 **Sommation à l’occupant**
 
-(2) Dans un délai de sept jours après l’émission du mandat, le juge doit lancer une sommation contre l’occupant du local, astreignant cet occupant à comparaître devant le tribunal et à présenter les raisons pour lesquelles la matière saisie ne devrait pas être confisquée au profit de Sa Majesté.
+(2) Dans un délai de sept jours après la délivrance du mandat, le juge doit lancer une sommation contre l’occupant du local, astreignant cet occupant à comparaître devant le tribunal et à présenter les raisons pour lesquelles la chose saisie ne devrait pas être confisquée au profit de Sa Majesté.
 
 **Le propriétaire et l’auteur peuvent comparaître**
 
-(3) Le propriétaire ainsi que l’auteur de la matière saisie dont on prétend qu’elle est obscène, ou qu’elle constitue du matériel d’abus et d’exploitation pédosexuels, un enregistrement voyeuriste, une image intime, de la publicité de services sexuels ou de la publicité de thérapie de conversion, peuvent comparaître et être représentés dans les procédures pour s’opposer à l’établissement d’une ordonnance portant confiscation de cette matière.
+(3) Le propriétaire ainsi que l’auteur de la chose saisie dont on prétend qu’elle constitue du matériel illicite peuvent comparaître et être représentés dans la procédure pour s’opposer à l’établissement d’une ordonnance portant confiscation de cette chose.
 
 **Ordonnance de confiscation**
 
-(4) Si le tribunal est convaincu, selon la prépondérance des probabilités, que la matière est obscène, ou qu’elle constitue du matériel d’abus et d’exploitation pédosexuels, un enregistrement voyeuriste, une image intime, de la publicité de services sexuels ou de la publicité de thérapie de conversion, il peut rendre une ordonnance la déclarant confisquée au profit de Sa Majesté du chef de la province où les procédures ont lieu, pour qu’il en soit disposé conformément aux instructions du procureur général.
+(4) Si le tribunal est convaincu, selon la prépondérance des probabilités, que la chose saisie constitue du matériel illicite, il peut rendre une ordonnance la déclarant confisquée au profit de Sa Majesté du chef de la province où la procédure a lieu, pour qu’il en soit disposé conformément aux instructions du procureur général.
 
-**Sort de la matière**
+**Remise**
 
-(5) Si le tribunal n’est pas convaincu que la publication, la représentation, l’écrit ou l’enregistrement est obscène, ou constitue du matériel d’abus et d’exploitation pédosexuels, un enregistrement voyeuriste, une image intime, de la publicité de services sexuels ou de la publicité de thérapie de conversion, il ordonne que la matière soit remise à la personne de laquelle elle a été saisie, dès l’expiration du délai imparti pour un appel final.
+(5) Si le tribunal n’est pas convaincu que la chose saisie constitue du matériel illicite, il ordonne qu’elle soit remise à la personne de laquelle elle a été saisie dès l’expiration du délai imparti pour un appel final.
 
 **Appel**
 
@@ -7776,31 +7897,40 @@ comme s’il s’agissait d’un appel contre une déclaration de culpabilité o
 
 **Consentement**
 
-(7) Dans le cas où un juge a rendu une ordonnance, en vertu du présent article, dans une province relativement à un ou plusieurs exemplaires d’une publication ou à une ou plusieurs copies d’une représentation, d’un écrit ou d’un enregistrement, aucune poursuite ne peut être intentée ni continuée dans cette province aux termes des articles 162, 162.1, 163, 163.1, 286.4 ou 320.103 en ce qui concerne ces exemplaires ou d’autres exemplaires de la même publication, ou ces copies ou d’autres copies de la même représentation, du même écrit ou du même enregistrement, sans le consentement du procureur général.
+(7) Dans le cas où un juge a rendu une ordonnance, en vertu du présent article, dans une province relativement à un ou plusieurs exemplaires d’une publication ou à une ou plusieurs copies de tout matériel, aucune poursuite ne peut être intentée ni continuée dans cette province aux termes du paragraphe 160(3.1) ou des articles 162, 162.1, 163, 163.1, 286.4 ou 320.103 en ce qui concerne ces exemplaires ou d’autres exemplaires de la même publication, ou ces copies ou d’autres copies du même matériel, sans le consentement du procureur général.
 
 **Définitions**
 
 (8) Les définitions qui suivent s’appliquent au présent article.
 
-**enregistrement voyeuriste** Enregistrement visuel — au sens du paragraphe 162(2) — obtenu dans les circonstances visées au paragraphe 162(1). (**voyeuristic recording**)
+**enregistrement voyeuriste**[Abrogée, 2026, ch. 19, art. 18]
 
 **histoire illustrée de crime**[Abrogée, 2018, ch. 29, art. 12]
 
-**image intime** S’entend au sens du paragraphe 162.1(2). (**intimate image**)
+**image intime**[Abrogée, 2026, ch. 19, art. 18]
 
 **juge** Juge d’un tribunal. (**judge**)
 
-**publicité de services sexuels** Tout matériel — enregistrement photographique, filmé, vidéo, sonore ou autre, réalisé par tout moyen, représentation visuelle ou écrit — qui est utilisé pour faire de la publicité de services sexuels en contravention de l’article 286.4. (**advertisement of sexual services**)
+**matériel illicite** Selon le cas :
+  - a) représentation visuelle d’une personne commettant un acte de **bestialité**, au sens du paragraphe 160(7), cette représentation visuelle étant un enregistrement visuel — photographique, filmé, vidéo ou autre — ou une représentation susceptible d’être confondue avec un tel enregistrement;
+  - b) **enregistrement visuel**, au sens du paragraphe 162(2), produit dans les circonstances visées au paragraphe 162(1);
+  - c) **image intime**, au sens du paragraphe 162.1(2), à l’égard de laquelle une infraction prévue à l’article 162.1 a été commise;
+  - d) publication obscène, au sens du paragraphe 163(8);
+  - e) **matériel d’abus et d’exploitation pédosexuels**, au sens du paragraphe 163.1(1);
+  - f) tout matériel — enregistrement photographique, filmé, vidéo, sonore ou autre, réalisé par tout moyen, représentation visuelle, écrit ou autre — qui est utilisé pour faire de la publicité de services sexuels en contravention de l’article 286.4;
+  - g) tout matériel — enregistrement photographique, filmé, vidéo, sonore ou autre, réalisé par tout moyen, représentation visuelle, écrit ou autre — qui est utilisé pour faire la promotion de la thérapie de conversion ou pour faire de la publicité de thérapie de conversion, en contravention de l’article 320.103. (**illicit material**)
 
-**publicité de thérapie de conversion** Tout matériel — enregistrement photographique, filmé, vidéo, sonore ou autre, réalisé par tout moyen, représentation visuelle ou écrit — qui est utilisé pour faire la promotion de la thérapie de conversion ou pour faire de la publicité de thérapie de conversion, en contravention de l’article 320.103. (**advertisement for conversion therapy**)
+**publicité de services sexuels**[Abrogée, 2026, ch. 19, art. 18]
+
+**publicité de thérapie de conversion**[Abrogée, 2026, ch. 19, art. 18]
 
 **tribunal**
   - a) Dans la province de Québec, la Cour du Québec, la Cour municipale de Montréal et la Cour municipale de Québec;
   - a.1) dans la province d’Ontario, la Cour supérieure de justice;
   - b) dans les provinces du Nouveau-Brunswick, du Manitoba, de la Saskatchewan et d’Alberta, la Cour du Banc de la Reine;
-  - c) dans la province de Terre-Neuve-et-Labrador, la Section de première instance de la Cour suprême;
+  - c) [Abrogé, 2026, ch. 11, art. 5]
   - c.1) [Abrogé, 1992, ch. 51, art. 34]
-  - d) dans les provinces de la Nouvelle-Écosse, de la Colombie-Britannique et de l’Île-du-Prince-Édouard, au Yukon et dans les Territoires du Nord-Ouest, la Cour suprême;
+  - d) dans les provinces de la Nouvelle-Écosse, de la Colombie-Britannique, de l’Île-du-Prince-Édouard et de Terre-Neuve-et-Labrador, au Yukon et dans les Territoires du Nord-Ouest, la Cour suprême;
   - e) au Nunavut, la Cour de justice. (**court**)
 
 <details>
@@ -7809,12 +7939,14 @@ comme s’il s’agissait d’un appel contre une déclaration de culpabilité o
 - L.R. (1985), ch. C-46, art. 164; L.R. (1985), ch. 27 (2^e^ suppl.), art. 10, ch. 40 (4^e^ suppl.), art. 2; 1990, ch. 16, art. 3, ch. 17, art. 9; 1992, ch. 1, art. 58, ch. 51, art. 34; 1993, ch. 46, art. 3; 1997, ch. 18, art. 5; 1998, ch. 30, art. 14; 1999, ch. 3, art. 27; 2002, ch. 7, art. 139, ch. 13, art. 6; 2005, ch. 32, art. 8; 2014, ch. 25, art. 6 et 46, ch. 31, art. 4; 2015, ch. 3, art. 46; 2018, ch. 29, art. 12
 - 2021, ch. 24, art. 1
 - 2024, ch. 23, art. 2
+- 2026, ch. 11, art. 5
+- 2026, ch. 19, art. 18
 
 </details>
 
-### 164.1 Mandat de saisie
+### 164.1 Mandat de saisie — matière emmagasinée au moyen d’un ordinateur
 
-(1) Le juge peut, s’il est convaincu par une dénonciation sous serment qu’il y a des motifs raisonnables de croire qu’il existe une matière — constituant du **matériel d’abus et d’exploitation pédosexuels** au sens de l’article 163.1, un enregistrement voyeuriste, une image intime, de la publicité de services sexuels ou de la publicité de thérapie de conversion, ou des **données informatiques** au sens du paragraphe 342.1(2) qui rendent le matériel d’abus et d’exploitation pédosexuels, l’enregistrement voyeuriste, l’image intime, la publicité de services sexuels ou la publicité de thérapie de conversion accessible — qui est emmagasinée et rendue accessible au moyen d’un **ordinateur** au sens de ce paragraphe, situé dans le ressort du tribunal, ordonner au gardien de l’ordinateur :
+(1) Le juge peut, s’il est convaincu par une dénonciation sous serment qu’il y a des motifs raisonnables de croire qu’il existe une matière constituant soit du matériel illicite, soit des données informatiques qui rendent accessible du matériel illicite qui est emmagasinée et rendue accessible au moyen d’un ordinateur situé dans le ressort du tribunal, ordonner au gardien de l’ordinateur :
 
 - a) de remettre une copie électronique de la matière au tribunal;
 
@@ -7836,7 +7968,11 @@ comme s’il s’agissait d’un appel contre une déclaration de culpabilité o
 
 **Ordonnance**
 
-(5) Si le tribunal est convaincu, selon la prépondérance des probabilités, que la matière constitue du **matériel d’abus et d’exploitation pédosexuels** au sens de l’article 163.1, un enregistrement voyeuriste, une image intime, de la publicité de services sexuels ou de la publicité de thérapie de conversion, ou des **données informatiques** au sens du paragraphe 342.1(2) qui rendent le matériel d’abus et d’exploitation pédosexuels, l’enregistrement voyeuriste, l’image intime, la publicité de services sexuels ou la publicité de thérapie de conversion accessible, il peut ordonner au gardien de l’ordinateur de l’effacer.
+(5) Si le tribunal est convaincu, selon la prépondérance des probabilités, que la matière constitue soit du matériel illicite, soit des données informatiques qui rendent accessible du matériel illicite, il peut ordonner au gardien de l’ordinateur de l’effacer.
+
+**Ordonnance — image intime**
+
+(5.1) Si le matériel illicite est une **image intime**, au sens du paragraphe 162.1(2), à l'égard de laquelle une infraction visée à l'article 162.1 a été commise, le tribunal ordonne au gardien de l’ordinateur d'effacer la matière dans les quarante-huit heures suivant le prononcé de l'ordonnance.
 
 **Destruction de la copie électronique**
 
@@ -7844,15 +7980,19 @@ comme s’il s’agissait d’un appel contre une déclaration de culpabilité o
 
 **Sort de la matière**
 
-(7) Si le tribunal n’est pas convaincu que la matière constitue du **matériel d’abus et d’exploitation pédosexuels** au sens de l’article 163.1, un enregistrement voyeuriste, une image intime, de la publicité de services sexuels ou de la publicité de thérapie de conversion, ou des **données informatiques** au sens du paragraphe 342.1(2) qui rendent le matériel d’abus et d’exploitation pédosexuels, l’enregistrement voyeuriste, l’image intime, la publicité de services sexuels ou la publicité de thérapie de conversion accessible, il doit ordonner que la copie électronique soit remise au gardien de l’ordinateur et mettre fin à l’ordonnance visée à l’alinéa (1)b).
+(7) Si le tribunal n’est pas convaincu que la matière constitue soit du matériel illicite, soit des données informatiques qui rendent accessible du matériel illicite, il doit ordonner que la copie électronique soit remise au gardien de l’ordinateur et mettre fin à l’ordonnance visée à l’alinéa (1)b).
 
 **Application d’autres dispositions**
 
-(8) Les paragraphes 164(6) à (8) s’appliquent, avec les adaptations nécessaires, au présent article.
+(8) Les paragraphes 164(6) et (7) s’appliquent, avec les adaptations nécessaires, au présent article.
 
 **Ordonnance en vigueur**
 
 (9) L’ordonnance rendue en vertu de l’un des paragraphes (5) à (7) n’est pas en vigueur avant l’expiration du délai imparti pour un appel final.
+
+**Définitions**
+
+(10) Au présent article, **données informatiques** et **ordinateur** s’entendent au sens du paragraphe 342.1(2) et **juge**, **matériel illicite** et **tribunal** s’entendent au sens du paragraphe 164(8).
 
 <details>
 <summary>Historical Note</summary>
@@ -7860,6 +8000,7 @@ comme s’il s’agissait d’un appel contre une déclaration de culpabilité o
 - 2002, ch. 13, art. 7; 2005, ch. 32, art. 9; 2014, ch. 25, art. 7 et 46, ch. 31, art. 5
 - 2021, ch. 24, art. 2
 - 2024, ch. 23, art. 3
+- 2026, ch. 19, art. 19
 
 </details>
 
@@ -7998,6 +8139,37 @@ Quiconque commet une infraction visée par l’article 163, 165, 167 ou 168 est 
 
 </details>
 
+### 169.1 Recrutement d’un jeune
+
+(1) Commet une infraction quiconque — se trouvant en situation d’autorité ou de confiance vis-à-vis d’un jeune et sachant qu’il est âgé de moins de dix-huit ans ou ne s’en souciant pas — recrute le jeune en vue de sa participation à une infraction prévue à la présente loi ou à la *Loi réglementant certaines drogues et autres substances* — ou l’encourage ou l’invite à y participer ou lui conseille d’y participer — si le jeune participe subséquemment à cette infraction ou à une infraction y reliée.
+
+**Situation d’autorité ou de confiance**
+
+(2) Pour l’application du paragraphe (1), une personne est considérée comme se trouvant en situation d’autorité ou de confiance vis-à-vis d’un jeune du fait, notamment, qu’elle est âgée de dix-huit ans et plus.
+
+**Moyen de défense irrecevable**
+
+(3) Le fait pour l’accusé de croire que le jeune était âgé d’au moins dix-huit ans ne constitue un moyen de défense contre une accusation fondée sur le paragraphe (1) que s’il a pris des mesures raisonnables pour s’assurer de l’âge du jeune.
+
+**Peine**
+
+(4) Quiconque commet l’infraction prévue au paragraphe (1) est coupable :
+
+- a) soit d’un acte criminel passible d’un emprisonnement maximal de cinq ans;
+
+- b) soit d’une infraction punissable sur déclaration de culpabilité par procédure sommaire.
+
+**Définition de **jeune****
+
+(5) Au présent article, **jeune** s’entend d’une personne âgée de moins de dix-huit ans.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 20
+
+</details>
+
 ### 170 Père, mère ou tuteur qui sert d’entremetteur
 
 Le père, la mère ou le tuteur d’une personne âgée de moins de dix-huit ans qui amène celle-ci à commettre des actes sexuels interdits par la présente loi avec un tiers est coupable d’un acte criminel et passible d’un emprisonnement maximal de quatorze ans, la peine minimale étant de un an.
@@ -8052,17 +8224,22 @@ Le propriétaire, l’occupant, le gérant, l’aide-gérant ou tout autre respo
 
 - a) toute représentation photographique, filmée, vidéo ou autre, réalisée ou non par des moyens mécaniques ou électroniques :
   - (i) soit où figure une personne se livrant ou présentée comme se livrant à une activité sexuelle explicite,
-  - (ii) soit dont la caractéristique dominante est la représentation, dans un but sexuel, des seins, des organes génitaux ou de la région anale d’une personne;
+  - (ii) soit dont la caractéristique dominante est la représentation, dans un but sexuel, des organes sexuels d’une personne;
 
-- b) tout écrit dont la caractéristique dominante est la description, dans un but sexuel, d’une activité sexuelle explicite avec une personne;
+- b) tout écrit dont la caractéristique dominante est la description, dans un but sexuel, d’une activité sexuelle explicite à laquelle participe une personne;
 
-- c) tout enregistrement sonore dont la caractéristique dominante est la description, la présentation ou la simulation, dans un but sexuel, d’une activité sexuelle explicite avec une personne.
+- c) tout enregistrement sonore dont la caractéristique dominante est la description, la présentation ou la simulation, dans un but sexuel, d’une activité sexuelle explicite à laquelle participe une personne.
+
+**Précision**
+
+(6) Il est entendu, que pour l’application du paragraphe (5), la mention d’activité sexuelle comprend celle de la **bestialité**, au sens du paragraphe 160(7).
 
 <details>
 <summary>Historical Note</summary>
 
 - 2012, ch. 1, art. 21; 2014, ch. 25, art. 8; 2015, ch. 23, art. 10
 - 2024, ch. 23, art. 4
+- 2026, ch. 19, art. 21
 
 </details>
 
@@ -8096,7 +8273,7 @@ Le propriétaire, l’occupant, le gérant, l’aide-gérant ou tout autre respo
 
 (1) Commet une infraction quiconque communique par un moyen de télécommunication avec :
 
-- a) une personne âgée de moins de dix-huit ans ou qu’il croit telle, en vue de faciliter la perpétration à son égard d’une infraction visée au paragraphe 153(1), aux articles 155, 163.1, 170, 171 ou 279.011 ou aux paragraphes 279.02(2), 279.03(2), 286.1(2), 286.2(2) ou 286.3(2);
+- a) une personne âgée de moins de dix-huit ans ou qu’il croit telle, en vue de faciliter la perpétration à son égard d’une infraction visée au paragraphe 153(1), aux articles 155, 163.1, 170, 171 ou 279.011 ou aux paragraphes 279.02(2), 279.03(2), 286.1(2), 286.2(2) ou 286.3(2) ou d’une infraction visée à l’article 346 de nature sexuelle ou dans un but sexuel;
 
 - b) une personne âgée de moins de seize ans ou qu’il croit telle, en vue de faciliter la perpétration à son égard d’une infraction visée aux articles 151 ou 152, aux paragraphes 160(3) ou 173(2) ou aux articles 271, 272, 273 ou 280;
 
@@ -8122,6 +8299,7 @@ Le propriétaire, l’occupant, le gérant, l’aide-gérant ou tout autre respo
 <summary>Historical Note</summary>
 
 - 2002, ch. 13, art. 8; 2007, ch. 20, art. 1; 2008, ch. 6, art. 14; 2012, ch. 1, art. 22; 2014, ch. 25, art. 9; 2015, ch. 23, art. 11
+- 2026, ch. 19, art. 22
 
 </details>
 
@@ -8178,17 +8356,18 @@ Le propriétaire, l’occupant, le gérant, l’aide-gérant ou tout autre respo
 
 **Exhibitionnisme**
 
-(2) Toute personne qui, en quelque lieu que ce soit, à des fins d’ordre sexuel, exhibe ses organes génitaux devant une personne âgée de moins de seize ans est coupable :
+(2) Toute personne qui, en quelque lieu que ce soit, dans un but sexuel, exhibe ses organes sexuels devant une personne âgée de moins de seize ans est coupable :
 
-- a) soit d’un acte criminel passible d’un emprisonnement maximal de deux ans, la peine minimale étant de quatre-vingt-dix jours;
+- a) soit d’un acte criminel passible d’un emprisonnement maximal de dix ans, la peine minimale étant de quatre-vingt-dix jours;
 
-- b) soit d’une infraction punissable sur déclaration de culpabilité par procédure sommaire et passible d’un emprisonnement maximal de six mois, la peine minimale étant de trente jours.
+- b) soit d’une infraction punissable sur déclaration de culpabilité par procédure sommaire et passible d’un emprisonnement maximal de deux ans moins un jour, la peine minimale étant de trente jours.
 
 <details>
 <summary>Historical Note</summary>
 
 - L.R. (1985), ch. C-46, art. 173; L.R. (1985), ch. 19 (3^e^ suppl.), art. 7; 2008, ch. 6, art. 54; 2010, ch. 17, art. 2; 2012, ch. 1, art. 23
 - 2019, ch. 25, art. 58
+- 2026, ch. 19, art. 23
 
 </details>
 
@@ -8408,10 +8587,13 @@ Les définitions qui suivent s’appliquent à la présente partie.
     - (xxv) l’article 139 (entrave à la justice),
     - (xxvi) l’article 144 (bris de prison),
     - (xxvii) le paragraphe 145(1) (évasion, etc.),
+    - (xxvii.01) le paragraphe 160(3.1) (représentation d’un acte de bestialité),
     - (xxvii.1) l’article 162 (voyeurisme),
-    - (xxvii.2) l’article 162.1 (image intime),
+    - (xxvii.2) le paragraphe 162.1(1) (image intime – publication, etc.),
+    - (xxvii.3) le paragraphe 162.1(1.1) (image intime – menace de publier, etc.),
     - (xxviii) le paragraphe 163(1) (matériel obscène),
     - (xxix) l’article 163.1 (matériel d’abus et d’exploitation pédosexuels),
+    - (xxix.01) l’article 169.1 (recrutement d’un jeune),
     - (xxix.1) l’article 170 (père, mère ou tuteur qui sert d’entremetteur),
     - (xxix.2) l’article 171 (maître de maison qui permet des actes sexuels interdits),
     - (xxix.3) l’article 171.1 (rendre accessible à un enfant du matériel sexuellement explicite),
@@ -8426,6 +8608,7 @@ Les définitions qui suivent s’appliquent à la présente partie.
     - (xxxix) l’article 235 (meurtre),
     - (xxxix.1) l’article 244 (décharger une arme à feu avec une intention particulière),
     - (xxxix.2) l’article 244.2 (décharger une arme à feu avec insouciance),
+    - (xxxix.3) l’article 264 (harcèlement criminel),
     - (xl) l’article 264.1 (menaces),
     - (xli) l’article 267 (agression armée ou infliction de lésions corporelles),
     - (xlii) l’article 268 (voies de fait graves),
@@ -8483,6 +8666,7 @@ Les définitions qui suivent s’appliquent à la présente partie.
     - (lxx.3) l’article 403 (fraude à l’identité),
     - (lxxi) l’article 423.1 (intimidation d’une personne associée au système judiciaire ou d’un journaliste),
     - (lxxi.1) l’article 423.2 (intimidation — services de santé),
+    - (lxxi.2) l’article 423.3 (intimidation — bâtiment servant au culte religieux, etc.),
     - (lxxii) l’article 424 (menaces de commettre une infraction contre une personne jouissant d’une protection internationale),
     - (lxxii.1) l’article 424.1 (menaces contre le personnel des Nations Unies ou le personnel associé),
     - (lxxiii) l’article 426 (commissions secrètes),
@@ -8585,6 +8769,8 @@ Est également visée par la présente définition toute autre infraction dont i
 - 2024, ch. 16, art. 62
 - 2024, ch. 17, art. 368
 - 2024, ch. 23, art. 5
+- 2026, ch. 15, art. 2
+- 2026, ch. 19, art. 24
 
 </details>
 
@@ -9089,11 +9275,11 @@ si l’urgence de la situation exige que l’interception de communications priv
 
 - b) dans la province de Québec, le juge en chef de la Cour supérieure;
 
-- c) dans les provinces de la Nouvelle-Écosse, de la Colombie-Britannique et de l’Île-du-Prince-Édouard, au Yukon et dans les Territoires du Nord-Ouest, le juge en chef de la Cour suprême;
+- c) dans les provinces de la Nouvelle-Écosse, de la Colombie-Britannique, de l’Île-du-Prince-Édouard et de Terre-Neuve-et-Labrador, au Yukon et dans les Territoires du Nord-Ouest, le juge en chef de la Cour suprême;
 
 - d) dans les provinces du Nouveau-Brunswick, du Manitoba, de la Saskatchewan et d’Alberta, le juge en chef de la Cour du Banc de la Reine;
 
-- e) dans la province de Terre-Neuve-et-Labrador, le juge en chef de la Cour suprême, Section de première instance;
+- e) [Abrogé, 2026, ch. 11, art. 6]
 
 - f) au Nunavut, le juge en chef de la Cour de justice du Nunavut.
 
@@ -9109,6 +9295,7 @@ si l’urgence de la situation exige que l’interception de communications priv
 <summary>Historical Note</summary>
 
 - L.R. (1985), ch. C-46, art. 188; L.R. (1985), ch. 27 (1^er^ suppl.), art. 25 et 185(F), ch. 27 (2^e^ suppl.), art. 10; 1990, ch. 17, art. 10; 1992, ch. 1, art. 58, ch. 51, art. 35; 1993, ch. 40, art. 8; 1999, ch. 3, art. 28; 2002, ch. 7, art. 140; 2005, ch. 10, art. 34; 2014, ch. 31, art. 11; 2015, ch. 3, art. 47; 2017, ch. 33, art. 255
+- 2026, ch. 11, art. 6
 
 </details>
 
@@ -10461,6 +10648,8 @@ L’homicide coupable est un meurtre dans l’un ou l’autre des cas suivants 
 
 (3) Sans que soit limitée la portée générale du paragraphe (2), est assimilé au meurtre au premier degré quant aux parties intéressées, le meurtre commis à la suite d’une entente dont la contrepartie matérielle, notamment financière, était proposée ou promise en vue d’en encourager la perpétration ou la complicité par assistance ou fourniture de conseils.
 
+(3.1) [Abrogé, 2026, ch. 12, art. 17]
+
 **Meurtre d’un officier de police, etc.**
 
 (4) Est assimilé au meurtre au premier degré le meurtre, dans l’exercice de ses fonctions :
@@ -10487,9 +10676,21 @@ L’homicide coupable est un meurtre dans l’un ou l’autre des cas suivants 
 
 - f) l’article 279.1 (prise d’otage).
 
+**Féminicide, notamment d’une partenaire intime, et autres circonstances graves**
+
+(5.1) Indépendamment de toute préméditation, le meurtre que commet une personne est assimilé à un meurtre au premier degré lorsque celle-ci cause la mort :
+
+- a) si la victime est son partenaire intime, en adoptant ou après avoir adopté un schéma de comportement contrôlant ou coercitif avec l’intention de faire croire à la victime que sa sécurité physique ou psychologique est en danger;
+
+- b) en exerçant un contrôle, une direction ou une influence sur les mouvements de la victime avec l’intention de l’exploiter au sens de l’article 279.04;
+
+- c) en commettant ou en tentant de commettre une infraction de nature sexuelle ou dans un but sexuel;
+
+- d) en étant motivée par de la haine fondée sur la couleur, la race, la religion, l’origine nationale ou ethnique, l’âge, le sexe, l’orientation sexuelle, l’identité ou l’expression de genre ou la déficience mentale ou physique.
+
 **Harcèlement criminel**
 
-(6) Indépendamment de toute préméditation, le meurtre que commet une personne est assimilé à un meurtre au premier degré lorsque celle-ci cause la mort en commettant ou en tentant de commettre une infraction prévue à l’article 264 alors qu’elle avait l’intention de faire craindre à la personne assassinée pour sa sécurité ou celle d’une de ses connaissances.
+(6) Indépendamment de toute préméditation, le meurtre que commet une personne est assimilé à un meurtre au premier degré lorsque celle-ci cause la mort en commettant ou en tentant de commettre une infraction prévue à l’article 264 (harcèlement criminel) avec l’intention de faire croire à la victime que sa sécurité physique ou psychologique ou celle d’une de ses connaissances est en danger.
 
 **Meurtre : activité terroriste**
 
@@ -10515,6 +10716,9 @@ L’homicide coupable est un meurtre dans l’un ou l’autre des cas suivants 
 <summary>Historical Note</summary>
 
 - L.R. (1985), ch. C-46, art. 231; L.R. (1985), ch. 27 (1^er^ suppl.), art. 7, 35, 40 et 185(F), ch. 1 (4^e^ suppl.), art. 18(F); 1997, ch. 16, art. 3, ch. 23, art. 8; 2001, ch. 32, art. 9, ch. 41, art. 9; 2009, ch. 22, art. 5
+- 2026, ch. 12, art. 1
+- 2026, ch. 12, art. 17
+- 2026, ch. 19, art. 25
 
 </details>
 
@@ -10586,16 +10790,31 @@ L’homicide coupable qui n’est pas un meurtre ni un infanticide constitue un 
 
 ### 236 Punition de l’homicide involontaire coupable
 
-Quiconque commet un homicide involontaire coupable est coupable d’un acte criminel passible :
+(1) Quiconque commet un homicide involontaire coupable est coupable d’un acte criminel passible :
 
 - a) s’il y a usage d’une arme à feu lors de la perpétration de l’infraction, de l’emprisonnement à perpétuité, la peine minimale étant de quatre ans;
 
 - b) dans les autres cas, de l’emprisonnement à perpétuité.
 
+**Féminicide, notamment d’une partenaire intime, et autres circonstances graves**
+
+(2) Le tribunal qui détermine la peine à infliger à l’égard d’une infraction d’homicide involontaire coupable est tenu d’envisager d’infliger l’emprisonnement à perpétuité si la personne a commis l’infraction, selon le cas :
+
+- a) si la victime est son partenaire intime, en adoptant ou après avoir adopté un schéma de comportement contrôlant ou coercitif avec l’intention de faire croire à la victime que sa sécurité physique ou psychologique est en danger;
+
+- b) en exerçant un contrôle, une direction ou une influence sur les mouvements de la victime avec l’intention de l’exploiter au sens de l’article 279.04;
+
+- c) en commettant ou en tentant de commettre une infraction de nature sexuelle ou dans un but sexuel;
+
+- d) en étant motivée par de la haine fondée sur la couleur, la race, la religion, l’origine nationale ou ethnique, l’âge, le sexe, l’orientation sexuelle, l’identité ou l’expression de genre ou la déficience mentale ou physique.
+
 <details>
 <summary>Historical Note</summary>
 
 - L.R. (1985), ch. C-46, art. 236; 1995, ch. 39, art. 142
+- 2026, ch. 12, art. 1.1
+- 2026, ch. 12, art. 18
+- 2026, ch. 19, art. 26
 
 </details>
 
@@ -11425,21 +11644,62 @@ Est coupable d’un acte criminel passible d’un emprisonnement maximal de dix 
 
 </details>
 
+### 263.1 Violence contre un partenaire intime
+
+(1) Quiconque commet une infraction (appelée « infraction incluse » au présent article) avec usage, tentative ou menace de violence contre son partenaire intime est coupable :
+
+- a) soit d’un acte criminel passible de la peine prévue au paragraphe (3);
+
+- b) soit d’une infraction punissable sur déclaration de culpabilité par procédure sommaire.
+
+**Restriction**
+
+(2) Aucune poursuite ne peut être intentée au titre du paragraphe (1) :
+
+- a) par mise en accusation si l’infraction incluse ne peut être poursuivie que par procédure sommaire;
+
+- b) par procédure sommaire si l’infraction incluse ne peut être poursuivie que par mise en accusation;
+
+**Peines**
+
+(3) Quiconque est déclaré coupable de l’acte criminel prévu au paragraphe (1) encourt une peine maximale d’emprisonnement :
+
+- a) de cinq ans, dans le cas où la peine maximale d’emprisonnement pour l’infraction incluse est de deux à cinq ans moins un jour;
+
+- b) de dix ans, dans le cas où la peine maximale d’emprisonnement pour l’infraction incluse est de cinq à dix ans moins un jour;
+
+- c) de quatorze ans, dans le cas où la peine maximale d’emprisonnement pour l’infraction incluse est de dix à quatorze ans moins un jour;
+
+- d) à perpétuité, dans le cas où la peine maximale d’emprisonnement pour l’infraction incluse est de quatorze ans à la perpétuité.
+
+**Dispositions applicables**
+
+(4) Sous réserve des alinéas (1)a) et b) et des paragraphes (2) et (3), toute disposition de la présente loi ou de toute autre loi fédérale — y compris toute disposition concernant la procédure, les ordonnances ou les conséquences — qui aurait été applicable à l’égard de l’infraction incluse s’applique à l’égard d’une infraction prévue au paragraphe (1).
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 12, art. 2
+
+</details>
+
 ### 264 Harcèlement criminel
 
-(1) Il est interdit, sauf autorisation légitime, d’agir à l’égard d’une personne sachant qu’elle se sent harcelée ou sans se soucier de ce qu’elle se sente harcelée si l’acte en question a pour effet de lui faire raisonnablement craindre — compte tenu du contexte — pour sa sécurité ou celle d’une de ses connaissances.
+(1) Commet une infraction quiconque, sauf autorisation légitime, commet un acte interdit à l’égard d’une personne soit avec l’intention de la harceler, soit en sachant ou sans se soucier qu’il pourrait la harceler, dans le cas où il est raisonnable de s’attendre, compte tenu du contexte, à ce que l’acte fasse croire à cette personne que sa sécurité, ou celle d’une de ses connaissances, est en danger.
 
 **Actes interdits**
 
-(2) Constitue un acte interdit aux termes du paragraphe (1), le fait, selon le cas, de :
+(2) Sont interdits aux termes du paragraphe (1), les actes ci-après accomplis, en personne ou par tout moyen, notamment un moyen de télécommunication :
 
 - a) suivre cette personne ou une de ses connaissances de façon répétée;
+
+- a.1) surveiller la localisation, les mouvements, les actions ou les interactions sociales de cette personne ou d’une de ses connaissances;
 
 - b) communiquer de façon répétée, même indirectement, avec cette personne ou une de ses connaissances;
 
 - c) cerner ou surveiller sa maison d’habitation ou le lieu où cette personne ou une de ses connaissances réside, travaille, exerce son activité professionnelle ou se trouve;
 
-- d) se comporter d’une manière menaçante à l’égard de cette personne ou d’un membre de sa famille.
+- d) se comporter d’une manière menaçante à l’égard de cette personne, d’une de ses connaissances ou de tout animal qu'elle connaît.
 
 **Peine**
 
@@ -11453,7 +11713,7 @@ Est coupable d’un acte criminel passible d’un emprisonnement maximal de dix 
 
 (4) Le tribunal qui détermine la peine à infliger à une personne déclarée coupable d’une infraction prévue au présent article est tenu de considérer comme circonstance aggravante le fait que cette personne, en commettant l’infraction, enfreignait :
 
-- a) une condition d’une ordonnance rendue en vertu de l’article 161 ou une condition d’un engagement contracté dans le cadre des articles 810, 810.1 ou 810.2;
+- a) une condition d’une ordonnance rendue en vertu de l’article 161 ou une condition d’un engagement contracté dans le cadre des articles 810, 810.03, 810.1 ou 810.2;
 
 - b) une condition d’une ordonnance rendue, d’un engagement contracté ou d’une promesse remise au titre de la common law ou en vertu de la présente loi, d’une autre loi fédérale ou d’une loi provinciale, qui a des effets semblables à ceux de l’ordonnance ou de l’engagement visé à l’alinéa a).
 
@@ -11461,11 +11721,16 @@ Est coupable d’un acte criminel passible d’un emprisonnement maximal de dix 
 
 (5) Dans la détermination de la peine, le tribunal qui décide de ne pas tenir compte de la circonstance aggravante prévue au paragraphe (4) est tenu de motiver sa décision.
 
+**Précision**
+
+(6) Il est entendu que, pour l’application du présent article, la sécurité d’une personne vise également sa sécurité psychologique.
+
 <details>
 <summary>Historical Note</summary>
 
 - L.R. (1985), ch. C-46, art. 264; L.R. (1985), ch. 27 (1^er^ suppl.), art. 37; 1993, ch. 45, art. 2; 1997, ch. 16, art. 4, ch. 17, art. 9; 2002, ch. 13, art. 10
 - 2019, ch. 25, art. 91
+- 2026, ch. 19, art. 27
 
 </details>
 
@@ -11633,15 +11898,15 @@ Quiconque cause illégalement des lésions corporelles à une personne est coupa
 
 </details>
 
-### 269.01 Circonstance aggravante — voies de fait contre un conducteur de véhicule de transport en commun
+### 269.01 Circonstance aggravante — voies de fait contre un employé des services de transport en commun
 
-(1) Le tribunal qui détermine la peine à infliger à l’égard d’une infraction prévue à l’alinéa 264.1(1)a) ou à l’un des articles 266 à 269 est tenu de considérer comme circonstance aggravante le fait que la victime est le conducteur d’un véhicule de transport en commun qui exerçait cette fonction au moment de la perpétration de l’infraction.
+(1) Le tribunal qui détermine la peine à infliger à l’égard d’une infraction prévue à l’alinéa 264.1(1)a) ou à l’un des articles 266 à 269 est tenu de considérer comme circonstance aggravante le fait que la victime est un employé des services de transport en commun qui exerçait ses fonctions au moment de la perpétration de l’infraction.
 
 **Définitions**
 
 (2) Les définitions qui suivent s’appliquent au présent article.
 
-**conducteur de véhicule de transport en commun** Personne qui conduit un véhicule servant à la prestation au public de services de transport de passagers; y est assimilé le conducteur d’autobus scolaire. (**public transit operator**)
+**employé des services de transport en commun** Personne qui travaille, y compris à titre d’agent contractuel, pour une organisation qui fournit au public des services de transport de passagers. (**public transit employee**)
 
 **véhicule** S’entend notamment d’un autobus, d’un véhicule de transport adapté, d’un taxi agréé, d’un train, d’un métro, d’un tramway et d’un traversier. (**vehicle**)
 
@@ -11649,6 +11914,7 @@ Quiconque cause illégalement des lésions corporelles à une personne est coupa
 <summary>Historical Note</summary>
 
 - 2015, ch. 1, art. 1
+- 2026, ch. 11, art. 6.1
 
 </details>
 
@@ -11792,12 +12058,13 @@ Quiconque commet une agression sexuelle est coupable :
 
 - a) soit d’un acte criminel passible d’un emprisonnement maximal de dix ans ou, si le plaignant est âgé de moins de seize ans, d’un emprisonnement maximal de quatorze ans, la peine minimale étant de un an;
 
-- b) soit d’une infraction punissable sur déclaration de culpabilité par procédure sommaire et passible d’un emprisonnement maximal de dix-huit mois ou, si le plaignant est âgé de moins de seize ans, d’un emprisonnement maximal de deux ans moins un jour, la peine minimale étant de six mois.
+- b) soit d’une infraction punissable sur déclaration de culpabilité par procédure sommaire et passible d’un emprisonnement maximal de deux ans moins un jour ou, si le plaignant est âgé de moins de seize ans, d’un emprisonnement maximal de deux ans moins un jour, la peine minimale étant de six mois.
 
 <details>
 <summary>Historical Note</summary>
 
 - L.R. (1985), ch. C-46, art. 271; L.R. (1985), ch. 19 (3^e^ suppl.), art. 10; 1994, ch. 44, art. 19; 2012, ch. 1, art. 25; 2015, ch. 23, art. 14
+- 2026, ch. 19, art. 29
 
 </details>
 
@@ -12006,9 +12273,11 @@ Les règles de preuve qui concernent la plainte spontanée sont abolies à l’�
 
 </details>
 
-### 276 Preuve concernant le comportement sexuel du plaignant
+#### Admissibilité — preuve d’activité sexuelle
 
-(1) Dans les poursuites pour une infraction prévue aux articles 151, 152, 153, 153.1 ou 155, aux paragraphes 160(2) ou (3) ou aux articles 170, 171, 172, 173, 271, 272 ou 273, la preuve de ce que le plaignant a eu une activité sexuelle avec l’accusé ou un tiers est inadmissible pour permettre de déduire du caractère sexuel de cette activité qu’il est :
+### 276 Preuve concernant l’activité sexuelle du plaignant
+
+(1) Dans les poursuites pour une infraction prévue aux articles 151, 152, 153, 153.1 ou 155, aux paragraphes 160(2) ou (3) ou aux articles 170, 171, 172, 173, 271, 272 ou 273, ou pour toute autre infraction prévue par la présente loi, ou par toute autre loi fédérale, qui est de nature sexuelle ou qui est commise dans un but sexuel, la preuve que le plaignant a eu une activité sexuelle avec l’accusé ou un tiers est inadmissible pour permettre de déduire du caractère sexuel de cette activité qu’il est :
 
 - a) soit plus susceptible d’avoir consenti à l’activité à l’origine de l’accusation;
 
@@ -12016,15 +12285,11 @@ Les règles de preuve qui concernent la plainte spontanée sont abolies à l’�
 
 **Conditions de l’admissibilité**
 
-(2) Dans les poursuites visées au paragraphe (1), l’accusé ou son représentant ne peut présenter de preuve de ce que le plaignant a eu une activité sexuelle autre que celle à l’origine de l’accusation sauf si le juge, le juge de la cour provinciale ou le juge de paix décide, conformément aux articles 278.93 et 278.94, à la fois :
+(2) Dans les poursuites visées au paragraphe (1), la preuve que le plaignant a eu une activité sexuelle avec l’accusé ou un tiers autre que celle à l’origine de l’accusation ne peut être présentée sauf si le juge, le juge de la cour provinciale ou le juge de paix décide, conformément aux articles 276.01, 276.02, 276.06, 276.1, 278.3 ou 278.35, selon le cas, que cette preuve n’est pas présentée afin de permettre les déductions visées au paragraphe (1), qu’elle est en rapport avec un élément de la cause, qu’elle porte sur des cas particuliers d’activité sexuelle, et :
 
-- a) que cette preuve n’est pas présentée afin de permettre les déductions visées au paragraphe (1);
+- a) lorsque l’accusé ou son représentant souhaite présenter la preuve, que cette preuve a une valeur probante importante et que le risque d’effet préjudiciable à la bonne administration de la justice qu’elle présente ne l’emporte pas sensiblement sur cette valeur probante;
 
-- b) que cette preuve est en rapport avec un élément de la cause;
-
-- c) que cette preuve porte sur des cas particuliers d’activité sexuelle;
-
-- d) que le risque d’effet préjudiciable à la bonne administration de la justice de cette preuve ne l’emporte pas sensiblement sur sa valeur probante.
+- b) lorsque le poursuivant ou son représentant souhaite présenter la preuve, que le risque d’effet préjudiciable à la bonne administration de la justice de cette preuve ne l’emporte pas sur sa valeur probante.
 
 **Facteurs à considérer**
 
@@ -12048,19 +12313,340 @@ Les règles de preuve qui concernent la plainte spontanée sont abolies à l’�
 
 **Précision**
 
-(4) Il est entendu que, pour l’application du présent article, **activité sexuelle** s’entend notamment de toute communication à des fins d’ordre sexuel ou dont le contenu est de nature sexuelle.
+(4) Il est entendu que, pour l’application du présent article, **activité sexuelle** s’entend notamment de toute communication effectuée dans un but sexuel ou dont le contenu est de nature sexuelle.
+
+**Précision**
+
+(5) Il est entendu que, pour l’application du présent article, la preuve d’activité sexuelle s’entend notamment de la preuve concernant l’inactivité sexuelle.
 
 <details>
 <summary>Historical Note</summary>
 
 - L.R. (1985), ch. C-46, art. 276; L.R. (1985), ch. 19 (3^e^ suppl.), art. 12; 1992, ch. 38, art. 2; 2002, ch. 13, art. 13; 2018, ch. 29, art. 21
 - 2019, ch. 25, art. 100
+- 2026, ch. 19, art. 31
 
 </details>
 
-### 276.1
+#### Procédure pour l’accusé
 
-[Abrogé, 2018, ch. 29, art. 22]
+### 276.01 Demande d’audience
+
+(1) L’accusé ou son représentant peut demander au juge, au juge de la cour provinciale ou au juge de paix de tenir une audience conformément à l’article 276.02 en vue de décider si la preuve est admissible au titre du paragraphe 276(2).
+
+**Forme et contenu**
+
+(2) La demande d’audience est formulée par écrit et il doit y être joint un affidavit qui énonce toutes précisions utiles au sujet de la preuve en cause et le rapport de celle-ci avec un élément de la cause; une copie de la demande et de l’affidavit est donnée au poursuivant et est déposée auprès du greffier du tribunal.
+
+**Exclusion du jury et du public**
+
+(3) Le jury et le public sont exclus de l’audition de la demande.
+
+**Audience**
+
+(4) Une fois convaincu que la demande a été établie conformément au paragraphe (2), qu’une copie en a été donnée au poursuivant et déposée auprès du greffier du tribunal au moins soixante jours auparavant, ou dans le délai inférieur autorisé par lui dans l’intérêt de la justice, et qu’il y a des possibilités que la preuve en cause soit admissible, le juge, le juge de la cour provinciale ou le juge de paix accorde la demande et tient l’audience prévue à l’article 276.02 pour décider de l’admissibilité de la preuve au titre du paragraphe 276(2).
+
+**Copie au plaignant**
+
+(5) Si le juge, le juge de la cour provinciale ou le juge de paix accorde la demande et accepte de tenir l’audience, l’accusé fait en sorte qu’une copie de la demande est donnée au plaignant par une personne autre que lui-même.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 32
+
+</details>
+
+### 276.02 Audience — exclusion du jury et du public
+
+(1) Le jury et le public sont exclus de l’audience tenue pour décider de l’admissibilité de la preuve au titre du paragraphe 276(2).
+
+**Non-contraignabilité**
+
+(2) Le plaignant peut comparaître et présenter ses arguments à l’audience, mais ne peut être contraint à témoigner.
+
+**Droit à un avocat**
+
+(3) Le juge, le juge de la cour provinciale ou le juge de paix est tenu d’aviser dans les meilleurs délais le plaignant qui participe à l’audience de son droit d’être représenté par un avocat.
+
+**Décision et motifs**
+
+(4) Le juge, le juge de la cour provinciale ou le juge de paix rend une décision, qu’il est tenu de motiver, à la suite de l’audience sur l’admissibilité de tout ou partie de la preuve au titre du paragraphe 276(2), en précisant les points suivants :
+
+- a) les éléments de la preuve retenus;
+
+- b) ceux des facteurs mentionnés au paragraphe 276(3) ayant fondé sa décision;
+
+- c) la façon dont tout ou partie de la preuve à admettre est en rapport avec un élément de la cause.
+
+**Forme**
+
+(5) Les motifs de la décision sont à porter dans le procès-verbal des débats ou, à défaut, donnés par écrit.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 32
+
+</details>
+
+### 276.03 Publication interdite
+
+(1) Il est interdit de publier ou de diffuser de quelque façon que ce soit :
+
+- a) le contenu de la demande présentée en vertu du paragraphe 276.01(1);
+
+- b) tout ce qui a été dit ou déposé à l’occasion de l’examen de cette demande ou à l’audience prévue à l’article 276.02;
+
+- c) la décision rendue sur la demande d’audience au titre du paragraphe 276.01(4), sauf si le juge, le juge de la cour provinciale ou le juge de paix rend une ordonnance en autorisant la publication ou la diffusion après avoir pris en considération le droit du plaignant à la vie privée et l’intérêt de la justice;
+
+- d) la décision et les motifs mentionnés au paragraphe 276.02(4), sauf si la preuve est déclarée admissible ou si le juge, le juge de la cour provinciale ou le juge de paix rend une ordonnance en autorisant la publication ou la diffusion après avoir pris en considération le droit du plaignant à la vie privée et l’intérêt de la justice.
+
+**Restriction**
+
+(1.1) Le paragraphe (1) ne s’applique pas dans l’un ou l’autre des cas suivants :
+
+- a) la communication de renseignements mentionnés aux alinéas (1)a) à d) est faite dans le cours de l’administration de la justice si la communication ne vise pas à renseigner la collectivité;
+
+- b) les renseignements mentionnés à ces alinéas sont communiqués par le plaignant ou un témoin dans tout forum et pour quelque fin et concernent cette personne ou ses détails, et la communication n’a pas été faite pour révéler, intentionnellement ou avec insouciance, l’identité de toute autre personne dont l’identité est protégée par le présent article, ou des détails qui pourraient permettre d’en établir l’identité;
+
+- c) la communication de renseignements mentionnés à ces alinéas est faite par le plaignant ou un témoin si la communication ne vise pas à faire connaître les renseignements au public, notamment lorsque la communication est faite à un professionnel du droit, à un professionnel de la santé ou à une personne dans une relation de confiance avec le plaignant ou le témoin.
+
+**Infraction**
+
+(2) Quiconque contrevient au paragraphe (1) commet une infraction punissable sur déclaration de culpabilité par procédure sommaire.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 32
+
+</details>
+
+### 276.04 Instructions au jury — utilisation de la preuve
+
+Au procès, le juge donne des instructions au jury quant à l’utilisation que celui-ci peut faire ou non de la preuve admise au titre du paragraphe 276.02(4).
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 32
+
+</details>
+
+### 276.05 Appel
+
+Pour l’application des articles 675 et 676, la décision rendue au titre du paragraphe 276.02(4) est réputée être une question de droit.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 32
+
+</details>
+
+#### Procédure pour le poursuivant
+
+### 276.06 Demande
+
+(1) Le poursuivant peut demander au juge, au juge de la cour provinciale ou au juge de paix de décider si la preuve est admissible au titre du paragraphe 276(2).
+
+**Forme et contenu**
+
+(2) La demande est formulée par écrit et énonce toutes précisions utiles au sujet de la preuve en cause et le rapport de celle-ci avec un élément de la cause.
+
+**Précision**
+
+(3) La demande n’a pas à être appuyée par un affidavit ou un témoignage de vive voix du plaignant ou d’une autre personne ayant connaissance du passé sexuel du plaignant, par des transcriptions de l’enquête préliminaire, ni par des déclarations sous serment à la police.
+
+**Copie de la demande**
+
+(4) Une copie de la demande est donnée à l’accusé et déposée auprès du greffier du tribunal au moins soixante jours avant l’audience, ou dans le délai inférieur autorisé par le juge, le juge de la cour provinciale ou le juge de paix, dans l’intérêt de la justice.
+
+**Exclusion du jury et du public**
+
+(5) Le jury et le public sont exclus de l’audience.
+
+**Non-contraignabilité**
+
+(6) Le plaignant ne peut être contraint à témoigner.
+
+**Décision et motifs**
+
+(7) Le juge, le juge de la cour provinciale ou le juge de paix rend une décision, qu’il est tenu de motiver, à la suite de l’audience sur l’admissibilité de tout ou partie de la preuve au titre du paragraphe 276(2), en précisant les points suivants :
+
+- a) les éléments de la preuve retenus;
+
+- b) ceux des facteurs mentionnés au paragraphe 276(3) ayant fondé sa décision;
+
+- c) la façon dont tout ou partie de la preuve à admettre est en rapport avec un élément de la cause.
+
+**Forme**
+
+(8) Les motifs de la décision sont à porter dans le procès-verbal des débats ou, à défaut, donnés par écrit.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 32
+
+</details>
+
+### 276.07 Publication interdite
+
+(1) Il est interdit de publier ou de diffuser de quelque façon que ce soit :
+
+- a) le contenu de la demande présentée en vertu du paragraphe 276.06(1);
+
+- b) tout ce qui a été dit ou déposé à l’occasion de l’examen de cette demande ou à l’audience prévue à l’article 276.06;
+
+- c) la décision et les motifs mentionnés au paragraphe 276.06(7), sauf si la preuve est déclarée admissible ou si le juge, le juge de la cour provinciale ou le juge de paix rend une ordonnance en autorisant la publication ou la diffusion après avoir pris en considération le droit du plaignant à la vie privée et l’intérêt de la justice.
+
+**Restriction**
+
+(1.1) Le paragraphe (1) ne s’applique pas dans l’un ou l’autre des cas suivants :
+
+- a) la communication de renseignements mentionnés aux alinéas (1)a) à c) est faite dans le cours de l’administration de la justice si la communication ne vise pas à renseigner la collectivité;
+
+- b) les renseignements mentionnés à ces alinéas sont communiqués par le plaignant ou un témoin dans tout forum et pour quelque fin et concernent cette personne ou ses détails, et la communication n’a pas été faite pour révéler, intentionnellement ou avec insouciance, l’identité de toute autre personne dont l’identité est protégée par le présent article, ou des détails qui pourraient permettre d’en établir l’identité;
+
+- c) la communication de renseignements mentionnés à ces alinéas est faite par le plaignant ou un témoin si la communication ne vise pas à faire connaître les renseignements au public, notamment lorsque la communication est faite à un professionnel du droit, à un professionnel de la santé ou à une personne dans une relation de confiance avec le plaignant ou le témoin.
+
+**Infraction**
+
+(2) Quiconque contrevient au paragraphe (1) commet une infraction punissable sur déclaration de culpabilité par procédure sommaire.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 32
+
+</details>
+
+### 276.08 Instructions au jury — utilisation de la preuve
+
+Au procès, le juge donne des instructions au jury quant à l’utilisation que celui-ci peut faire ou non de la preuve admise au titre du paragraphe 276.06(7).
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 32
+
+</details>
+
+### 276.09 Appel
+
+Pour l’application des articles 675 et 676, la décision rendue au titre du paragraphe 276.06(7) est réputée être une question de droit.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 32
+
+</details>
+
+#### Demandes conjointes
+
+### 276.1 Demande conjointe d’admissibilité — preuve d’activité sexuelle
+
+(1) Le poursuivant, l’accusé et le plaignant peuvent présenter une demande conjointe au juge, au juge de la cour provinciale ou au juge de paix pour qu’il prenne une décision sur l’admissibilité au titre du paragraphe 276(2) d’un élément de preuve visé au paragraphe 276(1), sans la tenue de l’audience prévue à l’article 276.02.
+
+**Forme et contenu**
+
+(2) La demande qui est formulée par écrit et signée par les demandeurs, énonce toutes précisions utiles au sujet de la preuve en cause et contient les renseignements suivants :
+
+- a) le rapport de la preuve avec un élément de la cause;
+
+- b) la façon dont les conditions d’admissibilité prévues au paragraphe 276(2) sont remplies;
+
+- c) tout renseignement que les parties estiment utile pour que le juge, le juge de la cour provinciale ou le juge de paix puisse prendre en considération les facteurs prévus au paragraphe 276(3).
+
+**Copie au greffier**
+
+(3) Une copie de la demande est déposée auprès du greffier du tribunal au moins soixante jours avant le procès.
+
+**Décision et motifs**
+
+(4) Le juge, le juge de la cour provinciale ou le juge de paix examine la demande en l’absence des demandeurs, sans tenir d’audience. Au plus tard trente jours après la date à laquelle la demande est présentée, il rend une décision qu’il est tenu de motiver sur l’admissibilité de tout ou d’une partie de la preuve au titre du paragraphe 276(2), en précisant les points suivants :
+
+- a) les éléments de la preuve retenus;
+
+- b) ceux des facteurs mentionnés au paragraphe 276(3) ayant fondé sa décision;
+
+- c) la façon dont tout ou partie de la preuve à admettre est en rapport avec un élément de la cause.
+
+**Approbation de la demande ou tenue d’une audience**
+
+(5) Si le juge, le juge de la cour provinciale ou le juge de paix est convaincu que la preuve d’activité sexuelle est admissible en vertu du paragraphe 276(2), compte tenu des facteurs mentionnés au paragraphe 276(3), il accorde la demande. S’il ne l’est pas, il tient l’audience prévue à l’article 276.02 pour décider de l’admissibilité de la preuve au titre du paragraphe 276(2).
+
+**Utilisation de la preuve**
+
+(6) Le juge, le juge de la cour provinciale ou le juge de paix qui accorde la demande donne des instructions aux demandeurs quant à l’utilisation que ceux-ci peuvent faire ou non de la preuve.
+
+**Précision**
+
+(7) Il est entendu que le plaignant a le droit d'être représenté par un avocat.
+
+<details>
+<summary>Historical Note</summary>
+
+- 1992, ch. 38, art. 2; 2018, ch. 29, art. 22
+- 2026, ch. 19, art. 32
+
+</details>
+
+### 276.11 Publication interdite
+
+(1) Il est interdit de publier ou de diffuser de quelque façon que ce soit :
+
+- a) le contenu de la demande présentée en vertu du paragraphe 276.1(1);
+
+- b) tout ce qui a été dit ou déposé à l’occasion de l’examen de cette demande;
+
+- c) la décision et les motifs mentionnés à l’article 276.1, sauf si la preuve est déclarée admissible ou si le juge, le juge de la cour provinciale ou le juge de paix rend une ordonnance en autorisant la publication ou la diffusion après avoir pris en considération le droit du plaignant à la vie privée et l’intérêt de la justice.
+
+**Restriction**
+
+(1.1) Le paragraphe (1) ne s’applique pas dans l’un ou l’autre des cas suivants :
+
+- a) la communication de renseignements mentionnés aux alinéas (1)a) à c) est faite dans le cours de l’administration de la justice si la communication ne vise pas à renseigner la collectivité;
+
+- b) les renseignements mentionnés à ces alinéas sont communiqués par le plaignant ou un témoin dans tout forum et pour quelque fin et concernent cette personne ou ses détails, et la communication n’a pas été faite pour révéler, intentionnellement ou avec insouciance, l’identité de toute autre personne dont l’identité est protégée par le présent article, ou des détails qui pourraient permettre d’en établir l’identité;
+
+- c) la communication de renseignements mentionnés à ces alinéas est faite par le plaignant ou un témoin si la communication ne vise pas à faire connaître les renseignements au public, notamment lorsque la communication est faite à un professionnel du droit, à un professionnel de la santé ou à une personne dans une relation de confiance avec le plaignant ou le témoin.
+
+**Infraction**
+
+(2) Quiconque contrevient au paragraphe (1) commet une infraction punissable sur déclaration de culpabilité par procédure sommaire.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 32
+
+</details>
+
+### 276.12 Instructions au jury — utilisation de la preuve
+
+Au procès, le juge donne des instructions au jury quant à l’utilisation que celui-ci peut faire ou non de la preuve admise au titre du paragraphe 276.1(4).
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 32
+
+</details>
+
+### 276.13 Appel
+
+Pour l’application des articles 675 et 676, la décision rendue au titre des paragraphes 276.1(4) ou (5) est réputée être une question de droit.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 32
+
+</details>
 
 ### 276.2
 
@@ -12078,6 +12664,8 @@ Les règles de preuve qui concernent la plainte spontanée sont abolies à l’�
 
 [Abrogé, 2018, ch. 29, art. 22]
 
+#### Preuve de réputation
+
 ### 277 Preuve de réputation
 
 Dans des procédures à l’égard d’une infraction prévue aux articles 151, 152, 153, 153.1 ou 155, aux paragraphes 160(2) ou (3) ou aux articles 170, 171, 172, 173, 271, 272 ou 273, une preuve de réputation sexuelle visant à attaquer ou à défendre la crédibilité du plaignant est inadmissible.
@@ -12090,6 +12678,8 @@ Dans des procédures à l’égard d’une infraction prévue aux articles 151, 
 
 </details>
 
+#### Inculpation du conjoint
+
 ### 278 Inculpation du conjoint
 
 Un conjoint peut être inculpé en vertu des articles 271, 272 ou 273 pour une infraction contre l’autre conjoint, peu importe s’ils cohabitaient ou non au moment où a eu lieu l’activité qui est à l’origine de l’inculpation.
@@ -12101,136 +12691,431 @@ Un conjoint peut être inculpé en vertu des articles 271, 272 ou 273 pour une i
 
 </details>
 
-### 278.1 Définition de **dossier**
+#### Communication et admissibilité de dossiers et de dossiers thérapeutiques
 
-Pour l’application des articles 278.2 à 278.92, **dossier** s’entend de toute forme de document contenant des renseignements personnels pour lesquels il existe une attente raisonnable en matière de protection de la vie privée, notamment : le dossier médical, psychiatrique ou thérapeutique, le dossier tenu par les services d’aide à l’enfance, les services sociaux ou les services de consultation, le dossier relatif aux antécédents professionnels et à l’adoption, le journal intime et le document contenant des renseignements personnels et protégé par une autre loi fédérale ou une loi provinciale. N’est pas visé par la présente définition le dossier qui est produit par un responsable de l’enquête ou de la poursuite relativement à l’infraction qui fait l’objet de la procédure.
+#### Définitions
+
+### 278.1 Définitions
+
+Les définitions qui suivent s’appliquent aux articles 278.11 à 278.36.
+
+**dossier** Toute forme de document contenant des renseignements personnels pour lesquels il existe une attente raisonnable en matière de protection de la vie privée, notamment : le dossier médical, le dossier scolaire, le dossier tenu par les services d’aide à l’enfance ou les services sociaux, le dossier relatif aux antécédents professionnels et à l’adoption, le journal intime et le document contenant des renseignements personnels et protégé par une autre loi fédérale ou une loi provinciale. N’est pas visé par la présente définition le dossier qui est produit par un responsable de l’enquête ou de la poursuite relativement à l’infraction qui fait l’objet de la procédure. (**record**)
+
+**dossier thérapeutique** Toute forme de document, quel qu’en soit le contenu, créé dans le cadre d’un traitement psychiatrique, d’une thérapie ou de services de consultation fournis par un professionnel de la santé qui est autorisé par le droit d’une province ou d’un État étranger à fournir ce traitement, cette thérapie ou ces services. (**therapeutic record**)
 
 <details>
 <summary>Historical Note</summary>
 
 - 1997, ch. 30, art. 1; 2018, ch. 29, art. 23
+- 2026, ch. 19, art. 34
 
 </details>
 
-### 278.2 Communication d’un dossier à l’accusé
+#### Communication à l’accusé — dossier ou dossier thérapeutique en la possession d’un tiers
 
-(1) Dans les poursuites pour une infraction mentionnée ci-après, ou pour plusieurs infractions dont l’une est une infraction mentionnée ci-après, un dossier se rapportant à un plaignant ou à un témoin ne peut être communiqué à l’accusé que conformément aux articles 278.3 à 278.91 :
+### 278.11 Dossier ou dossier thérapeutique en la possession d’un tiers
 
-- a) une infraction prévue aux articles 151, 152, 153, 153.1, 155, 160, 170, 171, 172, 173, 213, 271, 272, 273, 279.01, 279.011, 279.02, 279.03, 286.1, 286.2 ou 286.3;
+(1) Dans les poursuites pour une infraction mentionnée ci-après, ou pour plusieurs infractions dont l’une est une infraction mentionnée ci-après, un dossier ou un dossier thérapeutique en la possession ou sous le contrôle d’un tiers se rapportant à un plaignant ou à un témoin ne peut être communiqué à l’accusé que conformément aux articles 278.12 à 278.19 :
+
+- a) une infraction prévue aux articles 151, 152, 153, 153.1, 155, 160, 170, 171, 172, 173, 213, 271, 272, 273, 279.01, 279.011, 279.02, 279.03, 286.1, 286.2 ou 286.3 ou toute autre infraction prévue par la présente loi, ou par toute autre loi fédérale, qui est de nature sexuelle ou qui est commise dans un but sexuel;
 
 - b) une infraction prévue par la présente loi, dans toute version antérieure à la date d’entrée en vigueur du présent alinéa, dans le cas où l’acte reproché constituerait une infraction visée à l’alinéa a) s’il était commis à cette date ou par la suite.
 
-**Application**
+**Définition de **tiers****
 
-(2) L’article 278.1, le présent article et les articles 278.3 à 278.91 s’appliquent même si le dossier est en la possession ou sous le contrôle du poursuivant, sauf si le plaignant ou le témoin auquel il se rapporte a expressément renoncé à l’application de ces articles.
+(2) Pour l’application du paragraphe (1), **tiers** s’entend d’une personne autre que le poursuivant ou l’accusé.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 34
+
+</details>
+
+### 278.12 Demande de communication
+
+(1) L’accusé qui veut obtenir la communication d’un dossier ou d’un dossier thérapeutique visé à l’article 278.11 doit en faire la demande au juge qui préside ou présidera son procès.
+
+**Précision**
+
+(2) Il demeure entendu que la demande visée au paragraphe (1) ne peut être faite au juge, au juge de la cour provinciale ou au juge de paix qui préside une autre procédure, y compris une enquête préliminaire.
+
+**Forme et contenu**
+
+(3) La demande de communication est formulée par écrit et donne :
+
+- a) les précisions utiles pour reconnaître le dossier ou le dossier thérapeutique en cause et le nom de la personne qui l’a en sa possession ou sous son contrôle;
+
+- b) dans le cas d’un dossier, les motifs qu’invoque l’accusé pour démontrer qu’il est vraisemblablement pertinent quant à un point en litige ou à l’habilité d’un témoin à témoigner;
+
+- c) dans le cas d’un dossier thérapeutique, les motifs qu’invoque l’accusé pour démontrer qu’il contient des éléments de preuve qui pourraient susciter un doute raisonnable quant à sa culpabilité.
+
+**Insuffisance des motifs**
+
+(4) Les affirmations ci-après, individuellement ou collectivement, ne suffisent pas en soi à démontrer que le dossier est vraisemblablement pertinent quant à un point en litige ou à l’habileté d’un témoin à témoigner, ou que le dossier thérapeutique contient des éléments de preuve qui pourraient susciter un doute raisonnable quant à la culpabilité de l’accusé :
+
+- a) le dossier ou le dossier thérapeutique existe;
+
+- b) le dossier ou le dossier thérapeutique se rapporte à un traitement médical ou psychiatrique ou une thérapie suivis par le plaignant ou le témoin ou à des services de consultation auxquels il a recours ou a eu recours;
+
+- c) le dossier ou le dossier thérapeutique porte sur l’événement qui fait l’objet du litige;
+
+- d) le dossier ou le dossier thérapeutique est susceptible de contenir une déclaration antérieure incompatible faite par le plaignant ou le témoin;
+
+- e) le dossier ou le dossier thérapeutique pourrait se rapporter à la crédibilité du plaignant ou du témoin;
+
+- f) le dossier ou le dossier thérapeutique pourrait se rapporter à la véracité du témoignage du plaignant ou du témoin étant donné que celui-ci suit ou a suivi un traitement psychiatrique ou une thérapie, ou a recours ou a eu recours à des services de consultation;
+
+- g) le dossier ou le dossier thérapeutique est susceptible de contenir des allégations quant à des abus sexuels commis contre le plaignant par d’autres personnes que l’accusé;
+
+- h) le dossier ou le dossier thérapeutique se rapporte à l’activité sexuelle du plaignant avec toute personne, y compris l’accusé;
+
+- i) le dossier ou le dossier thérapeutique se rapporte à l’existence ou à l’absence d’une plainte déposée récemment;
+
+- j) le dossier ou le dossier thérapeutique se rapporte à la réputation sexuelle du plaignant;
+
+- k) le dossier ou le dossier thérapeutique a été produit peu après la plainte ou l’événement qui fait l’objet du litige.
+
+**Signification de la demande et assignation à comparaître**
+
+(5) L’accusé signifie la demande au poursuivant, à la personne qui a le dossier ou le dossier thérapeutique en sa possession ou sous son contrôle, au plaignant ou au témoin, selon le cas, et à toute autre personne à laquelle, à sa connaissance, le dossier ou le dossier thérapeutique se rapporte, au moins soixante jours avant l’audience prévue au paragraphe 278.13(1) ou dans le délai inférieur autorisé par le juge dans l’intérêt de la justice. Dans le cas de la personne qui a le dossier ou le dossier thérapeutique en sa possession ou sous son contrôle, une assignation à comparaître, rédigée selon la formule 16.1, doit lui être signifiée, conformément à la partie XXII, en même temps que la demande.
+
+**Signification à d’autres personnes**
+
+(6) Le juge peut ordonner à tout moment que la demande soit signifiée à toute personne à laquelle, à son avis, le dossier ou le dossier thérapeutique se rapporte.
+
+**Signification au plaignant**
+
+(7) L’exigence de signification au plaignant prévue au paragraphe (5) n’est pas remplie si l’accusé signifie la demande ou une assignation à comparaître en personne au plaignant.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 34
+
+</details>
+
+### 278.13 Audience à huis clos
+
+(1) Le juge tient une audience à huis clos pour décider s’il devrait ordonner à la personne qui a le dossier ou le dossier thérapeutique en sa possession ou sous son contrôle de le communiquer au tribunal pour examen par lui-même.
+
+**Droit de présenter des observations et non-contraignabilité**
+
+(2) La personne qui a le dossier ou le dossier thérapeutique en sa possession ou sous son contrôle, le plaignant ou le témoin, selon le cas, et toute autre personne à laquelle le dossier ou le dossier thérapeutique se rapporte peuvent comparaître et présenter leurs arguments à l’audience mais ne peuvent être contraints à témoigner.
+
+**Droit à un avocat**
+
+(3) Le juge est tenu d’aviser dans les meilleurs délais toute personne visée au paragraphe (2) qui participe à l’audience de son droit d’être représentée par un avocat.
+
+**Dépens**
+
+(4) Aucune ordonnance de dépens ne peut être rendue contre une personne visée au paragraphe (2) en raison de sa participation à l’audience.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 34
+
+</details>
+
+### 278.14 Ordonnance : communication au juge
+
+(1) Le juge peut ordonner à la personne qui a le dossier ou le dossier thérapeutique en sa possession ou sous son contrôle de le communiquer, en tout ou en partie, au tribunal pour examen par lui-même si, après l’audience prévue à l’article 278.13, il est convaincu de ce qui suit :
+
+- a) la demande répond aux exigences formulées aux paragraphes 278.12(2) à (6);
+
+- b) dans le cas d’un dossier, que l’accusé a démontré qu’il est vraisemblablement pertinent quant à un point en litige ou à l’habileté d’un témoin à témoigner ou, dans le cas d’un dossier thérapeutique, que l’accusé a démontré qu’il contient des éléments de preuve qui pourraient susciter un doute raisonnable quant à sa culpabilité;
+
+- c) la communication du dossier ou du dossier thérapeutique, en tout ou en partie, sert les intérêts de la justice.
+
+**Facteurs**
+
+(2) Pour décider s’il doit rendre l’ordonnance, le juge prend en considération les effets bénéfiques et préjudiciables qu’entraînera sa décision, d’une part, sur le droit de l’accusé à une défense pleine et entière et, d’autre part, sur le droit à la vie privée et à l’égalité du plaignant ou du témoin, selon le cas, et à la sécurité de leur personne, ainsi qu’à celui de toute autre personne à laquelle le dossier ou le dossier thérapeutique se rapporte et, en particulier, tient compte des facteurs suivants :
+
+- a) la mesure dans laquelle le dossier ou le dossier thérapeutique est nécessaire pour permettre à l’accusé de présenter une défense pleine et entière;
+
+- b) la valeur probante du dossier ou du dossier thérapeutique;
+
+- c) la nature et la portée de l’attente raisonnable au respect de son caractère privé;
+
+- d) la question de savoir si sa communication reposerait sur une croyance ou un préjugé discriminatoire;
+
+- e) le préjudice possible à la dignité ou à la vie privée de toute personne à laquelle il se rapporte;
+
+- f) l’intérêt qu’a la société à ce que les infractions d’ordre sexuel soient signalées;
+
+- g) l’intérêt qu’a la société à ce que les plaignants, dans les cas d’infraction d’ordre sexuel, suivent des traitements;
+
+- h) l’effet de la décision sur l’intégrité du processus judiciaire.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 34
+
+</details>
+
+### 278.15 Examen du dossier par le juge
+
+(1) Dans les cas où il a rendu l’ordonnance visée au paragraphe 278.14(1), le juge examine le dossier ou le dossier thérapeutique, ou la partie en cause, en l’absence des parties pour décider s’il devrait, en tout ou en partie, être communiqué à l’accusé.
+
+**Possibilité d’une audience à huis clos**
+
+(2) Le juge peut tenir une audience à huis clos s’il l’estime utile pour en arriver à la décision visée au paragraphe (1).
+
+**Application de certaines dispositions à l’audience**
+
+(3) Les paragraphes 278.13(2) à (4) s’appliquent à toute audience tenue en vertu du paragraphe (2).
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 34
+
+</details>
+
+### 278.16 Communication du dossier à l’accusé
+
+(1) S’il est convaincu que le dossier est en tout ou en partie vraisemblablement pertinent quant à un point en litige ou à l’habileté d’un témoin à témoigner et que sa communication sert les intérêts de la justice, le juge peut ordonner que le dossier — ou la partie de celui-ci qui est vraisemblablement pertinente — soit, aux conditions qu’il fixe éventuellement en vertu du paragraphe (4), communiqué à l’accusé.
+
+**Communication du dossier thérapeutique à l’accusé**
+
+(2) S’il est convaincu que le dossier thérapeutique ou une partie de celui-ci contient des éléments de preuve qui susciteront probablement un doute raisonnable quant à la culpabilité de l’accusé et qui ne peuvent être obtenus ailleurs, le juge peut ordonner que le dossier thérapeutique — ou la partie de celui-ci qui contient ces éléments de preuve — soit, aux conditions qu’il fixe éventuellement en vertu du paragraphe (4), communiqué à l’accusé.
+
+**Facteurs**
+
+(3) Pour décider s’il doit rendre l’ordonnance de communication du dossier ou du dossier thérapeutique, le juge prend en considération les effets bénéfiques et préjudiciables qu’entraînera sa décision, d’une part, sur le droit de l’accusé à une défense pleine et entière et, d’autre part, sur le droit à la vie privée et à l’égalité du plaignant ou du témoin, selon le cas, et à la sécurité de leur personne, ainsi qu’à celui de toute autre personne à laquelle le dossier ou le dossier thérapeutique se rapporte et, en particulier, tient compte des facteurs mentionnés aux alinéas 278.14(2)a) à h).
+
+**Conditions**
+
+(4) Le juge peut assortir l’ordonnance de communication des conditions qu’il estime indiquées pour protéger l’intérêt de la justice et, dans la mesure du possible, les intérêts en matière de droit à la vie privée et d’égalité du plaignant ou du témoin, selon le cas, et de sécurité de leur personne, ainsi que ceux de toute autre personne à laquelle le dossier ou le dossier thérapeutique se rapporte, notamment :
+
+- a) l’établissement, selon ses instructions, d’une version révisée du dossier ou du dossier thérapeutique;
+
+- b) la communication d’une copie, plutôt que de l’original, du dossier ou du dossier thérapeutique;
+
+- c) l’interdiction pour l’accusé et son avocat de divulguer le contenu du dossier ou du dossier thérapeutique à quiconque, sauf autorisation du tribunal;
+
+- d) l’interdiction d’examiner le contenu du dossier ou du dossier thérapeutique en dehors du greffe du tribunal;
+
+- e) l’interdiction de la production d’une copie du dossier ou du dossier thérapeutique ou une restriction quant au nombre de copies qui peuvent en être faites;
+
+- f) la suppression de renseignements sur toute personne dont le nom figure dans le dossier ou le dossier thérapeutique, tels l’adresse, le numéro de téléphone et le lieu de travail.
+
+**Copie au poursuivant**
+
+(5) Dans les cas où il ordonne la communication d’un dossier ou d’un dossier thérapeutique en tout ou en partie à l’accusé, le juge ordonne qu’une copie du dossier ou du dossier thérapeutique, ou de la partie de l’un ou l’autre, soit donnée au poursuivant, sauf s’il estime que cette mesure serait contraire aux intérêts de la justice.
+
+**Restriction quant à l’usage**
+
+(6) Le dossier ou le dossier thérapeutique — ou la partie de l’un ou l’autre — communiqué à l’accusé dans le cadre du paragraphe (1) ne peut être utilisé dans une autre procédure.
+
+**Garde des dossiers ou dossiers thérapeutiques par le tribunal**
+
+(7) Sauf ordre contraire d’un tribunal, tout dossier ou dossier thérapeutique — ou toute partie de l’un ou l’autre — dont le juge refuse la communication à l’accusé est scellé et reste en la possession du tribunal jusqu’à l’épuisement des voies de recours dans la procédure contre l’accusé; une fois les voies de recours épuisées, le dossier ou le dossier thérapeutique, en tout ou en partie, est remis à la personne qui a droit à la possession ou au contrôle légitime de celui-ci.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 34
+
+</details>
+
+### 278.17 Motifs
+
+(1) Le juge est tenu de motiver sa décision de rendre ou refuser de rendre l’ordonnance prévue aux paragraphes 278.14(1) ou 278.16(1) ou (2).
+
+**Forme**
+
+(2) Les motifs de la décision sont à porter dans le procès-verbal des débats ou, à défaut, à donner par écrit.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 34
+
+</details>
+
+### 278.18 Publication interdite
+
+(1) Il est interdit de publier ou de diffuser de quelque façon que ce soit :
+
+- a) le contenu de la demande présentée en application du paragraphe 278.12(1);
+
+- b) tout ce qui a été dit ou présenté en preuve à l’occasion de toute audience tenue en vertu des paragraphes 278.13(1) ou 278.15(2);
+
+- c) la décision rendue par le juge sur la demande au titre des paragraphes 278.14(1) ou 278.16(1) ou (2) et les motifs mentionnés à l’article 278.17, sauf si le juge rend une ordonnance en autorisant la publication ou la diffusion après avoir pris en considération l’intérêt de la justice et le droit à la vie privée de la personne à laquelle le dossier ou le dossier thérapeutique se rapporte.
+
+**Restriction**
+
+(1.1) Le paragraphe (1) ne s’applique pas dans l’un ou l’autre des cas suivants :
+
+- a) la communication de renseignements mentionnés aux alinéas (1)a) à c) est faite dans le cours de l’administration de la justice si la communication ne vise pas à renseigner la collectivité;
+
+- b) les renseignements mentionnés à ces alinéas sont communiqués par le plaignant ou un témoin dans tout forum et pour quelque fin et concernent cette personne ou ses détails, et la communication n’a pas été faite pour révéler, intentionnellement ou avec insouciance, l’identité de toute autre personne dont l’identité est protégée par le présent article, ou des détails qui pourraient permettre d’en établir l’identité;
+
+- c) la communication de renseignements mentionnés à ces alinéas est faite par le plaignant ou un témoin si la communication ne vise pas à faire connaître les renseignements au public, notamment lorsque la communication est faite à un professionnel du droit, à un professionnel de la santé ou à une personne dans une relation de confiance avec le plaignant ou le témoin.
+
+**Infraction**
+
+(2) Quiconque contrevient au paragraphe (1) commet une infraction punissable sur déclaration de culpabilité par procédure sommaire.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 34
+
+</details>
+
+### 278.19 Appel
+
+Pour l’application des articles 675 et 676, la décision rendue au titre des paragraphes 278.14(1) ou 278.16(1) ou (2) est réputée constituer une question de droit.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 34
+
+</details>
+
+#### Communication à l’accusé — dossier ou dossier thérapeutique en la possession du poursuivant
+
+### 278.2 Dossier ou dossier thérapeutique en la possession du poursuivant
+
+(1) Dans les poursuites pour une infraction mentionnée ci-après, ou pour plusieurs infractions dont l’une est une infraction mentionnée ci-après, un dossier ou un dossier thérapeutique que le poursuivant a en sa possession ou sous son contrôle et qui se rapporte à un plaignant ou à un témoin ne peut être communiqué à l’accusé que conformément aux articles 278.21 à 278.28 :
+
+- a) une infraction prévue aux articles 151, 152, 153, 153.1, 155, 160, 170, 171, 172, 173, 213, 271, 272, 273, 279.01, 279.011, 279.02, 279.03, 286.1, 286.2 ou 286.3 ou toute autre infraction prévue par la présente loi, ou par toute autre loi fédérale, qui est de nature sexuelle ou qui est commise dans un but sexuel;
+
+- b) une infraction prévue par la présente loi, dans toute version antérieure à la date d’entrée en vigueur du présent alinéa, dans le cas où l’acte reproché constituerait une infraction visée à l’alinéa a) s’il était commis à cette date ou par la suite.
+
+**Communication permise**
+
+(2) Le poursuivant peut communiquer à l’accusé :
+
+- a) un dossier, en tout ou en partie, s’il se rapporte directement à l’activité qui est à l’origine de l’accusation ou si le poursuivant se dispose à le présenter en preuve au procès;
+
+- b) un dossier ou un dossier thérapeutique, en tout ou en partie, si le plaignant ou le témoin auquel il se rapporte consent à ce qu’il soit communiqué à l’accusé;
+
+- c) toute communication entre l’accusé et le plaignant.
 
 **Obligation d’informer**
 
-(3) Le poursuivant qui a en sa possession ou sous son contrôle un dossier auquel s’applique le présent article doit en informer l’accusé mais il ne peut, ce faisant, communiquer le contenu du dossier.
+(3) Sous réserve du paragraphe (2), le poursuivant qui a en sa possession ou sous son contrôle un dossier ou un dossier thérapeutique auquel s’applique le présent article doit en informer l’accusé mais il ne peut, ce faisant, communiquer le contenu du dossier ou du dossier thérapeutique.
+
+**Application des articles 278.29 à 278.38**
+
+(4) La communication du poursuivant faite en vertu du paragraphe (2) ne porte pas atteinte à l’application des articles 278.29 à 278.38.
 
 <details>
 <summary>Historical Note</summary>
 
 - 1997, ch. 30, art. 1; 1998, ch. 9, art. 3; 2014, ch. 25, art. 17 et 48; 2015, ch. 13, art. 5
 - 2019, ch. 25, art. 102
+- 2026, ch. 19, art. 34
 
 </details>
 
-### 278.3 Demande de communication de dossiers
+### 278.21 Demande de communication de dossiers
 
-(1) L’accusé qui veut obtenir la communication d’un dossier doit en faire la demande au juge qui préside ou présidera son procès.
+(1) L’accusé qui veut obtenir la communication d’un dossier ou d’un dossier thérapeutique visé au paragraphe 278.2(1) doit en faire la demande au juge qui préside ou présidera son procès.
 
 **Précision**
 
-(2) Il demeure entendu que la demande visée au paragraphe (1) ne peut être faite au juge ou juge de paix qui préside une autre procédure, y compris une enquête préliminaire.
+(2) Il demeure entendu que la demande visée au paragraphe (1) ne peut être faite au juge, au juge de la cour provinciale ou au juge de paix qui préside une autre procédure, y compris une enquête préliminaire.
 
 **Forme et contenu**
 
-(3) La demande de communication est formulée par écrit et donne :
+(3) La demande de communication est formulée par écrit et donne :
 
-- a) les précisions utiles pour reconnaître le dossier en cause et le nom de la personne qui l’a en sa possession ou sous son contrôle;
+- a) les précisions utiles pour reconnaître le dossier ou le dossier thérapeutique en cause;
 
-- b) les motifs qu’invoque l’accusé pour démontrer que le dossier est vraisemblablement pertinent quant à un point en litige ou à l’habileté d’un témoin à témoigner.
+- b) dans le cas d’un dossier, les motifs qu’invoque l’accusé pour démontrer qu’il est vraisemblablement pertinent quant à un point en litige ou à l’habileté d’un témoin à témoigner;
+
+- c) dans le cas d’un dossier thérapeutique, les motifs qu’invoque l’accusé pour démontrer qu’il contient des éléments de preuve qui pourraient susciter un doute raisonnable quant à sa culpabilité.
 
 **Insuffisance des motifs**
 
-(4) Les affirmations ci-après, individuellement ou collectivement, ne suffisent pas en soi à démontrer que le dossier est vraisemblablement pertinent quant à un point en litige ou à l’habileté d’un témoin à témoigner :
+(4) Les affirmations ci-après, individuellement ou collectivement, ne suffisent pas en soi à démontrer que le dossier est vraisemblablement pertinent quant à un point en litige ou à l’habileté d’un témoin à témoigner, ni à démontrer que le dossier thérapeutique contient des éléments de preuve qui pourraient susciter un doute raisonnable quant à la culpabilité de l’accusé :
 
-- a) le dossier existe;
+- a) le dossier ou le dossier thérapeutique existe;
 
-- b) le dossier se rapporte à un traitement médical ou psychiatrique ou une thérapie suivis par le plaignant ou le témoin ou à des services de consultation auxquels il a recours ou a eu recours;
+- b) le dossier ou le dossier thérapeutique se rapporte à un traitement médical ou psychiatrique ou une thérapie suivis par le plaignant ou le témoin ou à des services de consultation auxquels il a recours ou a eu recours;
 
-- c) le dossier porte sur l’événement qui fait l’objet du litige;
+- c) le dossier ou le dossier thérapeutique porte sur l’événement qui fait l’objet du litige;
 
-- d) le dossier est susceptible de contenir une déclaration antérieure incompatible faite par le plaignant ou le témoin;
+- d) le dossier ou le dossier thérapeutique est susceptible de contenir une déclaration antérieure incompatible faite par le plaignant ou le témoin;
 
-- e) le dossier pourrait se rapporter à la crédibilité du plaignant ou du témoin;
+- e) le dossier ou le dossier thérapeutique pourrait se rapporter à la crédibilité du plaignant ou du témoin;
 
-- f) le dossier pourrait se rapporter à la véracité du témoignage du plaignant ou du témoin étant donné que celui-ci suit ou a suivi un traitement psychiatrique ou une thérapie, ou a recours ou a eu recours à des services de consultation;
+- f) le dossier ou le dossier thérapeutique pourrait se rapporter à la véracité du témoignage du plaignant ou du témoin étant donné que celui-ci suit ou a suivi un traitement psychiatrique ou une thérapie, ou a recours ou a eu recours à des services de consultation;
 
-- g) le dossier est susceptible de contenir des allégations quant à des abus sexuels commis contre le plaignant par d’autres personnes que l’accusé;
+- g) le dossier ou le dossier thérapeutique est susceptible de contenir des allégations quant à des abus sexuels commis contre le plaignant par d’autres personnes que l’accusé;
 
-- h) le dossier se rapporte à l’activité sexuelle du plaignant avec l’accusé ou un tiers;
+- h) le dossier ou le dossier thérapeutique se rapporte à l’activité sexuelle du plaignant avec toute personne, y compris l’accusé;
 
-- i) le dossier se rapporte à l’existence ou à l’absence d’une plainte spontanée;
+- i) le dossier ou le dossier thérapeutique se rapporte à l’existence ou à l’absence d’une plainte déposée récemment;
 
-- j) le dossier se rapporte à la réputation sexuelle du plaignant;
+- j) le dossier ou le dossier thérapeutique se rapporte à la réputation sexuelle du plaignant;
 
-- k) le dossier a été produit peu après la plainte ou l’événement qui fait l’objet du litige.
+- k) le dossier ou le dossier thérapeutique a été produit peu après la plainte ou l’événement qui fait l’objet du litige.
 
-**Signification de la demande et assignation à comparaître**
+**Signification de la demande**
 
-(5) L’accusé signifie la demande au poursuivant, à la personne qui a le dossier en sa possession ou sous son contrôle, au plaignant ou au témoin, selon le cas, et à toute autre personne à laquelle, à sa connaissance, le dossier se rapporte, au moins soixante jours avant l’audience prévue au paragraphe 278.4(1) ou dans le délai inférieur autorisé par le juge dans l’intérêt de la justice. Dans le cas de la personne qui a le dossier en sa possession ou sous son contrôle, une assignation à comparaître, rédigée selon la formule 16.1, doit lui être signifiée, conformément à la partie XXII, en même temps que la demande.
+(5) L’accusé signifie la demande au poursuivant, au plaignant ou au témoin, selon le cas, et à toute autre personne à laquelle, à sa connaissance, le dossier ou le dossier thérapeutique se rapporte, au moins soixante jours avant l’audience prévue au paragraphe 278.22(1) ou dans le délai inférieur autorisé par le juge dans l’intérêt de la justice.
 
 **Signification à d’autres personnes**
 
-(6) Le juge peut ordonner à tout moment que la demande soit signifiée à toute personne à laquelle, à son avis, le dossier se rapporte.
+(6) Le juge peut ordonner à tout moment que la demande soit signifiée à toute personne à laquelle, à son avis, le dossier ou le dossier thérapeutique se rapporte.
+
+**Signification au plaignant**
+
+(7) L’exigence de signification au plaignant prévue au paragraphe (5) n’est pas remplie si l’accusé signifie la demande en personne au plaignant.
 
 <details>
 <summary>Historical Note</summary>
 
-- 1997, ch. 30, art. 1; 2015, ch. 13, art. 6; 2018, ch. 29, art. 24
+- 2026, ch. 19, art. 34
 
 </details>
 
-### 278.4 Audience à huis clos
+### 278.22 Audience à huis clos
 
-(1) Le juge tient une audience à huis clos pour décider si le dossier devrait être communiqué au tribunal pour que lui-même puisse l’examiner.
+(1) Le juge tient une audience à huis clos pour décider si le poursuivant doit communiquer le dossier ou le dossier thérapeutique au tribunal pour que lui-même puisse l’examiner.
 
-**Droit de présenter des observations et incontraignabilité**
+**Droit de présenter des observations et non-contraignabilité**
 
-(2) La personne qui a le dossier en sa possession ou sous son contrôle, le plaignant ou le témoin, selon le cas, et toute autre personne à laquelle le dossier se rapporte peuvent comparaître et présenter leurs arguments à l’audience mais ne peuvent être contraints à témoigner.
+(2) Le plaignant ou le témoin, selon le cas, et toute autre personne à laquelle le dossier ou le dossier thérapeutique se rapporte peuvent comparaître et présenter leurs arguments à l’audience mais ne peuvent être contraints à témoigner.
 
-**Droit à un conseiller juridique**
+**Droit à un avocat**
 
-(2.1) Le juge est tenu d’aviser dans les meilleurs délais toute personne visée au paragraphe (2) qui participe à l’audience de son droit d’être représentée par un conseiller juridique.
+(3) Le juge est tenu d’aviser dans les meilleurs délais toute personne visée au paragraphe (2) qui participe à l’audience de son droit d’être représentée par un avocat.
 
 **Dépens**
 
-(3) Aucune ordonnance de dépens ne peut être rendue contre une personne visée au paragraphe (2) en raison de sa participation à l’audience.
+(4) Aucune ordonnance de dépens ne peut être rendue contre une personne visée au paragraphe (2) en raison de sa participation à l’audience.
 
 <details>
 <summary>Historical Note</summary>
 
-- 1997, ch. 30, art. 1; 2015, ch. 13, art. 7
+- 2026, ch. 19, art. 34
 
 </details>
 
-### 278.5 Ordonnance
+### 278.23 Ordonnance : communication au juge
 
-(1) Le juge peut ordonner à la personne qui a le dossier en sa possession ou sous son contrôle de le communiquer, en tout ou en partie, au tribunal pour examen par lui-même si, après l’audience, il est convaincu de ce qui suit :
+(1) Le juge peut ordonner au poursuivant de communiquer le dossier ou le dossier thérapeutique, en tout ou en partie, au tribunal pour examen par lui-même si, après l’audience prévue à l’article 278.22, il est convaincu de ce qui suit :
 
-- a) la demande répond aux exigences formulées aux paragraphes 278.3(2) à (6);
+- a) la demande répond aux exigences formulées aux paragraphes 278.21(2) à (6);
 
-- b) l’accusé a démontré que le dossier est vraisemblablement pertinent quant à un point en litige ou à l’habileté d’un témoin à témoigner;
+- b) dans le cas d’un dossier, que l’accusé a démontré qu’il est vraisemblablement pertinent quant à un point en litige ou à l’habileté d’un témoin à témoigner ou, dans le cas d’un dossier thérapeutique, que l’accusé a démontré qu’il contient des éléments de preuve qui pourraient susciter un doute raisonnable quant à sa culpabilité;
 
-- c) la communication du dossier sert les intérêts de la justice.
+- c) la communication du dossier ou du dossier thérapeutique, en tout ou en partie, sert les intérêts de la justice.
 
-**Facteurs à considérer**
+**Facteurs**
 
-(2) Pour décider s’il doit rendre l’ordonnance prévue au paragraphe (1), le juge prend en considération les effets bénéfiques et préjudiciables qu’entraînera sa décision, d’une part, sur le droit de l’accusé à une défense pleine et entière et, d’autre part, sur le droit à la vie privée et à l’égalité du plaignant ou du témoin, selon le cas, et à la sécurité de leur personne, ainsi qu’à celui de toute autre personne à laquelle le dossier se rapporte et, en particulier, tient compte des facteurs suivants :
+(2) Pour décider s’il doit rendre l’ordonnance, le juge prend en considération les effets bénéfiques et préjudiciables qu’entraînera sa décision, d’une part, sur le droit de l’accusé à une défense pleine et entière et, d’autre part, sur le droit à la vie privée et à l’égalité du plaignant ou du témoin, selon le cas, et à la sécurité de leur personne, ainsi qu’à celui de toute autre personne à laquelle le dossier ou le dossier thérapeutique se rapporte et, en particulier, tient compte des facteurs suivants :
 
-- a) la mesure dans laquelle le dossier est nécessaire pour permettre à l’accusé de présenter une défense pleine et entière;
+- a) la mesure dans laquelle le dossier ou le dossier thérapeutique est nécessaire pour permettre à l’accusé de présenter une défense pleine et entière;
 
 - b) sa valeur probante;
 
@@ -12249,75 +13134,75 @@ Pour l’application des articles 278.2 à 278.92, **dossier** s’entend de tou
 <details>
 <summary>Historical Note</summary>
 
-- 1997, ch. 30, art. 1; 2015, ch. 13, art. 8
+- 2026, ch. 19, art. 34
 
 </details>
 
-### 278.6 Examen du dossier par le juge
+### 278.24 Examen par le juge
 
-(1) Dans les cas où il a rendu l’ordonnance visée au paragraphe 278.5(1), le juge examine le dossier ou la partie en cause en l’absence des parties pour décider si le dossier devrait, en tout ou en partie, être communiqué à l’accusé.
+(1) Dans les cas où il a rendu l’ordonnance visée au paragraphe 278.23(1), le juge examine le dossier ou le dossier thérapeutique, ou la partie en cause, en l’absence des parties pour décider s’il devrait, en tout ou en partie, être communiqué à l’accusé.
 
-**Possibilité d’une audience**
+**Possibilité d’une audience à huis clos**
 
 (2) Le juge peut tenir une audience à huis clos s’il l’estime utile pour en arriver à la décision visée au paragraphe (1).
 
 **Application de certaines dispositions**
 
-(3) Les paragraphes 278.4(2) à (3) s’appliquent à toute audience tenue en vertu du paragraphe (2).
+(3) Les paragraphes 278.22(2) à (4) s’appliquent à toute audience tenue en vertu du paragraphe (2).
 
 <details>
 <summary>Historical Note</summary>
 
-- 1997, ch. 30, art. 1; 2015, ch. 13, art. 9
+- 2026, ch. 19, art. 34
 
 </details>
 
-### 278.7 Communication du dossier
+### 278.25 Communication du dossier à l’accusé
 
-(1) S’il est convaincu que le dossier est en tout ou en partie vraisemblablement pertinent quant à un point en litige ou à l’habileté d’un témoin à témoigner et que sa communication sert les intérêts de la justice, le juge peut ordonner que le dossier — ou la partie de celui-ci qui est vraisemblablement pertinente — soit, aux conditions qu’il fixe éventuellement en vertu du paragraphe (3), communiqué à l’accusé.
+(1) S’il est convaincu que le dossier est en tout ou en partie vraisemblablement pertinent quant à un point en litige ou à l’habileté d’un témoin à témoigner et que sa communication sert les intérêts de la justice, le juge peut ordonner que le dossier — ou la partie de celui-ci qui est vraisemblablement pertinente — soit, aux conditions qu’il fixe éventuellement en vertu du paragraphe (4), communiqué à l’accusé.
 
-**Facteurs à considérer**
+**Communication du dossier thérapeutique à l’accusé**
 
-(2) Pour décider s’il doit rendre l’ordonnance prévue au paragraphe (1), le juge prend en considération les effets bénéfiques et préjudiciables qu’entraînera sa décision, d’une part, sur le droit de l’accusé à une défense pleine et entière et, d’autre part, sur le droit à la vie privée et à l’égalité du plaignant ou du témoin, selon le cas, et à la sécurité de leur personne, ainsi qu’à celui de toute autre personne à laquelle le dossier se rapporte et, en particulier, tient compte des facteurs mentionnés aux alinéas 278.5(2)a) à h).
+(2) S’il est convaincu que le dossier thérapeutique, ou une partie de celui-ci, contient des éléments de preuve qui susciteront probablement un doute raisonnable quant à la culpabilité de l’accusé et qui ne peuvent être obtenus ailleurs, le juge peut ordonner que le dossier thérapeutique — ou la partie de celui-ci qui contient ces éléments de preuve — soit, aux conditions qu’il fixe éventuellement en vertu du paragraphe (4), communiqué à l’accusé.
+
+**Facteurs**
+
+(3) Pour décider s’il doit rendre l’ordonnance de communication du dossier ou du dossier thérapeutique, le juge prend en considération les effets bénéfiques et préjudiciables qu’entraînera sa décision, d’une part, sur le droit de l’accusé à une défense pleine et entière et, d’autre part, sur le droit à la vie privée et à l’égalité du plaignant ou du témoin, selon le cas, et à la sécurité de leur personne, ainsi qu’à celui de toute autre personne à laquelle le dossier ou le dossier thérapeutique se rapporte et, en particulier, tient compte des facteurs mentionnés aux alinéas 278.23(2)a) à h).
 
 **Conditions**
 
-(3) Le juge peut assortir l’ordonnance de communication des conditions qu’il estime indiquées pour protéger l’intérêt de la justice et, dans la mesure du possible, les intérêts en matière de droit à la vie privée et d’égalité du plaignant ou du témoin, selon le cas, et de sécurité de leur personne, ainsi que ceux de toute autre personne à laquelle le dossier se rapporte, notamment :
+(4) Le juge peut assortir l’ordonnance de communication des conditions qu’il estime indiquées pour protéger l’intérêt de la justice et, dans la mesure du possible, les intérêts en matière de droit à la vie privée et d’égalité du plaignant ou du témoin, selon le cas, et de sécurité de leur personne, ainsi que ceux de toute autre personne à laquelle le dossier ou le dossier thérapeutique se rapporte, notamment :
 
-- a) établissement, selon ses instructions, d’une version révisée du dossier;
+- a) l’établissement, selon ses instructions, d’une version révisée du dossier ou du dossier thérapeutique;
 
-- b) communication d’une copie, plutôt que de l’original, du dossier;
+- b) la communication d’une copie, plutôt que de l’original, du dossier ou du dossier thérapeutique;
 
-- c) interdiction pour l’accusé et son avocat de divulguer le contenu du dossier à quiconque, sauf autorisation du tribunal;
+- c) l’interdiction pour l’accusé et son avocat de divulguer le contenu du dossier ou du dossier thérapeutique à quiconque, sauf autorisation du tribunal;
 
-- d) interdiction d’examiner le contenu du dossier en dehors du greffe du tribunal;
+- d) l’interdiction d’examiner le contenu du dossier ou du dossier thérapeutique en dehors du greffe du tribunal;
 
-- e) interdiction de la production d’une copie du dossier ou restriction quant au nombre de copies qui peuvent en être faites;
+- e) l’interdiction de la production d’une copie du dossier ou du dossier thérapeutique ou une restriction quant au nombre de copies qui peuvent en être faites;
 
-- f) suppression de renseignements sur toute personne dont le nom figure dans le dossier, tels l’adresse, le numéro de téléphone et le lieu de travail.
+- f) la suppression de renseignements sur toute personne dont le nom figure dans le dossier ou le dossier thérapeutique, tels l’adresse, le numéro de téléphone et le lieu de travail.
 
-**Copie au poursuivant**
+**Restriction quant à l’usage**
 
-(4) Dans les cas où il ordonne la communication d’un dossier en tout ou en partie à l’accusé, le juge ordonne qu’une copie du dossier ou de la partie soit donnée au poursuivant, sauf s’il estime que cette mesure serait contraire aux intérêts de la justice.
+(5) Le dossier ou le dossier thérapeutique — ou la partie de l’un ou l’autre — communiqué à l’accusé dans le cadre du paragraphe (1) ne peut être utilisé dans une autre procédure.
 
-**Restriction quant à l’usage des dossiers**
+**Garde des dossiers ou dossiers thérapeutiques par le tribunal**
 
-(5) Les dossiers — ou parties de dossier — communiqués à l’accusé dans le cadre du paragraphe (1) ne peuvent être utilisés dans une autre procédure.
-
-**Garde des dossiers non communiqués à l’accusé**
-
-(6) Sauf ordre contraire d’un tribunal, tout dossier — ou toute partie d’un dossier — dont le juge refuse la communication à l’accusé est scellé et reste en la possession du tribunal jusqu’à l’épuisement des voies de recours dans la procédure contre l’accusé; une fois les voies de recours épuisées, le dossier — ou la partie — est remis à la personne qui a droit à la possession légitime de celui-ci.
+(6) Sauf ordre contraire d’un tribunal, tout dossier ou dossier thérapeutique — ou toute partie de l’un ou l’autre — dont le juge refuse la communication à l’accusé est scellé et reste en la possession du tribunal jusqu’à l’épuisement des voies de recours dans la procédure contre l’accusé; une fois les voies de recours épuisées, le dossier ou le dossier thérapeutique, en tout ou en partie, est remis au poursuivant ou à la personne qui a droit à la possession ou au contrôle légitime de celui-ci.
 
 <details>
 <summary>Historical Note</summary>
 
-- 1997, ch. 30, art. 1; 2015, ch. 13, art. 10
+- 2026, ch. 19, art. 34
 
 </details>
 
-### 278.8 Motifs
+### 278.26 Motifs
 
-(1) Le juge est tenu de motiver sa décision de rendre ou refuser de rendre l’ordonnance prévue aux paragraphes 278.5(1) ou 278.7(1).
+(1) Le juge est tenu de motiver sa décision de rendre ou refuser de rendre l’ordonnance prévue aux paragraphes 278.23(1) ou 278.25(1) ou (2).
 
 **Forme**
 
@@ -12326,19 +13211,29 @@ Pour l’application des articles 278.2 à 278.92, **dossier** s’entend de tou
 <details>
 <summary>Historical Note</summary>
 
-- 1997, ch. 30, art. 1
+- 2026, ch. 19, art. 34
 
 </details>
 
-### 278.9 Publication interdite
+### 278.27 Publication interdite
 
-(1) Il est interdit de publier ou de diffuser de quelque façon que ce soit :
+(1) Il est interdit de publier ou de diffuser de quelque façon que ce soit :
 
-- a) le contenu de la demande présentée en application de l’article 278.3;
+- a) le contenu de la demande présentée en application du paragraphe 278.21(1);
 
-- b) tout ce qui a été dit ou présenté en preuve à l’occasion de toute audience tenue en vertu du paragraphe 278.4(1) ou 278.6(2);
+- b) tout ce qui a été dit ou présenté en preuve à l’occasion de toute audience tenue en vertu des paragraphes 278.22(1) ou 278.24(2);
 
-- c) la décision rendue sur la demande dans le cadre des paragraphes 278.5(1) ou 278.7(1) et les motifs mentionnés à l’article 278.8, sauf si le juge rend une ordonnance autorisant la publication ou diffusion après avoir pris en considération l’intérêt de la justice et le droit à la vie privée de la personne à laquelle le dossier se rapporte.
+- c) la décision rendue par le juge sur la demande au titre des paragraphes 278.23(1) ou 278.25(1) ou (2) et les motifs mentionnés à l’article 278.26, sauf s’il rend une ordonnance en autorisant la publication ou la diffusion après avoir pris en considération l’intérêt de la justice et le droit à la vie privée de la personne à laquelle le dossier ou le dossier thérapeutique se rapporte.
+
+**Restriction**
+
+(1.1) Le paragraphe (1) ne s’applique pas dans l’un ou l’autre des cas suivants :
+
+- a) la communication de renseignements mentionnés aux alinéas (1)a) à c) est faite dans le cours de l’administration de la justice si la communication ne vise pas à renseigner la collectivité;
+
+- b) les renseignements mentionnés à ces alinéas sont communiqués par le plaignant ou un témoin dans tout forum et pour quelque fin et concernent cette personne ou ses détails, et la communication n’a pas été faite pour révéler, intentionnellement ou avec insouciance, l’identité de toute autre personne dont l’identité est protégée par le présent article, ou des détails qui pourraient permettre d’en établir l’identité;
+
+- c) la communication de renseignements mentionnés à ces alinéas est faite par le plaignant ou un témoin si la communication ne vise pas à faire connaître les renseignements au public, notamment lorsque la communication est faite à un professionnel du droit, à un professionnel de la santé ou à une personne dans une relation de confiance avec le plaignant ou le témoin.
 
 **Infraction**
 
@@ -12347,40 +13242,44 @@ Pour l’application des articles 278.2 à 278.92, **dossier** s’entend de tou
 <details>
 <summary>Historical Note</summary>
 
-- 1997, ch. 30, art. 1; 2005, ch. 32, art. 14
+- 2026, ch. 19, art. 34
 
 </details>
 
-### 278.91 Appel
+### 278.28 Appel
 
-Pour l’application des articles 675 et 676, la décision rendue en application des paragraphes 278.5(1) ou 278.7(1) est réputée constituer une question de droit.
+Pour l’application des articles 675 et 676, la décision rendue au titre des paragraphes 278.23(1) ou 278.25(1) ou (2) est réputée constituer une question de droit.
 
 <details>
 <summary>Historical Note</summary>
 
-- 1997, ch. 30, art. 1
+- 2026, ch. 19, art. 34
 
 </details>
 
-### 278.92 Admissibilité — dossier relatif à un plaignant en possession de l’accusé
+#### Admissibilité — dossier ou dossier thérapeutique en la possession de l’accusé
 
-(1) Dans les poursuites pour une infraction mentionnée ci-après, ou pour plusieurs infractions dont l’une est une infraction mentionnée ci-après, un dossier se rapportant à un plaignant qui est en possession de l’accusé ou sous son contrôle et que ce dernier se dispose à présenter en preuve ne peut être admissible qu’en conformité avec le présent article :
+### 278.29 Admissibilité
 
-- a) une infraction prévue aux articles 151, 152, 153, 153.1, 155, 160, 170, 171, 172, 173, 213, 271, 272, 273, 279.01, 279.011, 279.02, 279.03, 286.1, 286.2 ou 286.3;
+(1) Dans les poursuites pour une infraction mentionnée ci-après, ou pour plusieurs infractions dont l’une est une infraction mentionnée ci-après, un dossier ou un dossier thérapeutique se rapportant à un plaignant que l’accusé a en sa possession ou sous son contrôle et qu’il se dispose à présenter en preuve ne peut être admissible qu’en conformité avec le présent article :
+
+- a) une infraction prévue aux articles 151, 152, 153, 153.1, 155, 160, 170, 171, 172, 173, 213, 271, 272, 273, 279.01, 279.011, 279.02, 279.03, 286.1, 286.2 ou 286.3 ou toute autre infraction prévue par la présente loi, ou par toute autre loi fédérale, qui est de nature sexuelle ou qui est commise dans un but sexuel;
 
 - b) une infraction prévue par la présente loi, dans toute version antérieure à la date d’entrée en vigueur du présent alinéa, dans le cas où l’acte reproché constituerait une infraction visée à l’alinéa a) s’il était commis à cette date ou par la suite.
 
 **Conditions de l’admissibilité**
 
-(2) La preuve n’est admissible que si le juge, le juge de la cour provinciale ou le juge de paix décide, conformément aux articles 278.93 et 278.94 :
+(2) Le dossier ou le dossier thérapeutique n’est admissible, en tout ou en partie, que si le juge, le juge de la cour provinciale ou le juge de paix décide, conformément aux articles 278.3, 278.31 ou 278.35, à la fois :
 
-- a) dans le cas où son admissibilité est assujettie à l’article 276, qu’elle répond aux conditions prévues au paragraphe 276(2), compte tenu toutefois des facteurs visés au paragraphe (3);
+- a) dans le cas où l’admissibilité du dossier ou du dossier thérapeutique, ou d’une partie de l’un ou l’autre, est assujettie à l’article 276, que la preuve répond aux conditions prévues au paragraphe 276(2), compte tenu toutefois des facteurs visés au paragraphe (3);
 
-- b) dans les autres cas, qu’elle est en rapport avec un élément de la cause et que le risque d’effet préjudiciable à la bonne administration de la justice de la preuve ne l’emporte pas sensiblement sur sa valeur probante.
+- b) que le dossier ou une partie de celui-ci est en rapport avec un élément de la cause, qu’il a une valeur probante importante et que le risque d’effet préjudiciable à la bonne administration de la justice qu’il présente ne l’emporte pas sensiblement sur cette valeur probante;
 
-**Facteurs à considérer**
+- c) que le dossier thérapeutique ou une partie de celui-ci contient des éléments de preuve qui susciteront probablement un doute raisonnable quant à la culpabilité de l’accusé, et qu’il n’existe pas d’autres éléments de preuve pouvant susciter un doute raisonnable quant à sa culpabilité.
 
-(3) Pour décider si la preuve est admissible au titre du paragraphe (2), le juge, le juge de la cour provinciale ou le juge de paix prend en considération :
+**Facteurs**
+
+(3) Pour décider si le dossier ou le dossier thérapeutique, ou une partie de l’un ou l’autre, est admissible au titre du paragraphe (2), le juge, le juge de la cour provinciale ou le juge de paix prend en considération :
 
 - a) l’intérêt de la justice, y compris le droit de l’accusé à une défense pleine et entière;
 
@@ -12388,7 +13287,7 @@ Pour l’application des articles 675 et 676, la décision rendue en application
 
 - c) l’intérêt qu’a la société à ce que les plaignants, dans les cas d’infraction d’ordre sexuel, suivent des traitements;
 
-- d) la possibilité, dans de bonnes conditions, de parvenir, grâce à elle, à une décision juste;
+- d) la perspective raisonnable de parvenir, grâce à ce dossier ou ce dossier thérapeutique, ou une partie de l’un ou l’autre, à une décision juste;
 
 - e) le besoin d’écarter de la procédure de recherche des faits tout préjugé ou opinion discriminatoire;
 
@@ -12403,37 +13302,51 @@ Pour l’application des articles 675 et 676, la décision rendue en application
 <details>
 <summary>Historical Note</summary>
 
-- 2018, ch. 29, art. 25
-- 2019, ch. 25, art. 403
+- 2026, ch. 19, art. 34
 
 </details>
 
-### 278.93 Demande d’audience : articles 276 et 278.92
+### 278.3 Demande d’audience
 
-(1) L’accusé ou son représentant peut demander au juge, au juge de la cour provinciale ou au juge de paix de tenir une audience conformément à l’article 278.94 en vue de décider si la preuve est admissible au titre des paragraphes 276(2) ou 278.92(2).
+(1) L’accusé ou son représentant peut demander au juge, au juge de la cour provinciale ou au juge de paix de tenir une audience conformément à l’article 278.31 en vue de décider si le dossier ou le dossier thérapeutique, ou une partie de l’un ou l’autre, est admissible au titre du paragraphe 278.29(2).
 
 **Forme et contenu**
 
-(2) La demande d’audience est formulée par écrit et énonce toutes précisions utiles au sujet de la preuve en cause et le rapport de celle-ci avec un élément de la cause; une copie en est expédiée au poursuivant et au greffier du tribunal.
+(2) La demande d’audience est formulée par écrit et il doit y être joint un affidavit qui énonce :
+
+- a) toutes précisions utiles au sujet du dossier ou du dossier thérapeutique, ou d’une partie de celui-ci, que l’accusé souhaite présenter en preuve;
+
+- b) dans le cas d’un dossier ou d’une partie de celui-ci, son rapport avec un élément de la cause;
+
+- c) dans le cas d’un dossier thérapeutique ou d’une partie de celui-ci, la façon dont cet élément de preuve suscitera probablement un doute raisonnable quant à la culpabilité de l’accusé.
+
+**Copie de la demande**
+
+(3) Une copie de la demande et de l’affidavit est donnée au poursuivant et est déposée auprès du greffier du tribunal.
 
 **Exclusion du jury et du public**
 
-(3) Le jury et le public sont exclus de l’audition de la demande.
+(4) Le jury et le public sont exclus de l’audition de la demande.
 
 **Audience**
 
-(4) Une fois convaincu que la demande a été établie conformément au paragraphe (2), qu’une copie en a été expédiée au poursuivant et au greffier du tribunal au moins sept jours auparavant, ou dans le délai inférieur autorisé par lui dans l’intérêt de la justice, et qu’il y a des possibilités que la preuve en cause soit admissible, le juge, le juge de la cour provinciale ou le juge de paix accorde la demande et tient une audience pour décider de l’admissibilité de la preuve au titre des paragraphes 276(2) ou 278.92(2).
+(5) Une fois convaincu que la demande a été établie conformément au paragraphe (2), qu’une copie en a été donnée au poursuivant et déposée auprès du greffier du tribunal au moins soixante jours auparavant, ou dans le délai inférieur autorisé par lui dans l’intérêt de la justice, et qu’il y a des possibilités que le dossier ou le dossier thérapeutique en cause, ou une partie de l’un ou l’autre, soit admissible, le juge, le juge de la cour provinciale ou le juge de paix accorde la demande et tient l’audience prévue à l’article 278.31 pour décider de l’admissibilité de la preuve au titre du paragraphe 278.29(2).
+
+**Copie au plaignant**
+
+(6) Si le juge, le juge de la cour provinciale ou le juge de paix accorde la demande et accepte de tenir l’audience, l’accusé fait en sorte qu’une copie de la demande est donnée au plaignant par une personne autre que lui-même.
 
 <details>
 <summary>Historical Note</summary>
 
-- 2018, ch. 29, art. 25
+- 1997, ch. 30, art. 1; 2015, ch. 13, art. 6; 2018, ch. 29, art. 24
+- 2026, ch. 19, art. 34
 
 </details>
 
-### 278.94 Audience — exclusion du jury et du public
+### 278.31 Audience — exclusion du jury et du public
 
-(1) Le jury et le public sont exclus de l’audience tenue pour décider de l’admissibilité de la preuve au titre des paragraphes 276(2) ou 278.92(2).
+(1) Le jury et le public sont exclus de l’audience tenue pour décider de l’admissibilité du dossier ou du dossier thérapeutique, ou d’une partie de l’un ou l’autre, au titre du paragraphe 278.29(2).
 
 **Non-contraignabilité**
 
@@ -12441,17 +13354,19 @@ Pour l’application des articles 675 et 676, la décision rendue en application
 
 **Droit à un avocat**
 
-(3) Le juge est tenu d’aviser dans les meilleurs délais le plaignant qui participe à l’audience de son droit d’être représenté par un avocat.
+(3) Le juge, le juge de la cour provinciale ou le juge de paix est tenu d’aviser dans les meilleurs délais le plaignant qui participe à l’audience de son droit d’être représenté par un avocat.
 
-**Motifs**
+**Décision et motifs**
 
-(4) Le juge, le juge de la cour provinciale ou le juge de paix rend une décision, qu’il est tenu de motiver, à la suite de l’audience sur l’admissibilité de tout ou partie de la preuve au titre des paragraphes 276(2) ou 278.92(2), en précisant les points suivants :
+(4) Le juge, le juge de la cour provinciale ou le juge de paix rend une décision, qu’il est tenu de motiver, à la suite de l’audience sur l’admissibilité de tout ou partie du dossier ou du dossier thérapeutique au titre du paragraphe 278.29(2), en précisant les points suivants :
 
-- a) les éléments de la preuve retenus;
+- a) les éléments du dossier ou du dossier thérapeutique retenus;
 
-- b) ceux des facteurs mentionnés aux paragraphes 276(3) ou 278.92(3) ayant fondé sa décision;
+- b) ceux des facteurs mentionnés au paragraphe 278.29(3) ayant fondé sa décision;
 
-- c) la façon dont tout ou partie de la preuve à admettre est en rapport avec un élément de la cause.
+- c) la façon dont tout ou partie du dossier à admettre est en rapport avec un élément de la cause;
+
+- d) la façon dont tout ou partie du dossier thérapeutique à admettre suscitera probablement un doute raisonnable quant à la culpabilité de l’accusé et les raisons pour lesquelles il est d’avis qu’il n’existe pas d’autres éléments de preuve pouvant susciter un doute raisonnable quant à sa culpabilité.
 
 **Forme**
 
@@ -12460,13 +13375,31 @@ Pour l’application des articles 675 et 676, la décision rendue en application
 <details>
 <summary>Historical Note</summary>
 
-- 2018, ch. 29, art. 25
+- 2026, ch. 19, art. 34
 
 </details>
 
-### 278.95 Publication interdite
+### 278.32 Publication interdite
 
-(1) Il est interdit de publier ou de diffuser de quelque façon que ce soit le contenu de la demande présentée en vertu de l’article 278.93 et tout ce qui a été dit ou déposé à l’occasion de cette demande ou aux audiences mentionnées à l’article 278.94. L’interdiction vise aussi, d’une part, la décision rendue sur la demande d’audience au titre du paragraphe 278.93(4) et, d’autre part, la décision et les motifs mentionnés au paragraphe 278.94(4), sauf, dans ce dernier cas, si la preuve est déclarée admissible ou, dans les deux cas, si le juge ou le juge de paix rend une ordonnance autorisant la publication ou la diffusion après avoir pris en considération le droit du plaignant à la vie privée et l’intérêt de la justice.
+(1) Il est interdit de publier ou de diffuser de quelque façon que ce soit :
+
+- a) le contenu de la demande présentée en vertu du paragraphe 278.3(1);
+
+- b) tout ce qui a été dit ou déposé à l’occasion de l’examen de cette demande ou à l’audience prévue à l’article 278.31;
+
+- c) la décision rendue sur la demande d’audience au titre du paragraphe 278.3(5), sauf si le juge, le juge de la cour provinciale ou le juge de paix rend une ordonnance en autorisant la publication ou la diffusion après avoir pris en considération le droit du plaignant à la vie privée et l’intérêt de la justice;
+
+- d) la décision et les motifs mentionnés au paragraphe 278.31(4), sauf si la preuve est déclarée admissible, ou si le juge, le juge de la cour provinciale ou le juge de paix rend une ordonnance en autorisant la publication ou la diffusion après avoir pris en considération le droit du plaignant à la vie privée et l’intérêt de la justice.
+
+**Restriction**
+
+(1.1) Le paragraphe (1) ne s’applique pas dans l’un ou l’autre des cas suivants :
+
+- a) la communication de renseignements mentionnés aux alinéas (1)a) à d) est faite dans le cours de l’administration de la justice si la communication ne vise pas à renseigner la collectivité;
+
+- b) les renseignements mentionnés à ces alinéas sont communiqués par le plaignant ou un témoin dans tout forum et pour quelque fin et concernent cette personne ou ses détails, et la communication n’a pas été faite pour révéler, intentionnellement ou avec insouciance, l’identité de toute autre personne dont l’identité est protégée par le présent article, ou des détails qui pourraient permettre d’en établir l’identité;
+
+- c) la communication de renseignements mentionnés à ces alinéas est faite par le plaignant ou un témoin si la communication ne vise pas à faire connaître les renseignements au public, notamment lorsque la communication est faite à un professionnel du droit, à un professionnel de la santé ou à une personne dans une relation de confiance avec le plaignant ou le témoin.
 
 **Infraction**
 
@@ -12475,31 +13408,193 @@ Pour l’application des articles 675 et 676, la décision rendue en application
 <details>
 <summary>Historical Note</summary>
 
-- 2018, ch. 29, art. 25
+- 2026, ch. 19, art. 34
 
 </details>
 
-### 278.96 Instructions données par le juge au jury : utilisation de la preuve
+### 278.33 Instructions au jury — utilisation de la preuve
 
-Au procès, le juge donne des instructions au jury quant à l’utilisation que celui-ci peut faire ou non de la preuve admise au titre du paragraphe 278.94(4).
+Au procès, le juge donne des instructions au jury quant à l’utilisation que celui-ci peut faire ou non de la preuve admise au titre du paragraphe 278.31(4).
 
 <details>
 <summary>Historical Note</summary>
 
-- 2018, ch. 29, art. 25
+- 2026, ch. 19, art. 34
 
 </details>
 
-### 278.97 Appel
+### 278.34 Appel
 
-Pour l’application des articles 675 et 676, la décision rendue au titre du paragraphe 278.94(4) est réputée être une question de droit.
+Pour l’application des articles 675 et 676, la décision rendue au titre du paragraphe 278.31(4) est réputée être une question de droit.
 
 <details>
 <summary>Historical Note</summary>
 
-- 2018, ch. 29, art. 25
+- 2026, ch. 19, art. 34
 
 </details>
+
+#### Demandes conjointes d’admissibilité — dossiers
+
+### 278.35 Demande conjointe d’admissibilité
+
+(1) Le poursuivant et l’accusé, ainsi que tout plaignant ou témoin à qui le dossier, ou une partie de celui-ci, se rapporte, peuvent présenter une demande conjointe au juge qui préside ou présidera le procès pour qu’il prenne une décision sur l’admissibilité d’un dossier, ou d’une partie de celui-ci, au titre du paragraphe 278.29(2), sans la tenue de l’audience prévue à l’article 278.31.
+
+**Forme et contenu**
+
+(2) La demande qui est formulée par écrit et signée par les demandeurs énonce toutes précisions utiles au sujet du dossier, ou d’une partie de celui-ci, et contient les renseignements suivants :
+
+- a) le rapport du dossier, ou d’une partie de celui-ci, avec un élément de la cause;
+
+- b) dans le cas où l’admissibilité du dossier ou d’une partie de celui-ci est assujettie à l’article 276, la façon dont il répond aux conditions prévues au paragraphe 276(2), compte tenu toutefois des facteurs visés au paragraphe 278.29(3);
+
+- c) une indication que le dossier ou une partie de celui-ci a une valeur probante importante et que le risque d’effet préjudiciable à la bonne administration de la justice qu’il présente ne l’emporte pas sensiblement sur cette valeur probante;
+
+- d) tout autre renseignement que les demandeurs estiment utile pour que le juge puisse prendre en considération les facteurs énoncés au paragraphe 278.29(3).
+
+**Copie au greffier**
+
+(3) Une copie de la demande est déposée auprès du greffier du tribunal au moins soixante jours avant le procès.
+
+**Décision et motifs**
+
+(4) Le juge, le juge de la cour provinciale ou le juge de paix, selon le cas, examine la demande en l’absence des demandeurs, sans tenir d’audience. Au plus tard trente jours après la date à laquelle la demande est présentée, il rend une décision qu’il est tenu de motiver sur l’admissibilité de tout ou partie de la preuve au titre du paragraphe 278.29(2), en précisant les points suivants :
+
+- a) les éléments de la preuve retenus;
+
+- b) ceux des facteurs mentionnés aux paragraphes 276(3) ou 278.29(3) ayant fondé sa décision;
+
+- c) la façon dont tout ou partie de la preuve à admettre est en rapport avec un élément de la cause.
+
+**Approbation de la demande ou tenue d’une audience**
+
+(5) Si le juge, le juge de la cour provinciale ou le juge de paix est convaincu que le dossier est admissible, en tout ou en partie, en vertu du paragraphe 278.29(2), il accorde la demande. S’il ne l’est pas, il tient l’audience prévue à l’article 278.31 pour décider de l’admissibilité de la preuve au titre du paragraphe 278.29(2).
+
+**Utilisation de la preuve**
+
+(6) Lorsque le dossier, ou une partie de celui-ci, est déclaré admissible, le juge, le juge de la cour provinciale ou le juge de paix donne des instructions aux demandeurs quant à l’utilisation que ceux-ci peuvent en faire ou non.
+
+**Précision — dossier thérapeutique**
+
+(7) Il est entendu que le présent article ne s’applique pas à l’égard d’un dossier thérapeutique.
+
+**Précision — droit à un avocat**
+
+(8) Il est entendu que tout plaignant ou témoin a le droit d'être représenté par un avocat.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 34
+
+</details>
+
+### 278.36 Publication interdite
+
+(1) Il est interdit de publier ou de diffuser de quelque façon que ce soit :
+
+- a) le contenu de la demande présentée en vertu du paragraphe 278.35(1);
+
+- b) tout ce qui a été dit ou déposé à l’occasion de l’examen de cette demande;
+
+- c) la décision et les motifs mentionnés à l’article 278.35, sauf si le dossier ou une partie de celui-ci est déclaré admissible ou si le juge, le juge de la cour provinciale ou le juge de paix rend une ordonnance en autorisant la publication ou la diffusion après avoir pris en considération le droit du plaignant à la vie privée et l’intérêt de la justice.
+
+**Restriction**
+
+(1.1) Le paragraphe (1) ne s’applique pas dans l’un ou l’autre des cas suivants :
+
+- a) la communication de renseignements mentionnés aux alinéas (1)a) à c) est faite dans le cours de l’administration de la justice si la communication ne vise pas à renseigner la collectivité;
+
+- b) les renseignements mentionnés à ces alinéas sont communiqués par le plaignant ou un témoin dans tout forum et pour quelque fin et concernent cette personne ou ses détails, et la communication n’a pas été faite pour révéler, intentionnellement ou avec insouciance, l’identité de toute autre personne dont l’identité est protégée par le présent article, ou des détails qui pourraient permettre d’en établir l’identité;
+
+- c) la communication de renseignements mentionnés à ces alinéas est faite par le plaignant ou un témoin si la communication ne vise pas à faire connaître les renseignements au public, notamment lorsque la communication est faite à un professionnel du droit, à un professionnel de la santé ou à une personne dans une relation de confiance avec le plaignant ou le témoin.
+
+**Infraction**
+
+(2) Quiconque contrevient au paragraphe (1) commet une infraction punissable sur déclaration de culpabilité par procédure sommaire.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 34
+
+</details>
+
+### 278.37 Instructions au jury — utilisation de la preuve
+
+Au procès, le juge donne des instructions au jury quant à l’utilisation que celui-ci peut faire ou non de la preuve admise au titre du paragraphe 278.35(4).
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 34
+
+</details>
+
+### 278.38 Appel
+
+Pour l’application des articles 675 et 676, la décision rendue au titre des paragraphes 278.35(4) ou (5) est réputée être une question de droit.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 34
+
+</details>
+
+### 278.4
+
+[Abrogé, 2026, ch. 19, art. 34]
+
+### 278.5
+
+[Abrogé, 2026, ch. 19, art. 34]
+
+### 278.6
+
+[Abrogé, 2026, ch. 19, art. 34]
+
+### 278.7
+
+[Abrogé, 2026, ch. 19, art. 34]
+
+### 278.8
+
+[Abrogé, 2026, ch. 19, art. 34]
+
+### 278.9
+
+[Abrogé, 2026, ch. 19, art. 34]
+
+### 278.91
+
+[Abrogé, 2026, ch. 19, art. 34]
+
+### 278.92
+
+[Abrogé, 2026, ch. 19, art. 34]
+
+### 278.93
+
+[Abrogé, 2026, ch. 19, art. 34]
+
+### 278.94
+
+[Abrogé, 2026, ch. 19, art. 34]
+
+### 278.95
+
+[Abrogé, 2026, ch. 19, art. 34]
+
+### 278.96
+
+[Abrogé, 2026, ch. 19, art. 34]
+
+### 278.97
+
+[Abrogé, 2026, ch. 19, art. 34]
+
+#### Motifs — certaines poursuites
 
 ### 278.98 Motifs
 
@@ -12685,25 +13780,46 @@ Toutefois, il n’est pas tenu compte des condamnations précédant de plus de d
 
 (1) Pour l’application des articles 279.01 à 279.03, une personne en exploite une autre si elle l’amène à fournir ― ou à offrir de fournir ― son travail ou ses services, par des agissements dont il est raisonnable de s’attendre, compte tenu du contexte, à ce qu’ils lui fassent croire qu’un refus de sa part mettrait en danger sa sécurité ou celle d’une personne qu’elle connaît.
 
-**Facteurs**
+**Contexte**
 
-(2) Pour déterminer si un accusé exploite une autre personne au titre du paragraphe (1), le tribunal peut notamment prendre en compte les faits suivants :
+(2) Pour déterminer si un accusé exploite un plaignant au titre du paragraphe (1), le tribunal tient compte du contexte, notamment de la nature de la relation entre l’accusé et le plaignant et, s’il y en a preuve, des faits suivants :
 
-- a) l’accusé a utilisé ou menacé d’utiliser la force ou toute autre forme de contrainte;
+- a) l’utilisation — ou la tentative ou la menace d’utilisation — par l’accusé de la force ou de toute autre forme de contrainte;
 
-- b) il a recouru à la tromperie;
+- b) le recours, par l’accusé, à la tromperie;
 
-- c) il a abusé de son pouvoir ou de la confiance d’une personne.
+- c) le recours, par l’accusé, à l’abus de pouvoir ou de confiance;
+
+- d) le comportement autoritaire ou contrôlant de l’accusé, notamment en ce qui concerne les finances, les conditions de vie, l’apparence, les communications avec les autres, le travail ou les services fournis ou offerts, la publicité du travail ou des services ou les documents pouvant établir ou censés établir l’identité ou le statut d’immigrant;
+
+- e) le comportement dégradant ou humiliant de l’accusé envers le plaignant;
+
+- e.1) le fait que l’accusé a usé de violence, ou tenté ou menacé de le faire, envers tout animal que le plaignant connaît;
+
+- e.2) le fait que l’accusé a endommagé, ou tenté ou menacé d’endommager, tout bien du plaignant ou de l’une de ses connaissances;
+
+- f) le fait que l’accusé a exposé le plaignant au comportement visé à l’un ou l’autre des alinéas a) à e.2) qu’il a adopté envers autrui;
+
+- g) les avantages indus tirés par l’accusé du travail ou des services;
+
+- h) la vulnérabilité du plaignant, notamment en raison de l’âge, du handicap physique ou mental ou de la situation personnelle, notamment l’usage de substances intoxicantes, l’isolement, les désavantages sociaux ou économiques, le statut d’immigrant ou toute circonstance qui a causé la victimisation ou peut la causer;
+
+- i) la manipulation, par l’accusé, à l’égard des points vulnérables du plaignant.
 
 **Prélèvement d’organes ou de tissus**
 
 (3) Pour l’application des articles 279.01 à 279.03, une personne en exploite une autre si elle l’amène, par la tromperie ou la menace ou l’usage de la force ou de toute autre forme de contrainte, à se faire prélever un organe ou des tissus.
+
+**Précision**
+
+(4) Il est entendu que, pour l’application du présent article, la sécurité d’une personne vise également sa sécurité psychologique.
 
 <details>
 <summary>Historical Note</summary>
 
 - 2005, ch. 43, art. 3; 2012, ch. 15, art. 2
 - 2015, ch. 16, art. 2(F)
+- 2026, ch. 19, art. 35
 
 </details>
 
@@ -12885,7 +14001,7 @@ Dans les procédures portant sur une infraction visée aux articles 280 à 283, 
 
 **Obtention de services sexuels moyennant rétribution — personne âgée de moins de dix-huit ans**
 
-(2) Quiconque, en quelque endroit que ce soit, obtient, moyennant rétribution, les services sexuels d’une personne âgée de moins de dix-huit ans ou communique avec quiconque en vue d’obtenir, moyennant rétribution, les services sexuels d’une telle personne est coupable d’un acte criminel passible d’un emprisonnement maximal de dix ans, la peine minimale étant :
+(2) Quiconque, en quelque endroit que ce soit, obtient, moyennant rétribution, les services sexuels d’une personne âgée de moins de dix-huit ans ou communique avec quiconque en vue d’obtenir, moyennant rétribution, les services sexuels d’une telle personne est coupable d’un acte criminel passible d’un emprisonnement maximal de quatorze ans, la peine minimale étant :
 
 - a) de six mois, dans le cas d’une première infraction;
 
@@ -12912,6 +14028,7 @@ Dans les procédures portant sur une infraction visée aux articles 280 à 283, 
 
 - 2014, ch. 25, art. 20
 - 2019, ch. 25, art. 108
+- 2026, ch. 19, art. 36
 
 </details>
 
@@ -13583,7 +14700,7 @@ Si, à l’instruction d’un acte d’accusation d’avoir publié un libelle d
 
 **Consentement**
 
-(3) Il ne peut être engagé de poursuites pour une infraction prévue au présent article sans le consentement du procureur général.
+(3) Aucune poursuite ne peut être intentée au titre du présent article sans le consentement du procureur général.
 
 **Définition de **groupe identifiable****
 
@@ -13594,6 +14711,7 @@ Si, à l’instruction d’un acte d’accusation d’avoir publié un libelle d
 
 - L.R. (1985), ch. C-46, art. 318; 2004, ch. 14, art. 1; 2014, ch. 31, art. 12; 2017, ch. 13, art. 3
 - 2019, ch. 25, art. 120
+- 2026, ch. 15, art. 3
 
 </details>
 
@@ -13621,13 +14739,31 @@ Si, à l’instruction d’un acte d’accusation d’avoir publié un libelle d
 
 - b) soit d’une infraction punissable sur déclaration de culpabilité par procédure sommaire.
 
+**Fomenter volontairement la haine — symboles liés au terrorisme et à la haine**
+
+(2.2) Commet une infraction quiconque fomente volontairement la haine contre un groupe identifiable par l’exposition dans un endroit public de l’un des symboles suivants :
+
+- a) un symbole principalement utilisé par une **entité inscrite**, au sens du paragraphe 83.01(1), ou principalement associé à une telle entité;
+
+- b) la croix gammée ou la rune double de la victoire nazies ou un noeud coulant;
+
+- c) un symbole à ce point semblable à un symbole visé aux alinéas a) ou b) qu’il est susceptible d’en être un.
+
+**Peine**
+
+(2.3) Quiconque commet une infraction prévue au paragraphe (2.2) est coupable :
+
+- a) soit d’un acte criminel et passible d’un emprisonnement maximal de deux ans;
+
+- b) soit d’une infraction punissable sur déclaration de culpabilité par procédure sommaire.
+
 **Défenses**
 
 (3) Nul ne peut être déclaré coupable d’une infraction prévue au paragraphe (2) dans les cas suivants :
 
 - a) il établit que les déclarations communiquées étaient vraies;
 
-- b) il a, de bonne foi, exprimé une opinion sur un sujet religieux ou une opinion fondée sur un texte religieux auquel il croit, ou a tenté d’en établir le bien-fondé par argument;
+- b) [Abrogé, 2026, ch. 15, art. 4]
 
 - c) les déclarations se rapportaient à une question d’intérêt public dont l’examen était fait dans l’intérêt du public et, pour des motifs raisonnables, il les croyait vraies;
 
@@ -13639,23 +14775,35 @@ Si, à l’instruction d’un acte d’accusation d’avoir publié un libelle d
 
 - a) il établit que les déclarations communiquées étaient vraies;
 
-- b) il a, de bonne foi, exprimé une opinion sur un sujet religieux ou une opinion fondée sur un texte religieux auquel il croit, ou a tenté d’en établir le bien-fondé par argument;
+- b) [Abrogé, 2026, ch. 15, art. 4]
 
 - c) les déclarations se rapportaient à une question d’intérêt public dont l’examen était fait dans l’intérêt du public et, pour des motifs raisonnables, il les croyait vraies;
 
 - d) de bonne foi, il voulait attirer l’attention, afin qu’il y soit remédié, sur des questions provoquant ou de nature à provoquer des sentiments antisémites à l’égard des Juifs.
 
+**Défenses — paragraphe (2.2)**
+
+(3.2) Nul ne peut être déclaré coupable d’une infraction prévue au paragraphe (2.2) dans les cas suivants :
+
+- a) l’exposition du symbole servait un but légitime, notamment un but lié au journalisme, à l’éducation ou aux arts et non contraire à l’intérêt public;
+
+- b) l’exposition du symbole était faite de bonne foi dans le but d’attirer l’attention, afin qu’il y soit remédié, sur des questions provoquant ou de nature à provoquer des sentiments de haine à l’égard d’un groupe identifiable au Canada.
+
 **Confiscation**
 
-(4) Lorsqu’une personne est déclarée coupable d’une infraction prévue aux paragraphes (1), (2) ou (2.1) ou à l’article 318, le juge de la cour provinciale ou le juge qui préside peut ordonner que toutes choses au moyen desquelles ou en liaison avec lesquelles l’infraction a été commise soient, outre toute autre peine imposée, confisquées au profit de Sa Majesté du chef de la province où elle est déclarée coupable, pour qu’il en soit disposé conformément aux instructions du procureur général.
+(4) Lorsqu’une personne est déclarée coupable d’une infraction prévue aux paragraphes (1), (2), (2.1) ou (2.2) ou à l’article 318, le juge de la cour provinciale ou le juge qui préside peut ordonner que toutes choses au moyen desquelles ou en liaison avec lesquelles l’infraction a été commise soient, outre toute autre peine imposée, confisquées au profit de Sa Majesté du chef de la province où elle est déclarée coupable, pour qu’il en soit disposé conformément aux instructions du procureur général.
 
 **Installations de communication exemptes de saisie**
 
-(5) Les paragraphes 199(6) et (7) s’appliquent, compte tenu des adaptations de circonstance, aux paragraphes (1), (2) et (2.1) et à l’article 318.
+(5) Les paragraphes 199(6) et (7) s’appliquent, compte tenu des adaptations de circonstance, aux paragraphes (1), (2), (2.1) et (2.2) et à l’article 318.
+
+**Précision**
+
+(6) Pour l’application du présent article, il est entendu que la communication de déclarations n’incite pas à la haine ou ne la fomente pas pour la seule raison qu’elle discrédite, humilie, blesse ou offense.
 
 **Consentement**
 
-(6) Il ne peut être engagé de poursuites pour une infraction prévue aux paragraphes (2) ou (2.1) sans le consentement du procureur général.
+(6.1) Il ne peut être engagé de poursuites pour une infraction prévue aux paragraphes (2), (2.1) ou (2.2) sans le consentement du procureur général.
 
 **Définitions**
 
@@ -13669,6 +14817,8 @@ Si, à l’instruction d’un acte d’accusation d’avoir publié un libelle d
 
 **groupe identifiable** A le sens que lui donne l’article 318. (**identifiable group**)
 
+**haine** Émotion à la fois intense et extrême qui est clairement associée à la calomnie et à la détestation. (**hatred**)
+
 **Holocauste** La persécution et l’anéantissement délibérés et planifiés, parrainés par l’État, des Juifs européens par les nazis et leurs collaborateurs entre les années 1933 et 1945. (**Holocaust**)
 
 <details>
@@ -13676,6 +14826,7 @@ Si, à l’instruction d’un acte d’accusation d’avoir publié un libelle d
 
 - L.R. (1985), ch. C-46, art. 319; L.R. (1985), ch. 27 (1^er^ suppl.), art. 203; 2004, ch. 14, art. 2
 - 2022, ch. 10, art. 332
+- 2026, ch. 15, art. 4
 
 </details>
 
@@ -13729,15 +14880,16 @@ comme s’il s’agissait d’un appel contre une déclaration de culpabilité o
   - a) Dans la province de Québec, la Cour du Québec;
   - a.1) dans la province d’Ontario, la Cour supérieure de justice;
   - b) dans les provinces du Nouveau-Brunswick, du Manitoba, de la Saskatchewan et d’Alberta, la Cour du Banc de la Reine;
-  - c) dans la province de Terre-Neuve-et-Labrador, la Section de première instance de la Cour suprême;
+  - c) [Abrogé, 2026, ch. 11, art. 7]
   - c.1) [Abrogé, 1992, ch. 51, art. 36]
-  - d) dans les provinces de la Nouvelle-Écosse, de la Colombie-Britannique et de l’Île-du-Prince-Édouard, au Yukon et dans les Territoires du Nord-Ouest, la Cour suprême;
+  - d) dans les provinces de la Nouvelle-Écosse, de la Colombie-Britannique, de l’Île-du-Prince-Édouard et de Terre-Neuve-et-Labrador, au Yukon et dans les Territoires du Nord-Ouest, la Cour suprême;
   - e) au Nunavut, la Cour de justice. (**court**)
 
 <details>
 <summary>Historical Note</summary>
 
 - L.R. (1985), ch. C-46, art. 320; L.R. (1985), ch. 27 (2^e^ suppl.), art. 10, ch. 40 (4^e^ suppl.), art. 2; 1990, ch. 16, art. 4, ch. 17, art. 11; 1992, ch. 1, art. 58, ch. 51, art. 36; 1998, ch. 30, art. 14; 1999, ch. 3, art. 29; 2002, ch. 7, art. 142; 2015, ch. 3, art. 49
+- 2026, ch. 11, art. 7
 
 </details>
 
@@ -13787,6 +14939,51 @@ comme s’il s’agissait d’un appel contre une déclaration de culpabilité o
 <summary>Historical Note</summary>
 
 - 2001, ch. 41, art. 10; 2014, ch. 31, art. 13
+
+</details>
+
+### Crime haineux
+
+### 320.1001 Infraction motivée par la haine
+
+(1) Quiconque commet une infraction (appelée « infraction incluse » au présent article) prévue par la présente loi ou toute autre loi fédérale en étant motivé par de la haine fondée sur la race, l’origine nationale ou ethnique, la langue, la couleur, la religion, le sexe, l’âge, la déficience mentale ou physique, l’orientation sexuelle ou l’identité ou l’expression de genre est coupable :
+
+- a) soit d’un acte criminel passible de la peine prévue au paragraphe (5);
+
+- b) soit d’une infraction punissable sur déclaration de culpabilité par procédure sommaire.
+
+**Définition de **haine****
+
+(2) Au présent article, **haine** s’entend au sens du paragraphe 319(7).
+
+**Précision**
+
+(3) Pour l’application du présent article, il est entendu que la commission d’une infraction prévue par la présente loi ou toute autre loi fédérale n’est pas motivée par de la haine fondée sur l’un ou l’autre des facteurs visés au paragraphe (1) pour la seule raison qu’elle discrédite, humilie, blesse ou offense.
+
+**Restriction**
+
+(4) Aucune poursuite ne peut être intentée au titre du paragraphe (1) par mise en accusation si l’infraction incluse ne peut être poursuivie que par procédure sommaire.
+
+**Peines maximales**
+
+(5) Quiconque est déclaré coupable d’un acte criminel prévu au paragraphe (1) encourt une peine maximale d’emprisonnement :
+
+- a) de cinq ans, dans le cas où la peine maximale d’emprisonnement pour l’infraction incluse est de deux ans à cinq ans moins un jour;
+
+- b) de dix ans, dans le cas où la peine maximale d’emprisonnement pour l’infraction incluse est de cinq ans à dix ans moins un jour;
+
+- c) de quatorze ans, dans le cas où la peine maximale d’emprisonnement pour l’infraction incluse est de dix ans à quatorze ans moins un jour;
+
+- d) à perpétuité, dans le cas où la peine maximale d’emprisonnement pour l’infraction incluse est de quatorze ans à la perpétuité.
+
+**Dispositions applicables**
+
+(6) Sous réserve des alinéas (1)a) et b) et des paragraphes (4) et (5), toute disposition de la présente loi ou de toute autre loi fédérale — y compris toute disposition concernant la procédure, les ordonnances ou les conséquences — qui aurait été applicable à l’égard de l’infraction incluse s’applique à l’égard d’une infraction prévue au paragraphe (1).
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 15, art. 5
 
 </details>
 
@@ -14219,7 +15416,7 @@ Le tribunal qui détermine la peine à infliger à l’égard d’une infraction
 
 **Ordonnance d’interdiction discrétionnaire — diverses infractions**
 
-(4) Le tribunal qui inflige une peine au contrevenant déclaré coupable d’une infraction prévue à l’article 320.13, aux paragraphes 320.14(2) ou (3) ou 320.15(2) ou (3), ou à l’un des articles 320.16 à 320.18 peut rendre, en plus de toute autre peine applicable à cette infraction, une ordonnance lui interdisant de conduire le moyen de transport en cause durant la période établie conformément au paragraphe (5).
+(4) Le tribunal qui inflige une peine au contrevenant déclaré coupable d’une infraction prévue aux articles 220, 221, 236 ou 320.13, aux paragraphes 320.14(2) ou (3) ou 320.15(2) ou (3), ou à l’un des articles 320.16 à 320.18 peut rendre, en plus de toute autre peine applicable à cette infraction, une ordonnance lui interdisant de conduire le moyen de transport en cause durant la période établie conformément au paragraphe (5).
 
 **Période d’interdiction**
 
@@ -14265,6 +15462,7 @@ Le tribunal qui détermine la peine à infliger à l’égard d’une infraction
 <summary>Historical Note</summary>
 
 - 2018, ch. 21, art. 15
+- 2026, ch. 11, art. 8
 
 </details>
 
@@ -14980,6 +16178,21 @@ Nul ne commet un vol du seul fait qu’il prend, à des fins d’exploration ou 
 
 </details>
 
+### 333.11 Peines consécutives — introduction par effraction
+
+(1) La peine infligée à une personne pour une infraction prévue aux paragraphes 333.1(3) ou (4) est purgée consécutivement à toute autre peine sanctionnant une infraction prévue à l’article 348 basée sur les mêmes faits.
+
+**Peines consécutives — autre infraction**
+
+(2) La peine infligée à une personne qui se trouve en état de récidive pour une infraction prévue aux paragraphes 333.1(3) ou (4) est purgée consécutivement à toute autre peine sanctionnant une autre infraction basée sur les mêmes faits.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 11, art. 9
+
+</details>
+
 ### 333.2 Possession d’un dispositif dans le but de commettre un vol
 
 (1) Commet une infraction quiconque possède un dispositif électronique pouvant servir à commettre un vol de véhicule à moteur dans le but de commettre une infraction de vol de véhicule à moteur.
@@ -15028,6 +16241,21 @@ Sauf disposition contraire des lois, quiconque commet un vol :
 
 - L.R. (1985), ch. C-46, art. 334; L.R. (1985), ch. 27 (1^er^ suppl.), art. 43; 1994, ch. 44, art. 20
 - 2019, ch. 25, art. 122
+
+</details>
+
+### 334.1 Circonstances aggravantes : biens volés
+
+(1) Sans que soit limitée la portée générale de l’article 718.2, lorsque le tribunal détermine la peine à infliger à l’égard d’une infraction prévue aux articles 322, 343, 348, 351 ou 354, constitue une circonstance aggravante le fait que l’infraction a été commise avec l’intention de vendre ou de troquer tout bien volé ou encore de l’échanger frauduleusement chez un marchand au détail.
+
+**Circonstances aggravantes : **infrastructure essentielle****
+
+(2) Sans que soit limitée la portée générale de l’article 718.2, lorsque le tribunal détermine la peine à infliger à l’égard d’une infraction prévue aux articles 322, 343 ou 430, constitue une circonstance aggravante le fait que l’infraction a gêné l’accès à une **infrastructure essentielle**, au sens du paragraphe 52.1(2), a gêné son fonctionnement ou l’a rendue dangereuse ou impropre à l’usage.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 11, art. 10
 
 </details>
 
@@ -15427,6 +16655,10 @@ Toutefois, il n’est pas tenu compte des condamnations précédant de plus de d
 
 (1.3) Pour l’application du paragraphe (1.2), il est tenu compte de l’ordre des déclarations de culpabilité et non de l’ordre de perpétration des infractions, ni du fait qu’une infraction a été commise avant ou après une déclaration de culpabilité.
 
+**Circonstance aggravante**
+
+(1.4) Le tribunal qui détermine la peine à infliger à l’égard d’une infraction prévue au présent article considère comme circonstance aggravante le fait que l’infraction était de nature sexuelle ou a été commise dans un but sexuel.
+
 **Réserve**
 
 (2) Une menace d’intenter des procédures civiles n’est pas une menace pour l’application du présent article.
@@ -15436,6 +16668,18 @@ Toutefois, il n’est pas tenu compte des condamnations précédant de plus de d
 
 - L.R. (1985), ch. C-46, art. 346; L.R. (1985), ch. 27 (1^er^ suppl.), art. 46; 1995, ch. 39, art. 150; 2008, ch. 6, art. 33; 2009, ch. 22, art. 15
 - 2022, ch. 15, art. 13
+- 2026, ch. 19, art. 37
+
+</details>
+
+### 346.1 Peines consécutives
+
+La peine infligée à une personne pour une infraction prévue à l’article 346 est purgée consécutivement à toute autre peine sanctionnant une infraction prévue à l’un des articles 433 à 436 basée sur les mêmes faits.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 11, art. 11
 
 </details>
 
@@ -17557,6 +18801,42 @@ si, avant la cessation du travail, toutes les mesures prévues par la loi quant 
 <summary>Historical Note</summary>
 
 - 2021, ch. 27, art. 2
+
+</details>
+
+### 423.3 Intimidation — bâtiment servant au culte religieux, etc.
+
+(1) Commet une infraction quiconque agit de quelque manière que ce soit dans l’intention de provoquer la peur chez une personne en vue d’entraver son accès :
+
+- a) à un bâtiment, à une construction ou à une partie d’un bâtiment ou d’une construction :
+  - (i) servant principalement au culte religieux,
+  - (ii) utilisés principalement par un **groupe identifiable**, au sens du paragraphe 318(4) :
+    - (A) pour la tenue d’activités ou d’événements à caractère administratif, social, culturel ou sportif,
+    - (B) comme établissement d’enseignement, notamment une garderie,
+    - (C) comme résidence pour personnes âgées;
+
+- b) à un cimetière.
+
+**Empêcher ou gêner l’accès**
+
+(2) Commet une infraction quiconque, sans autorisation légitime, empêche ou gêne intentionnellement l’accès légitime par autrui à un bâtiment, à une construction ou à une partie d’un bâtiment ou d’une construction visés à l’alinéa (1)a) ou à un cimetière.
+
+**Peine**
+
+(3) Quiconque commet une infraction prévue aux paragraphes (1) ou (2) est coupable :
+
+- a) soit d’un acte criminel passible d’un emprisonnement maximal de dix ans;
+
+- b) soit d’une infraction punissable sur déclaration de culpabilité par procédure sommaire.
+
+**Exception**
+
+(4) Nul n’est coupable de l’infraction prévue au paragraphe (2) du seul fait qu’il est près d’un bâtiment ou d’une construction visés à l’alinéa (1)a) ou d’un cimetière, ou qu’il s’y trouve ou s’en approche, aux seules fins d’obtenir ou de communiquer des renseignements.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 15, art. 6
 
 </details>
 
@@ -20565,7 +21845,7 @@ Lorsqu’un acte d’accusation relatif à une affaire est rejeté ou réputé �
 
 - b) énonce brièvement l’infraction dont l’accusé est inculpé ou à l’égard de laquelle la culpabilité du contrevenant a été déterminée;
 
-- c) comporte un résumé du paragraphe 145(3), de l’article 512.1 et du paragraphe 524(4).
+- c) comporte un résumé du paragraphe 145(3), de l’article 512.1 et des paragraphes 524(4) et (6.2).
 
 **Signification de la sommation**
 
@@ -20575,6 +21855,7 @@ Lorsqu’un acte d’accusation relatif à une affaire est rejeté ou réputé �
 <summary>Historical Note</summary>
 
 - 2022, ch. 17, art. 15
+- 2026, ch. 11, art. 11.1
 
 </details>
 
@@ -20622,13 +21903,21 @@ Lorsqu’un acte d’accusation relatif à une affaire est rejeté ou réputé �
 
 </details>
 
-### 486.1 Personne de confiance  — personnes âgées de moins de dix-huit ans ou ayant une déficience
+### 486.1 Personne de confiance ou animal de soutien — témoins âgés de moins de dix-huit ans ou ayant une déficience
 
-(1) Dans les procédures dirigées contre l’accusé, le juge ou le juge de paix ordonne, sur demande du poursuivant à l’égard d’un témoin qui est âgé de moins de dix-huit ans ou a une déficience physique ou mentale ou sur demande d’un tel témoin, qu’une personne de confiance choisie par ce dernier puisse être présente à ses côtés pendant qu’il témoigne, sauf si le juge ou le juge de paix est d’avis que cela nuirait à la bonne administration de la justice.
+(1) Dans les procédures dirigées contre l’accusé, le juge ou le juge de paix ordonne, sur demande du poursuivant à l’égard d’un témoin qui est âgé de moins de dix-huit ans ou a une déficience physique ou mentale ou sur demande d’un tel témoin, qu’une personne de confiance choisie par ce dernier ou un animal de soutien puissent être présents à ses côtés pendant qu’il témoigne, sauf si le juge ou le juge de paix est d’avis que cela nuirait à la bonne administration de la justice.
+
+**Victimes de certaines infractions**
+
+(1.1) Dans les procédures dirigées contre l’accusé à l’égard d’une infraction qui est de nature sexuelle ou qui est commise dans un but sexuel, d’une infraction relative au harcèlement criminel ou à la traite de personnes ou d’une infraction perpétrée contre son partenaire intime, le juge ou le juge de paix ordonne, sur demande du poursuivant à l’égard d’un témoin qui est une victime ou sur demande d’un tel témoin, qu’une personne de confiance choisie par ce dernier ou un animal de soutien puissent être présents à ses côtés pendant qu’il témoigne, sauf si le juge ou le juge de paix est d’avis que cela nuirait à la bonne administration de la justice.
+
+**Obligation de s’enquérir**
+
+(1.2) Si aucune demande n’est faite au titre des paragraphes (1) ou (1.1), le juge ou le juge de paix est tenu de s’enquérir auprès du poursuivant si des mesures raisonnables ont été prises pour informer le témoin qu’une telle demande peut être faite.
 
 **Autres témoins**
 
-(2) Il peut rendre une telle ordonnance dans les procédures dirigées contre l’accusé, sur demande du poursuivant à l’égard d’un témoin ou sur demande d’un témoin, s’il est d’avis que l’ordonnance faciliterait l’obtention, de la part du témoin, d’un récit complet et franc des faits sur lesquels est fondée l’accusation ou qu’elle serait, par ailleurs, dans l’intérêt de la bonne administration de la justice.
+(2) Dans les procédures dirigées contre l’accusé, le juge ou le juge de paix peut, sur demande du poursuivant à l’égard d’un témoin ou sur demande d’un témoin, ordonner qu’une personne de confiance choisie par ce dernier ou un animal de soutien puissent être présents à ses côtés pendant qu’il témoigne, s’il est d’avis que l’ordonnance faciliterait l’obtention, de la part du témoin, d’un récit complet et franc des faits sur lesquels est fondée l’accusation ou qu’elle serait, par ailleurs, dans l’intérêt de la bonne administration de la justice.
 
 **Demande**
 
@@ -20664,20 +21953,33 @@ Lorsqu’un acte d’accusation relatif à une affaire est rejeté ou réputé �
 
 (6) Le fait qu’une ordonnance visée par le présent article soit ou non rendue ne peut donner lieu à des conclusions défavorables.
 
+**Motifs écrits**
+
+(7) Si le juge ou le juge de paix ne rend pas d’ordonnance visée au présent article, il consigne les motifs de sa décision au dossier de l’instance.
+
 <details>
 <summary>Historical Note</summary>
 
 - 2005, ch. 32, art. 15; 2015, ch. 13, art. 14
+- 2026, ch. 19, art. 38
 
 </details>
 
-### 486.2 Exclusion  — témoins âgés de moins de dix-huit ans ou ayant une déficience
+### 486.2 Exclusion — témoins âgés de moins de dix-huit ans ou ayant une déficience
 
-(1) Par dérogation à l’article 650, dans les procédures dirigées contre l’accusé, le juge ou le juge de paix ordonne, sur demande du poursuivant à l’égard d’un témoin qui est âgé de moins de dix-huit ans ou est capable de communiquer les faits dans son témoignage tout en pouvant éprouver de la difficulté à le faire en raison d’une déficience mentale ou physique ou sur demande d’un tel témoin, que ce dernier témoigne à l’extérieur de la salle d’audience ou derrière un écran ou un dispositif permettant à celui-ci de ne pas voir l’accusé, sauf si le juge ou le juge de paix est d’avis que cela nuirait à la bonne administration de la justice.
+(1) Par dérogation à l’article 650, dans les procédures dirigées contre l’accusé, le juge ou le juge de paix ordonne, sur demande du poursuivant à l’égard d’un témoin qui est âgé de moins de dix-huit ans ou est capable de communiquer les faits dans son témoignage tout en pouvant éprouver de la difficulté à le faire en raison d’une déficience mentale ou physique, ou sur demande d’un tel témoin, que ce dernier témoigne, à son choix, soit à l’extérieur de la salle d’audience, soit derrière un écran ou un dispositif lui permettant de ne pas voir l’accusé, sauf si le juge ou le juge de paix est d’avis que cela nuirait à la bonne administration de la justice.
+
+**Victimes de certaines infractions**
+
+(1.1) Par dérogation à l’article 650, dans les procédures dirigées contre l’accusé à l’égard d’une infraction qui est de nature sexuelle ou qui est commise dans un but sexuel, d’une infraction relative au harcèlement criminel ou à la traite de personnes ou d’une infraction perpétrée contre son partenaire intime, le juge ou le juge de paix ordonne, sur demande du poursuivant à l’égard d’un témoin qui est une victime ou sur demande d’un tel témoin, que ce dernier témoigne, à son choix, soit à l’extérieur de la salle d’audience, soit derrière un écran ou un dispositif permettant à celui-ci de ne pas voir l’accusé, sauf si le juge ou le juge de paix est d’avis que cela nuirait à la bonne administration de la justice.
+
+**Obligation de s’enquérir**
+
+(1.2) Si aucune demande n’est faite au titre des paragraphes (1) ou (1.1), le juge ou le juge de paix est tenu de s’enquérir auprès du poursuivant si des mesures raisonnables ont été prises pour informer le témoin qu’une telle demande peut être faite.
 
 **Autres témoins**
 
-(2) Par dérogation à l’article 650, dans les procédures dirigées contre l’accusé, il peut rendre une telle ordonnance, sur demande du poursuivant à l’égard d’un témoin ou sur demande d’un témoin, s’il est d’avis que l’ordonnance faciliterait l’obtention, de la part du témoin, d’un récit complet et franc des faits sur lesquels est fondée l’accusation ou qu’elle serait, par ailleurs, dans l’intérêt de la bonne administration de la justice.
+(2) Par dérogation à l’article 650, dans les procédures dirigées contre l’accusé, le juge ou le juge de paix peut, sur demande du poursuivant à l’égard d’un témoin ou sur demande d’un témoin, ordonner que ce dernier témoigne, à son choix, soit à l’extérieur de la salle d’audience, soit derrière un écran ou un dispositif lui permettant de ne pas voir l’accusé, s’il est d’avis que l’ordonnance faciliterait l’obtention, de la part du témoin, d’un récit complet et franc des faits sur lesquels est fondée l’accusation ou qu’elle serait, par ailleurs, dans l’intérêt de la bonne administration de la justice.
 
 **Demande**
 
@@ -20711,16 +22013,21 @@ Lorsqu’un acte d’accusation relatif à une affaire est rejeté ou réputé �
 
 **Conditions de l’exclusion**
 
-(5) L’ordonnance rendue en application des paragraphes (1) ou (2) n’autorise le témoin à témoigner à l’extérieur de la salle d’audience que si la possibilité est donnée à l’accusé ainsi qu’au juge ou au juge de paix et au jury d’assister au témoignage par télévision en circuit fermé ou par un autre moyen et que si l’accusé peut communiquer avec son avocat pendant le témoignage.
+(5) L’ordonnance rendue en application des paragraphes (1), (1.1) ou (2) n’autorise le témoin à témoigner à l’extérieur de la salle d’audience que si la possibilité est donnée à l’accusé ainsi qu’au juge ou au juge de paix et au jury d’assister au témoignage par télévision en circuit fermé ou par vidéoconférence et que si l’accusé peut communiquer avec son avocat pendant le témoignage.
 
 **Conclusion défavorable**
 
-(6) Le fait qu’une ordonnance visée aux paragraphes (1) ou (2) soit ou non rendue ne peut donner lieu à des conclusions défavorables.
+(6) Le fait qu’une ordonnance prévue au présent article soit ou non rendue ne peut donner lieu à des conclusions défavorables.
+
+**Motifs écrits**
+
+(7) Si le juge ou le juge de paix ne rend pas d’ordonnance visée au présent article, il consigne les motifs de sa décision au dossier de l’instance.
 
 <details>
 <summary>Historical Note</summary>
 
 - 2005, ch. 32, art. 15; 2014, ch. 17, art. 12; 2015, ch. 13, art. 15, ch. 20, art. 38
+- 2026, ch. 19, art. 39
 
 </details>
 
@@ -20728,9 +22035,13 @@ Lorsqu’un acte d’accusation relatif à une affaire est rejeté ou réputé �
 
 (1) Dans les procédures dirigées contre l’accusé, le juge ou le juge de paix interdit à l’accusé, sur demande du poursuivant à l’égard d’un témoin qui est âgé de moins de dix-huit ans ou sur demande d’un tel témoin, de procéder lui-même au contre-interrogatoire de ce dernier, sauf si le juge ou le juge de paix est d’avis que la bonne administration de la justice l’exige. Le cas échéant, le juge ou le juge de paix nomme un avocat pour procéder au contre-interrogatoire.
 
-**Interdiction pour l’accusé de contre-interroger le plaignant  — certaines infractions**
+**Interdiction pour l’accusé de contre-interroger la victime de certaines infractions**
 
-(2) Dans les procédures dirigées contre l’accusé à l’égard d’une infraction prévue à l’un des articles 264, 271, 272 ou 273, le juge ou le juge de paix interdit à l’accusé, sur demande du poursuivant à l’égard d’un témoin qui est une victime ou sur demande d’un tel témoin, de procéder lui-même au contre-interrogatoire de ce dernier, sauf si le juge ou le juge de paix est d’avis que la bonne administration de la justice l’exige. Le cas échéant, le juge ou le juge de paix nomme un avocat pour procéder au contre-interrogatoire.
+(2) Dans les procédures dirigées contre l’accusé à l’égard d’une infraction qui est de nature sexuelle ou qui est commise dans un but sexuel, d’une infraction relative au harcèlement criminel ou à la traite de personnes ou d’une infraction perpétrée contre son partenaire intime, le juge ou le juge de paix interdit à l’accusé, sur demande du poursuivant à l’égard d’un témoin qui est une victime ou sur demande d’un tel témoin, de procéder lui-même au contre-interrogatoire de ce dernier, sauf si le juge ou le juge de paix est d’avis que la bonne administration de la justice l’exige. Le cas échéant, le juge ou le juge de paix nomme un avocat pour procéder au contre-interrogatoire.
+
+**Obligation de s’enquérir**
+
+(2.1) Si aucune demande n’est faite au titre des paragraphes (1) ou (2), le juge ou le juge de paix est tenu de s’enquérir auprès du poursuivant si des mesures raisonnables ont été prises pour informer le témoin qu’une telle demande peut être faite.
 
 **Autres témoins**
 
@@ -20762,10 +22073,15 @@ Lorsqu’un acte d’accusation relatif à une affaire est rejeté ou réputé �
 
 (5) Le fait que le juge nomme ou non un avocat pour procéder au contre-interrogatoire en conformité avec le présent article ne peut donner lieu à des conclusions défavorables.
 
+**Motifs écrits**
+
+(6) Si le juge ou le juge de paix ne rend pas d’ordonnance visée au présent article, il consigne les motifs de sa décision au dossier de l’instance.
+
 <details>
 <summary>Historical Note</summary>
 
 - 2005, ch. 32, art. 15; 2015, ch. 13, art. 16
+- 2026, ch. 19, art. 40
 
 </details>
 
@@ -21114,6 +22430,17 @@ Lorsqu’un acte d’accusation relatif à une affaire est rejeté ou réputé �
 <summary>Historical Note</summary>
 
 - 2015, ch. 20, art. 22
+
+</details>
+
+### 486.71 Précision
+
+Il est entendu que les articles 486 à 486.5 et 486.7 n’ont pas pour effet d’empêcher le juge ou le juge de paix de rendre plus d’une ordonnance visée à ces articles à l’égard d’un même témoin.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 41
 
 </details>
 
@@ -21862,7 +23189,7 @@ Les définitions qui suivent s’appliquent au présent article et aux articles 
   - a) soit créée par l’une des dispositions suivantes :
     - (i) paragraphe 7(4.1) (infraction relative aux infractions d’ordre sexuel impliquant des enfants),
     - (i.1) article 151 (contacts sexuels),
-    - (i.2) article 152 (incitation à des contacts sexuels),
+    - (i.2) article 152 (incitation à des contacts sexuels ou à s’exhiber),
     - (i.3) article 153 (exploitation sexuelle),
     - (i.4) article 153.1 (exploitation sexuelle d’une personne handicapée),
     - (i.5) article 155 (inceste),
@@ -22078,6 +23405,7 @@ Les définitions qui suivent s’appliquent au présent article et aux articles 
     - (x.29) article 405 (reconnaissance d’un instrument sous un faux nom),
     - (xi) article 423 (intimidation),
     - (xi.01) paragraphe 423.2(1) (intimidation — services de santé),
+    - (xi.02) paragraphe 423.3(1) (intimidation — bâtiment servant au culte religieux, etc.),
     - (xi.1) section 424 (menaces de commettre une infraction contre une personne jouissant d’une protection internationale),
     - (xi.11) article 424.1 (menaces contre le personnel des Nations Unies ou le personnel associé),
     - (xi.12) article 426 (commissions secrètes),
@@ -22117,6 +23445,8 @@ Les définitions qui suivent s’appliquent au présent article et aux articles 
 - 2024, ch. 16, art. 70
 - 2024, ch. 17, art. 373
 - 2024, ch. 23, art. 7
+- 2026, ch. 15, art. 8
+- 2026, ch. 19, art. 94
 
 </details>
 
@@ -22245,7 +23575,7 @@ Le contrevenant et le poursuivant peuvent interjeter appel de la décision du tr
 
 - a) créée par l’une des dispositions suivantes :
   - (i) article 151 (contacts sexuels),
-  - (ii) article 152 (incitation à des contacts sexuels),
+  - (ii) article 152 (incitation à des contacts sexuels ou à s’exhiber),
   - (iii) article 153 (exploitation à des fins sexuelles),
   - (iv) article 155 (inceste),
   - (v) paragraphe 212(4) (obtention de services sexuels d’un mineur),
@@ -22296,6 +23626,7 @@ Le contrevenant et le poursuivant peuvent interjeter appel de la décision du tr
 
 - 1998, ch. 37, art. 17; 2000, ch. 10, art. 15; 2005, ch. 25, art. 5; 2007, ch. 22, art. 11; 2008, ch. 18, art. 13
 - 2019, ch. 25, art. 199
+- 2026, ch. 19, art. 94
 
 </details>
 
@@ -23114,11 +24445,16 @@ Le mandat décerné en vertu de l’article 487 est exécuté de jour, à moins 
 
 (3) Le rapport à un juge de paix visé au présent article est rédigé selon la formule 5.2, adaptée aux circonstances.
 
+**Exception : données informatiques**
+
+(4) Le présent article ne s’applique pas aux **données informatiques**, au sens du paragraphe 342.1(2), autres que la monnaie virtuelle ou les autres actifs numériques.
+
 <details>
 <summary>Historical Note</summary>
 
 - L.R. (1985), ch. 27 (1^er^ suppl.), art. 72; 1993, ch. 40, art. 17; 1997, ch. 18, art. 49
 - 2022, ch. 17, art. 26
+- 2026, ch. 19, art. 43
 
 </details>
 
@@ -23132,7 +24468,7 @@ Le mandat décerné en vertu de l’article 487 est exécuté de jour, à moins 
 
 **Ordonnance de prolongation**
 
-(2) Rien ne peut être détenu sous l’autorité de l’alinéa (1)b) au-delà soit de l’expiration d’une période de trois mois après la saisie, soit de la date, si elle est postérieure, où il est statué sur la demande visée à l’alinéa a), à moins que :
+(2) Rien ne peut être détenu sous l’autorité de l’alinéa (1)b) au-delà soit de l’expiration d’une période de cent quatre-vingts jours après la saisie, soit de la date, si elle est postérieure, où il est statué sur la demande visée à l’alinéa a), à moins que :
 
 - a) un juge de paix convaincu, à la suite d’une demande sommaire qui lui a été faite après avis de trois jours francs à la personne qui, au moment de la saisie, avait la possession de la chose détenue, que, compte tenu de la nature de l’enquête, la prolongation de sa détention pendant une période spécifiée est justifiée ordonne une telle prolongation;
 
@@ -23258,6 +24594,7 @@ ordonner que :
 <summary>Historical Note</summary>
 
 - L.R. (1985), ch. C-46, art. 490; L.R. (1985), ch. 27 (1^er^ suppl.), art. 73; 1994, ch. 44, art. 38; 1997, ch. 18, art. 50; 2008, ch. 18, art. 14; 2017, ch. 7, art. 63(F)
+- 2026, ch. 12, art. 3
 
 </details>
 
@@ -23294,14 +24631,16 @@ Si des biens périssables ou qui se déprécient rapidement sont saisis en vertu
   - a) prévue à l’une des dispositions suivantes :
     - (i) le paragraphe 7(4.1) (infraction relative aux infractions d’ordre sexuel impliquant des enfants),
     - (ii) l’article 151 (contacts sexuels),
-    - (iii) l’article 152 (incitation à des contacts sexuels),
+    - (iii) l’article 152 (incitation à des contacts sexuels ou à s’exhiber),
     - (iv) l’article 153 (exploitation sexuelle),
-    - (v) l’article 153.1 (exploitation d’une personne handicapée à des fins sexuelles),
+    - (v) l’article 153.1 (exploitation sexuelle d’une personne handicapée),
     - (vi) l’article 155 (inceste),
     - (vii) le paragraphe 160(1) (bestialité),
     - (viii) le paragraphe 160(2) (personne qui en force une autre à commettre un acte de bestialité),
     - (ix) le paragraphe 160(3) (bestialité en présence d’enfants ou incitation de ceux-ci),
-    - (x) l’article 162.1 (publication, etc., non consensuelle d’une image intime),
+    - (ix.1) le paragraphe 160(3.1) (représentation d’un acte de bestialité),
+    - (x) le paragraphe 162.1(1) (image intime — publication, etc.),
+    - (x.1) le paragraphe 162.1(1.1) (image intime — menace de publier, etc.),
     - (xi) l’article 163.1 (matériel d’abus et d’exploitation pédosexuels),
     - (xii) l’article 170 (père, mère ou tuteur qui sert d’entremetteur),
     - (xiii) l’article 171.1 (rendre accessible à un enfant du matériel sexuellement explicite),
@@ -23396,6 +24735,9 @@ Si des biens périssables ou qui se déprécient rapidement sont saisis en vertu
 - 2023, ch. 28, art. 6
 - 2023, ch. 28, art. 48.1
 - 2024, ch. 23, art. 8
+- 2026, ch. 19, art. 45
+- 2026, ch. 19, art. 94
+- 2026, ch. 19, art. 95(F)
 
 </details>
 
@@ -25428,9 +26770,214 @@ l’article 490 ne s’applique pas à ces biens et le tribunal rend une ordonna
 
 </details>
 
-## Mesures concernant la comparution d’un prévenu devant un juge de paix et la mise en liberté provisoire
+## Délai déraisonnable
 
 ### Définitions
+
+### 492.21 Définitions
+
+Les définitions qui suivent s’appliquent à la présente partie.
+
+**délai déraisonnable** Délai qui excède le délai raisonnable pour juger une personne inculpée visé à l’alinéa 11b) de la *Charte canadienne des droits et libertés*. (**unreasonable delay**)
+
+**tribunal** Tribunal saisi d’une demande portant sur la question du délai déraisonnable. (**court**)
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 46
+
+</details>
+
+### Compétence
+
+### 492.22 Tribunal compétent
+
+La compétence du tribunal à l’égard de l’infraction, de l’accusé ou du contrevenant n’est pas atteinte du fait qu’il a conclu que le délai associé aux procédures est un délai déraisonnable.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 46
+
+</details>
+
+### Application
+
+### 492.23 Arrêt des procédures
+
+Le tribunal n’ordonne un arrêt des procédures pour cause de délai déraisonnable qu’en conformité avec la présente partie.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 46
+
+</details>
+
+### 492.24 Règles et principes de la common law
+
+Les règles et les principes de la common law en lien avec la prise de décision concernant un délai déraisonnable demeurent en vigueur et s’appliquent, sauf dans la mesure où ils sont modifiés par la présente partie ou sont incompatibles avec elle.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 46
+
+</details>
+
+### Avis aux victimes
+
+### 492.25 Mesures raisonnables pour informer
+
+(1) Dans les meilleurs délais suivant la présentation d’une demande portant sur la question du délai déraisonnable auprès du tribunal, le poursuivant prend les mesures raisonnables pour en informer toute victime de l’infraction.
+
+**Obligation de s’enquérir**
+
+(2) Le tribunal est tenu, lors de l’audience sur la demande, de s’enquérir auprès du poursuivant si des mesures raisonnables ont été prises pour informer toute victime qu’une demande a été présentée.
+
+**Avis de la décision**
+
+(3) Le poursuivant prend, dans les meilleurs délais après la décision du tribunal à l’égard de la demande, les mesures raisonnables pour en aviser toute victime.
+
+**Prise de décision au sujet de la demande**
+
+(4) L’omission par le poursuivant de prendre des mesures raisonnables pour informer toute victime qu’une demande a été présentée n’empêche pas la prise de décision à l’égard de celle-ci.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 46
+
+</details>
+
+### Complexité
+
+### 492.26 Complexité : facteurs
+
+(1) Le tribunal prend en compte l’existence de tout facteur pertinent ayant contribué ou qui contribuera à rendre l’affaire complexe lorsqu’il décide si le délai est devenu ou deviendra un délai déraisonnable.
+
+**Demandes et requêtes : facteurs**
+
+(2) Lorsque des demandes ou des requêtes ont été ou seront présentées avant, pendant ou après le procès, le tribunal prend également en compte les facteurs ci-après pour décider si l’affaire est complexe :
+
+- a) le nombre de demandes ou de requêtes;
+
+- b) le fait qu’une audience a été ou sera nécessaire pour examiner toute demande ou requête avant les dates prévues pour la tenue du procès et séparément de celui-ci;
+
+- c) le fait que toute demande ou requête a dû ou devra être ajournée pour permettre de terminer les étapes requises par celle-ci;
+
+- d) le fait que le traitement de toute demande ou requête a exigé ou exigera plus d’une décision judiciaire pour permettre de terminer les étapes requises par celle-ci;
+
+- e) le temps total requis pour rendre une décision judiciaire sur les demandes et les requêtes;
+
+- f) le fait que des dates de prolongation ont été prévues parce que le traitement d’une demande ou d’une requête a exigé plus de temps que prévu;
+
+- g) le fait que des dates de prolongation ont été prévues en raison du fait qu’une date pour l’audience d’une demande ou d’une requête n’avait pas été fixée avant le procès;
+
+- h) tout facteur que le tribunal estime pertinent pour déterminer la complexité d’une demande ou d’une requête.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 46
+
+</details>
+
+### Jours à exclure
+
+### 492.27 Exclusions — procédures en matière d’infractions sexuelles
+
+Sous réserve de l’article 492.3, pour décider si le délai est devenu ou deviendra un délai déraisonnable, le tribunal ne tient pas compte des jours compris dans les périodes suivantes :
+
+- a) dans le cas d’une demande faite sous le régime de l’article 276.01, lorsqu’une copie de celle-ci n’est pas déposée auprès du greffier du tribunal au moins soixante jours avant l’audience prévue à l’article 276.02 :
+  - (i) la période qui comprend le nombre total de jours requis pour l’audition de la demande,
+  - (ii) toute autre période qui, de l’avis du tribunal, est attribuable au fait que la demande n’a pas été déposée auprès du greffier du tribunal au moins soixante jours avant l’audition de la demande, y compris tout retard causé par l’ajournement d’une procédure en raison du dépôt tardif de la demande;
+
+- b) dans le cas d’une demande faite sous le régime des articles 278.12 ou 278.21, lorsqu’une copie de celle-ci n’est pas signifiée aux personnes mentionnées aux paragraphes 278.12(5) ou 278.21(5) au moins soixante jours avant l’audience prévue aux paragraphes 278.13(1) ou 278.22(1) :
+  - (i) la période qui comprend le nombre total de jours requis pour l’audition de la demande,
+  - (ii) toute autre période qui, de l’avis du tribunal, est attribuable au fait que la demande n’a pas été signifiée au moins soixante jours avant l’audition de la demande, y compris tout retard causé par l’ajournement d’une procédure en raison de la signification tardive de la demande;
+
+- c) dans le cas d’une demande faite sous le régime de l’article 278.3, lorsqu’une copie de celle-ci n’est pas déposée auprès du greffier du tribunal au moins soixante jours avant l’audience prévue à l’article 278.31 :
+  - (i) la période qui comprend le nombre total de jours requis pour l’audition de la demande,
+  - (ii) toute autre période qui, de l’avis du tribunal, est attribuable au fait que la demande n’a pas été déposée auprès du greffier du tribunal au moins soixante jours avant l’audition de la demande, y compris tout retard causé par l’ajournement d’une procédure en raison du dépôt tardif de la demande.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 46
+
+</details>
+
+### 492.28 Exclusions — *Loi sur la preuve au Canada*
+
+Sous réserve de l’article 492.3, pour décider si le délai est devenu ou deviendra un délai déraisonnable, le tribunal ne tient pas compte des jours compris dans les périodes suivantes :
+
+- a) dans le cas d’une opposition portée devant une cour supérieure au titre du paragraphe 37(1) de la *Loi sur la preuve au Canada*, la période qui commence à la date où l’objection est portée et prend fin à la date où il est définitivement statué sur celle-ci;
+
+- b) dans le cas d’une opposition portée devant un tribunal, un organisme ou une personne qui ne constitue pas une cour supérieure au titre du paragraphe 37(1) de cette loi, et lorsque cette opposition fait l’objet d’une demande au titre du paragraphe 37(3) de la même loi, la période qui commence à la date où l’opposition est portée et prend fin à la date où il est définitivement statué sur la demande;
+
+- c) dans le cas d’une demande déposée au titre des paragraphes 38.04(1) ou (2) de la même loi à l’égard d’un avis donné au titre de l’un des paragraphes 38.01(1) à (4) de la même loi, la période qui commence à la date où la demande est déposée et prend fin à la date où il est définitivement statué sur celle-ci.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 46
+
+</details>
+
+### 492.29 Exclusion — *Loi sur le Service canadien du renseignement de sécurité*
+
+Sous réserve de l’article 492.3, pour décider si le délai est devenu ou deviendra un délai déraisonnable, le tribunal ne tient pas compte des jours compris dans la période qui commence à la date où est faite une demande en vertu du paragraphe 18.1(4) de la *Loi sur le Service canadien du renseignement de sécurité* et prend fin à la date où il est définitivement statué sur celle-ci.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 46
+
+</details>
+
+### 492.3 Gestes de mauvaise foi
+
+Il est entendu qu’afin de décider s’il doit exclure du calcul du délai tout jour en lien avec une demande ou une opposition mentionnées à l’un des articles 492.27 à 492.29, le tribunal prend en compte tout geste frivole, dilatoire ou entaché de mauvaise foi posé par le poursuivant, par l’avocat qui représente le procureur général du Canada ou par toute personne agissant pour le compte du poursuivant ou du procureur général du Canada.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 46
+
+</details>
+
+### Réparations autres que l’arrêt des procédures
+
+### 492.31 Autres réparations
+
+(1) Le tribunal n’ordonne l’arrêt des procédures en raison d’une décision selon laquelle un délai est un délai déraisonnable que s’il est convaincu qu’aucune autre réparation n’est convenable et juste eu égard aux circonstances.
+
+**Facteurs**
+
+(2) Pour décider si une réparation autre que l’arrêt des procédures est convenable et juste, le tribunal prend en compte les facteurs suivants :
+
+- a) l’étape des procédures au cours de laquelle le tribunal conclut que le délai est un délai déraisonnable ou au cours de laquelle le délai est devenu un délai déraisonnable;
+
+- b) les répercussions que pourrait avoir un arrêt des procédures sur toute victime;
+
+- c) le préjudice subi par l’accusé ou le contrevenant, ou le préjudice qui serait subi par l’accusé ou le contrevenant, du fait du délai déraisonnable;
+
+- d) la confiance du public envers l’administration de la justice;
+
+- e) l’intérêt de la société à ce qu’une décision finale soit rendue sur le fond.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 46
+
+</details>
+
+## Mesures concernant la comparution d’un prévenu devant un juge de paix et la mise en liberté provisoire
+
+### Définitions et interprétation
 
 ### 493 Définitions
 
@@ -25470,6 +27017,17 @@ Les définitions qui suivent s’appliquent à la présente partie.
 
 </details>
 
+### 493.01 Précision — acte criminel
+
+Il est entendu que la mention d’un acte criminel vaut également mention d’une infraction pouvant être poursuivie par procédure sommaire si celle-ci peut aussi être poursuivie par mise en accusation, sauf si le poursuivant a choisi la procédure sommaire.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 11, art. 13
+
+</details>
+
 ### Principe et facteurs
 
 ### 493.1 Principe de la retenue
@@ -25480,6 +27038,31 @@ Dans toute décision prise au titre de la présente partie, l’agent de la paix
 <summary>Historical Note</summary>
 
 - 2019, ch. 25, art. 210
+
+</details>
+
+### 493.11 Précision
+
+(1) Il est entendu que l’article 493.1 n’exige pas la mise en liberté du prévenu.
+
+**Application**
+
+(2) Pour l’application de l’article 493.1 :
+
+- a) l’agent de la paix ne met pas le prévenu en liberté s’il a des motifs raisonnables de croire qu’il est nécessaire, dans l’intérêt public, de le détenir sous garde aux termes du paragraphe 498(1.1), notamment pour la sécurité des victimes ou des témoins de l’infraction;
+
+- b) l’agent de la paix, s’il met le prévenu en liberté, impose les conditions les moins sévères possibles dans les circonstances, soit celles qui sont nécessaires pour faire face aux risques relatifs aux objectifs prévus au paragraphe 501(3), notamment la sécurité des victimes ou des témoins de l’infraction;
+
+- c) le juge de paix ou le juge, selon le cas, ne cherche pas en premier lieu à mettre en liberté le prévenu à la première occasion raisonnable dans le cas où il est visé aux paragraphes 515(6), 522(2), 523(2.1) ou 524(4);
+
+- d) le juge de paix ou le juge, s’il met le prévenu en liberté, impose les conditions les moins sévères possibles dans les circonstances, soit celles qui sont nécessaires pour faire face aux risques relatifs aux motifs prévus au paragraphe 515(10), notamment la protection ou la sécurité du public;
+
+- e) le juge de paix ou le juge n’ordonne pas la mise en liberté du prévenu si sa détention est justifiée aux termes du paragraphe 515(10), notamment pour la protection ou la sécurité du public.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 11, art. 14
 
 </details>
 
@@ -25578,14 +27161,15 @@ dans aucun cas où :
 
 </details>
 
-### 495.1 Arrestation sans mandat : application de l’article 524
+### 495.1 Arrestation sans mandat : application de l’article 524
 
-Malgré toute autre disposition de la présente loi, l’agent de la paix qui a des motifs raisonnables de croire qu’un prévenu soit a violé ou est sur le point de violer une sommation, une citation à comparaître, une promesse ou une ordonnance de mise en liberté le visant, soit a commis un acte criminel alors qu’il était visé par une sommation, une citation à comparaître, une promesse ou une ordonnance de mise en liberté, peut l’arrêter sans mandat afin qu’il soit conduit devant un juge ou un juge de paix au titre de l’article 524.
+Malgré toute autre disposition de la présente loi, l’agent de la paix qui a des motifs raisonnables de croire qu’un prévenu soit a violé ou est sur le point de violer une sommation, une citation à comparaître, une promesse ou une ordonnance de mise en liberté le visant, soit a commis une infraction alors qu’il était visé par une sommation, une citation à comparaître, une promesse ou une ordonnance de mise en liberté, peut l’arrêter sans mandat afin qu’il soit conduit devant un juge ou un juge de paix au titre de l’article 524.
 
 <details>
 <summary>Historical Note</summary>
 
 - 2019, ch. 25, art. 211
+- 2026, ch. 11, art. 15
 
 </details>
 
@@ -25695,7 +27279,7 @@ Tout agent de la paix peut, lorsqu’une personne a été mise sous garde après
 
 **Résumé des conséquences de l’omission de comparaître**
 
-(2) Un résumé des paragraphes 145(3) et (6), de l’article 512.2 et du paragraphe 524(4) ainsi que des conséquences possibles d’une omission de comparaître pour manquement en vertu de l’article 523.1 doit figurer sur toute citation à comparaître.
+(2) Un résumé des paragraphes 145(3) et (6), de l’article 512.2 et des paragraphes 524(4) et (6.2) ainsi que des conséquences possibles d’une omission de comparaître pour manquement en vertu de l’article 523.1 doit figurer sur toute citation à comparaître.
 
 **Comparution pour l’application de la *Loi sur l’identification des criminels***
 
@@ -25711,6 +27295,7 @@ Tout agent de la paix peut, lorsqu’une personne a été mise sous garde après
 - L.R. (1985), ch. C-46, art. 500; 1999, ch. 5, art. 20, ch. 25, art. 6(préambule)
 - 2019, ch. 25, art. 215
 - 2022, ch. 17, art. 28
+- 2026, ch. 11, art. 15.1
 
 </details>
 
@@ -25722,7 +27307,7 @@ Tout agent de la paix peut, lorsqu’une personne a été mise sous garde après
 
 - b) indiquer l’essentiel de l’infraction que le prévenu aurait commise;
 
-- c) contenir un résumé des paragraphes 145(4) et (6), des articles 512 et 512.2 et du paragraphe 524(4).
+- c) contenir un résumé des paragraphes 145(4) et (6), des articles 512 et 512.2 et des paragraphes 524(4) et (6.2).
 
 **Conditions obligatoires**
 
@@ -25773,6 +27358,7 @@ Tout agent de la paix peut, lorsqu’une personne a été mise sous garde après
 - 2019, ch. 25, art. 215
 - 2022, ch. 17, art. 29
 - 2023, ch. 32, art. 13.2
+- 2026, ch. 11, art. 15.2
 
 </details>
 
@@ -25780,15 +27366,20 @@ Tout agent de la paix peut, lorsqu’une personne a été mise sous garde après
 
 (1) La promesse en vertu de laquelle le prévenu a été mis en liberté sous le régime des articles 498, 499 ou 503 peut être modifiée si le prévenu et le poursuivant y consentent par écrit. La promesse ainsi modifiée est réputée être une promesse remise en vertu des articles 498, 499 ou 503, selon le cas.
 
-**Substitution d’une ordonnance d’un juge de paix à la promesse**
+**Substitution ou modification sans consentement**
 
-(2) En l’absence de consentement, le prévenu ou le poursuivant peuvent demander à un juge de paix de rendre l’ordonnance visée aux paragraphes 515(1) ou (2) pour qu’elle soit substituée à la promesse remise par le prévenu en vertu des alinéas 498(1)c), 499b) ou 503(1.1)b). Le poursuivant qui fait la demande doit remettre au prévenu un préavis de trois jours.
+(2) En l’absence de consentement, le prévenu ou le poursuivant — après avoir remis au prévenu un préavis de trois jours — peuvent demander à un juge de paix :
+
+- a) de rendre une ordonnance de mise en liberté visée à l’article 515 pour qu’elle soit substituée à la promesse remise par le prévenu en vertu des alinéas 498(1)c), 499b) ou 503(1.1)b);
+
+- b) de modifier la promesse en vertu de laquelle le prévenu a été mis en liberté au titre des articles 498, 499 ou 503, la promesse ainsi modifiée étant réputée être une promesse remise en vertu de l’un de ces articles, selon le cas.
 
 <details>
 <summary>Historical Note</summary>
 
 - L.R. (1985), ch. C-46, art. 502; 1992, ch. 47, art. 70; 1996, ch. 7, art. 38; 1997, ch. 18, art. 54
 - 2019, ch. 25, art. 215
+- 2026, ch. 11, art. 16
 
 </details>
 
@@ -25824,7 +27415,7 @@ Tout agent de la paix peut, lorsqu’une personne a été mise sous garde après
 
 ### 503 Prévenu conduit devant un juge de paix
 
-(1) Sous réserve des autres dispositions du présent article, l’agent de la paix qui arrête une personne avec ou sans mandat et qui ne la met pas en liberté en vertu de toute autre disposition de la présente partie la fait conduire devant un juge de paix, conformément aux alinéas ci-après, pour qu’elle soit traitée selon la loi :
+(1) Sous réserve des autres dispositions du présent article, l’agent de la paix qui arrête une personne avec ou sans mandat et qui ne la met pas en liberté en vertu de toute autre disposition de la présente partie ou en vertu de l’article 705.1 la fait conduire devant un juge de paix, conformément aux alinéas ci-après, pour qu’elle soit traitée selon la loi :
 
 - a) si un juge de paix est disponible dans un délai de vingt-quatre heures après son arrestation, elle est conduite devant un juge de paix sans retard injustifié et, dans tous les cas, au plus tard dans ce délai;
 
@@ -25883,6 +27474,7 @@ Tout agent de la paix peut, lorsqu’une personne a été mise sous garde après
 
 - L.R. (1985), ch. C-46, art. 503; L.R. (1985), ch. 27 (1^er^ suppl.), art. 77; 1994, ch. 44, art. 42; 1997, ch. 18, art. 55; 1998, ch. 7, art. 3; 1999, ch. 25, art. 7(préambule)
 - 2019, ch. 25, art. 217
+- 2026, ch. 11, art. 17
 
 </details>
 
@@ -25941,6 +27533,8 @@ Une dénonciation faite sous le régime de l’article 504 ou 505 peut être ré
   - (i) les allégations du dénonciateur,
   - (ii) les dépositions des témoins, s’il l’estime utile;
 
+- a.1) s’il y a lieu de tenir une audience, la tenir à huis clos;
+
 - b) lorsqu’il estime qu’on a démontré qu’il est justifié de le faire, décerner, conformément au présent article, une sommation ou un mandat d’arrestation pour obliger l’accusé à comparaître devant lui ou un autre juge de la même circonscription territoriale pour répondre à l’inculpation.
 
 **Mandat obligatoire**
@@ -25980,6 +27574,7 @@ Une dénonciation faite sous le régime de l’article 504 ou 505 peut être ré
 
 - L.R. (1985), ch. C-46, art. 507; L.R. (1985), ch. 27 (1^er^ suppl.), art. 78; 1994, ch. 44, art. 43; 2002, ch. 13, art. 21
 - 2019, ch. 25, art. 219
+- 2026, ch. 11, art. 18
 
 </details>
 
@@ -25995,7 +27590,7 @@ Une dénonciation faite sous le régime de l’article 504 ou 505 peut être ré
 
 (3) Le juge ou le juge de paix désigné ne peut décerner une sommation ou un mandat d’arrestation que si les conditions suivantes sont remplies :
 
-- a) il a entendu et examiné les allégations du dénonciateur et les dépositions des témoins;
+- a) il a entendu et examiné, ex parte et à huis clos, les allégations du dénonciateur et les dépositions des témoins;
 
 - b) il est convaincu que le procureur général a reçu copie de la dénonciation;
 
@@ -26023,9 +27618,9 @@ Une dénonciation faite sous le régime de l’article 504 ou 505 peut être ré
 
 (8) Les paragraphes 507(2) à (8) s’appliquent aux procédures visées au présent article.
 
-**Non-application — dénonciations au titre des articles 810 et 810.1**
+**Non-application — dénonciations au titre des articles 810, 810.03 et 810.1**
 
-(9) Les paragraphes (1) à (8) ne s’appliquent pas à la dénonciation déposée au titre des articles 810 ou 810.1.
+(9) Les paragraphes (1) à (8) ne s’appliquent pas à la dénonciation déposée au titre des articles 810, 810.03 ou 810.1.
 
 **Juge de paix désigné**
 
@@ -26039,6 +27634,8 @@ Une dénonciation faite sous le régime de l’article 504 ou 505 peut être ré
 <summary>Historical Note</summary>
 
 - 2002, ch. 13, art. 22; 2008, ch. 18, art. 16
+- 2026, ch. 11, art. 19
+- 2026, ch. 19, art. 47
 
 </details>
 
@@ -26050,9 +27647,12 @@ Une dénonciation faite sous le régime de l’article 504 ou 505 peut être ré
   - (i) les allégations du dénonciateur,
   - (ii) les dépositions des témoins, s’il l’estime utile;
 
+- a.1) s’il y a lieu de tenir une audience, la tenir à huis clos;
+
 - b) lorsqu’il estime qu’il a été démontré qu’il est justifié de le faire, que la dénonciation ait trait à l’infraction alléguée dans la citation à comparaître ou la promesse ou à une infraction incluse ou autre :
   - (i) soit confirmer la citation à comparaître ou la promesse et inscrire sur la dénonciation une mention à cet effet,
-  - (ii) soit annuler la citation à comparaître ou la promesse et décerner, conformément à l’article 507, une sommation ou un mandat d’arrestation pour obliger le prévenu à comparaître devant lui ou un autre juge de la même circonscription territoriale pour répondre à l’inculpation, et inscrire sur la sommation ou le mandat que la citation à comparaître ou la promesse a été annulée;
+  - (ii) soit annuler la citation à comparaître ou la promesse et décerner, conformément à l’article 507, une sommation ou un mandat d’arrestation pour obliger le prévenu à comparaître devant lui ou un autre juge de la même circonscription territoriale pour répondre à l’inculpation, et inscrire sur la sommation ou le mandat que la citation à comparaître ou la promesse a été annulée,
+  - (iii) soit, s’il s’agit d’une promesse, la modifier pour corriger la date, l’heure et le lieu qui sont indiqués dans la condition exigeant du prévenu qu’il se présente devant le tribunal;
 
 - c) lorsqu’il estime qu’il n’a pas été démontré que l’application de l’alinéa b) est justifiée, annuler la citation à comparaître ou la promesse et faire notifier immédiatement cette annulation au prévenu.
 
@@ -26069,6 +27669,7 @@ Une dénonciation faite sous le régime de l’article 504 ou 505 peut être ré
 
 - L.R. (1985), ch. C-46, art. 508; L.R. (1985), ch. 27 (1^er^ suppl.), art. 79
 - 2019, ch. 25, art. 220
+- 2026, ch. 11, art. 20
 
 </details>
 
@@ -26105,7 +27706,7 @@ Une dénonciation faite sous le régime de l’article 504 ou 505 peut être ré
 
 **Résumé de certaines dispositions**
 
-(4) Un résumé du paragraphe 145(3), de l’article 512.1 et du paragraphe 524(4) doit figurer sur toute sommation.
+(4) Un résumé du paragraphe 145(3), de l’article 512.1 et des paragraphes 524(4) et (6.2) doit figurer sur toute sommation.
 
 **Comparution aux fins de la *Loi sur l’identification des criminels***
 
@@ -26117,6 +27718,7 @@ Une dénonciation faite sous le régime de l’article 504 ou 505 peut être ré
 - L.R. (1985), ch. C-46, art. 509; L.R. (1985), ch. 27 (1^er^ suppl.), art. 80; 1992, ch. 47, art. 71; 1996, ch. 7, art. 38; 2008, ch. 18, art. 17
 - 2019, ch. 25, art. 221
 - 2022, ch. 17, art. 31
+- 2026, ch. 11, art. 20.1
 
 </details>
 
@@ -26138,6 +27740,10 @@ Une dénonciation faite sous le régime de l’article 504 ou 505 peut être ré
 
 (2) Un mandat décerné en vertu de la présente partie demeure en vigueur jusqu’à ce qu’il soit exécuté, et il n’est pas nécessaire d’en fixer le rapport à une date particulière.
 
+**Annulation du mandat**
+
+(2.1) Malgré le paragraphe (2), un juge ou un juge de paix ayant compétence dans la circonscription territoriale où le mandat a été décerné peut, à la demande du poursuivant — que le prévenu comparaisse ou non — annuler le mandat s’il est convaincu qu’il est dans l’intérêt de la justice de le faire.
+
 **Période déterminée**
 
 (3) Par dérogation à l’alinéa (1)c), le juge ou le juge de paix qui décerne le mandat peut y indiquer une période pendant laquelle l’exécution du mandat est suspendue pour permettre à l’accusé de comparaître volontairement devant un juge ou un juge de paix ayant compétence dans la circonscription territoriale où le mandat a été décerné.
@@ -26150,6 +27756,7 @@ Une dénonciation faite sous le régime de l’article 504 ou 505 peut être ré
 <summary>Historical Note</summary>
 
 - L.R. (1985), ch. C-46, art. 511; L.R. (1985), ch. 27 (1^er^ suppl.), art. 81; 1997, ch. 18, art. 57
+- 2026, ch. 11, art. 21
 
 </details>
 
@@ -26203,14 +27810,15 @@ Lorsque le prévenu à qui une citation à comparaître ou une promesse enjoint 
 
 </details>
 
-### 512.3 Mandat : comparution du prévenu au titre de l’article 524
+### 512.3 Mandat : comparution du prévenu au titre de l’article 524
 
-Le juge de paix qui est convaincu qu’il y a des motifs raisonnables de croire qu’un prévenu soit a violé ou est sur le point de violer une sommation, une citation à comparaître, une promesse ou une ordonnance de mise en liberté le visant, soit a commis un acte criminel alors qu’il était visé par une sommation, une citation à comparaître, une promesse ou une ordonnance de mise en liberté peut décerner un mandat afin qu’il soit conduit devant un juge de paix au titre de l’article 524.
+Le juge de paix qui est convaincu qu’il y a des motifs raisonnables de croire qu’un prévenu soit a violé ou est sur le point de violer une sommation, une citation à comparaître, une promesse ou une ordonnance de mise en liberté le visant, soit a commis une infraction alors qu’il était visé par une sommation, une citation à comparaître, une promesse ou une ordonnance de mise en liberté peut décerner un mandat afin qu’il soit conduit devant un juge de paix au titre de l’article 524.
 
 <details>
 <summary>Historical Note</summary>
 
 - 2019, ch. 25, art. 224
+- 2026, ch. 11, art. 22
 
 </details>
 
@@ -26276,9 +27884,21 @@ Un mandat en conformité avec la présente partie est adressé aux agents de la 
 
 (2.03) Il est entendu qu’avant de rendre une ordonnance prévoyant l’obligation, pour le prévenu, d’avoir une caution, le juge de paix doit être convaincu que cette forme de mise en liberté est la moins sévère possible pour le prévenu dans les circonstances.
 
+**Non-application**
+
+(2.04) Le paragraphe (2.01) ne s’applique pas au prévenu visé au paragraphe (6).
+
 **Pouvoir judiciaire à l’égard des cautions**
 
 (2.1) Le juge, le juge de paix ou le tribunal qui, en vertu du paragraphe (2) ou de toute autre disposition de la présente loi, rend une ordonnance de mise en liberté avec cautions, peut, dans l’ordonnance, nommer certaines personnes à titre de cautions.
+
+**Interdiction — caution coupable d'un acte criminel**
+
+(2.11) Malgré le paragraphe (2.1), le juge, le juge de paix ou le tribunal ne peut nommer à titre de caution quiconque a été déclaré coupable d’un acte criminel dans les dix ans précédant la date à laquelle l’ordonnance de mise en liberté est rendue, sauf si le juge, le juge de paix ou le tribunal est convaincu qu’aucune autre caution convenable n’est disponible et que la désignation de cette personne est dans l’intérêt de la justice.
+
+**Motifs consignés — caution**
+
+(2.12) Le juge, le juge de paix ou le tribunal qui désigne comme caution une personne visée au paragraphe (2.11) consigne au dossier un exposé des motifs à l’appui de sa décision.
 
 **Comparution du prévenu**
 
@@ -26293,6 +27913,8 @@ Un mandat en conformité avec la présente partie est adressé aux agents de la 
 (3) Dans toute ordonnance rendue au titre du présent article, le juge de paix tient compte de tout facteur pertinent notamment :
 
 - a) le fait que le prévenu est accusé ou non d’une infraction perpétrée avec usage, tentative ou menace de violence contre son partenaire intime;
+
+- a.1) le fait que le prévenu est accusé ou non d’une infraction perpétrée avec usage ou tentative de violence aléatoire et non provoquée;
 
 - b) le fait qu’il a antérieurement été condamné ou non pour une infraction criminelle, notamment une infraction perpétrée avec usage, tentative ou menace de violence contre une personne.
 
@@ -26316,9 +27938,33 @@ Un mandat en conformité avec la présente partie est adressé aux agents de la 
 
 - h) observer toute autre condition raisonnable précisée, que le juge de paix estime indiquée.
 
-**Condition additionnelle**
+**Condition : possession d’une arme à feu, etc.**
 
-(4.1) Lorsqu’il rend une ordonnance en vertu du paragraphe (2) dans le cas d’une infraction perpétrée avec usage, tentative ou menace de violence contre autrui, d’une infraction de terrorisme, de l’infraction visée aux articles 264 (harcèlement criminel) ou 423.1 (intimidation d’une personne associée au système judiciaire) ou au paragraphe 423.2(1) (intimidation — services de santé), d’une infraction à l’un des articles 9 à 14 de la *Loi sur le cannabis*, d’une infraction à l’un des articles 5 à 7 de la *Loi réglementant certaines drogues et autres substances*, d’une infraction relative à une arme à feu, une arbalète, une arme prohibée, une arme à autorisation restreinte, un dispositif prohibé, une pièce d’arme à feu, des munitions, des munitions prohibées ou des substances explosives, d’une infraction visée aux paragraphes 20(1), 20.1(1), 20.2(1), 20.3(1) ou 20.4(1) de la *Loi sur l’ingérence étrangère et la protection de l’information*, ou d’une infraction visée aux paragraphes 21(1) ou 22(1) ou à l’article 23 de cette loi commise à l’égard d’une infraction visée aux paragraphes 20(1), 20.1(1), 20.2(1), 20.3(1) ou 20.4(1) de cette loi, le juge de paix doit, s’il en arrive à la conclusion qu’il est souhaitable de le faire pour la sécurité du prévenu, de la victime ou de toute autre personne, assortir l’ordonnance d’une condition lui interdisant, jusqu’à ce qu’il soit jugé conformément à la loi, d’avoir en sa possession de tels objets ou l’un ou plusieurs de ceux-ci.
+(4.1) Lorsque le juge de paix rend une ordonnance en vertu du paragraphe (2) à l’égard d’un prévenu qui est inculpé d’une infraction mentionnée ci-après, il assortit l’ordonnance d’une condition interdisant à ce dernier, jusqu’à ce qu’il soit jugé conformément à la loi, d’avoir en sa possession une arme à feu, une arbalète, une arme prohibée, une arme à autorisation restreinte, un dispositif prohibé, une pièce d’arme à feu, des munitions, des munitions prohibées ou des substances explosives, ou plusieurs de tels objets, s’il en arrive à la conclusion qu’il est souhaitable de le faire pour la sécurité du prévenu, de la victime ou de toute autre personne :
+
+- a) une infraction perpétrée avec usage, tentative ou menace de violence contre autrui;
+
+- b) une infraction de terrorisme;
+
+- c) une infraction présumée avoir été commise au profit ou sous la direction d’une organisation criminelle, ou en association avec elle;
+
+- d) [Abrogé, 2026, ch. 19, art. 48]
+
+- e) une infraction prévue à l’article 346 (extorsion);
+
+- f) une infraction prévue à l’article 423.1 (intimidation d’une personne associée au système judiciaire);
+
+- g) une infraction prévue au paragraphe 423.2(1) (intimidation — services de santé);
+
+- g.1) une infraction prévue au paragraphe 423.3(1) (intimidation — bâtiment servant au culte religieux, etc.);
+
+- h) une infraction à l’un des articles 9 à 14 de la *Loi sur le cannabis*;
+
+- i) une infraction à l’un des articles 5 à 7 de la *Loi réglementant certaines drogues et autres substances*;
+
+- j) une infraction relative à une arme à feu, une arbalète, une arme prohibée, une arme à autorisation restreinte, un dispositif prohibé, une pièce d’arme à feu, des munitions, des munitions prohibées ou des substances explosives;
+
+- k) une infraction prévue aux paragraphes 20(1), 20.1(1), 20.2(1), 20.3(1) ou 20.4(1) de la *Loi sur l’ingérence étrangère et la protection de l’information*, ou une infraction prévue aux paragraphes 21(1) ou 22(1) ou à l’article 23 de cette loi commise à l’égard d’une infraction prévue aux paragraphes 20(1), 20.1(1), 20.2(1), 20.3(1) ou 20.4(1) de cette loi.
 
 **Remise**
 
@@ -26346,11 +27992,23 @@ Un mandat en conformité avec la présente partie est adressé aux agents de la 
 
 - a) infraction de terrorisme;
 
-- b) infraction visée aux articles 264 ou 423.1 ou au paragraphe 423.2(1);
+- a.1) infraction présumée avoir été commise au profit ou sous la direction d’une organisation criminelle, ou en association avec elle;
 
-- c) infraction perpétrée avec usage, tentative ou menace de violence, notamment contre le partenaire intime du prévenu;
+- b) infraction visée aux articles 346 ou 423.1 ou aux paragraphes 423.2(1) ou 423.3(1);
+
+- c) infraction perpétrée avec usage, tentative ou menace de violence contre une personne, notamment le partenaire intime du prévenu;
 
 - d) infraction visée aux paragraphes 20(1), 20.1(1), 20.2(1), 20.3(1) ou 20.4(1) de la *Loi sur l’ingérence étrangère et la protection de l’information* ou infraction visée aux paragraphes 21(1) ou 22(1) ou à l’article 23 de cette loi commise à l’égard d’une infraction visée aux paragraphes 20(1), 20.1(1), 20.2(1), 20.3(1) ou 20.4(1) de cette loi.
+
+**Conditions additionnelles**
+
+(4.4) Le juge de paix qui rend une ordonnance en application du paragraphe (2) à l’égard d’un prévenu qui est inculpé d’une infraction prévue aux paragraphes 333.1(1), (3) ou (4) ou à l’alinéa 348(1)d) doit considérer s’il est souhaitable pour la sécurité de toute personne, en particulier celle des victimes, des témoins et des personnes associées au système judiciaire, d’imposer au prévenu, dans l’ordonnance, tout ou partie des conditions suivantes :
+
+- a) sauf en conformité avec les conditions qui y sont prévues et que le juge de paix estime nécessaires, s’abstenir d’aller dans un lieu ou de pénétrer dans tout secteur géographique qui y est précisé;
+
+- b) s’abstenir d’avoir en sa possession tout instrument qui y est précisé pouvant servir à pénétrer par effraction dans un endroit ou un véhicule à moteur;
+
+- c) regagner sa résidence et y rester aux moments qui y sont précisés.
 
 **Détention**
 
@@ -26358,7 +28016,7 @@ Un mandat en conformité avec la présente partie est adressé aux agents de la 
 
 **Ordonnance de détention**
 
-(6) Malgré toute autre disposition du présent article, le juge de paix ordonne la détention sous garde du prévenu jusqu’à ce qu’il soit traité selon la loi — à moins que celui-ci, ayant eu la possibilité de le faire, ne fasse valoir l’absence de fondement de la mesure — dans le cas où il est inculpé :
+(6) Malgré toute autre disposition du présent article, le juge de paix ordonne la détention sous garde du prévenu jusqu’à ce qu’il soit traité selon la loi — à moins que celui-ci, ayant eu la possibilité de le faire, ne fasse valoir l’absence de fondement de la mesure en établissant clairement que le plan de mise en liberté qu’il propose permet de faire face aux risques relatifs aux motifs prévus au paragraphe (10) — dans le cas où il est inculpé :
 
 - a) soit d’un acte criminel autre qu’une infraction mentionnée à l’article 469 :
   - (i) ou bien qui est présumé avoir été commis alors qu’il était en liberté après avoir été libéré à l’égard d’un autre acte criminel en vertu des dispositions de la présente partie ou des articles 679 ou 680,
@@ -26368,13 +28026,22 @@ Un mandat en conformité avec la présente partie est adressé aux agents de la 
   - (v) ou bien qui est une infraction prévue au paragraphe 21(1) ou à l’article 23 de cette loi commise à l’égard d’une infraction mentionnée au sous-alinéa (iv),
   - (vi) ou bien qui est prévu aux articles 95, 98, 98.1, 99, 100, 102 ou 103,
   - (vii) ou bien qui est prévu aux articles 244 ou 244.2 ou, s’il est présumé qu’une arme à feu a été utilisée lors de la perpétration de l’infraction, aux articles 239, 272 ou 273, au paragraphe 279(1) ou aux articles 279.1, 344 ou 346,
-  - (viii) ou bien qui est présumé avoir mis en jeu une arme à feu, une arbalète, une arme prohibée, une arme à autorisation restreinte, un dispositif prohibé, une pièce d’arme à feu, des munitions, des munitions prohibées ou des substances explosives et avoir été commis alors qu’il était visé par une ordonnance d’interdiction au sens du paragraphe 84(1);
+  - (viii) ou bien qui est présumé avoir mis en jeu une arme à feu, une arbalète, une arme prohibée, une arme à autorisation restreinte, un dispositif prohibé, une pièce d’arme à feu, des munitions, des munitions prohibées ou des substances explosives et avoir été commis alors qu’il était visé par une ordonnance d’interdiction au sens du paragraphe 84(1),
+  - (ix) ou bien qui est une infraction prévue à l’un des articles 266 à 268 et 271 à 273, s’il est présumé qu’il a étouffé, suffoqué ou étranglé le plaignant lors de la perpétration de l’infraction,
+  - (x) ou bien qui est une infraction prévue aux articles 279.01 ou 279.011,
+  - (xi) ou bien qui est une infraction prévue aux paragraphes 333.1(3) ou (4),
+  - (xii) ou bien qui est une infraction prévue à l’article 346 s’il est présumé que l’infraction a été perpétrée avec usage, tentative ou menace de violence contre une personne,
+  - (xii.1) ou bien qui est une infraction perpétrée avec usage prétendu de violence et qu’il s’agirait, pour l’accusé, d’un troisième acte criminel perpétré avec usage de violence ou de toute récidive subséquente,
+  - (xiii) ou bien qui est une infraction prévue à l’alinéa 348(1)d),
+  - (xiv) ou bien qui est une infraction prévue aux articles 117 ou 118 de la *Loi sur l’immigration et la protection des réfugiés*;
 
 - b) soit d’un acte criminel autre qu’une infraction mentionnée à l’article 469 et qui ne réside pas habituellement au Canada;
 
-- b.1) soit d’une infraction perpétrée avec usage, tentative ou menace prétendus de violence contre son partenaire intime, s’il a été auparavant condamné ou absous en vertu de l’article 730 pour une infraction perpétrée avec usage, tentative ou menace de violence contre un partenaire intime;
+- b.1) soit d’une infraction perpétrée avec usage, tentative ou menace prétendus de violence contre son partenaire intime dans l’un ou l’autre des cas suivants :
+  - (i) il a été auparavant condamné ou absous en vertu de l’article 730 pour une infraction perpétrée avec usage, tentative ou menace de violence contre un partenaire intime du prévenu,
+  - (ii) il était lié, au moment où l’infraction alléguée aurait été commise, par un engagement prévu aux articles 810, 810.02, 810.03, 810.1 ou 810.2 et la personne pour qui la dénonciation a été déposée est un partenaire intime du prévenu;
 
-- b.2) soit d’une infraction perpétrée avec usage, tentative ou menace prétendus de violence contre une personne à l’aide d’une arme, si, dans les cinq années précédant la date de sa mise en accusation pour cette infraction, il a été condamné pour une autre infraction perpétrée avec usage, tentative ou menace de violence contre une personne à l’aide d’une arme et chacune de ces deux infractions est passible d’un emprisonnement de dix ans ou plus;
+- b.2) soit d’une infraction perpétrée avec usage, tentative ou menace prétendus de violence contre une personne à l’aide d’une arme, si, dans les dix années précédant la date de sa mise en accusation pour cette infraction, il a été condamné pour une autre infraction perpétrée avec usage, tentative ou menace de violence contre une personne à l’aide d’une arme et chacune de ces deux infractions est passible d’un emprisonnement maximal de dix ans ou plus;
 
 - c) soit d’une infraction visée à l’un des paragraphes 145(2) à (5) et qu’il aurait commise après qu’il a été mis en liberté relativement à une autre infraction prévue à la présente partie ou aux articles 679, 680 ou 816;
 
@@ -26410,7 +28077,8 @@ Un mandat en conformité avec la présente partie est adressé aux agents de la 
   - (i) le fait que l’accusation paraît fondée,
   - (ii) la gravité de l’infraction,
   - (iii) les circonstances entourant sa perpétration, y compris l’usage d’une arme à feu,
-  - (iv) le fait que le prévenu encourt, en cas de condamnation, une longue peine d’emprisonnement ou, s’agissant d’une infraction mettant en jeu une arme à feu, une peine minimale d’emprisonnement d’au moins trois ans.
+  - (iv) le fait que le prévenu encourt, en cas de condamnation, une longue peine d’emprisonnement ou, s’agissant d’une infraction mettant en jeu une arme à feu, une peine minimale d’emprisonnement d’au moins trois ans,
+  - (v) le nombre d’inculpations pendantes ou la gravité de toute inculpation pendante le visant qui découlent de faits distincts.
 
 **Détention pour infraction mentionnée à l’article 469**
 
@@ -26450,6 +28118,12 @@ Un mandat en conformité avec la présente partie est adressé aux agents de la 
 - 2024, ch. 16, art. 72(A)
 - 2024, ch. 16, art. 73(F)
 - 2024, ch. 22, art. 1
+- 2026, ch. 11, art. 23
+- 2026, ch. 11, art. 83
+- 2026, ch. 12, art. 4
+- 2026, ch. 15, art. 9
+- 2026, ch. 19, art. 48
+- 2026, ch. 19, art. 203
 
 </details>
 
@@ -26507,17 +28181,26 @@ Lorsqu’une ordonnance de mise en liberté est rendue en application de l’art
 
 </details>
 
-### 516 Renvoi sous garde
+### 516 Ajournement des procédures
 
-(1) Un juge de paix peut, avant le début de procédures engagées en vertu de l’article 515 ou à tout moment au cours de celles-ci, sur demande du poursuivant ou du prévenu, ajourner les procédures et renvoyer le prévenu à la détention dans une prison, par mandat selon la formule 19, mais un tel ajournement ne peut jamais être de plus de trois jours francs sauf avec le consentement du prévenu.
+Un juge de paix peut, avant le début de procédures engagées en vertu de l’article 515 ou à tout moment au cours de celles-ci, sur demande du poursuivant ou du prévenu, ajourner les procédures et renvoyer le prévenu à la détention dans une prison, par mandat selon la formule 19, mais un tel ajournement ne peut jamais être de plus de trois jours francs sauf avec le consentement du prévenu.
 
-**Renvoi sur le cautionnement**
+<details>
+<summary>Historical Note</summary>
 
-(2) S’il renvoie le prévenu à la détention au titre des paragraphes (1) ou 515(11), le juge de paix peut lui ordonner de s’abstenir de communiquer directement ou indirectement avec toute personne — victime, témoin ou autre — identifiée dans l’ordonnance si ce n’est en conformité avec les conditions qui y sont prévues et qu’il estime nécessaires.
+- L.R. (1985), ch. C-46, art. 516; 1999, ch. 5, art. 22, ch. 25, art. 31(préambule)
+- 2019, ch. 25, art. 227
+- 2026, ch. 11, art. 24
+
+</details>
+
+### 516.1 Renvoi sous garde — ordonnance de non-communication
+
+(1) S’il renvoie le prévenu à la détention au titre des paragraphes 503(3) ou 515(11) ou de l’article 516, le juge de paix peut lui ordonner de s’abstenir de communiquer directement ou indirectement avec toute personne — victime, témoin ou autre — identifiée dans l’ordonnance si ce n’est en conformité avec les conditions qui y sont prévues et qu’il estime nécessaires.
 
 **Durée de l’ordonnance**
 
-(3) Toute ordonnance rendue au titre du paragraphe (2) demeure en vigueur, selon le cas :
+(2) Toute ordonnance rendue au titre du paragraphe (1) demeure en vigueur, selon le cas :
 
 - a) jusqu’à sa modification ou sa révocation;
 
@@ -26530,8 +28213,7 @@ Lorsqu’une ordonnance de mise en liberté est rendue en application de l’art
 <details>
 <summary>Historical Note</summary>
 
-- L.R. (1985), ch. C-46, art. 516; 1999, ch. 5, art. 22, ch. 25, art. 31(préambule)
-- 2019, ch. 25, art. 227
+- 2026, ch. 11, art. 24
 
 </details>
 
@@ -26633,7 +28315,7 @@ L’ordonnance de mise en liberté en vertu de laquelle le prévenu a été mis 
 
 ### 520 Révision de l’ordonnance du juge
 
-(1) Le prévenu peut, en tout temps avant son procès sur l’inculpation, demander à un juge de réviser l’ordonnance rendue par un juge de paix ou un juge de la Cour de justice du Nunavut conformément aux paragraphes 515(2), (5), (6), (7) ou (12), ou rendue ou annulée en vertu de l’alinéa 523(2)b).
+(1) Le prévenu peut, en tout temps avant son procès sur l’inculpation, demander à un juge de réviser l’ordonnance rendue par un juge ou un juge de paix conformément aux paragraphes 515(2), (5), (6), (7) ou (12), ou annulée, modifiée ou rendue en vertu de l’alinéa 523(2)b).
 
 **Avis au poursuivant**
 
@@ -26669,11 +28351,11 @@ et il doit :
 
 - d) soit rejeter la demande;
 
-- e) soit, si le prévenu fait valoir des motifs justifiant de le faire, accueillir la demande, annuler l’ordonnance antérieurement rendue par le juge de paix et rendre toute autre ordonnance prévue à l’article 515, qu’il estime justifiée.
+- e) soit, si le prévenu fait valoir des motifs justifiant de le faire, accueillir la demande, annuler ou modifier l’ordonnance antérieurement rendue par le juge de paix et rendre toute autre ordonnance prévue à l’article 515, qu’il estime justifiée.
 
 **Limitation des demandes subséquentes**
 
-(8) Lorsqu’une demande en vertu du présent article ou de l’article 521 a été entendue, il ne peut être fait de nouvelle demande ou d’autre demande en vertu du présent article ou de l’article 521 relativement au même prévenu, sauf avec l’autorisation d’un juge, avant l’expiration d’un délai de trente jours à partir de la date de la décision du juge qui a entendu la demande précédente.
+(8) Lorsqu’une demande en vertu du présent article ou des articles 521 ou 525 a été entendue, il ne peut être fait de nouvelle demande ou d’autre demande en vertu du présent article ou de l’article 521 relativement au même prévenu, sauf avec l’autorisation d’un juge, avant l’expiration d’un délai de trente jours à partir de la date de la décision du juge qui a entendu la demande précédente.
 
 **Application des art. 517, 518 et 519**
 
@@ -26684,12 +28366,13 @@ et il doit :
 
 - L.R. (1985), ch. C-46, art. 520; L.R. (1985), ch. 27 (1^er^ suppl.), art. 86; 1994, ch. 44, art. 46; 1999, ch. 3, art. 31
 - 2019, ch. 25, art. 230
+- 2026, ch. 11, art. 25
 
 </details>
 
 ### 521 Révision de l’ordonnance du juge
 
-(1) Le poursuivant peut, en tout temps avant le procès sur l’inculpation, demander à un juge de réviser l’ordonnance rendue par un juge de paix ou un juge de la Cour de justice du Nunavut conformément aux paragraphes 515(1), (2), (7) ou (12), ou rendue ou annulée en vertu de l’alinéa 523(2)b).
+(1) Le poursuivant peut, en tout temps avant le procès sur l’inculpation, demander à un juge de réviser l’ordonnance rendue par un juge ou un juge de paix conformément aux paragraphes 515(1), (2), (7) ou (12), ou annulée, modifiée ou rendue en vertu de l’alinéa 523(2)b).
 
 **Avis au prévenu**
 
@@ -26729,11 +28412,11 @@ et il doit :
 
 - d) soit rejeter la demande;
 
-- e) soit, si le poursuivant fait valoir des motifs justifiant de le faire, accueillir la demande, annuler l’ordonnance antérieurement rendue par le juge de paix et rendre toute autre ordonnance prévue à l’article 515, qu’il estime justifiée.
+- e) soit, si le poursuivant fait valoir des motifs justifiant de le faire, accueillir la demande, annuler ou modifier l’ordonnance antérieurement rendue par le juge de paix et rendre toute autre ordonnance prévue à l’article 515, qu’il estime justifiée.
 
 **Limitation des demandes subséquentes**
 
-(9) Lorsqu’une demande en vertu du présent article ou de l’article 520 a été entendue, il ne peut être fait de nouvelle demande ou d’autre demande en vertu du présent article ou de l’article 520 relativement au même prévenu, sauf avec l’autorisation d’un juge, avant l’expiration d’un délai de trente jours à partir de la date de la décision du juge qui a entendu la demande précédente.
+(9) Lorsqu’une demande en vertu du présent article ou des articles 520 ou 525 a été entendue, il ne peut être fait de nouvelle demande ou d’autre demande en vertu du présent article ou de l’article 520 relativement au même prévenu, sauf avec l’autorisation d’un juge, avant l’expiration d’un délai de trente jours à partir de la date de la décision du juge qui a entendu la demande précédente.
 
 **Application des art. 517, 518 et 519**
 
@@ -26744,6 +28427,7 @@ et il doit :
 
 - L.R. (1985), ch. C-46, art. 521; L.R. (1985), ch. 27 (1^er^ suppl.), art. 87; 1994, ch. 44, art. 47; 1999, ch. 3, art. 32
 - 2019, ch. 25, art. 231
+- 2026, ch. 11, art. 26
 
 </details>
 
@@ -26753,7 +28437,7 @@ et il doit :
 
 **Idem**
 
-(2) Lorsqu’un prévenu est inculpé d’une infraction mentionnée à l’article 469, un juge d’une cour supérieure de juridiction criminelle ou un juge présidant une telle cour dans la province où le prévenu est inculpé doit ordonner que ce dernier soit détenu sous garde à moins que le prévenu, après en avoir eu la possibilité, ne démontre que sa détention sous garde au sens du paragraphe 515(10) n’est pas justifiée.
+(2) Lorsqu’un prévenu est inculpé d’une infraction mentionnée à l’article 469, un juge d’une cour supérieure de juridiction criminelle ou un juge présidant une telle cour dans la province où le prévenu est inculpé doit ordonner que ce dernier soit détenu sous garde à moins que le prévenu, après en avoir eu la possibilité, ne démontre que sa détention sous garde au sens du paragraphe 515(10) n’est pas justifiée en établissant clairement que le plan de mise en liberté qu’il propose permet de faire face aux risques relatifs aux motifs prévus à ce paragraphe.
 
 **Ordonnance de s’abstenir de communiquer**
 
@@ -26762,6 +28446,10 @@ et il doit :
 **Mise en liberté du prévenu**
 
 (3) Si le juge n’ordonne pas la détention sous garde du prévenu prévue au paragraphe (2), il peut rendre l’ordonnance de mise en liberté visée à l’article 515.
+
+**Non-application**
+
+(3.1) Pour l’application du paragraphe (3), le paragraphe 515(2.01) ne s’applique pas au prévenu visé au paragraphe (2).
 
 **Ordonnance non sujette à révision, sauf en vertu de l’art. 680**
 
@@ -26780,18 +28468,19 @@ et il doit :
 
 - L.R. (1985), ch. C-46, art. 522; L.R. (1985), ch. 27 (1^er^ suppl.), art. 88; 1991, ch. 40, art. 32; 1994, ch. 44, art. 48; 1999, ch. 25, art. 10(préambule)
 - 2019, ch. 25, art. 232
+- 2026, ch. 11, art. 27
 
 </details>
 
 ### 523 Période de validité de la citation à comparaître, etc.
 
-(1) Lorsqu’un prévenu, à l’égard d’une infraction dont il est inculpé, n’a pas été mis sous garde ou a été mis en liberté en vertu d’une disposition de la présente partie, la sommation, la citation à comparaître, la promesse ou l’ordonnance de mise en liberté le visant demeure en vigueur selon ses termes et s’applique à l’égard d’une nouvelle dénonciation lui imputant la même infraction ou une infraction incluse reçue après la délivrance de la sommation ou la citation à comparaître ou la remise de la promesse ou après que l’ordonnance de mise en liberté a été rendue :
+(1) Sous réserve du paragraphe (2), lorsqu’un prévenu, à l’égard d’une infraction dont il est inculpé, n’a pas été mis sous garde ou a été mis en liberté en vertu d’une disposition de la présente partie, la sommation, la citation à comparaître, la promesse ou l’ordonnance de mise en liberté le visant demeure en vigueur selon ses termes et s’applique à l’égard d’une nouvelle dénonciation lui imputant la même infraction ou une infraction incluse reçue après la délivrance de la sommation ou la citation à comparaître ou la remise de la promesse ou après que l’ordonnance de mise en liberté a été rendue :
 
-- a) lorsque le prévenu a été mis en liberté en application d’une ordonnance d’un juge rendue en vertu du paragraphe 522(3), tant que son procès n’a pas pris fin;
+- a) lorsque le prévenu est déclaré coupable à son procès d’une infraction mentionnée à l’article 469, tant que son procès n’a pas pris fin;
 
-- b) dans tout autre cas, tant que :
-  - (i) son procès n’a pas pris fin,
-  - (ii) lorsque le prévenu est déclaré coupable à son procès, sa peine au sens de l’article 673 n’a pas été prononcée, à moins que, au moment où sa culpabilité est déterminée, le tribunal, le juge ou le juge de paix n’ordonne que le prévenu soit mis sous garde en attendant le prononcé de la peine.
+- b) lorsque le prévenu est déclaré coupable à son procès d’une infraction non mentionnée à l’article 469, tant que sa **peine**, au sens de l’article 673, n’a pas été prononcée;
+
+- c) dans tout autre cas, tant que son procès n’a pas pris fin.
 
 **Lorsqu’une nouvelle dénonciation impute la même infraction**
 
@@ -26805,15 +28494,29 @@ et il doit :
 
 (2) Malgré les paragraphes (1) à (1.2) :
 
-- a) le tribunal, le juge ou le juge de paix devant qui un prévenu subit son procès, à tout moment;
+- a) le tribunal, le juge ou le juge de paix devant qui un prévenu inculpé d’une infraction mentionnée à l’article 469 subit son procès, à tout moment tant que son procès n’a pas pris fin;
+
+- a.1) le tribunal, le juge ou le juge de paix devant qui un prévenu inculpé d’une infraction non mentionnée à l’article 469 subit son procès, à tout moment tant que sa **peine**, au sens de l’article 673, n’a pas été prononcée;
 
 - b) le juge de paix, à la fin de l’enquête préliminaire sur toute infraction, non mentionnée à l’article 469, pour laquelle un prévenu est envoyé à son procès;
 
-- c) avec le consentement du poursuivant et du prévenu, ou sans ce consentement, lorsque le poursuivant ou le prévenu demande l’annulation d’une ordonnance qui autrement s’appliquerait à une nouvelle dénonciation aux termes du paragraphe (1.1), à tout moment :
-  - (i) lorsque le prévenu est inculpé d’une infraction, autre qu’une infraction mentionnée à l’article 469, le juge de paix qui a rendu une ordonnance en vertu de la présente partie ou tout autre juge de paix,
-  - (ii) lorsque le prévenu est inculpé d’une infraction mentionnée à l’article 469, tout juge d’une cour supérieure de juridiction criminelle de la province, ou tout juge présidant celle-ci,
-  - (iii) le tribunal, le juge ou le juge de paix devant qui un prévenu doit subir son procès,
-  peut, sur présentation de motifs justificatifs, annuler toute ordonnance de mise en liberté ou de détention provisoire du prévenu rendue antérieurement en vertu de la présente partie et rendre toute autre ordonnance prévue par la présente partie que le tribunal, le juge ou le juge de paix estime justifiée, relativement à la mise en liberté ou à la détention du prévenu jusqu’à la fin de son procès.
+- c) avec le consentement du poursuivant et du prévenu, ou sans ce consentement, lorsque le poursuivant ou le prévenu demande l’annulation ou la modification d’une ordonnance qui autrement s’appliquerait à une nouvelle dénonciation aux termes du paragraphe (1.1) :
+  - (i) le tribunal, le juge ou le juge de paix devant qui un prévenu doit subir son procès, à tout moment,
+  - (ii) lorsque le prévenu est inculpé d’une infraction mentionnée à l’article 469, tout juge d’une cour supérieure de juridiction criminelle de la province, ou tout juge présidant celle-ci, à tout moment tant que son procès n’a pas pris fin,
+  - (iii) lorsque le prévenu est inculpé d’une infraction non mentionnée à l’article 469, le juge de paix qui a rendu une ordonnance en vertu de la présente partie ou tout autre juge de paix, à tout moment tant que sa **peine**, au sens de l’article 673, n’a pas été prononcée,
+  peut, sur présentation de motifs justificatifs, annuler ou modifier toute ordonnance de mise en liberté ou de détention provisoire du prévenu rendue antérieurement en vertu de la présente partie et rendre toute autre ordonnance prévue par la présente partie que le tribunal, le juge ou le juge de paix estime justifiée, relativement à la mise en liberté ou à la détention du prévenu.
+
+**Ordonnance de détention dans l’attente de la peine — fardeau**
+
+(2.1) Malgré le paragraphe (2), lorsque le poursuivant demande l’annulation d’une ordonnance de mise en liberté provisoire — après que le prévenu a été déclaré coupable à son procès d’une infraction non mentionnée à l’article 469, et préalablement au prononcé de la **peine**, au sens de l’article 673 —, le tribunal, le juge ou le juge de paix ordonne la détention sous garde de ce dernier sauf si celui-ci, après avoir eu la possibilité de le faire, démontre que sa détention sous garde n’est pas justifiée aux termes du paragraphe 515(10) en établissant clairement que le plan de mise en liberté qu’il propose permet de faire face aux risques relatifs aux motifs prévus à ce paragraphe.
+
+**Application — paragraphe (2)**
+
+(2.2) Pour l’application du paragraphe (2), lorsqu’un prévenu est inculpé d’une infraction mentionnée à l’article 469, mais qu’il est déclaré coupable à son procès d’une infraction non mentionnée à l’article 469, il est réputé avoir été inculpé d’une infraction non mentionnée à l’article 469.
+
+**Non-application**
+
+(2.3) Pour l’application du paragraphe (2), le paragraphe 515(2.01) ne s’applique pas au prévenu visé au paragraphe (2.1).
 
 **Dispositions applicables aux procédures prévues au paragraphe (2)**
 
@@ -26824,6 +28527,7 @@ et il doit :
 
 - L.R. (1985), ch. C-46, art. 523; L.R. (1985), ch. 27 (1^er^ suppl.), art. 89; 2011, ch. 16, art. 2
 - 2019, ch. 25, art. 233
+- 2026, ch. 11, art. 28
 
 </details>
 
@@ -26886,7 +28590,7 @@ et il doit :
 
 - a) le prévenu a été arrêté pour avoir violé ou avoir été sur le point de violer une sommation, une citation à comparaître, une promesse ou une ordonnance de mise en liberté et le poursuivant cherche à obtenir une annulation de ces actes au titre du présent article;
 
-- b) le prévenu a été arrêté pour avoir commis un acte criminel alors qu’il était visé par une sommation, une citation à comparaître, une promesse ou une ordonnance de mise en liberté et le poursuivant cherche à obtenir une annulation de ces actes au titre du présent article.
+- b) le prévenu a été arrêté pour avoir commis une infraction alors qu’il était visé par une sommation, une citation à comparaître, une promesse ou une ordonnance de mise en liberté et le poursuivant cherche à obtenir une annulation de ces actes au titre du présent article.
 
 **Annulation**
 
@@ -26894,19 +28598,37 @@ et il doit :
 
 - a) le prévenu a violé ou était sur le point de violer la sommation, la citation à comparaître, la promesse ou l’ordonnance de mise en liberté le visant;
 
-- b) il existe des motifs raisonnables de croire que le prévenu a commis un acte criminel alors qu’il était visé par une sommation, une citation à comparaître, une promesse ou une ordonnance de mise en liberté.
+- b) il existe des motifs raisonnables de croire que le prévenu a commis une infraction alors qu’il était visé par une sommation, une citation à comparaître, une promesse ou une ordonnance de mise en liberté.
 
-**Détention du prévenu**
+**Détention — fardeau du prévenu**
 
-(4) Le juge ou le juge de paix qui annule les actes de procédure ordonne la détention sous garde du prévenu sauf si celui-ci, ayant eu la possibilité de le faire, réussit à faire valoir que sa détention sous garde n’est pas justifiée aux termes du paragraphe 515(10).
+(4) Le juge ou le juge de paix qui annule les actes de procédure ordonne la détention sous garde du prévenu dans les circonstances ci-après, sauf si celui-ci, après avoir eu la possibilité de le faire, démontre que sa détention sous garde n’est pas justifiée aux termes du paragraphe 515(10) en établissant clairement que le plan de mise en liberté qu’il propose permet de faire face aux risques relatifs aux motifs prévus à ce paragraphe :
+
+- a) il a conclu en vertu de l’alinéa (3)a) que le prévenu a violé ou était sur le point de violer la sommation, la citation à comparaître, la promesse ou l’ordonnance de mise en liberté le visant;
+
+- b) il a conclu en vertu de l’alinéa (3)b) qu’il existe des motifs raisonnables de croire que le prévenu a commis un acte criminel alors qu’il était visé par une sommation, une citation à comparaître, une promesse ou une ordonnance de mise en liberté;
+
+- c) les inculpations pendantes visant le prévenu comprennent une inculpation relative à une infraction visée aux paragraphes 515(6) ou 522(2).
 
 **Ordonnance de mise en liberté**
 
 (5) Si le juge ou le juge de paix n’ordonne pas la détention sous garde du prévenu en conformité avec le paragraphe (4), il rend l’ordonnance de mise en liberté visée à l’article 515.
 
+**Non-application**
+
+(5.1) Pour l’application du paragraphe (5), le paragraphe 515(2.01) ne s’applique pas au prévenu visé au paragraphe (4).
+
 **Motifs**
 
 (6) Le juge ou le juge de paix qui rend une ordonnance en vertu du paragraphe (5) porte au dossier les motifs de sa décision, et le paragraphe 515(9) s’applique, avec les adaptations nécessaires.
+
+**Mise en liberté — fardeau du poursuivant**
+
+(6.1) Dans le cas où le paragraphe (4) ne s’applique pas à l’égard du prévenu, le juge ou le juge de paix qui annule les actes de procédure rend l’ordonnance de mise en liberté visée à l’article 515, à moins que le poursuivant ne fasse valoir des motifs justifiant la détention du prévenu sous garde.
+
+**Ordonnance de détention**
+
+(6.2) Si le juge ou le juge de paix ne rend pas l’ordonnance de mise en liberté au titre du paragraphe (6.1), il rend l’ordonnance de détention visée à l’article 515.
 
 **Mise en liberté**
 
@@ -26918,17 +28640,18 @@ et il doit :
 
 **Ordonnance du juge sujette à révision**
 
-(9) L’ordonnance rendue en vertu des paragraphes (4) ou (5) à l’égard d’un prévenu visé à l’alinéa (1)a) n’est sujette à révision que dans le cas prévu à l’article 680.
+(9) L’ordonnance rendue en vertu des paragraphes (4), (5), (6.1) ou (6.2) à l’égard d’un prévenu visé à l’alinéa (1)a) n’est sujette à révision que dans le cas prévu à l’article 680.
 
 **Ordonnance du juge de paix sujette à révision**
 
-(10) L’ordonnance rendue en vertu des paragraphes (4) ou (5) à l’égard d’un prévenu autre que celui qui est visé à l’alinéa (1)a) est sujette à révision en vertu des articles 520 et 521 comme s’il s’agissait d’une ordonnance rendue en vertu de l’article 515.
+(10) L’ordonnance rendue en vertu des paragraphes (4), (5), (6.1) ou (6.2) à l’égard d’un prévenu autre que celui qui est visé à l’alinéa (1)a) est sujette à révision en vertu des articles 520 et 521 comme s’il s’agissait d’une ordonnance rendue en vertu de l’article 515.
 
 <details>
 <summary>Historical Note</summary>
 
 - L.R. (1985), ch. C-46, art. 524; 1999, ch. 3, art. 33
 - 2019, ch. 25, art. 234
+- 2026, ch. 11, art. 29
 
 </details>
 
@@ -26968,9 +28691,21 @@ et il doit :
 
 - b) exiger une nouvelle audition au titre du présent article dans un délai de quatre-vingt-dix jours ou dans tout autre délai qu’il estime indiqué dans les circonstances.
 
+**Précision — fardeau**
+
+(4.1) Il est entendu que si, au cours de l’audition, le juge engage une procédure en vertu de l’article 515, il ordonne la mise en liberté ou la détention du prévenu en fonction de ce qui est justifié aux termes de cet article.
+
 **Ordonnance de mise en liberté**
 
 (5) Si, à la suite de l’audition, le juge n’est pas convaincu que la continuation de la détention du prévenu sous garde est justifiée aux termes du paragraphe 515(10), il rend l’ordonnance de mise en liberté visée à l’article 515.
+
+**Ordonnance de détention**
+
+(5.1) Si le juge ne rend pas l’ordonnance de mise en liberté, il ordonne que le prévenu demeure en détention; une telle ordonnance est réputée être rendue en application de l’article 515.
+
+**Précision — nouvelle audition**
+
+(5.2) Il est entendu que, si le juge ordonne que le prévenu demeure en détention, aucune nouvelle audition ne peut être tenue au titre du présent article, sauf si le juge l’exige en vertu de l’alinéa (4)b).
 
 **Dispositions applicables aux procédures**
 
@@ -26993,6 +28728,7 @@ et il doit :
 
 - L.R. (1985), ch. C-46, art. 525; L.R. (1985), ch. 27 (1^er^ suppl.), art. 90; 1994, ch. 44, art. 49; 1997, ch. 18, art. 61
 - 2019, ch. 25, art. 235
+- 2026, ch. 11, art. 30
 
 </details>
 
@@ -27058,6 +28794,7 @@ Sous réserve du paragraphe 525(4), un tribunal, un juge ou un juge de paix deva
 <summary>Historical Note</summary>
 
 - L.R. (1985), ch. C-46, art. 527; L.R. (1985), ch. 27 (1^er^ suppl.), art. 92, 101(A) et 203; 1994, ch. 44, art. 50; 1995, ch. 22, art. 10; 1997, ch. 18, art. 62; 2015, ch. 3, art. 52(F)
+- 2026, ch. 11, art. 31(A)
 
 </details>
 
@@ -27559,6 +29296,10 @@ Qu’une audience ait été tenue ou non au titre de l’article 536.4, le pours
 
 - k) [Abrogé, 2022, ch. 17, art. 35]
 
+**Considérations**
+
+(1.001) Pour décider si l’enquête devrait être ajournée au titre de l’alinéa (1)a), le juge de paix prend en considération l’intérêt de la justice, notamment, si les renseignements à ce sujet sont à sa disposition, l’intérêt de toute victime de l’infraction en cause.
+
 **Pouvoir prévu à l’alinéa (1)i)**
 
 (1.01) Pour l’application de l’alinéa (1)i), le juge de paix peut notamment limiter l’enquête préliminaire à des questions données ainsi que le nombre de témoins qui peuvent être entendus sur ces questions.
@@ -27583,6 +29324,7 @@ Qu’une audience ait été tenue ou non au titre de l’article 536.4, le pours
 - L.R. (1985), ch. C-46, art. 537; 1991, ch. 43, art. 9; 1994, ch. 44, art. 53; 1997, ch. 18, art. 64; 2002, ch. 13, art. 28; 2008, ch. 18, art. 22
 - 2019, ch. 25, art. 242
 - 2022, ch. 17, art. 35
+- 2026, ch. 19, art. 49
 
 </details>
 
@@ -28172,7 +29914,7 @@ Les définitions qui suivent s’appliquent à la présente partie.
   - f) dans la province de l’Île-du-Prince-Édouard, un juge de la Cour suprême;
   - g) dans la province du Manitoba, le juge en chef ou un juge puîné de la Cour du Banc de la Reine;
   - h) dans les provinces de la Saskatchewan et d’Alberta, un juge de cour supérieure de juridiction criminelle de la province;
-  - h.1) dans la province de Terre-Neuve-et-Labrador, un juge de la Section de première instance de la Cour suprême;
+  - h.1) dans la province de Terre-Neuve-et-Labrador, un juge de la Cour suprême;
   - i) au Yukon et dans les Territoires du Nord-Ouest, un juge de la Cour suprême;
   - j) au Nunavut, un juge de la Cour de justice. (**judge**)
 
@@ -28182,6 +29924,7 @@ Les définitions qui suivent s’appliquent à la présente partie.
 <summary>Historical Note</summary>
 
 - L.R. (1985), ch. C-46, art. 552; L.R. (1985), ch. 11 (1^er^ suppl.), art. 2, ch. 27 (1^er^ suppl.), art. 103, ch. 27 (2^e^ suppl.), art. 10, ch. 40 (4^e^ suppl.), art. 2; 1990, ch. 16, art. 6, ch. 17, art. 13; 1992, ch. 51, art. 38; 1999, ch. 3, art. 36; 2002, ch. 7, art. 145; 2015, ch. 3, art. 53
+- 2026, ch. 11, art. 32
 
 </details>
 
@@ -28425,7 +30168,7 @@ Le prévenu inculpé d’un acte criminel non mentionné à l’article 469 doit
 
 - b) dans le cas où il est accusé d’une infraction pour laquelle une telle enquête n’a pas été demandée au titre du paragraphe 536(4) ou pour laquelle il n’a pas droit de faire une telle demande :
   - (i) de droit, au plus tard soixante jours avant la date fixée pour son procès, un autre mode de procès qui n’est pas un procès devant un juge de la cour provinciale,
-  - (ii) tout mode de procès avec le consentement du poursuivant.
+  - (ii) tout mode de procès avec le consentement écrit du poursuivant.
 
 **Droit à un nouveau choix**
 
@@ -28470,6 +30213,7 @@ Il est appelé à faire son nouveau choix dans les termes suivants ou d’une te
 
 - L.R. (1985), ch. C-46, art. 561; L.R. (1985), ch. 27 (1^er^ suppl.), art. 110; 2002, ch. 13, art. 37
 - 2019, ch. 25, art. 254
+- 2026, ch. 11, art. 33(F)
 
 </details>
 
@@ -28764,12 +30508,17 @@ Même si le prévenu fait un choix en vertu de l’article 536 ou un nouveau cho
 
 ### 571 Ajournement
 
-Un juge ou juge de la cour provinciale agissant en vertu de la présente partie peut, à l’occasion, ajourner un procès jusqu’à ce qu’il soit définitivement terminé.
+(1) Un juge ou juge de la cour provinciale agissant en vertu de la présente partie peut, à l’occasion, ajourner un procès jusqu’à ce qu’il soit définitivement terminé.
+
+**Considérations**
+
+(2) Pour décider si le procès devrait être ajourné, le juge ou le juge de la cour provinciale prend en considération l’intérêt de la justice, notamment, si les renseignements à ce sujet sont à sa disposition, l’intérêt de toute victime de l’infraction en cause.
 
 <details>
 <summary>Historical Note</summary>
 
 - L.R. (1985), ch. C-46, art. 571; L.R. (1985), ch. 27 (1^er^ suppl.), art. 203
+- 2026, ch. 19, art. 50
 
 </details>
 
@@ -30330,6 +32079,10 @@ Le juge peut ordonner qu’un juré dont le nom ou le numéro a été tiré en a
 
 (3) À cette fin, aucun ajournement formel du procès n’est requis, et il n’est pas nécessaire d’en faire une inscription.
 
+**Considérations**
+
+(3.1) Pour décider si le procès devrait être ajourné, le juge prend en considération l’intérêt de la justice, notamment, si les renseignements à ce sujet sont à sa disposition, l’intérêt de toute victime de l’infraction en cause.
+
 **Questions réservées pour décision**
 
 (4) Le juge, dans une cause entendue sans jury, peut réserver sa décision définitive sur toute question soulevée au procès ou lors d’une conférence préparatoire, et sa décision, une fois donnée, est censée l’avoir été au procès.
@@ -30342,6 +32095,7 @@ Le juge peut ordonner qu’un juré dont le nom ou le numéro a été tiré en a
 <summary>Historical Note</summary>
 
 - L.R. (1985), ch. C-46, art. 645; L.R. (1985), ch. 27 (1^er^ suppl.), art. 133; 1997, ch. 18, art. 76; 2001, ch. 32, art. 43
+- 2026, ch. 19, art. 51
 
 </details>
 
@@ -30758,6 +32512,41 @@ Une déclaration faite par un accusé aux termes du paragraphe 541(3) et censém
 
 </details>
 
+### 657.4 Preuve d’absence de consentement — renseignements identificateurs
+
+(1) Dans toute poursuite pour une infraction prévue aux articles 402.2 ou 403, l’affidavit ou la déclaration solennelle d’une personne dont les renseignements identificateurs ont été utilisés ou ont été obtenus ou possédés dans l’intention de les utiliser pour commettre un acte criminel dont l’un des éléments constitutifs est la fraude, la supercherie ou le mensonge, qui comporte les renseignements visés au paragraphe (2), est admissible en preuve et, en l’absence de preuve contraire, fait foi de son contenu sans qu’il soit nécessaire de prouver l’authenticité de la signature qui y apparaît.
+
+**Renseignements**
+
+(2) Pour l’application du paragraphe (1), l’affidavit ou la déclaration solennelle comporte les éléments suivants :
+
+- a) une déclaration du signataire selon laquelle il est la personne dont les renseignements identificateurs ont été utilisés ou ont été obtenus ou possédés dans l’intention de les utiliser pour commettre l’infraction;
+
+- b) une description des renseignements identificateurs qui ont été utilisés ou ont été obtenus ou possédés dans l’intention de les utiliser pour commettre l’infraction;
+
+- c) une déclaration du signataire selon laquelle il n’a pas consenti à l’utilisation, l’obtention ou la possession de ses renseignements identificateurs par l’accusé;
+
+- d) les faits dont le signataire a personnellement connaissance et sur lesquels il se fonde pour motiver les affirmations visées aux alinéas b) et c).
+
+**Préavis**
+
+(3) À moins que le tribunal n’en décide autrement, un affidavit ou une déclaration solennelle n’est admissible en preuve en vertu du paragraphe (1) que si, avant le procès ou le début des procédures, le poursuivant a remis à l’accusé un préavis raisonnable de son intention de le déposer en preuve accompagné d’une copie de l’affidavit ou de la déclaration.
+
+**Comparution du déclarant**
+
+(4) Malgré le paragraphe (1), le tribunal peut ordonner à la personne qui semble avoir signé l’affidavit ou la déclaration solennelle visés à ce paragraphe de se présenter devant lui pour être interrogée ou contre-interrogée sur le contenu de l’affidavit ou de la déclaration.
+
+**Définition de **renseignement identificateur****
+
+(5) Pour l’application du présent article, **renseignement identificateur** s’entend au sens de l’article 402.1.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 52
+
+</details>
+
 ### Enfants et jeunes personnes
 
 ### 658 Témoignage portant sur la date de naissance
@@ -30852,14 +32641,24 @@ Lorsque la consommation d’une infraction imputée n’est pas prouvée, mais q
 
 (5) Il est entendu que lorsqu’un chef d’accusation vise une infraction prévue aux articles 220, 221 ou 236 et découle de la conduite d’un moyen de transport, et que la preuve n’établit pas la commission de cette infraction, mais plutôt celle d’une infraction prévue à l’article 320.13, l’accusé peut être déclaré coupable de cette dernière.
 
+**Inculpation de l’infraction prévue au paragraphe 263.1(1)**
+
+(5.1) Il est entendu que, lorsqu’un chef d’accusation vise une infraction prévue au paragraphe 263.1(1) et que la preuve n’établit pas la commission de cette infraction, mais plutôt celle de l’infraction incluse, l’accusé peut être déclaré coupable de cette dernière.
+
 **Déclaration de culpabilité pour introduction par effraction dans un dessein criminel**
 
 (6) Lorsqu’un chef d’accusation vise une infraction prévue aux alinéas 98(1)b) ou 348(1)b) et que la preuve établit la commission non pas de cette infraction mais de l’infraction prévue aux alinéas 98(1)a) ou 348(1)a), respectivement, l’accusé peut être déclaré coupable de cette dernière.
+
+**Inculpation de l’infraction prévue au paragraphe 320.1001(1)**
+
+(7) Il est entendu que, lorsqu’un chef d’accusation vise une infraction prévue au paragraphe 320.1001(1) et que la preuve n’établit pas la commission de cette infraction, mais plutôt celle d’une infraction incluse, l’accusé peut être déclaré coupable de l’infraction incluse.
 
 <details>
 <summary>Historical Note</summary>
 
 - L.R. (1985), ch. C-46, art. 662; L.R. (1985), ch. 27 (1^er^ suppl.), art. 134; 2000, ch. 2, art. 3; 2008, ch. 6, art. 38; 2018, ch. 21, art. 20
+- 2026, ch. 12, art. 5
+- 2026, ch. 15, art. 10
 
 </details>
 
@@ -31901,7 +33700,39 @@ Lors d’une audience de la commission d’examen, le président de la commissio
 
 **Présence à distance**
 
-(13) Le tribunal ou le président de la commission d’examen peut, si l’accusé y consent, autoriser l’accusé à être présent par télévision en circuit fermé ou par vidéoconférence durant toute partie de l’audience.
+(13) Le tribunal ou le président de la commission d’examen peut, si l’accusé y consent, autoriser l’accusé à être présent par vidéoconférence durant toute partie de l’audience.
+
+**Présence à distance : circonstances exceptionnelles**
+
+(13.01) Malgré le paragraphe (13), le tribunal ou la commission d’examen peut ordonner à l’accusé d’être présent par audioconférence ou par vidéoconférence s’il est convaincu que des circonstances exceptionnelles l’exigent.
+
+**Audioconférence**
+
+(13.02) Toutefois, le tribunal ou la commission d’examen ne peut ordonner à l’accusé d’être présent par audioconférence que s’il est convaincu, à la fois, que :
+
+- a) la vidéoconférence n’est pas facilement accessible;
+
+- b) la présence de l’accusé par audioconférence lui permettrait de tenir l’audience efficacement même s’il ne peut voir celui-ci.
+
+**Facteurs**
+
+(13.03) Pour décider s’il rend une ordonnance au titre du paragraphe (13.01), le tribunal ou la commission d’examen tient compte des facteurs suivants :
+
+- a) le droit de l’accusé à la révision des décisions prises à son égard;
+
+- b) le lieu où se trouve l’accusé et sa situation personnelle, notamment tout effet préjudiciable que pourrait avoir une comparution par audioconférence ou par vidéoconférence sur son état mental;
+
+- c) le caractère approprié des installations technologiques disponibles ainsi que du lieu à partir duquel les parties participeront à l’audience;
+
+- d) la possibilité pour l’accusé de communiquer en privé avec l’avocat qui le représente, le cas échéant, ou d’obtenir des conseils juridiques au cours de l’audience;
+
+- e) l’objet de l’audience et sa possible complexité;
+
+- f) tout autre facteur qu’il estime indiqué.
+
+**Motifs écrits**
+
+(13.04) S’il décide de rendre l’ordonnance, le tribunal ou la commission d’examen fournit par écrit ses motifs.
 
 **Ajournement**
 
@@ -31942,6 +33773,7 @@ Lors d’une audience de la commission d’examen, le président de la commissio
 
 - 1991, ch. 43, art. 4; 1997, ch. 18, art. 84; 1999, ch. 25, art. 11(préambule); 2005, ch. 22, art. 16 et 42(F); 2014, ch. 6, art. 7; 2015, ch. 13, art. 22
 - 2019, ch. 25, art. 277
+- 2026, ch. 11, art. 34
 
 </details>
 
@@ -32024,6 +33856,41 @@ Lors d’une audience de la commission d’examen, le président de la commissio
 
 - 2005, ch. 22, art. 17 et 64
 - 2024, ch. 23, art. 9
+
+</details>
+
+### 672.5011 Révocation ou modification de l’ordonnance
+
+(1) La commission d’examen est tenue, sur demande d’une personne qui fait l’objet de l’ordonnance rendue au titre de l’article 672.501 — ou de toute autre personne, notamment tout poursuivant, qui agit pour le compte de la personne — et sans tenir une audience, de révoquer ou de modifier l’ordonnance, à moins qu’elle soit d’avis qu’un tel acte pourrait porter atteinte au droit à la vie privée de toute personne qui fait l’objet d’une ordonnance interdisant de publier ou de diffuser de quelque façon que ce soit tout renseignement qui permettrait d’établir son identité.
+
+**Obligation du poursuivant**
+
+(2) Sur demande de la personne qui fait l’objet de l’ordonnance, le poursuivant est tenu de faire, dans les meilleurs délais, pour le compte de la personne, une demande de révocation ou de modification de l’ordonnance.
+
+**Audience**
+
+(3) Si elle est d’avis que la révocation ou la modification de l’ordonnance pourrait porter atteinte au droit à la vie privée de toute personne qui fait l’objet d’une ordonnance interdisant de publier ou de diffuser de quelque façon que ce soit tout renseignement qui permettrait d’établir son identité, la commission d’examen tient une audience pour décider si l’ordonnance devrait être révoquée ou modifiée.
+
+**Facteur**
+
+(4) Pour décider si l’ordonnance devrait être modifiée, la commission d’examen prend en considération la question de savoir s’il est possible de le faire tout en protégeant le droit à la vie privée de toute autre personne qui fait l’objet d’une ordonnance interdisant de publier ou de diffuser de quelque façon que ce soit tout renseignement qui permettrait d’établir son identité.
+
+**Avis**
+
+(5) Le demandeur n’est pas tenu de notifier la demande de révocation ou de modification à l’accusé.
+
+**Arguments**
+
+(6) L’accusé ne peut présenter des arguments relativement à la demande.
+
+**Avis de révocation ou modification**
+
+(7) Le poursuivant avise l’accusé si l’ordonnance est révoquée ou modifiée.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 53
 
 </details>
 
@@ -32678,9 +34545,9 @@ Lorsque l’application d’une décision ou d’une ordonnance de placement don
 
 (1.3) Au paragraphe (1.2), **infraction grave contre la personne** s’entend, selon le cas :
 
-- a) d’un acte criminel mettant en cause :
-  - (i) soit la violence ou la tentative d’utiliser la violence contre une autre personne,
-  - (ii) soit un comportement qui met ou risque de mettre en danger la vie ou la sécurité d’une autre personne ou qui inflige ou risque d’infliger des dommages psychologiques graves à une autre personne;
+- a) d’un acte criminel mettant en cause :
+  - (i) soit la violence ou la tentative d’utiliser la violence contre une autre personne notamment le partenaire intime de l’accusé ou un membre de la famille du partenaire intime ou de l’accusé,
+  - (ii) soit un comportement qui met ou risque de mettre en danger la vie ou la sécurité de cette personne ou qui lui inflige ou risque de lui infliger des dommages psychologiques graves;
 
 - b) d’un acte criminel visé aux articles 151, 152, 153, 153.1, 155, 160, 170, 171, 172, 271, 272 ou 273 ou de la tentative de perpétration d’un tel acte.
 
@@ -32716,6 +34583,7 @@ Lorsque l’application d’une décision ou d’une ordonnance de placement don
 <summary>Historical Note</summary>
 
 - 1991, ch. 43, art. 4; 2005, ch. 22, art. 27 et 42(F); 2014, ch. 6, art. 15
+- 2026, ch. 19, art. 54
 
 </details>
 
@@ -33083,7 +34951,7 @@ Les définitions qui suivent s’appliquent à la présente partie.
 
 **sentence**, **peine** ou **condamnation** Y est assimilée :
   - a) la déclaration faite en vertu du paragraphe 199(3);
-  - b) l’ordonnance rendue en vertu des paragraphes 109(1) ou 110(1), de l’article 161, des paragraphes 164.2(1) ou 194(1), des articles 320.24 ou 462.37, des paragraphes 491.1(2), 730(1) ou 737(2.1) ou (3) ou des articles 738, 739, 742.1, 742.3, 743.6, 745.4 ou 745.5;
+  - b) l’ordonnance rendue en vertu des paragraphes 109(1) ou 110(1), de l’article 161, des paragraphes 164.2(1) ou 194(1), des articles 320.24 ou 462.37, des paragraphes 491.1(2), 730(1) ou 737(2.1) ou (3) ou des articles 738, 739, 742.1, 742.3, 743.6, 745.4, 745.5 ou 745.52;
   - c) la décision prise en vertu des articles 731 ou 732 ou des paragraphes 732.2(3) ou (5), 742.4(3) ou 742.6(9);
   - d) d’une ordonnance rendue en vertu du paragraphe 16(1) de la *Loi réglementant certaines drogues et autres substances*;
   - e) l’ordonnance rendue en vertu du paragraphe 94(1) de la *Loi sur le cannabis*. (**sentence**)
@@ -33096,6 +34964,7 @@ Les définitions qui suivent s’appliquent à la présente partie.
 - L.R. (1985), ch. C-46, art. 673; L.R. (1985), ch. 27 (1^er^ suppl.), art. 138 et 203, ch. 23 (4^e^ suppl.), art. 4, ch. 42 (4^e^ suppl.), art. 4; 1992, ch. 1, art. 58; 1993, ch. 45, art. 10; 1995, ch. 22, art. 5, ch. 39, art. 155 et 190; 1996, ch. 19, art. 74; 1999, ch. 5, art. 25 et 51, ch. 25, art. 13 et 31(préambule); 2002, ch. 13, art. 63; 2005, ch. 22, art. 38 et 45; 2006, ch. 14, art. 6; 2013, ch. 11, art. 2; 2018, ch. 16, art. 220, ch. 21, art. 21
 - 2019, ch. 25, art. 278
 - 2022, ch. 17, art. 41
+- 2026, ch. 12, art. 6
 
 </details>
 
@@ -33133,9 +35002,9 @@ Nulle procédure autre que celles qui sont autorisées par la présente partie e
 
 - c) l’acte criminel fait déjà l’objet d’un appel.
 
-**Appel de tout délai préalable supérieur à 10 ans**
+**Appel de tout délai préalable supérieur à dix ans**
 
-(2) Le condamné à l’emprisonnement à perpétuité pour meurtre au deuxième degré peut interjeter appel, devant la cour d’appel, de tout délai préalable à sa libération conditionnelle supérieur à dix ans.
+(2) Le condamné à l’emprisonnement à perpétuité pour meurtre au deuxième degré ou pour homicide involontaire coupable, dans l’un des cas prévus aux alinéas 236(2)a) à d), peut interjeter appel, devant la cour d’appel, de tout délai préalable à sa libération conditionnelle supérieur à dix ans.
 
 **Appel de l’ordonnance prévue à l’article 743.6**
 
@@ -33143,7 +35012,7 @@ Nulle procédure autre que celles qui sont autorisées par la présente partie e
 
 **Personnes âgées de moins de dix-huit ans**
 
-(2.2) La personne âgée de moins de dix-huit au moment de la perpétration de l’infraction et condamnée à l’emprisonnement à perpétuité pour meurtre au premier degré ou au deuxième degré peut interjeter appel, devant la cour d’appel, de tout délai préalable à sa libération conditionnelle — fixé par le juge qui préside le procès — qui est supérieur au nombre d’années minimal applicable en pareil cas.
+(2.2) La personne âgée de moins de dix-huit ans au moment de la perpétration de l’infraction et condamnée à l’emprisonnement à perpétuité pour meurtre au premier degré ou au deuxième degré ou pour homicide involontaire coupable, dans l’un des cas prévus aux alinéas 236(2)a) à d), peut interjeter appel, devant la cour d’appel, de tout délai préalable à sa libération conditionnelle — fixé par le juge qui préside le procès — qui est supérieur au nombre d’années minimal applicable en pareil cas.
 
 **Appel de l’ordonnance prévue au paragraphe 745.51(1)**
 
@@ -33161,6 +35030,8 @@ Nulle procédure autre que celles qui sont autorisées par la présente partie e
 <summary>Historical Note</summary>
 
 - L.R. (1985), ch. C-46, art. 675; 1991, ch. 43, art. 9; 1995, ch. 42, art. 73; 1997, ch. 18, art. 92; 1999, ch. 31, art. 68; 2002, ch. 13, art. 64; 2011, ch. 5, art. 2
+- 2026, ch. 12, art. 7
+- 2026, ch. 19, art. 56
 
 </details>
 
@@ -33196,7 +35067,7 @@ Nulle procédure autre que celles qui sont autorisées par la présente partie e
 
 **Appel en matière de délai préalable à la libération conditionnelle**
 
-(4) Le procureur général ou un avocat ayant reçu de lui des instructions à cette fin peut interjeter appel, devant la cour d’appel, de tout délai préalable à la libération conditionnelle inférieur à vingt-cinq ans, en cas de condamnation pour meurtre au deuxième degré.
+(4) Le procureur général ou un avocat ayant reçu de lui des instructions à cette fin peut interjeter appel, devant la cour d’appel, de tout délai préalable à la libération conditionnelle inférieur à vingt-cinq ans, en cas de condamnation pour meurtre au deuxième degré ou pour homicide involontaire coupable, dans l’un des cas prévus aux alinéas 236(2)a) à d).
 
 **Appel relatif à l’ordonnance prévue à l’article 743.6**
 
@@ -33210,6 +35081,8 @@ Nulle procédure autre que celles qui sont autorisées par la présente partie e
 <summary>Historical Note</summary>
 
 - L.R. (1985), ch. C-46, art. 676; L.R. (1985), ch. 27 (1^er^ suppl.), art. 139, ch. 1 (4^e^ suppl.), art. 18(F); 1991, ch. 43, art. 9; 1995, ch. 22, art. 10, ch. 42, art. 74; 1997, ch. 18, art. 93; 2002, ch. 13, art. 65; 2008, ch. 18, art. 28; 2011, ch. 5, art. 3
+- 2026, ch. 12, art. 8
+- 2026, ch. 19, art. 57
 
 </details>
 
@@ -33337,7 +35210,7 @@ Un avis d’appel ou un avis d’une demande d’autorisation d’appel peut êt
 
 ### 680 Révision par la cour d’appel
 
-(1) La décision rendue par un juge en vertu de l’article 522, la décision rendue en vertu de tels des paragraphes 524(3) à (5) à l’égard du prévenu visé à l’alinéa 524(1)a) ou la décision rendue par un juge de la cour d’appel en vertu des articles 320.25 ou 679 peut, sur l’ordre du juge en chef ou du juge en chef suppléant de la cour d’appel, faire l’objet d’une révision par ce tribunal et celui-ci peut, s’il ne confirme pas la décision :
+(1) La décision rendue par un juge en vertu de l’article 522, la décision rendue en vertu de tels des paragraphes 524(3) à (5), (6.1) ou (6.2) à l’égard du prévenu visé à l’alinéa 524(1)a) ou la décision rendue par un juge de la cour d’appel en vertu des articles 320.25 ou 679 peut, sur l’ordre du juge en chef ou du juge en chef suppléant de la cour d’appel, faire l’objet d’une révision par ce tribunal et celui-ci peut, s’il ne confirme pas la décision :
 
 - a) ou bien modifier la décision;
 
@@ -33358,6 +35231,7 @@ Un avis d’appel ou un avis d’une demande d’autorisation d’appel peut êt
 - 2019, ch. 25, art. 280
 - 2019, ch. 25, art. 402
 - 2022, ch. 17, art. 42
+- 2026, ch. 11, art. 34.1
 
 </details>
 
@@ -34389,7 +36263,7 @@ un tribunal, un juge de paix ou un juge de la cour provinciale ayant le pouvoir 
 
 **Infractions d’ordre sexuel**
 
-(5.1) Par dérogation aux paragraphes (1) à (5), dans le cas des infractions visées au paragraphe 278.2(1), l’assignation à comparaître requérant un témoin d’apporter un dossier dont la communication est régie par les articles 278.1 à 278.91 doit être délivrée par un juge et porter sa signature ou celle du greffier du tribunal.
+(5.1) Par dérogation aux paragraphes (1) à (5), dans le cas des infractions visées à l’article 278.11, l’assignation à comparaître requérant un témoin d’apporter un dossier ou un dossier thérapeutique dont la communication est régie par les articles 278.1 à 278.19 doit être délivrée par un juge et porter sa signature ou celle du greffier du tribunal.
 
 **Formule**
 
@@ -34397,13 +36271,14 @@ un tribunal, un juge de paix ou un juge de la cour provinciale ayant le pouvoir 
 
 **Formule dans le cas des infractions d’ordre sexuel**
 
-(7) Dans le cas des infractions visées au paragraphe 278.2(1), l’assignation à comparaître requérant un témoin d’apporter quelque chose doit être rédigée selon la formule 16.1.
+(7) Dans le cas des infractions visées à l’article 278.11, l’assignation à comparaître requérant un témoin d’apporter quelque chose doit être rédigée selon la formule 16.1.
 
 <details>
 <summary>Historical Note</summary>
 
 - L.R. (1985), ch. C-46, art. 699; L.R. (1985), ch. 27 (1^er^ suppl.), art. 203; 1994, ch. 44, art. 69; 1997, ch. 30, art. 2; 1999, ch. 5, art. 28
 - 2019, ch. 25, art. 284
+- 2026, ch. 19, art. 58
 
 </details>
 
@@ -34562,11 +36437,67 @@ Lorsqu’une sommation, un avis ou autre acte judiciaire doit ou peut être sign
 
 (3) Un mandat décerné par un juge de paix ou un juge de la cour provinciale en vertu des paragraphes (1) ou (2) peut être exécuté partout au Canada.
 
+**Témoin : visa de mandat**
+
+(4) Le tribunal, le juge, le juge de paix ou le juge de la cour provinciale qui décerne un mandat en vertu du présent article peut, en inscrivant sur le mandat un visa selon la formule 29.1, autoriser la mise en liberté de la personne qui y est visée, aux termes d’une promesse assortie de conditions.
+
+**Conditions à une promesse**
+
+(5) Le tribunal, le juge, le juge de paix ou le juge de la cour provinciale qui vise le mandat assortit la promesse de toute condition qu’il estime nécessaire pour assurer la comparution de la personne afin qu’elle témoigne.
+
+**Demande de modification d’une promesse**
+
+(6) La personne visée aux paragraphes (1) ou (2) peut demander au tribunal, au juge, au juge de paix ou au juge de la cour provinciale de modifier la promesse à l’égard de laquelle elle a été mise en liberté.
+
+**Présomption**
+
+(7) Une promesse qui a été modifiée en vertu du paragraphe (6) est réputée être une promesse remise aux termes de l’article 705.1.
+
 <details>
 <summary>Historical Note</summary>
 
 - L.R. (1985), ch. C-46, art. 705; L.R. (1985), ch. 27 (1^er^ suppl.), art. 203
 - 2019, ch. 25, art. 286
+- 2026, ch. 11, art. 35
+
+</details>
+
+### 705.1 Mise en liberté : promesse
+
+(1) Lorsqu’une personne a été arrêtée par un agent de la paix sous l’autorité d’un mandat décerné en vertu des paragraphes 705(1) ou (2) et que le mandat a été visé en vertu du paragraphe 705(4), un agent de la paix peut la mettre en liberté si elle lui remet une promesse selon la formule 10.1.
+
+**Renseignements exigés**
+
+(2) La promesse indique les renseignements suivants :
+
+- a) le nom, la date de naissance et les coordonnées de la personne;
+
+- b) ceux concernant les procédures à l’égard desquelles la personne a été assignée à comparaître pour témoigner ou à l’égard desquelles elle a pris l’engagement de se présenter pour témoigner.
+
+**Conditions obligatoires**
+
+(3) La promesse est assortie de la condition pour la personne de se présenter devant le tribunal aux date, heure et lieu qui y sont indiqués et par la suite selon ce que le tribunal exigera.
+
+**Autres conditions**
+
+(4) La promesse est assortie de toute condition imposée par le tribunal, le juge, le juge de paix ou le juge de la cour provinciale en vertu du paragraphe 705(5) et figurant dans le visa fait selon la formule 29.1.
+
+**Signature du témoin**
+
+(5) Il faut demander à la personne visée aux paragraphes 705(1) ou (2) de signer en double exemplaire sa promesse et, qu’elle le fasse ou non, un exemplaire lui est remis.
+
+**Refus ou défaut de signer**
+
+(6) Si elle refuse ou fait défaut de signer la promesse, l’absence de la signature de la personne ne porte pas atteinte à la validité de la promesse.
+
+**Période de la validité**
+
+(7) Les conditions auxquelles est assujettie la promesse demeurent en vigueur jusqu’à ce qu’elles soient annulées ou modifiées ou jusqu’à ce que la personne se présente au tribunal et y demeure présente comme le prévoit la condition obligatoire.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 11, art. 36
 
 </details>
 
@@ -34608,7 +36539,7 @@ Lorsqu’une personne est amenée devant un tribunal, un juge, un juge de la cou
 
 **Peine**
 
-(2) Un tribunal, un juge, un juge de la cour provinciale ou un juge de paix peut traiter par voie sommaire une personne coupable d’un outrage au tribunal en vertu du présent article, et cette personne est passible d’une amende maximale de cent dollars et d’un emprisonnement maximal de quatre-vingt-dix jours, ou de l’une de ces peines, et il peut lui être ordonné de payer les frais résultant de la signification de tout acte judiciaire selon la présente partie et de sa détention, s’il en est.
+(2) Un tribunal, un juge, un juge de la cour provinciale ou un juge de paix peut traiter par voie sommaire une personne coupable d’un outrage au tribunal en vertu du présent article, et cette personne est passible d’une amende maximale de cinq mille dollars et d’un emprisonnement maximal de deux ans moins un jour, ou de l’une de ces peines, et il peut lui être ordonné de payer les frais résultant de la signification de tout acte judiciaire selon la présente partie et de sa détention, s’il en est.
 
 **Formule**
 
@@ -34619,6 +36550,7 @@ Lorsqu’une personne est amenée devant un tribunal, un juge, un juge de la cou
 
 - L.R. (1985), ch. C-46, art. 708; L.R. (1985), ch. 27 (1^er^ suppl.), art. 203
 - 2019, ch. 25, art. 289(F)
+- 2026, ch. 11, art. 37
 
 </details>
 
@@ -35698,6 +37630,369 @@ Sur demande du poursuivant, le tribunal approuve par ordonnance toute modificati
 
 </details>
 
+## Mesures de rechange et processus de justice réparatrice
+
+### Définitions
+
+### 715.44 Définitions
+
+Les définitions qui suivent s’appliquent à la présente partie.
+
+**justice réparatrice** À l’égard du système de justice pénale, approche relative à la justice qui vise la réparation du tort causé par une infraction aux individus et à leurs relations. (**restorative justice**)
+
+**mesures de rechange** Mesures, à l’exception de procédures judiciaires prévues par la présente loi, qui sont applicables à l’endroit d’une personne de dix-huit ans et plus à qui une infraction est imputée. (**alternative measures**)
+
+**processus de justice réparatrice** Processus qui offre à la personne à qui est imputée une infraction, au contrevenant, à la victime ou aux membres de la collectivité, selon le cas, l’occasion de communiquer, directement ou indirectement, au sujet des causes, des circonstances et des répercussions de l’infraction ou de la prétendue infraction afin d’obtenir une résolution ayant pour but de réparer le tort causé. (**restorative justice process**)
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 59
+
+</details>
+
+### Objectif et principes
+
+### 715.45 Objectif
+
+L’objectif de la présente partie est de contribuer au respect de la loi et au maintien d’une société juste, paisible et sûre, notamment par les moyens suivants :
+
+- a) tenir la personne à qui est imputée une infraction ou le contrevenant responsable de l’infraction ou de la prétendue infraction;
+
+- b) susciter la conscience de la responsabilité à l’égard de l’infraction ou de la prétendue infraction et la reconnaissance du tort causé à la victime et à la collectivité;
+
+- c) réparer le tort causé à ceux-ci;
+
+- d) favoriser la réadaptation et la réinsertion sociale de la personne à qui est imputée une infraction ou du contrevenant;
+
+- e) prévenir des torts additionnels et d’autres démêlés avec le système de justice pénale.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 59
+
+</details>
+
+### 715.46 Principes
+
+Les principes ci-après s’appliquent à la présente partie :
+
+- a) l’utilisation de ressources judiciaires est plus indiquée dans le cas des infractions qui présentent un risque pour la sécurité du public;
+
+- b) les mesures prises en application de la présente partie permettent l’intervention efficace et en temps utile dans le but de s’attaquer aux causes sous-jacentes de l’infraction ou de la prétendue infraction;
+
+- c) la criminalité a des répercussions préjudiciables sur les victimes et la société et les mesures prises en application de la présente partie devraient tenir compte des intérêts de celles-ci;
+
+- d) les mesures prises en application de la présente partie tiennent compte de la situation et des caractéristiques personnelles de la personne à qui l’infraction est imputée ou du contrevenant et de la victime, selon le cas, en portant une attention particulière aux besoins des personnes autochtones et des personnes noires.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 59
+
+</details>
+
+### Avertissements et renvois
+
+### 715.47 Avertissements et renvois par un agent de police
+
+(1) L’agent de police décide, s’il est approprié dans les circonstances de le faire et que cela ne présente pas de risque pour la sécurité du public, compte tenu de l’intérêt de la victime, de la société et de la personne à qui est imputée une infraction et compte tenu de l’objectif et des principes énoncés aux articles 715.45 et 715.46, plutôt que de déposer une dénonciation contre la personne à qui est imputée l’infraction :
+
+- a) soit de ne prendre aucune mesure;
+
+- b) soit de lui donner un avertissement;
+
+- c) soit de la renvoyer, si elle y consent, à un programme ou un organisme ou un autre fournisseur de services dans la collectivité susceptibles de l’aider ou, s’il y est autorisé, à des mesures de rechange.
+
+**Validité des accusations**
+
+(2) Le fait pour l’agent de police de ne pas se conformer au paragraphe (1) n’a pas pour effet d’invalider les accusations portées ultérieurement contre la personne pour l’infraction en cause.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 59
+
+</details>
+
+### 715.48 Avertissements et renvois par le poursuivant
+
+(1) Le poursuivant décide, s’il est approprié dans les circonstances de le faire et que cela ne présente pas de risque pour la sécurité du public, compte tenu de l’intérêt de la victime, de la société et de la personne à qui est imputée une infraction et compte tenu de l’objectif et des principes énoncés aux articles 715.45 et 715.46, plutôt que d’engager ou de continuer des poursuites contre la personne à qui est imputée l’infraction :
+
+- a) soit de lui donner un avertissement;
+
+- b) soit de la renvoyer, si elle y consent, à un programme ou un organisme ou un autre fournisseur de services dans la collectivité susceptibles de l’aider ou à des mesures de rechange.
+
+**Validité des poursuites**
+
+(2) Le fait pour le poursuivant de ne pas se conformer au paragraphe (1) n’a pas pour effet d’invalider les poursuites contre la personne pour l’infraction en cause.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 59
+
+</details>
+
+### Mesures de rechange
+
+#### Conditions d’utilisation
+
+### 715.49 Conditions
+
+Le recours à des mesures de rechange à l’endroit d’une personne à qui une infraction est imputée peut se faire si les conditions suivantes sont réunies :
+
+- a) les mesures de rechange font partie d’un programme de mesures de rechange autorisé soit par le procureur général ou son délégué, soit par une personne désignée par le lieutenant-gouverneur en conseil d’une province ou une personne appartenant à une catégorie de personnes désignées par celui-ci;
+
+- b) la personne qui envisage de recourir à ces mesures est convaincue qu’elles sont appropriées, compte tenu des besoins de la personne à qui l’infraction est imputée et de l’intérêt de la victime et de la société;
+
+- c) la personne à qui l’infraction est imputée est informée de ces mesures et a librement manifesté sa ferme volonté d’y participer;
+
+- d) la personne à qui l’infraction est imputée, avant de manifester sa volonté de participer à la mesure, a été avisée de son droit aux services d’un avocat;
+
+- e) la personne à qui l’infraction est imputée se reconnaît responsable de l’acte ou de l’omission à l’origine de l’infraction;
+
+- f) le procureur général ou son représentant estiment qu’il y a des preuves suffisantes justifiant des poursuites relatives à l’infraction;
+
+- g) aucune règle de droit ne fait obstacle à la mise en oeuvre de poursuites relatives à l’infraction.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 59
+
+</details>
+
+#### Restrictions sur l’utilisation
+
+### 715.5 Restrictions
+
+On ne peut avoir recours à des mesures de rechange à l’égard d’une personne dans les cas suivants :
+
+- a) elle a nié toute participation à la perpétration de l’infraction;
+
+- b) elle a manifesté le désir de voir déférer au tribunal toute accusation portée contre elle.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 59
+
+</details>
+
+### 715.51 Non-admissibilité des aveux
+
+Les aveux de culpabilité ou les déclarations par lesquels la personne à qui une infraction est imputée se reconnaît responsable d’un acte ou d’une omission déterminés ne sont pas, lorsqu’elle les a faits pour pouvoir bénéficier de mesures de rechange, admissibles en preuve dans les actions civiles ou les poursuites pénales dirigées contre elle.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 59
+
+</details>
+
+### 715.52 Possibilité de poursuites
+
+(1) Le recours aux mesures de rechange à l’endroit d’une personne à qui une infraction a été imputée n’empêche pas la mise en oeuvre de poursuites dans le cadre de la présente loi; toutefois, dans le cas où une accusation est portée contre elle pour cette infraction et lorsque le tribunal est convaincu, selon la prépondérance des probabilités, que cette personne :
+
+- a) a entièrement accompli les modalités de ces mesures, il rejette l’accusation;
+
+- b) a partiellement accompli les modalités de ces mesures, il peut, s’il estime que la poursuite est injuste eu égard aux circonstances, rejeter l’accusation; le tribunal peut, avant de rendre une décision, tenir compte du fait que cette personne s’est conformée à ces mesures.
+
+**Dénonciation ou autre**
+
+(2) Sous réserve du paragraphe (1), aucune disposition de la présente partie n’a pour effet d’empêcher quiconque de faire une dénonciation, d’obtenir un acte judiciaire ou la confirmation d’un tel acte ou de continuer des poursuites, conformément à la loi.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 59
+
+</details>
+
+### Processus de justice réparatrice
+
+#### Principes
+
+### 715.53 Principes
+
+Les principes additionnels ci-après s’appliquent aux recours aux processus de justice réparatrice :
+
+- a) les processus de justice réparatrice priorisent la reconnaissance et l’acceptation de la responsabilité du tort causé aux victimes et aux collectivités ainsi que la réparation du tort de la part de la personne à qui est imputée une infraction ou du contrevenant;
+
+- b) la participation y est volontaire et les participants doivent librement choisir en toute connaissance de cause d’y participer et peuvent choisir de s’en retirer en tout temps;
+
+- c) la participation à ces processus tient compte de la sécurité de tous les participants et vise à prévenir des torts additionnels;
+
+- d) ces processus sont fondés sur la courtoisie, la compassion et le respect, notamment le respect de la dignité de tous les participants;
+
+- e) ils encouragent et soutiennent la participation significative de ceux qui sont affectés, notamment les victimes, la personne à qui une infraction est imputée et le contrevenant et leurs collectivités;
+
+- f) ils permettent aux participants de communiquer ouvertement et en toute honnêteté et de jouer un rôle actif dans la détermination de la façon de répondre à leurs besoins, tels qu’ils le perçoivent;
+
+- g) ils fournissent un espace de compréhension, de guérison et de changement et contribuent à la restauration et au rétablissement des victimes et à la réadaptation et la réintégration de la personne à qui est imputée une infraction ou du contrevenant.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 59
+
+</details>
+
+### 715.54 Application du processus
+
+(1) On peut avoir recours aux processus de justice réparatrice à toutes les étapes d’un processus de justice pénale, notamment à titre de mesures de rechange.
+
+**Différentes formes du processus**
+
+(2) Les processus de justice réparatrice peuvent prendre diverses formes, notamment la médiation ou le dialogue entre la victime et la personne à qui est imputée une infraction ou le contrevenant, des conférences réparatrices et des cercles de détermination de la peine.
+
+**Précision**
+
+(3) Il est entendu que les articles 715.49 à 715.52 s’appliquent lorsque le recours à un processus de justice réparatrice se fait à titre de mesures de rechanges prévues par la présente partie.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 59
+
+</details>
+
+#### Groupes consultatifs
+
+### 715.55 Constitution de groupes consultatifs
+
+(1) Le juge, le juge de paix ou toute personne autorisée à le faire en vertu des règles et pratiques établies au titre du paragraphe (3) peut, de sa propre initiative ou sur demande, constituer ou faire constituer un groupe consultatif auquel participe le poursuivant, la personne à qui est imputée l’infraction ou le contrevenant et toute autre personne qui peut contribuer à l’atteinte des objectifs visés au paragraphe (2).
+
+**Objectifs**
+
+(2) Le groupe consultatif a pour objectif, notamment, de faciliter le recours aux mesures de rechange ou aux processus de justice réparatrice relativement à la personne à qui est imputée l’infraction ou au contrevenant et de faire, lorsque cela est indiqué, des recommandations concernant des options de résolution, des plans de traitement, des thérapies et des services sociaux et de santé.
+
+**Établissement de règles**
+
+(3) Le procureur général ou tout autre ministre désigné par le lieutenant-gouverneur en conseil de la province peut établir des règles et pratiques applicables à la constitution des groupes consultatifs ainsi qu’au déroulement de leurs travaux, sauf en ce qui concerne les groupes consultatifs constitués par un juge ou un juge de paix ou qu’ils ont fait constituer.
+
+**Règles obligatoires**
+
+(4) Dans les provinces et territoires où des règles et pratiques ont été établies au titre du paragraphe (3), la constitution des groupes consultatifs visés par celles-ci ainsi que le déroulement de leurs travaux y sont assujettis.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 59
+
+</details>
+
+### Dossiers
+
+### 715.56 Dossiers : avertissements et renvois
+
+Les articles 715.57 à 715.6 ne s’appliquent qu’aux personnes qui ont reçu un avertissement ou qui ont fait l’objet d’un renvoi visés aux articles 715.47 ou 715.48, peu importe qu’elles observent ou non les modalités des mesures alternatives.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 59
+
+</details>
+
+### 715.57 Tenue de dossiers
+
+Il incombe à l’agent de police qui donne l’avertissement ou fait un renvoi visés à l’article 715.47 de tenir un dossier, notamment concernant l’identité de la personne faisant l’objet de l’avertissement ou du renvoi.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 59
+
+</details>
+
+### 715.58 Dossiers de police
+
+(1) Le dossier relatif à une infraction imputée à une personne et comportant, notamment, l’original ou une reproduction des empreintes digitales ou de toute photographie de la personne peut être tenu par le corps de police qui a mené l’enquête à ce sujet ou qui a participé à cette enquête.
+
+**Communication par un agent de la paix**
+
+(2) Un agent de la paix peut communiquer à toute personne les renseignements contenus dans un dossier tenu en application du présent article si cette communication s’impose pour la conduite d’une enquête relative à une infraction.
+
+**Autre communication**
+
+(3) Un agent de la paix peut communiquer à une société d’assurances les renseignements contenus dans un dossier tenu en application du présent article pour l’investigation d’une réclamation découlant d’une infraction commise par la personne visée par le dossier ou qui est imputée à celle-ci.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 59
+
+</details>
+
+### 715.59 Dossiers gouvernementaux
+
+(1) Tout ministère ou organisme public canadien peut conserver en sa possession des dossiers contenant des renseignements obtenus par eux :
+
+- a) aux fins d’enquête sur une infraction imputée à une personne;
+
+- b) aux fins d’utilisation dans le cadre des poursuites intentées contre une personne sous le régime de la présente loi;
+
+- c) à la suite du recours à des mesures de rechange à l’endroit d’une personne.
+
+**Conservation de dossiers : mesures de rechange**
+
+(2) Toute personne ou tout organisme peut conserver les dossiers contenant des éléments d’information qui sont en sa possession à la suite de la mise en œuvre de mesures de rechange à l’endroit d’une personne à laquelle une infraction est imputée.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 59
+
+</details>
+
+### 715.6 Accès au dossier
+
+(1) Les personnes ci-après ont accès à tout renseignement contenu dans un dossier tenu en application de l’un des articles 715.57 à 715.59 :
+
+- a) tout juge ou tribunal, pour des fins liées à des poursuites relatives à des infractions commises par la personne visée par le dossier ou qui lui sont imputées;
+
+- b) un agent de la paix :
+  - (i) dans le cadre d’une enquête portant sur une infraction que l’on soupçonne, pour des motifs raisonnables, avoir été commise, ou relativement à laquelle la personne a été arrêtée ou inculpée,
+  - (ii) à des fins liées à l’administration de l’affaire visée par le dossier;
+
+- c) tout membre du personnel ou représentant d’un ministère ou d’un organisme public canadien chargé :
+  - (i) de l’administration de mesures de rechange concernant la personne,
+  - (ii) de la préparation d’un rapport concernant la personne en application de la présente loi;
+
+- d) toute autre personne, ou personne faisant partie d’une catégorie de personnes, que le juge d’un tribunal estime avoir un intérêt valable dans le dossier selon la mesure qu’il autorise s’il est convaincu que la communication est :
+  - (i) souhaitable, dans l’intérêt public, aux fins de recherche ou d’établissement de statistiques,
+  - (ii) souhaitable dans l’intérêt de la bonne administration de la justice.
+
+**Accès aux renseignements : mesures de rechange**
+
+(2) Les renseignements contenus dans le dossier, à l’exclusion de l’identité de la personne visée par le dossier, peuvent être communiqués à tout membre du personnel ou représentant d’un ministère ou d’un organisme public canadien chargé de l’évaluation et de la surveillance du recours aux mesures de rechange et de l’évaluation de leur efficacité, notamment aux fins de recherche ou d’établissement de statistiques.
+
+**Communication postérieure**
+
+(3) La personne qui, aux termes du sous-alinéa (1)d)(i), a accès à un dossier peut postérieurement communiquer les renseignements qui y sont contenus; toutefois cette communication ne peut se faire d’une manière qui permettrait normalement d’identifier la personne en cause.
+
+**Renseignements et extraits**
+
+(4) Les personnes à qui l’accès à un dossier peut, en application du présent article, être accordé peuvent obtenir tous renseignements contenus dans le dossier ou tout extrait de celui-ci.
+
+**Inadmissibilité de renseignements**
+
+(5) Les renseignements concernant la prise des mesures d’avertissement ou de renvoi, concernant le fait que l’agent de la paix n’a pris aucune mesure à l’égard d’une infraction et concernant la perpétration de l’infraction en cause ne peuvent être mis en preuve dans des poursuites devant un tribunal pour établir le comportement délictueux de l’individu visé.
+
+**Production en preuve**
+
+(6) Tout dossier tenu en application de l’un des articles 715.57 à 715.59 ne peut être produit en preuve, sauf pour l’application de l’alinéa 721(3)c), après l’expiration d’une période de deux ans suivant la fin de la période d’application des mesures de rechange.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 59
+
+</details>
+
 ## Détermination de la peine
 
 ### Définitions
@@ -35712,7 +38007,7 @@ Les définitions qui suivent s’appliquent à la présente partie.
 
 **mandat d’incarcération** Est assimilé au mandat d’incarcération le mandat de dépôt. (French version only)
 
-**mesures de rechange** Mesures prises à l’endroit d’une personne de dix-huit ans et plus à qui une infraction est imputée plutôt que le recours aux procédures judiciaires prévues par la présente loi. (**alternative measures**)
+**mesures de rechange**[Abrogée, 2026, ch. 19, art. 60]
 
 **tribunal**
   - a) Une cour supérieure de juridiction criminelle;
@@ -35724,151 +38019,29 @@ Les définitions qui suivent s’appliquent à la présente partie.
 <summary>Historical Note</summary>
 
 - L.R. (1985), ch. C-46, art. 716; L.R. (1985), ch. 27 (1^er^ suppl.), art. 154; 1995, ch. 22, art. 6; 1999, ch. 5, art. 29(A)
+- 2026, ch. 19, art. 60
 
 </details>
 
-### Mesures de rechange
+### 717
 
-### 717 Application
+[Abrogé, 2026, ch. 19, art. 61]
 
-(1) Compte tenu de l’intérêt de la société, le recours à des mesures de rechange à l’endroit d’une personne à qui une infraction est imputée plutôt qu’aux procédures judiciaires prévues par la présente loi peut se faire si les conditions suivantes sont réunies :
+### 717.1
 
-- a) ces mesures font partie d’un programme de mesures de rechange autorisé soit par le procureur général ou son délégué, soit par une personne appartenant à une catégorie de personnes désignée par le lieutenant-gouverneur en conseil d’une province;
+[Abrogé, 2026, ch. 19, art. 61]
 
-- b) la personne qui envisage de recourir à ces mesures est convaincue qu’elles sont appropriées, compte tenu des besoins du suspect et de l’intérêt de la société et de la victime;
+### 717.2
 
-- c) le suspect, informé des mesures de rechange, a librement manifesté sa ferme volonté de collaborer à leur mise en oeuvre;
+[Abrogé, 2026, ch. 19, art. 61]
 
-- d) le suspect, avant de manifester sa volonté de collaborer à leur mise en oeuvre, a été avisé de son droit aux services d’un avocat;
+### 717.3
 
-- e) le suspect se reconnaît responsable de l’acte ou de l’omission à l’origine de l’infraction qui lui est imputée;
+[Abrogé, 2026, ch. 19, art. 61]
 
-- f) le procureur général ou son représentant estiment qu’il y a des preuves suffisantes justifiant des poursuites relatives à l’infraction;
+### 717.4
 
-- g) aucune règle de droit ne fait obstacle à la mise en oeuvre de poursuites relatives à l’infraction.
-
-**Restrictions**
-
-(2) Le suspect ne peut faire l’objet de mesures de rechange dans les cas suivants :
-
-- a) il a nié toute participation à la perpétration de l’infraction;
-
-- b) il a manifesté le désir de voir déférer au tribunal toute accusation portée contre lui.
-
-**Non-admissibilité des aveux**
-
-(3) Les aveux de culpabilité ou les déclarations par lesquels le suspect se reconnaît responsable d’un acte ou d’une omission déterminés ne sont pas, lorsqu’il les a faits pour pouvoir bénéficier de mesures de rechange, admissibles en preuve dans les actions civiles ou les poursuites pénales dirigées contre lui.
-
-**Possibilité de mesures de rechange et poursuites**
-
-(4) Le recours aux mesures de rechange à l’endroit d’une personne à qui une infraction est imputée n’empêche pas la mise en oeuvre de poursuites dans le cadre de la présente loi; toutefois, dans le cas où une accusation est portée contre elle pour cette infraction et lorsque le tribunal est convaincu, selon la prépondérance des probabilités, que cette personne :
-
-- a) a entièrement accompli les modalités des mesures de rechange, il rejette l’accusation;
-
-- b) a partiellement accompli les modalités des mesures de rechange, il peut, s’il estime que la poursuite est injuste eu égard aux circonstances, rejeter l’accusation; le tribunal peut, avant de rendre une décision, tenir compte du comportement de cette personne dans l’application des mesures de rechange.
-
-**Dénonciation**
-
-(5) Sous réserve du paragraphe (4), le présent article n’a pas pour effet d’empêcher quiconque de faire une dénonciation, d’obtenir un acte judiciaire ou la confirmation d’un tel acte ou de continuer des poursuites, conformément à la loi.
-
-<details>
-<summary>Historical Note</summary>
-
-- L.R. (1985), ch. C-46, art. 717; 1995, ch. 22, art. 6
-
-</details>
-
-### 717.1 Dossier des suspects
-
-Les articles 717.2 à 717.4 ne s’appliquent qu’aux personnes qui ont fait l’objet de mesures de rechange, peu importe qu’elles observent ou non les modalités de ces mesures.
-
-<details>
-<summary>Historical Note</summary>
-
-- 1995, ch. 22, art. 6
-
-</details>
-
-### 717.2 Dossier de police
-
-(1) Le dossier relatif à une infraction imputée à une personne et comportant, notamment, l’original ou une reproduction des empreintes digitales ou de toute photographie de la personne peut être tenu par le corps de police qui a mené l’enquête à ce sujet ou qui a participé à cette enquête.
-
-**Communication par un agent de la paix**
-
-(2) Un agent de la paix peut communiquer à toute personne les renseignements contenus dans un dossier tenu en application du présent article dont la communication s’impose pour la conduite d’une enquête relative à une infraction.
-
-**Communication à une société d’assurances**
-
-(3) Un agent de la paix peut communiquer à une société d’assurances les renseignements contenus dans un dossier tenu en application du présent article pour l’investigation d’une réclamation découlant d’une infraction commise par la personne visée par le dossier ou qui est imputée à celle-ci.
-
-<details>
-<summary>Historical Note</summary>
-
-- 1995, ch. 22, art. 6
-
-</details>
-
-### 717.3 Dossiers gouvernementaux
-
-(1) Tout ministère ou organisme public canadien peut conserver en sa possession le dossier des éléments d’information :
-
-- a) aux fins d’enquête sur une infraction imputée à une personne;
-
-- b) aux fins d’utilisation dans le cadre des poursuites intentées contre une personne sous le régime de la présente loi;
-
-- c) à la suite de l’utilisation de mesures de rechange à l’endroit d’une personne.
-
-**Dossiers privés**
-
-(2) Toute personne ou tout organisme peut conserver les dossiers contenant des éléments d’information qui sont en sa possession à la suite de la mise en oeuvre de mesures de rechange à l’endroit d’une personne à laquelle une infraction est imputée.
-
-<details>
-<summary>Historical Note</summary>
-
-- 1995, ch. 22, art. 6
-
-</details>
-
-### 717.4 Accès au dossier
-
-(1) Les personnes suivantes ont accès à tout dossier tenu en application des articles 717.2 ou 717.3 :
-
-- a) tout juge ou tribunal pour des fins liées à des poursuites relatives à des infractions commises par la personne visée par le dossier ou qui lui sont imputées;
-
-- b) un agent de la paix :
-  - (i) dans le cadre d’une enquête portant sur une infraction que l’on soupçonne, pour des motifs raisonnables, avoir été commise, ou relativement à laquelle la personne a été arrêtée ou inculpée,
-  - (ii) à des fins liées à l’administration de l’affaire visée par le dossier;
-
-- c) tout membre du personnel ou mandataire d’un ministère ou d’un organisme public canadien chargé :
-  - (i) de l’administration de mesures de rechange concernant la personne,
-  - (ii) de la préparation d’un rapport concernant la personne en application de la présente loi;
-
-- d) toute autre personne, ou personne faisant partie d’une catégorie de personnes, que le juge d’un tribunal estime avoir un intérêt valable dans le dossier selon la mesure qu’il autorise s’il est convaincu que la communication est :
-  - (i) souhaitable, dans l’intérêt public, aux fins de recherche ou d’établissement de statistiques,
-  - (ii) souhaitable dans l’intérêt de la bonne administration de la justice.
-
-**Révélation postérieure**
-
-(2) La personne qui, aux termes du sous-alinéa (1)d)(i), a accès à un dossier peut postérieurement communiquer les renseignements qui y sont contenus; toutefois cette communication ne peut se faire d’une manière qui permettrait normalement d’identifier la personne en cause.
-
-**Communication de renseignements et de copies**
-
-(3) Les personnes à qui l’accès à un dossier peut, en application du présent article, être accordé peuvent obtenir tous renseignements contenus dans le dossier ou tout extrait de celui-ci.
-
-**Production en preuve**
-
-(4) Le présent article n’autorise pas la production en preuve des pièces d’un dossier qui, autrement, ne seraient pas admissibles en preuve.
-
-**Idem**
-
-(5) Tout dossier tenu en application des articles 717.2 ou 717.3 ne peut être produit en preuve après l’expiration d’une période de deux ans suivant la fin de la période d’application des mesures de rechange, sauf si le dossier est produit à l’égard des éléments mentionnés à l’alinéa 721(3)c).
-
-<details>
-<summary>Historical Note</summary>
-
-- 1995, ch. 22, art. 6
-
-</details>
+[Abrogé, 2026, ch. 19, art. 61]
 
 ### Objectif et principes
 
@@ -35939,6 +38112,39 @@ Le tribunal qui impose une peine pour une infraction qui constitue un mauvais tr
 
 </details>
 
+### 718.05 Objectifs — infraction de vol d’un véhicule à moteur avec violence
+
+Le tribunal qui impose une peine pour une infraction prévue au paragraphe 333.1(3) accorde une attention particulière aux objectifs de dénonciation et de dissuasion de l’agissement à l’origine de l’infraction si la personne déclarée coupable se trouve en état de récidive.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 11, art. 38
+
+</details>
+
+### 718.06 Objectifs — infraction d’introduction par effraction
+
+Le tribunal qui impose une peine pour une infraction prévue à l’article 348 accorde une attention particulière aux objectifs de dénonciation et de dissuasion de l’agissement à l’origine de l’infraction si la personne déclarée coupable se trouve en état de récidive.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 11, art. 38
+
+</details>
+
+### 718.07 Objectifs — infraction au profit d’une organisation criminelle
+
+Le tribunal qui impose une peine pour une infraction commise au profit ou sous la direction d’une organisation criminelle, ou en association avec elle, accorde une attention particulière aux objectifs de dénonciation et de dissuasion de l’agissement à l’origine de l’infraction.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 11, art. 38
+
+</details>
+
 ### 718.1 Principe fondamental
 
 La peine est proportionnelle à la gravité de l’infraction et au degré de responsabilité du délinquant.
@@ -35958,14 +38164,15 @@ Le tribunal détermine la peine à infliger compte tenu également des principes
   - (i) que l’infraction est motivée par des préjugés ou de la haine fondés sur des facteurs tels que la race, l’origine nationale ou ethnique, la langue, la couleur, la religion, le sexe, l’âge, la déficience mentale ou physique, l’orientation sexuelle ou l’identité ou l’expression de genre,
   - (ii) que l’infraction perpétrée par le délinquant constitue un mauvais traitement soit de son partenaire intime soit d’un membre de la famille de la victime ou du délinquant,
   - (ii.1) que l’infraction perpétrée par le délinquant constitue un mauvais traitement à l’égard d’une personne âgée de moins de dix-huit ans,
-  - (ii.2) que le délinquant a amené une personne âgée de moins de dix-huit ans à prendre part à la perpétration de l’infraction,
+  - (ii.2) que le délinquant a fait participer une personne âgée de moins de dix-huit ans à la perpétration de l’infraction, notamment en la conseillant,
   - (iii) que l’infraction perpétrée par le délinquant constitue un abus de la confiance de la victime ou un abus d’autorité à son égard,
   - (iii.1) que l’infraction a eu un effet important sur la victime en raison de son âge et de tout autre élément de sa situation personnelle, notamment sa santé et sa situation financière,
-  - (iii.2) que l’infraction a été perpétrée à l’encontre d’une personne qui, dans l’exercice de ses attributions, fournissait des services de santé, notamment des services de soins personnels,
+  - (iii.2) que l’infraction a été perpétrée à l’encontre d’une personne qui, dans l’exercice de ses attributions, fournissait des services de santé, notamment des services de soins personnels, ou fournissait des services à titre de premier répondant,
   - (iv) que l’infraction a été commise au profit ou sous la direction d’une organisation criminelle, ou en association avec elle,
   - (v) que l’infraction perpétrée par le délinquant est une infraction de terrorisme,
   - (vi) que l’infraction a été perpétrée alors que le délinquant faisait l’objet d’une ordonnance de sursis rendue au titre de l’article 742.1 ou qu’il bénéficiait d’une libération conditionnelle ou d’office ou d’une permission de sortir sans escorte en vertu de la *Loi sur le système correctionnel et la mise en liberté sous condition*,
-  - (vii) que l’infraction perpétrée a eu pour effet de nuire à l’obtention par autrui de services de santé, notamment des services de soins personnels;
+  - (vii) que l’infraction perpétrée a eu pour effet de nuire à l’obtention par autrui de services de santé, notamment des services de soins personnels,
+  - (viii) que l’infraction a été perpétrée avec usage, tentative ou menace de violence contre autrui par un délinquant qui, au cours des cinq années précédentes, a été condamné pour une ou plusieurs infractions de cette nature;
 
 - b) l’harmonisation des peines, c’est-à-dire l’infliction de peines semblables à celles infligées à des délinquants pour des infractions semblables commises dans des circonstances semblables;
 
@@ -35982,6 +38189,8 @@ Le tribunal détermine la peine à infliger compte tenu également des principes
 - 2019, ch. 25, art. 293
 - 2021, ch. 27, art. 5
 - 2024, ch. 17, art. 374
+- 2026, ch. 11, art. 39
+- 2026, ch. 19, art. 62
 
 </details>
 
@@ -36052,7 +38261,8 @@ Le tribunal détermine la peine à infliger à toute organisation en tenant comp
 - b) que les périodes d’emprisonnement qu’il inflige à l’accusé au même moment pour diverses infractions soient purgées consécutivement, notamment lorsque :
   - (i) les infractions ne découlent pas des mêmes faits,
   - (ii) l’une des infractions a été commise alors que l’accusé était en liberté provisoire par voie judiciaire, notamment dans l’attente de l’issue d’un appel,
-  - (iii) l’une des infractions a été commise alors que l’accusé fuyait devant un agent de la paix.
+  - (iii) l’une des infractions a été commise alors que l’accusé fuyait devant un agent de la paix,
+  - (iv) l’une des infractions a été perpétrée avec usage, tentative ou menace de violence contre autrui par un accusé qui, au cours des cinq années précédentes, a été condamné pour une ou plusieurs infractions de cette nature.
 
 **Peines cumulatives : amendes**
 
@@ -36076,23 +38286,42 @@ Le tribunal détermine la peine à infliger à toute organisation en tenant comp
 
 - b) que la peine d’emprisonnement qu’il inflige pour une infraction sexuelle commise contre un enfant, à l’exception de l’infraction prévue à l’article 163.1, soit purgée consécutivement à celle qu’il inflige pour une infraction sexuelle commise contre un autre enfant, à l’exception de l’infraction prévue à l’article 163.1.
 
-**Peines maximales — partenaires intimes**
-
-(8) Lorsque l’accusé est déclaré coupable d’un acte criminel perpétré avec usage, tentative ou menace de violence contre un partenaire intime alors qu’il a été auparavant déclaré coupable d’une infraction perpétrée avec usage, tentative ou menace de violence contre un partenaire intime, le tribunal peut infliger une peine d’emprisonnement supérieure à la peine d’emprisonnement maximale prévue pour l’acte criminel, jusqu’à concurrence de ce qui suit :
-
-- a) cinq ans, dans le cas où la peine d’emprisonnement maximale pour l’infraction est de deux à cinq ans moins un jour;
-
-- b) dix ans, dans le cas où la peine d’emprisonnement maximale pour l’infraction est de cinq à dix ans moins un jour;
-
-- c) quatorze ans, dans le cas où la peine d’emprisonnement maximale pour l’infraction est de dix à quatorze ans moins un jour;
-
-- d) la perpétuité, dans le cas où la peine d’emprisonnement maximale pour l’infraction est de quatorze ans à la perpétuité.
+(8) [Abrogé, 2026, ch. 12, art. 9]
 
 <details>
 <summary>Historical Note</summary>
 
 - 1995, ch. 22, art. 6; 1997, ch. 18, art. 141; 2002, ch. 1, art. 182; 2015, ch. 23, art. 17
 - 2019, ch. 25, art. 294
+- 2026, ch. 11, art. 40
+- 2026, ch. 12, art. 9
+
+</details>
+
+### 718.4 Peine d’emprisonnement inférieure à la peine minimale
+
+(1) Le tribunal qui détermine la peine à infliger à l’égard d’une infraction assortie d’une peine minimale d’emprisonnement inflige une peine d’emprisonnement inférieure à celle-ci si, dans les circonstances, elle constituerait une peine cruelle et inusitée pour le contrevenant.
+
+**Exception : peine d’emprisonnement à perpétuité**
+
+(2) Le paragraphe (1) ne s’applique pas à l’infraction comportant comme peine minimale l’emprisonnement à perpétuité.
+
+**Précision**
+
+(3) Il est entendu que le paragraphe (1) ne porte pas atteinte à l’application de l’article 320.23.
+
+**Motifs**
+
+(4) Le tribunal qui inflige une peine d’emprisonnement inférieure à la peine minimale d’emprisonnement consigne ses motifs au dossier de l’instance.
+
+**Peine minimale d’emprisonnement**
+
+(5) Pour l’application de la présente partie, la peine infligée en vertu du paragraphe (1) est une peine minimale d’emprisonnement.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 63
 
 </details>
 
@@ -36151,12 +38380,17 @@ Le tribunal détermine la peine à infliger à toute organisation en tenant comp
 
 **Report**
 
-(2) Il peut, si le procureur général et le délinquant y consentent et en tenant compte de l’intérêt de la justice et de toute victime de l’infraction, reporter la détermination de la peine pour permettre au délinquant de participer, sous la surveillance du tribunal, à un programme de traitement agréé par la province, tel un programme de traitement de la toxicomanie ou un programme d’aide en matière de violence conjugale.
+(2) Le tribunal peut, en tenant compte de l’intérêt de la justice et de toute victime de l’infraction, et si le procureur général et le délinquant y consentent, reporter la détermination de la peine pour permettre au délinquant de participer, sous la surveillance du tribunal :
+
+- a) à un programme de traitement agréé par la province, tel un programme de traitement de la toxicomanie ou un programme d’aide en matière de violence conjugale;
+
+- b) à un **processus de justice réparatrice**, au sens de l’article 715.44, agréé par la province.
 
 <details>
 <summary>Historical Note</summary>
 
 - L.R. (1985), ch. C-46, art. 720; 1995, ch. 22, art. 6; 2008, ch. 18, art. 35
+- 2026, ch. 19, art. 64
 
 </details>
 
@@ -36176,7 +38410,7 @@ Le tribunal détermine la peine à infliger à toute organisation en tenant comp
 
 - b) sous réserve du paragraphe 119(2) de la *Loi sur le système de justice pénale pour les adolescents*, les antécédents du délinquant en ce qui concerne les décisions rendues en application de la *Loi sur les jeunes contrevenants*, chapitre Y-1 des Lois révisées du Canada (1985), et les peines imposées en application de la *Loi sur le système de justice pénale pour les adolescents* ou les déclarations de culpabilité prononcées en application de la présente loi ou d’une autre loi fédérale;
 
-- c) les antécédents du délinquant en ce qui concerne les mesures de rechange qui lui ont été appliquées et leurs effets sur lui;
+- c) les antécédents du délinquant en ce qui concerne les **mesures de rechange** ou les **processus de justice réparatrice**, au sens de l’article 715.44, qui lui ont été appliqués et leurs effets sur lui;
 
 - d) les autres renseignements qui doivent figurer dans le rapport aux termes des règlements d’application du paragraphe (2).
 
@@ -36192,6 +38426,7 @@ Le tribunal détermine la peine à infliger à toute organisation en tenant comp
 <summary>Historical Note</summary>
 
 - L.R. (1985), ch. C-46, art. 721; L.R. (1985), ch. 27 (1^er^ suppl.), art. 203; 1995, ch. 22, art. 6; 1999, ch. 25, art. 16(préambule); 2002, ch. 1, art. 183; 2003, ch. 21, art. 15
+- 2026, ch. 19, art. 65
 
 </details>
 
@@ -36217,7 +38452,7 @@ Le tribunal détermine la peine à infliger à toute organisation en tenant comp
 
 - a) en la lisant;
 
-- b) en la lisant avec une personne de confiance de son choix à ses côtés;
+- b) en la lisant avec une personne de confiance de son choix ou un animal de soutien à ses côtés;
 
 - c) en la lisant à l’extérieur de la salle d’audience ou derrière un écran ou un dispositif lui permettant de ne pas voir le délinquant;
 
@@ -36233,7 +38468,7 @@ Le tribunal détermine la peine à infliger à toute organisation en tenant comp
 
 **Conditions de l’exclusion**
 
-(7) La victime ne peut présenter la déclaration à l’extérieur de la salle d’audience que si la possibilité est donnée au délinquant ainsi qu’au juge ou au juge de paix d’assister à la présentation de la déclaration par télévision en circuit fermé ou par un autre moyen et que si le délinquant peut communiquer avec son avocat pendant la présentation.
+(7) La victime ne peut présenter la déclaration à l’extérieur de la salle d’audience que si la possibilité est donnée au délinquant ainsi qu’au juge ou au juge de paix d’assister à la présentation de la déclaration par télévision en circuit fermé ou par vidéoconférence et que si le délinquant peut communiquer avec son avocat pendant la présentation.
 
 **Prise en considération de la déclaration**
 
@@ -36247,6 +38482,7 @@ Le tribunal détermine la peine à infliger à toute organisation en tenant comp
 <summary>Historical Note</summary>
 
 - L.R. (1985), ch. C-46, art. 722; 1995, ch. 22, art. 6; 1999, ch. 25, art. 17(préambule); 2000, ch. 12, art. 95; 2015, ch. 13, art. 25
+- 2026, ch. 19, art. 66
 
 </details>
 
@@ -36265,6 +38501,14 @@ Dans les meilleurs délais possible suivant la déclaration de culpabilité, le 
 
 (1) Pour déterminer la peine à infliger ou pour décider si le délinquant devrait être absous en vertu de l’article 730, le tribunal prend en considération la déclaration, préparée en conformité avec le présent article et déposée auprès du tribunal par un particulier au nom d’une collectivité, décrivant les dommages ou les pertes qui ont été causés à la collectivité par suite de la perpétration de l’infraction ainsi que les répercussions que l’infraction a eues sur elle.
 
+**Obligation de s’enquérir**
+
+(1.1) Dans les meilleurs délais suivant la déclaration de culpabilité et, en tout état de cause, avant la détermination de la peine, le tribunal est tenu de s’enquérir auprès du poursuivant si des mesures raisonnables ont été prises pour permettre la rédaction de la déclaration visée au paragraphe (1).
+
+**Ajournement**
+
+(1.2) Le tribunal peut, de sa propre initiative ou à la demande de la collectivité ou du poursuivant, ajourner les procédures pour permettre la rédaction de la déclaration visée au paragraphe (1) ou de présenter tout élément de preuve en conformité avec le paragraphe (6), s’il est convaincu que cela ne nuira pas à la bonne administration de la justice.
+
 **Forme de la déclaration**
 
 (2) La déclaration est rédigée selon la formule 34.3 de la partie XXVIII et en conformité avec les règles prévues par le programme désigné par le lieutenant-gouverneur en conseil de la province où siège le tribunal.
@@ -36275,7 +38519,7 @@ Dans les meilleurs délais possible suivant la déclaration de culpabilité, le 
 
 - a) en la lisant;
 
-- b) en la lisant avec une personne de confiance de son choix à ses côtés;
+- b) en la lisant avec une personne de confiance de son choix ou un animal de soutien à ses côtés;
 
 - c) en la lisant à l’extérieur de la salle d’audience ou derrière un écran ou un dispositif lui permettant de ne pas voir le délinquant;
 
@@ -36283,16 +38527,21 @@ Dans les meilleurs délais possible suivant la déclaration de culpabilité, le 
 
 **Conditions de l’exclusion**
 
-(4) Le particulier ne peut présenter la déclaration à l’extérieur de la salle d’audience que si la possibilité est donnée au délinquant ainsi qu’au juge ou au juge de paix d’assister à la présentation de la déclaration par télévision en circuit fermé ou par un autre moyen et que si le délinquant peut communiquer avec son avocat pendant la présentation.
+(4) Le particulier ne peut présenter la déclaration à l’extérieur de la salle d’audience que si la possibilité est donnée au délinquant ainsi qu’au juge ou au juge de paix d’assister à la présentation de la déclaration par télévision en circuit fermé ou par vidéoconférence et que si le délinquant peut communiquer avec son avocat pendant la présentation.
 
 **Copie de la déclaration**
 
 (5) Dans les meilleurs délais suivant la déclaration de culpabilité, le greffier fait parvenir une copie de la déclaration au poursuivant et au délinquant ou à son avocat.
 
+**Appréciation du tribunal**
+
+(6) Qu’il y ait ou non rédaction et dépôt d’une déclaration en conformité avec le présent article, le tribunal peut prendre en considération tout élément de preuve qui concerne la collectivité afin de déterminer la peine à infliger au délinquant ou de décider si celui-ci devrait être absous en vertu de l’article 730.
+
 <details>
 <summary>Historical Note</summary>
 
 - 1999, ch. 25, art. 18(préambule); 2015, ch. 13, art. 26
+- 2026, ch. 19, art. 67
 
 </details>
 
@@ -36422,6 +38671,17 @@ Pour déterminer la peine, le tribunal prend en considération les éléments d�
 
 </details>
 
+### 726.11 Mention — infraction prévue au paragraphe 263.1(1)
+
+Lorsqu’il déclare un contrevenant coupable de l’infraction prévue au paragraphe 263.1(1), le tribunal inscrit une mention sur la dénonciation ou l’acte d’accusation, selon le cas, précisant l’infraction incluse dont la commission a été établie par la preuve. Cette mention, en l’absence de preuve contraire, fait foi de son contenu.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 12, art. 10
+
+</details>
+
 ### 726.2 Motifs
 
 Lors du prononcé de la peine, le tribunal donne ses motifs et énonce les modalités de la peine; les motifs et les modalités sont consignés au dossier de la poursuite.
@@ -36430,6 +38690,29 @@ Lors du prononcé de la peine, le tribunal donne ses motifs et énonce les modal
 <summary>Historical Note</summary>
 
 - 1995, ch. 22, art. 6
+
+</details>
+
+### 726.21 Mention : violence contre un partenaire intime
+
+Le tribunal qui déclare un contrevenant coupable d’une infraction perpétrée avec usage, tentative ou menace de violence contre son partenaire intime inscrit sur la dénonciation ou l’acte d’accusation une mention à cet égard qui, en l’absence de preuve contraire, fait foi de son contenu.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 68
+
+</details>
+
+### 726.22 Mention — infraction prévue au paragraphe 320.1001(1)
+
+Lorsqu’il déclare un contrevenant coupable de l’infraction prévue au paragraphe 320.1001(1), le tribunal inscrit une mention sur la dénonciation ou l’acte d’accusation, selon le cas, précisant l’infraction incluse dont la commission a été établie par la preuve. Cette mention, en l’absence de preuve contraire, fait foi de son contenu.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 15, art. 11
+- 2026, ch. 19, art. 201
 
 </details>
 
@@ -36527,6 +38810,43 @@ Lorsqu’une seule peine est prononcée à la suite d’un verdict de culpabilit
 <summary>Historical Note</summary>
 
 - 2011, ch. 7, art. 2; 2018, ch. 21, art. 23
+
+</details>
+
+### Ordonnance de non-communication
+
+### 729.2 Ordonnance de non-communication
+
+(1) Dans le cas où un contrevenant est condamné, ou absous en vertu de l’article 730 aux conditions prévues dans une ordonnance de probation, d’une infraction qui est de nature sexuelle ou qui est commise dans un but sexuel, d’une infraction relative au harcèlement criminel ou à la traite de personnes ou d’une infraction perpétrée contre son partenaire intime, le tribunal peut rendre une ordonnance lui interdisant d’avoir des contacts, notamment communiquer par quelque moyen que ce soit, avec toute personne — victime, témoin ou autre — identifiée dans l’ordonnance si ce n’est en conformité avec les conditions qui y sont prévues et que le tribunal estime nécessaires.
+
+**Durée de l’interdiction**
+
+(2) L’interdiction peut être perpétuelle ou pour la période que le tribunal juge souhaitable.
+
+**Modification de l’ordonnance**
+
+(3) Le tribunal compétent peut, à tout moment, sur demande du poursuivant ou de la personne identifiée dans l’ordonnance, requérir le contrevenant de comparaître devant lui et, après audition des parties, modifier l’ordonnance si, à son avis, cela est souhaitable en raison d’un changement de circonstances depuis que les conditions ont été prescrites.
+
+**Tribunal compétent**
+
+(4) Le tribunal compétent est :
+
+- a) si une ordonnance a été rendue en vertu du paragraphe (1), le tribunal qui a rendu l’ordonnance ou, s’il est pour quelque raison dans l’impossibilité d’agir, tout autre tribunal ayant une compétence équivalente dans la même province;
+
+- b) si une ordonnance a été rendue en vertu du paragraphe 203.73(1) de la *Loi sur la défense nationale* et le juge militaire en chef n’a pas compétence pour recevoir la demande au titre du paragraphe 203.73(4) de cette loi, la cour supérieure de juridiction criminelle.
+
+**Infraction**
+
+(5) Quiconque omet, sans excuse légitime, de se conformer à l’ordonnance rendue en vertu du paragraphe (1) est coupable :
+
+- a) soit d’un acte criminel passible d’un emprisonnement maximal de deux ans;
+
+- b) soit d’une infraction punissable sur déclaration de culpabilité par procédure sommaire.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 69
 
 </details>
 
@@ -37052,12 +39372,34 @@ Lorsque le délinquant est en défaut de paiement d’une amende :
 
 - a) dans le cas où le produit de l’amende est attribué à Sa Majesté du chef d’une province en application du paragraphe 734.4(1), la personne responsable, sous le régime d’une loi de la province, de la délivrance, du renouvellement ou de la suspension d’un document — licence ou permis — en ce qui concerne le délinquant peut refuser de délivrer ou de renouveler tel document ou peut le suspendre jusqu’au paiement intégral de l’amende, dont la preuve incombe au délinquant;
 
-- b) dans le cas où le produit de l’amende est attribué à Sa Majesté du chef du Canada en application du paragraphe 734.4(2), la personne responsable, sous le régime d’une loi fédérale, de la délivrance ou du renouvellement d’un document — licence ou permis — en ce qui concerne le délinquant peut refuser de délivrer ou de renouveler tel document ou peut le suspendre jusqu’au paiement intégral de l’amende, dont la preuve incombe au délinquant.
+- b) dans le cas où le produit de l’amende est attribué à Sa Majesté du chef du Canada en application du paragraphe 734.4(2), la personne responsable, sous le régime d’une loi fédérale, de la délivrance ou du renouvellement d’un document — licence ou permis — en ce qui concerne le délinquant peut refuser de délivrer ou de renouveler tel document ou peut le suspendre jusqu’au paiement intégral de l’amende, dont la preuve incombe au délinquant;
+
+- c) dans le cas où le produit de l’amende est attribué à Sa Majesté du chef du Canada en application du paragraphe 734.4(2), la personne responsable, sous le régime d’une loi de la province, de la délivrance, du renouvellement ou de la suspension d’un document — licence ou permis — en ce qui concerne le délinquant peut refuser de délivrer ou de renouveler tel document ou peut le suspendre jusqu’au paiement intégral de l’amende, dont la preuve incombe au délinquant.
 
 <details>
 <summary>Historical Note</summary>
 
 - 1995, ch. 22, art. 6; 1999, ch. 5, art. 34
+- 2026, ch. 11, art. 41
+
+</details>
+
+### 734.51 Accords d’indemnisation
+
+(1) Le procureur général du Canada peut conclure avec l’administration d’une province ou avec une autorité provinciale, municipale ou locale des accords :
+
+- a) portant sur le partage avec cette province ou autorité des sommes perçues au titre des amendes qui sont perçues en paiement d’amendes infligées à l’égard des infractions poursuivies en vertu de la présente loi ou de toute autre loi fédérale, en vue de l’indemnisation totale ou partielle de cette province ou autorité par le Canada pour l’exécution et le contrôle d’application de la présente loi ou de toute autre loi fédérale;
+
+- b) autorisant, par dérogation aux paragraphes 17(1) et (4) de la *Loi sur la gestion des finances publiques*, l’administration de cette province ou cette autorité à prélever, conformément aux modalités prévues, des sommes d’argent sur le produit des amendes qui doit être remis au receveur général pour dépôt au Trésor.
+
+**Présomption d’affectation**
+
+(2) Les sommes perçues en paiement des amendes et qui doivent être partagées en vertu d’un accord sont réputées affectées, en tout ou en partie, par le Parlement à cette fin.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 11, art. 42
 
 </details>
 
@@ -37311,7 +39653,7 @@ Lorsque le délinquant est en défaut de paiement d’une amende :
 
 - b) dans le cas où les blessures corporelles ou les dommages psychologiques infligés à une personne sont imputables à la perpétration de l’infraction ou à l’arrestation ou à la tentative d’arrestation du délinquant, de verser à cette personne des dommages-intérêts non supérieurs à la valeur des dommages pécuniaires — notamment la perte de revenu — imputables aux blessures corporelles ou aux dommages psychologiques, si le montant peut en être facilement déterminé;
 
-- c) dans le cas où les blessures corporelles ou la menace de blessures corporelles infligées par le délinquant à une personne demeurant avec lui, notamment un de ses enfants ou son partenaire intime, sont imputables à la perpétration de l’infraction ou à l’arrestation ou à la tentative d’arrestation du délinquant, de verser, indépendamment des versements prévus aux alinéas a) ou b), des dommages-intérêts non supérieurs aux frais d’hébergement, d’alimentation, de transport et de garde d’enfant qu’une telle personne a réellement engagés pour demeurer ailleurs provisoirement, si ces dommages peuvent être facilement déterminés;
+- c) dans le cas où les blessures corporelles, les dommages psychologiques ou la menace de telles blessures ou de tels dommages infligés par le délinquant à une personne demeurant avec lui, notamment un de ses enfants ou son partenaire intime, sont imputables à la perpétration de l’infraction ou à l’arrestation ou à la tentative d’arrestation du délinquant, de verser, indépendamment des versements prévus aux alinéas a) ou b), des dommages-intérêts non supérieurs aux frais raisonnables d’hébergement, d’alimentation, de transport et de garde d’enfant qu’une telle personne a réellement engagés pour demeurer ailleurs provisoirement, si ces dommages-intérêts peuvent être facilement déterminés;
 
 - d) dans le cas de la perpétration d’une infraction prévue aux articles 402.2 ou 403, de verser à la personne qui, du fait de l’infraction, a engagé des dépenses raisonnables liées au rétablissement de son identité — notamment pour corriger son dossier et sa cote de crédit et remplacer ses pièces d’identité — des dommages-intérêts non supérieurs à ces dépenses si ces dommages peuvent être facilement déterminés;
 
@@ -37326,6 +39668,7 @@ Lorsque le délinquant est en défaut de paiement d’une amende :
 
 - L.R. (1985), ch. C-46, art. 738; 1995, ch. 22, art. 6; 2000, ch. 12, art. 95; 2005, ch. 43, art. 7; 2009, ch. 28, art. 11; 2014, ch. 31, art. 24
 - 2019, ch. 25, art. 302
+- 2026, ch. 19, art. 70
 
 </details>
 
@@ -37403,6 +39746,17 @@ Le tribunal estimant que les circonstances justifient l’ordonnance de dédomma
 
 </details>
 
+### 740.1 Ordonnance de dédommagement réputée
+
+Dans le cas où l’ordonnance visée aux articles 732.1 ou 742.3 exigeant le versement d’une somme ou de faire des versements prend fin avant que la somme ait été versée en entier, la partie de l’ordonnance qui porte sur cette exigence est réputée subsister à titre d’ordonnance de dédommagement rendue en vertu des articles 738 ou 739, selon le cas. Celle-ci demeure en vigueur jusqu’au versement en entier de la somme en cause.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 19, art. 71
+
+</details>
+
 ### 741 Exécution civile
 
 (1) Le délinquant qui, à la date précisée dans l’ordonnance visée aux articles 732.1, 738, 739 ou 742.3, omet de payer la totalité de la somme indiquée dans l’ordonnance ou de faire un versement, contrevient à l’ordonnance et le destinataire de la somme peut, par le dépôt de l’ordonnance, faire enregistrer toute somme qui demeure impayée au tribunal civil compétent. L’enregistrement vaut jugement exécutoire contre le délinquant comme s’il s’agissait d’un jugement rendu contre lui, devant ce tribunal, au terme d’une action civile au profit du destinataire.
@@ -37470,7 +39824,15 @@ Le tribunal peut ordonner à toute personne qui a été déclarée coupable d’
 - c) il ne s’agit pas d’une infraction prévue à l’une ou l’autre des dispositions suivantes :
   - (i) l’article 239 (tentative de meurtre), pour laquelle une peine au titre de l’alinéa 239(1)b) est infligée,
   - (ii) l’article 269.1 (torture),
+  - (ii.1) l’article 272 (agression sexuelle armée, menaces à une tierce personne ou infliction de lésions corporelles),
+  - (ii.2) l’article 273 (agression sexuelle grave),
   - (iii) l’article 318 (encouragement au génocide);
+
+- c.1) il ne s’agit pas d’une infraction prévue à l’une ou l’autre des dispositions ci-après qui est poursuivie par mise en accusation :
+  - (i) l’article 153.1 (exploitation d’une personne handicapée à des fins sexuelles),
+  - (ii) l’article 271 (agression sexuelle);
+
+- c.2) il ne s’agit pas d’une infraction poursuivie par mise en accusation de nature sexuelle ou commise dans un but sexuel impliquant une victime âgée de moins de 18 ans;
 
 - d) il ne s’agit pas d’une infraction de terrorisme ni d’une infraction d’organisation criminelle poursuivies par mise en accusation et passibles d’une peine maximale d’emprisonnement de dix ans ou plus.
 
@@ -37483,6 +39845,7 @@ Le tribunal peut ordonner à toute personne qui a été déclarée coupable d’
 
 - 1992, ch. 11, art. 16; 1995, ch. 19, art. 38, ch. 22, art. 6; 1997, ch. 18, art. 107.1; 2007, ch. 12, art. 1; 2012, ch. 1, art. 34
 - 2022, ch. 15, art. 14
+- 2026, ch. 11, art. 43
 
 </details>
 
@@ -38024,12 +40387,17 @@ Sous réserve de l’article 745.1, le bénéfice de la libération conditionnel
 
 - c) pour meurtre au deuxième degré, à l’accomplissement d’au moins dix ans de la peine, délai que le juge peut porter à au plus vingt-cinq ans en vertu de l’article 745.4;
 
+- c.1) pour homicide involontaire coupable, dans l’un des cas prévus aux alinéas 236(2)a) à d), à l’accomplissement d’au moins dix ans de la peine, délai que le juge peut porter à au plus vingt-cinq ans en vertu de l’alinéa 745.52(1)a);
+
 - d) pour toute autre infraction, à l’application des conditions normalement prévues.
 
 <details>
 <summary>Historical Note</summary>
 
 - L.R. (1985), ch. C-46, art. 745; L.R. (1985), ch. 27 (2^e^ suppl.), art. 10; 1990, ch. 17, art. 14; 1992, ch. 51, art. 39; 1995, ch. 22, art. 6; 2000, ch. 24, art. 46
+- 2026, ch. 12, art. 11
+- 2026, ch. 12, art. 18
+- 2026, ch. 19, art. 72
 
 </details>
 
@@ -38048,20 +40416,22 @@ Sous réserve de l’article 745.1, le bénéfice de la libération conditionnel
 
 </details>
 
-### 745.1 Mineurs
+### 745.1 Personnes âgées de moins de dix-huit ans
 
-En cas de condamnation à l’emprisonnement à perpétuité d’une personne qui avait moins de dix-huit ans à la date de l’infraction pour laquelle elle a été déclarée coupable de meurtre au premier ou au deuxième degré, le bénéfice de la libération conditionnelle est subordonné à l’accomplissement, selon le cas :
+En cas de condamnation à l’emprisonnement à perpétuité d’une personne qui avait moins de dix-huit ans à la date de l’infraction pour laquelle elle a été déclarée coupable de meurtre au premier ou au deuxième degré ou d’homicide involontaire coupable, dans l’un des cas prévus aux alinéas 236(2)a) à d), le bénéfice de la libération conditionnelle est subordonné à l’accomplissement, selon le cas :
 
 - a) de cinq ans de la peine lorsque cette personne avait moins de seize ans au moment de la perpétration de l’infraction, délai que le juge qui préside le procès peut porter à au plus sept ans;
 
 - b) de dix ans de la peine lorsque cette personne a été déclarée coupable de meurtre au premier degré et qu’elle avait seize ou dix-sept ans au moment de la perpétration de l’infraction;
 
-- c) de sept ans de la peine lorsque cette personne a été déclarée coupable de meurtre au deuxième degré et qu’elle avait seize ou dix-sept ans au moment de la perpétration de l’infraction.
+- c) de sept ans de la peine lorsque cette personne a été déclarée coupable de meurtre au deuxième degré ou d’homicide involontaire coupable, dans l’un des cas prévus aux alinéas 236(2)a) à d), et qu’elle avait seize ou dix-sept ans au moment de la perpétration de l’infraction.
 
 <details>
 <summary>Historical Note</summary>
 
 - 1995, ch. 22, art. 6 et 21
+- 2026, ch. 12, art. 12
+- 2026, ch. 19, art. 73
 
 </details>
 
@@ -38143,6 +40513,27 @@ Au moment de prononcer la peine conformément à l’article 745.1, le juge qui 
 
 </details>
 
+### 745.52 Homicide involontaire coupable dans certains cas
+
+(1) Au moment de prononcer la peine conformément aux alinéas 745c.1) ou 745.1a), le juge qui préside le procès du délinquant déclaré coupable d’homicide involontaire coupable, dans l’un des cas prévus aux alinéas 236(2)a) à d) — ou, en cas d’empêchement, tout juge du même tribunal —, peut, par ordonnance :
+
+- a) porter le délai préalable à sa libération conditionnelle au nombre d’années, compris entre dix et vingt-cinq, qu’il estime indiqué dans les circonstances, dans le cas où il prononce la peine conformément à l’alinéa 745c.1);
+
+- b) fixer le délai préalable à sa libération conditionnelle à la période, comprise entre cinq et sept ans, qu’il estime indiquée dans les circonstances, dans le cas où il prononce la peine conformément à l’alinéa 745.1a).
+
+**Facteurs**
+
+(2) Pour l’application du paragraphe (1), le juge tient compte du caractère du délinquant, de la nature de l’infraction et des circonstances entourant sa perpétration et, pour l’application de l’alinéa (1)b), de l’âge du délinquant.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 12, art. 13
+- 2026, ch. 12, art. 18
+- 2026, ch. 19, art. 74
+
+</details>
+
 ### 745.6 Demande de révision judiciaire
 
 (1) Sous réserve des paragraphes (2) à (2.6), une personne peut demander, par écrit, au juge en chef compétent de la province où a eu lieu sa déclaration de culpabilité la réduction du délai préalable à sa libération conditionnelle si :
@@ -38203,11 +40594,11 @@ Au moment de prononcer la peine conformément à l’article 745.1, le juge qui 
 
 - b) dans la province de Québec, le juge en chef de la Cour supérieure;
 
-- c) dans la province de Terre-Neuve-et-Labrador, le juge en chef de la Cour suprême, Section de première instance;
+- c) [Abrogé, 2026, ch. 11, art. 44]
 
 - d) dans les provinces du Nouveau-Brunswick, du Manitoba, de la Saskatchewan et d’Alberta, le juge en chef de la Cour du Banc de la Reine;
 
-- e) dans les provinces de la Nouvelle-Écosse, de la Colombie-Britannique et de l’Île-du-Prince-Édouard, le juge en chef de la Cour suprême;
+- e) dans les provinces de la Nouvelle-Écosse, de la Colombie-Britannique, de l’Île-du-Prince-Édouard et de Terre-Neuve-et-Labrador, le juge en chef de la Cour suprême;
 
 - f) au Yukon, dans les Territoires du Nord-Ouest et au Nunavut, le juge en chef de la Cour d’appel.
 
@@ -38215,6 +40606,7 @@ Au moment de prononcer la peine conformément à l’article 745.1, le juge qui 
 <summary>Historical Note</summary>
 
 - 1993, ch. 28, art. 78; 1995, ch. 22, art. 6; 1996, ch. 34, art. 2; 1998, ch. 15, art. 20; 2002, ch. 7, art. 146; 2011, ch. 2, art. 3; 2015, ch. 3, art. 55
+- 2026, ch. 11, art. 44
 
 </details>
 
@@ -38353,7 +40745,7 @@ Au moment de prononcer la peine conformément à l’article 745.1, le juge qui 
 
 ### 746 Détention sous garde
 
-Pour l’application des articles 745, 745.1, 745.4, 745.5 et 745.6, est incluse dans le calcul de la période d’emprisonnement purgée toute période passée sous garde entre la date d’arrestation et de mise sous garde pour l’infraction pour laquelle la personne a été condamnée et celle, dans le cas d’une condamnation à l’emprisonnement à perpétuité :
+Pour l’application des articles 745, 745.1, 745.4, 745.5, 745.52 et 745.6, est incluse dans le calcul de la période d’emprisonnement purgée toute période passée sous garde entre la date d’arrestation et de mise sous garde pour l’infraction pour laquelle la personne a été condamnée et celle, dans le cas d’une condamnation à l’emprisonnement à perpétuité :
 
 - a) postérieure au 25 juillet 1976, de la condamnation;
 
@@ -38363,6 +40755,7 @@ Pour l’application des articles 745, 745.1, 745.4, 745.5 et 745.6, est incluse
 <summary>Historical Note</summary>
 
 - L.R. (1985), ch. C-46, art. 746; 1995, ch. 19, art. 41, ch. 22, art. 6 et 24
+- 2026, ch. 12, art. 14
 
 </details>
 
@@ -38532,7 +40925,7 @@ Les définitions qui suivent s’appliquent à la présente partie.
     - (iv) l’article 87 (braquer une arme à feu),
     - (iv.1) l’article 98 (introduction par effraction pour voler une arme à feu),
     - (iv.2) l’article 98.1 (vol qualifié visant une arme à feu),
-    - (v) l’article 153.1 (exploitation d’une personne handicapée à des fins sexuelles),
+    - (v) l’article 153.1 (exploitation sexuelle d’une personne handicapée),
     - (vi) l’article 163.1 (matériel d’abus et d’exploitation pédosexuels),
     - (vii) l’article 170 (père, mère ou tuteur qui sert d’entremetteur),
     - (viii) l’article 171 (maître de maison qui permet des actes sexuels interdits),
@@ -38578,7 +40971,7 @@ Les définitions qui suivent s’appliquent à la présente partie.
 **infraction primaire** Infraction :
   - a) prévue par l’une des dispositions suivantes :
     - (i) l’article 151 (contacts sexuels),
-    - (ii) l’article 152 (incitation à des contacts sexuels),
+    - (ii) l’article 152 (incitation à des contacts sexuels ou à s’exhiber),
     - (iii) l’article 153 (exploitation sexuelle),
     - (iv) l’article 155 (inceste),
     - (v) l’article 239 (tentative de meurtre),
@@ -38606,10 +40999,10 @@ Les définitions qui suivent s’appliquent à la présente partie.
   - e) constituée par la tentative ou le complot en vue de perpétrer l’une ou l’autre des infractions énumérées aux alinéas a) à d). (**primary designated offence**)
 
 **sévices graves à la personne** Selon le cas :
-  - a) les infractions — la haute trahison, la trahison, le meurtre au premier degré ou au deuxième degré exceptés — punissables, par mise en accusation, d’un emprisonnement d’au moins dix ans et impliquant :
-    - (i) soit l’emploi, ou une tentative d’emploi, de la violence contre une autre personne,
-    - (ii) soit une conduite dangereuse, ou susceptible de l’être, pour la vie ou la sécurité d’une autre personne ou une conduite ayant infligé, ou susceptible d’infliger, des dommages psychologiques graves à une autre personne;
-  - b) les infractions ou tentatives de perpétration de l’une des infractions visées aux articles 271 (agression sexuelle), 272 (agression sexuelle armée, menaces à une tierce personne ou infliction de lésions corporelles) ou 273 (agression sexuelle grave). (**serious personal injury offence**)
+  - a) les infractions — la haute trahison, la trahison et le meurtre au premier degré ou au deuxième degré exceptés — punissables, par mise en accusation, d’un emprisonnement d’au moins dix ans et mettant en cause :
+    - (i) soit l’emploi, ou une tentative d’emploi, de la violence contre une autre personne, notamment le partenaire intime du délinquant ou un membre de la famille du partenaire intime ou du délinquant,
+    - (ii) soit un comportement qui met ou risque de mettre en danger la vie ou la sécurité de cette personne ou qui lui inflige ou risque de lui infliger des dommages psychologiques graves;
+  - b) les infractions ou tentatives de perpétration de l’une des infractions visées aux articles 151 (contacts sexuels), 152 (incitation à des contacts sexuels ou à s’exhiber), 153 (exploitation sexuelle), 153.1 (exploitation sexuelle d’une personne handicapée), 171.1 (rendre accessible à un enfant du matériel sexuellement explicite), 172.1 (leurre), 172.2 (entente ou arrangement — infraction d’ordre sexuel à l’égard d’un enfant), 271 (agression sexuelle), 272 (agression sexuelle armée, menaces à une tierce personne ou infliction de lésions corporelles) ou 273 (agression sexuelle grave). (**serious personal injury offence**)
 
 **surveillance de longue durée** La surveillance de longue durée ordonnée en vertu des paragraphes 753(4), 753.01(5) ou (6) ou 753.1(3) ou du sous-alinéa 759(3)a)(i). (**long-term supervision**)
 
@@ -38620,6 +41013,9 @@ Les définitions qui suivent s’appliquent à la présente partie.
 
 - L.R. (1985), ch. C-46, art. 752; 2008, ch. 6, art. 40 et 61; 2010, ch. 3, art. 8; 2012, ch. 1, art. 35; 2014, ch. 25, art. 29; 2018, ch. 21, art. 25
 - 2024, ch. 23, art. 10
+- 2026, ch. 19, art. 76
+- 2026, ch. 19, art. 94
+- 2026, ch. 19, art. 95(F)
 
 </details>
 
@@ -38627,12 +41023,17 @@ Les définitions qui suivent s’appliquent à la présente partie.
 
 ### 752.01 Obligation du poursuivant d’aviser le tribunal
 
-Dans le cas où le poursuivant est d’avis que, d’une part, l’infraction dont le délinquant a été déclaré coupable constitue des sévices graves à la personne et est une infraction désignée et que, d’autre part, celui-ci a déjà été condamné pour au moins deux infractions désignées lui ayant valu, dans chaque cas, une peine d’emprisonnement de deux ans ou plus, il est tenu, dans les meilleurs délais possible suivant la déclaration de culpabilité et, en tout état de cause, avant la détermination de la peine, d’aviser le tribunal s’il a ou non l’intention de faire une demande au titre du paragraphe 752.1(1).
+Le poursuivant est tenu, dans les meilleurs délais possible suivant la déclaration de culpabilité et, en tout état de cause, avant la détermination de la peine, d’indiquer au tribunal s’il a ou non l’intention de faire une demande au titre du paragraphe 752.1(1), dans le cas où il est d’avis que, d’une part, l’infraction dont le délinquant a été déclaré coupable constitue des sévices graves à la personne et, d’autre part :
+
+- a) soit l’infraction est une infraction désignée et le délinquant a déjà été condamné pour au moins deux infractions désignées lui ayant valu, dans chaque cas, une peine d’emprisonnement de deux ans ou plus;
+
+- b) soit le délinquant a commis l’infraction contre son partenaire intime ou un membre de sa famille ou de la famille de son partenaire intime, il a déjà été condamné pour au moins deux infractions commises contre une telle personne et chacune de ces deux infractions était une infraction désignée ou une infraction constituant des sévices graves à la personne.
 
 <details>
 <summary>Historical Note</summary>
 
 - 2008, ch. 6, art. 41
+- 2026, ch. 19, art. 77
 
 </details>
 
@@ -38773,7 +41174,7 @@ Tout élément de preuve fourni, au moment de l’audition de la demande visée 
 
 (2) Le tribunal est convaincu que le délinquant présente un risque élevé de récidive si :
 
-- a) d’une part, celui-ci a été déclaré coupable d’une infraction visée aux articles 151 (contacts sexuels), 152 (incitation à des contacts sexuels) ou 153 (exploitation sexuelle), aux paragraphes 163.1(2) (production de matériel d’abus et d’exploitation pédosexuels), 163.1(3) (distribution de matériel d’abus et d’exploitation pédosexuels), 163.1(4) (possession de matériel d’abus et d’exploitation pédosexuels) ou 163.1(4.1) (accès au matériel d’abus et d’exploitation pédosexuels), aux articles 170 (père, mère ou tuteur qui sert d’entremetteur), 171 (maître de maison qui permet des actes sexuels interdits), 171.1 (rendre accessible à un enfant du matériel sexuellement explicite), 172.1 (leurre) ou 172.2 (entente ou arrangement — infraction d’ordre sexuel à l’égard d’un enfant), au paragraphe 173(2) (exhibitionnisme), aux articles 271 (agression sexuelle), 272 (agression sexuelle armée), 273 (agression sexuelle grave) ou 279.011 (traite de personnes âgées de moins de dix-huit ans), aux paragraphes 279.02(2) (avantage matériel — traite de personnes âgées de moins de dix-huit ans), 279.03(2) (rétention ou destruction de documents — traite de personnes âgées de moins de dix-huit ans), 286.1(2) (obtention de services sexuels moyennant rétribution — personne âgée de moins de dix-huit ans), 286.2(2) (avantage matériel provenant de la prestation de services sexuels d’une personne âgée de moins de dix-huit ans) ou 286.3(2) (proxénétisme — personne âgée de moins de dix-huit ans) ou a commis un acte grave de nature sexuelle lors de la perpétration d’une autre infraction dont il a été déclaré coupable;
+- a) d’une part, celui-ci a été déclaré coupable d’une infraction visée aux articles 151 (contacts sexuels), 152 (incitation à des contacts sexuels ou à s’exhiber), 153 (exploitation sexuelle), 153.1 (exploitation sexuelle d’une personne handicapée), 163.1 (matériel d’abus et d’exploitation pédosexuels), 170 (père, mère ou tuteur qui sert d’entremetteur), 171 (maître de maison qui permet des actes sexuels interdits), 171.1 (rendre accessible à un enfant du matériel sexuellement explicite), 172.1 (leurre) ou 172.2 (entente ou arrangement — infraction d’ordre sexuel à l’égard d’un enfant), au paragraphe 173(2) (exhibitionnisme), aux articles 271 (agression sexuelle), 272 (agression sexuelle armée), 273 (agression sexuelle grave) ou 279.011 (traite de personnes âgées de moins de dix-huit ans), aux paragraphes 279.02(2) (avantage matériel — traite de personnes âgées de moins de dix-huit ans), 279.03(2) (rétention ou destruction de documents — traite de personnes âgées de moins de dix-huit ans), 286.1(2) (obtention de services sexuels moyennant rétribution — personne âgée de moins de dix-huit ans), 286.2(2) (avantage matériel provenant de la prestation de services sexuels d’une personne âgée de moins de dix-huit ans) ou 286.3(2) (proxénétisme — personne âgée de moins de dix-huit ans) ou a commis un acte grave de nature sexuelle lors de la perpétration d’une autre infraction dont il a été déclaré coupable;
 
 - b) d’autre part :
   - (i) soit le délinquant a accompli des actes répétitifs, notamment celui qui est à l’origine de l’infraction dont il a été déclaré coupable, qui permettent de croire qu’il causera vraisemblablement la mort de quelque autre personne ou causera des sévices ou des dommages psychologiques graves à d’autres personnes,
@@ -38802,6 +41203,7 @@ Tout élément de preuve fourni, au moment de l’audition de la demande visée 
 
 - 1997, ch. 17, art. 4; 2002, ch. 13, art. 76; 2008, ch. 6, art. 44; 2012, ch. 1, art. 36; 2014, ch. 25, art. 30
 - 2024, ch. 23, art. 11
+- 2026, ch. 19, art. 78
 
 </details>
 
@@ -39790,6 +42192,10 @@ Malgré les paragraphes 800(2) et 802(2), le défendeur ne peut comparaître ou 
 
 (1) La cour des poursuites sommaires peut, à sa discrétion, ajourner un procès, même en cours, et le faire tenir aux lieu et date déterminés en présence des parties et leurs avocats ou représentants respectifs.
 
+**Considérations**
+
+(1.1) Pour décider si le procès devrait être ajourné au titre du paragraphe (1), la cour des poursuites sommaires prend en considération l’intérêt de la justice, notamment, si les renseignements à ce sujet sont à sa disposition, l’intérêt de toute victime de l’infraction en cause.
+
 **Non-comparution d’un défendeur**
 
 (2) Si le défendeur ou l’un des codéfendeurs ne comparaît pas aux date, heure et lieu fixés pour le procès après en avoir été avisé ou qu’il ne comparaît pas à la reprise d’un procès ajourné en conformité avec le paragraphe (1), la cour des poursuites sommaires :
@@ -39812,6 +42218,7 @@ Malgré les paragraphes 800(2) et 802(2), le défendeur ne peut comparaître ou 
 <summary>Historical Note</summary>
 
 - L.R. (1985), ch. C-46, art. 803; 1991, ch. 43, art. 9; 1994, ch. 44, art. 79; 1997, ch. 18, art. 112; 2008, ch. 18, art. 45
+- 2026, ch. 19, art. 79
 
 </details>
 
@@ -39917,7 +42324,7 @@ Lorsque plusieurs personnes se joignent pour accomplir la même infraction et qu
 
 - a) soit ne lui cause ou cause à son enfant ou à son partenaire intime des lésions personnelles ou n’endommage sa propriété;
 
-- b) soit ne commette l’infraction visée à l’article 162.1.
+- b) soit ne commette une infraction prévue à l’article 162.1.
 
 **Devoir du juge de paix**
 
@@ -39979,6 +42386,7 @@ Lorsque plusieurs personnes se joignent pour accomplir la même infraction et qu
 - L.R. (1985), ch. C-46, art. 810; 1991, ch. 40, art. 33; 1994, ch. 44, art. 81; 1995, ch. 22, art. 8, ch. 39, art. 157; 2000, ch. 12, art. 95; 2011, ch. 7, art. 7; 2014, ch. 31, art. 25
 - 2019, ch. 25, art. 319
 - 2023, ch. 32, art. 13.4
+- 2026, ch. 19, art. 80(F)
 
 </details>
 
@@ -40193,41 +42601,41 @@ Lorsque plusieurs personnes se joignent pour accomplir la même infraction et qu
 
 ### 810.03 Crainte de violence familiale
 
-(1) Quiconque a des motifs raisonnables de craindre qu’une personne commette contre son propre partenaire intime ou enfant, ou contre l’enfant de ce partenaire intime, une infraction qui causerait des lésions personnelles peut déposer une dénonciation devant un juge d’une cour provinciale.
+(1) Quiconque a des motifs raisonnables de craindre qu’une personne commette contre son propre partenaire intime ou enfant, ou contre l’enfant de ce partenaire intime, une infraction qui causerait des lésions personnelles peut déposer une dénonciation devant un juge de paix.
 
 **Comparution des parties**
 
-(2) Le juge qui reçoit la dénonciation peut faire comparaître les parties devant un juge de la cour provinciale.
+(2) Le juge de paix qui reçoit la dénonciation peut faire comparaître les parties devant un juge de paix.
 
 **Ordonnance d’engagement**
 
-(3) Le juge devant lequel les parties comparaissent peut, s’il est convaincu par la preuve apportée que les craintes du dénonciateur sont fondées sur des motifs raisonnables, ordonner que le défendeur contracte l’engagement de ne pas troubler l’ordre public et d’avoir une bonne conduite pour une période maximale de douze mois.
+(3) Le juge de paix devant lequel les parties comparaissent peut, s’il est convaincu par la preuve apportée que les craintes du dénonciateur sont fondées sur des motifs raisonnables, ordonner que le défendeur contracte l’engagement de ne pas troubler l’ordre public et d’avoir une bonne conduite pour une période maximale de douze mois.
 
 **Prolongation**
 
-(4) S’il est convaincu en outre que le défendeur a déjà été reconnu coupable d’une infraction perpétrée avec violence contre un partenaire intime actuel ou antérieur ou l’enfant de celui-ci, ou contre son propre enfant, le juge peut lui ordonner de contracter l’engagement pour une période maximale de deux ans.
+(4) Toutefois, s’il est convaincu en outre que le défendeur a déjà été condamné pour une infraction perpétrée avec usage, tentative ou menace de violence contre un partenaire intime ou l’enfant de celui-ci, ou contre son propre enfant, le juge de paix peut lui ordonner de contracter l’engagement pour une période maximale de deux ans.
 
-**Dénonciateur ou défendeur autochtone**
+**Services de soutien aux Autochtones**
 
-(4.1) Dans le cas où le dénonciateur ou le défendeur est autochtone, le juge décide s’il est plus indiqué — au lieu de rendre une ordonnance en vertu des paragraphes (3) ou (4) — de recommander que le dénonciateur ou le défendeur obtienne des services de soutien aux Autochtones, s’il en existe.
+(4.1) Dans le cas où le défendeur ou la personne pour qui la dénonciation est déposée est autochtone, le juge de paix décide s’il est plus indiqué — au lieu de rendre une ordonnance en vertu des paragraphes (3) ou (4) — de recommander que des services de soutien aux Autochtones soient fournis, s’il en existe.
 
 **Refus de contracter un engagement**
 
-(5) Le juge peut infliger au défendeur qui omet ou refuse de contracter l’engagement une peine d’emprisonnement maximale de douze mois.
+(5) Le juge de paix peut infliger au défendeur qui omet ou refuse de contracter l’engagement une peine d’emprisonnement maximale de douze mois.
 
 **Conditions de l’engagement**
 
-(6) S’il l’estime souhaitable pour garantir la bonne conduite du défendeur ou pour assurer la sécurité du partenaire intime ou de l’enfant du défendeur ou de l’enfant de ce partenaire intime, le juge peut assortir l’engagement de conditions raisonnables intimant notamment au défendeur :
+(6) S’il l’estime souhaitable pour garantir la bonne conduite du défendeur ou pour assurer la sécurité du partenaire intime ou de l’enfant du défendeur ou de l’enfant de ce partenaire intime, le juge de paix peut assortir l’engagement de conditions raisonnables intimant notamment au défendeur :
 
-- a) sous la supervision du tribunal, de participer à un programme de traitement, notamment un programme d’aide en matière de toxicomanie ou de violence familiale, agréé par la province où il réside;
+- a) de participer à un programme de traitement, notamment un programme d’aide en matière de toxicomanie ou de violence familiale;
 
-- b) de rester dans une région donnée, sauf permission écrite qu’il pourrait lui accorder;
+- b) de rester dans une région donnée, sauf permission écrite que le juge de paix pourrait lui accorder;
 
-- c) de s’abstenir d’aller dans un lieu précisé, ou de se trouver dans un certain rayon de celui-ci, sauf en conformité avec les conditions prévues et que le juge estime nécessaires;
+- c) de s’abstenir d’aller dans un lieu précisé, ou de se trouver dans un certain rayon de celui-ci, sauf en conformité avec les conditions prévues que le juge de paix estime nécessaires;
 
 - d) de porter un dispositif de surveillance à distance, avec le consentement du procureur général;
 
-- e) sauf en conformité avec les conditions prévues que le juge estime nécessaires, de s’abstenir de communiquer, directement ou indirectement, avec son enfant ou avec son partenaire intime ou l’enfant, le parent ou tout proche de celui-ci;
+- e) sauf en conformité avec les conditions prévues que le juge de paix estime nécessaires, de s’abstenir de communiquer, directement ou indirectement, avec son enfant ou avec son partenaire intime ou l’enfant, le parent ou tout proche de celui-ci;
 
 - f) de s’abstenir de consommer des drogues — sauf sur ordonnance médicale —, de l’alcool ou d’autres substances intoxicantes;
 
@@ -40237,7 +42645,7 @@ Lorsque plusieurs personnes se joignent pour accomplir la même infraction et qu
 
 **Conditions — armes à feu**
 
-(7) Le juge doit décider s’il est souhaitable d’interdire au défendeur, pour la sécurité du partenaire intime ou de toute autre personne, d’avoir en sa possession des armes à feu, arbalètes, armes prohibées, armes à autorisation restreinte, dispositifs prohibés, pièces d’arme à feu, munitions, munitions prohibées et substances explosives, ou l’un ou plusieurs de ces objets, et, dans l’affirmative, il doit assortir l’engagement d’une condition à cet effet et y préciser la période d’application de celle-ci.
+(7) Le juge de paix doit décider s’il est souhaitable d’interdire au défendeur, pour la sécurité du partenaire intime ou de toute autre personne, d’avoir en sa possession des armes à feu, arbalètes, armes prohibées, armes à autorisation restreinte, dispositifs prohibés, pièces d’arme à feu, munitions, munitions prohibées et substances explosives, ou l’un ou plusieurs de ces objets, et, dans l’affirmative, il doit assortir l’engagement d’une condition à cet effet et y préciser la période d’application de celle-ci.
 
 **Remise**
 
@@ -40245,31 +42653,36 @@ Lorsque plusieurs personnes se joignent pour accomplir la même infraction et qu
 
 **Motifs**
 
-(9) Le juge qui n’assortit pas l’engagement de la condition prévue au paragraphe (7) est tenu de donner ses motifs, qui sont consignés au dossier de l’instance.
+(9) Le juge de paix qui n’assortit pas l’engagement de la condition prévue au paragraphe (7) est tenu de donner ses motifs, qui sont consignés au dossier de l’instance.
 
 **Modification des conditions**
 
-(10) Tout juge de la cour provinciale peut, sur demande du procureur général, du dénonciateur, de la personne pour qui la dénonciation est déposée ou du défendeur, modifier les conditions fixées dans l’engagement.
+(10) Tout juge de paix peut, sur demande du procureur général, du dénonciateur, de la personne pour qui la dénonciation est déposée ou du défendeur, modifier les conditions fixées dans l’engagement.
 
-**Sécurité du dénonciateur**
+**Prise en considération des besoins en matière de sécurité**
 
-(11) Aucune condition ne peut être modifiée à la demande du défendeur avant que le juge ait consulté le dénonciateur et la personne pour qui la dénonciation est déposée relativement à leurs besoins en matière de sécurité.
+(11) Aucune condition ne peut être modifiée à la demande du défendeur sans que le juge de paix n’ait pris en considération les besoins en matière de sécurité de la personne pour qui la dénonciation est déposée.
 
 **Formule pour mandat de dépôt**
 
 (12) Tout mandat de dépôt pour omission ou refus de fournir l’engagement visé au paragraphe (3) peut être rédigé selon la formule 23.
+
+**Application de la présente partie**
+
+(13) La présente partie s’applique, compte tenu des adaptations nécessaires, aux procédures relevant du présent article.
 
 <details>
 <summary>Historical Note</summary>
 
 - 2024, ch. 22, art. 2
 - 2024, ch. 22, art. 11
+- 2026, ch. 19, art. 81
 
 </details>
 
 ### 810.1 Crainte d’une infraction d’ordre sexuel
 
-(1) Quiconque a des motifs raisonnables de craindre que des personnes âgées de moins de seize ans seront victimes d’une infraction visée aux articles 151 ou 152, au paragraphe 153(1), à l’article 155, aux paragraphes 160(2) ou (3), aux articles 163.1, 170, 171, 171.1, 172.1 ou 172.2, au paragraphe 173(2), aux articles 271, 272, 273 ou 279.011, aux paragraphes 279.02(2) ou 279.03(2), aux articles 280 ou 281 ou aux paragraphes 286.1(2), 286.2(2) ou 286.3(2) peut déposer une dénonciation devant un juge d’une cour provinciale, même si les personnes en question n’y sont pas nommées.
+(1) Quiconque a des motifs raisonnables de craindre que des personnes âgées de moins de dix-huit ans soient victimes d’une infraction visée aux articles 151 ou 152, au paragraphe 153(1), à l’article 155, aux paragraphes 160(2) ou (3), aux articles 163.1, 170, 171, 171.1, 172.1 ou 172.2, au paragraphe 173(2), aux articles 271, 272, 273 ou 279.011, aux paragraphes 279.02(2) ou 279.03(2), aux articles 280 ou 281 ou aux paragraphes 286.1(2), 286.2(2) ou 286.3(2) peut déposer une dénonciation devant un juge d’une cour provinciale, même si les personnes en question n’y sont pas nommées.
 
 **Comparution des parties**
 
@@ -40281,17 +42694,17 @@ Lorsque plusieurs personnes se joignent pour accomplir la même infraction et qu
 
 **Prolongation**
 
-(3.01) Toutefois, s’il est convaincu en outre que le défendeur a déjà été reconnu coupable d’une infraction d’ordre sexuel à l’égard d’une personne âgée de moins de seize ans, le juge peut lui ordonner de contracter l’engagement pour une période maximale de deux ans.
+(3.01) Toutefois, s’il est convaincu en outre que le défendeur a déjà été reconnu coupable d’une infraction d’ordre sexuel à l’égard d’une personne âgée de moins de dix-huit ans, le juge peut lui ordonner de contracter l’engagement pour une période maximale de deux ans.
 
 **Conditions de l’engagement**
 
 (3.02) Le juge peut assortir l’engagement des conditions raisonnables qu’il estime souhaitables pour garantir la bonne conduite du défendeur, notamment celles lui intimant :
 
-- a) de ne pas avoir de contacts — notamment communiquer par quelque moyen que ce soit — avec des personnes âgées de moins de seize ans, à moins de le faire sous la supervision d’une personne que le juge estime convenir en l’occurrence;
+- a) de ne pas avoir de contacts — notamment communiquer par quelque moyen que ce soit — avec des personnes âgées de moins de dix-huit ans, à moins de le faire sous la supervision d’une personne que le juge estime convenir en l’occurrence;
 
 - a.1) de ne pas utiliser Internet ou tout autre réseau numérique, à moins de le faire en conformité avec les conditions imposées par le juge;
 
-- b) ne pas se trouver dans un parc public ou une zone publique où l’on peut se baigner, s’il s’y trouve des personnes âgées de moins de seize ans ou s’il est raisonnable de s’attendre à ce qu’il s’y en trouve, ou dans une garderie, une cour d’école ou un terrain de jeu;
+- b) ne pas se trouver dans un parc public ou une zone publique où l’on peut se baigner, s’il s’y trouve des personnes âgées de moins de dix-huit ans ou s’il est raisonnable de s’attendre à ce qu’il s’y en trouve, ou dans une garderie, une cour d’école ou un terrain de jeu;
 
 - b.1) de s’abstenir de communiquer, directement ou indirectement, avec toute personne identifiée dans l’engagement ou d’aller dans un lieu qui y est mentionné, si ce n’est en conformité avec les conditions qui y sont prévues et que le juge estime nécessaires;
 
@@ -40339,6 +42752,7 @@ Lorsque plusieurs personnes se joignent pour accomplir la même infraction et qu
 - 1993, ch. 45, art. 11; 1997, ch. 18, art. 113; 2002, ch. 13, art. 81; 2008, ch. 6, art. 52, 54 et 62; 2011, ch. 7, art. 9; 2012, ch. 1, art. 37; 2014, ch. 21, art. 4, ch. 25, art. 31
 - 2019, ch. 25, art. 320
 - 2023, ch. 32, art. 13.8
+- 2026, ch. 19, art. 82
 
 </details>
 
@@ -40600,7 +43014,7 @@ Quiconque viole l’engagement prévu à l’un des articles 83.3 et 810 à 810.
 
 - b) dans la province de Québec, la Cour supérieure;
 
-- c) dans les provinces de la Nouvelle-Écosse, de la Colombie-Britannique et de l’Île-du-Prince-Édouard, la Cour suprême;
+- c) dans les provinces de la Nouvelle-Écosse, de la Colombie-Britannique, de l’Île-du-Prince-Édouard et de Terre-Neuve-et-Labrador, la Cour suprême;
 
 - d) dans les provinces du Nouveau-Brunswick, du Manitoba, de la Saskatchewan et d’Alberta, la Cour du Banc de la Reine;
 
@@ -40608,7 +43022,7 @@ Quiconque viole l’engagement prévu à l’un des articles 83.3 et 810 à 810.
 
 - f) [Abrogé, 2015, ch. 3, art. 56]
 
-- g) dans la province de Terre-Neuve-et-Labrador, la Section de première instance de la Cour suprême;
+- g) [Abrogé, 2026, ch. 11, art. 45]
 
 - h) au Yukon et dans les Territoires du Nord-Ouest, un juge de la Cour suprême;
 
@@ -40622,6 +43036,7 @@ Quiconque viole l’engagement prévu à l’un des articles 83.3 et 810 à 810.
 <summary>Historical Note</summary>
 
 - L.R. (1985), ch. C-46, art. 812; L.R. (1985), ch. 11 (1^er^ suppl.), art. 2, ch. 27 (2^e^ suppl.), art. 10; 1990, ch. 16, art. 7, ch. 17, art. 15; 1992, ch. 51, art. 43; 1998, ch. 30, art. 14; 1999, ch. 3, art. 55; 2002, ch. 7, art. 149; 2015, ch. 3, art. 56
+- 2026, ch. 11, art. 45
 
 </details>
 
@@ -40868,12 +43283,17 @@ en rendant une ordonnance en vertu de l’alinéa b), la cour d’appel peut ten
 
 ### 824 Ajournement
 
-La cour d’appel peut ajourner l’audition d’un appel, selon qu’il est nécessaire.
+(1) La cour d’appel peut ajourner l’audition d’un appel, selon qu’il est nécessaire.
+
+**Considérations**
+
+(2) Pour décider si l’audition de l’appel devrait être ajournée, la cour d’appel prend en considération l’intérêt de la justice, notamment, si les renseignements à ce sujet sont à sa disposition, l’intérêt de toute victime de l’infraction en cause.
 
 <details>
 <summary>Historical Note</summary>
 
-- S.R., ch. C-34, art. 756
+- L.R. (1985), ch. C-46, art. 824
+- 2026, ch. 19, art. 83
 
 </details>
 
@@ -41388,7 +43808,7 @@ Une infraction constituée par la tentative ou le complot en vue de perpétrer l
 | Manitoba | La Cour du Banc de la Reine | Le registraire ou le registraire adjoint de la Cour du Banc de la Reine |
 | Saskatchewan | La Cour du Banc de la Reine | Le registraire local de la Cour du Banc de la Reine |
 | Alberta | La Cour du Banc de la Reine | Le greffier de la Cour du Banc de la Reine |
-| Terre-Neuve-et-Labrador | La Section de première instance de la Cour suprême | Le registraire de la Cour suprême |
+| Terre-Neuve-et-Labrador | La Cour suprême | Le registraire de la Cour suprême |
 | Yukon | La Cour suprême | Le greffier de la Cour suprême |
 | Territoires du Nord-Ouest | La Cour suprême | Le greffier de la Cour suprême |
 | Nunavut | La Cour de justice du Nunavut | Le greffier de la Cour de justice du Nunavut |
@@ -41398,6 +43818,7 @@ Une infraction constituée par la tentative ou le complot en vue de perpétrer l
 
 - L.R. (1985), ch. C-46, ann. à la partie XXV; L.R. (1985), ch. 11 (1^er^ suppl.), art. 2, ch. 27 (2^e^ suppl.), art. 10; 1992, ch. 1, art. 58, ch. 51, art. 40 à 42; 1998, ch. 30, art. 14; 1999, ch. 3, art. 54, ch. 5, art. 44; 2002, ch. 7, art. 148; 2015, ch. 3, art. 57 à 59
 - 2019, ch. 25, art. 312
+- 2026, ch. 11, art. 46
 
 </details>
 
@@ -41895,13 +44316,14 @@ Canada,Province de  ... ,(*circonscription territoriale*).Au juge du tribunal do
 
 (article 2)
 
-Canada,Province de  ... ,(*circonscription territoriale*).À (*nom de la personne*), de  ... , né(e) le (*date de naissance*) :Attendu que vous avez, ce jour, été inculpé d’avoir (*énoncer brièvement l’infraction dont le prévenu est inculpé*);En conséquence, les présentes vous enjoignent, au nom de Sa Majesté :a)de comparaître le (*date*), à (*heure*), à (*lieu*), pour l’application de la *Loi sur l’identification des criminels*. (*Ne pas tenir compte de cet alinéa s’il n’est pas rempli*.)b)d’être présent au tribunal le (*date*), à (*heure*), à (*lieu*), ou devant un juge de paix pour la (*circonscription territoriale*) qui s’y trouve et d’être présent par la suite selon les exigences du tribunal, afin d’être traité selon la loi.Vous êtes averti que, à moins d’avoir une excuse légitime, vous commettez une infraction en vertu du paragraphe 145(3) du *Code criminel* si vous omettez de comparaître pour l’application de la *Loi sur l’identification des criminels* ou d’être présent au tribunal en conformité avec la présente sommation.Si vous commettez l’infraction prévue au paragraphe 145(3) du *Code criminel*, un mandat pour votre arrestation peut être décerné (articles 512 et 512.1 du *Code criminel*) et vous êtes passible d’une peine d’emprisonnement et d’une amende, ou de l’une de ces peines.Si vous ne vous conformez pas à la présente sommation ou si vous êtes accusé d’un acte criminel après qu’elle vous a été délivrée, la présente sommation peut être annulée et, par conséquent, vous pourriez être détenu sous garde (paragraphe 524(4) du *Code criminel*).Signé le (*date*), à (*lieu*)....(*Signature du juge, du juge de paix, du greffier du tribunal ou du président de la commission d’examen*)...(*Nom du juge, du juge de paix ou du président de la commission d’examen*)
+Canada,Province de  ... ,(*circonscription territoriale*).À (*nom de la personne*), de  ... , né(e) le (*date de naissance*) :Attendu que vous avez, ce jour, été inculpé d’avoir (*énoncer brièvement l’infraction dont le prévenu est inculpé*);En conséquence, les présentes vous enjoignent, au nom de Sa Majesté :a)de comparaître le (*date*), à (*heure*), à (*lieu*), pour l’application de la *Loi sur l’identification des criminels*. (*Ne pas tenir compte de cet alinéa s’il n’est pas rempli*.)b)d’être présent au tribunal le (*date*), à (*heure*), à (*lieu*), ou devant un juge de paix pour la (*circonscription territoriale*) qui s’y trouve et d’être présent par la suite selon les exigences du tribunal, afin d’être traité selon la loi.Vous êtes averti que, à moins d’avoir une excuse légitime, vous commettez une infraction en vertu du paragraphe 145(3) du *Code criminel* si vous omettez de comparaître pour l’application de la *Loi sur l’identification des criminels* ou d’être présent au tribunal en conformité avec la présente sommation.Si vous commettez l’infraction prévue au paragraphe 145(3) du *Code criminel*, un mandat pour votre arrestation peut être décerné (articles 512 et 512.1 du *Code criminel*) et vous êtes passible d’une peine d’emprisonnement et d’une amende, ou de l’une de ces peines.Si vous ne vous conformez pas à la présente sommation ou si vous êtes accusé d’une infraction après qu’elle vous a été délivrée, la présente sommation peut être annulée et, par conséquent, vous pourriez être détenu sous garde (paragraphes 524(4) et (6.2) du *Code criminel*).Signé le (*date*), à (*lieu*)....(*Signature du juge, du juge de paix, du greffier du tribunal ou du président de la commission d’examen*)...(*Nom du juge, du juge de paix ou du président de la commission d’examen*)
 
 <details>
 <summary>Historical Note</summary>
 
 - L.R. (1985), ch. C-46, formule 6; L.R. (1985), ch. 27 (1^er^ suppl.), art. 184; 2018, ch. 29, art. 69
 - 2019, ch. 25, art. 334
+- 2026, ch. 11, art. 47
 
 </details>
 
@@ -41924,12 +44346,13 @@ Canada,Province de  ...(*circonscription territoriale*)Moi, (*nom*), (*professio
 
 (paragraphe 485.2(1))
 
-Canada,Province de  ...(*circonscription territoriale*)À (*nom de la personne*), de  ... , né(e) le (*date de naissance*) :Attendu que vous avez antérieurement été tenu de comparaître le (*date*), à (*heure*), à (*lieu*), pour l’application de la *Loi sur l’identification des criminels*, au titre d’une (*sommation ou citation à comparaître ou promesse ou ordonnance*) décernée le (*date*) et que les mensurations ou autres opérations prévues par cette loi n’ont pu être prises pour des motifs exceptionnels ;Il vous est enjoint par les présentes, au nom de Sa Majesté, de comparaître le (*date*), à (*heure*), à (*lieu*), pour l’application de la *Loi sur l’identification des criminels* relativement à (*énoncer brièvement l’infraction dont l’accusé est inculpé ou pour laquelle la culpabilité du contrevenant a été déterminée*).Vous êtes averti que, à moins d’avoir une excuse légitime, vous commettez une infraction visée au paragraphe 145(3) du *Code criminel* si vous omettez de comparaître pour l’application de la *Loi sur l’identification des criminels* comme l’exige la présente sommation.Si vous commettez l’infraction prévue au paragraphe 145(3) du *Code criminel*, un mandat pour votre arrestation peut être décerné (articles 512 ou 512.1 du *Code criminel*) et vous êtes passible d’une peine d’emprisonnement et d’une amende, ou de l’une de ces peines.Si vous êtes en liberté provisoire et que vous ne vous conformez pas à la présente sommation ou si vous êtes accusé d’un acte criminel après qu’elle vous a été délivrée, toute sommation, citation à comparaître, promesse ou ordonnance de mise en liberté dont vous faites l’objet peut être annulée et, par conséquent, vous pourriez être détenu sous garde (article 524 du *Code criminel*).Signé le (*date*), à (*lieu*).________________________
+Canada,Province de  ...(*circonscription territoriale*)À (*nom de la personne*), de  ... , né(e) le (*date de naissance*) :Attendu que vous avez antérieurement été tenu de comparaître le (*date*), à (*heure*), à (*lieu*), pour l’application de la *Loi sur l’identification des criminels*, au titre d’une (*sommation ou citation à comparaître ou promesse ou ordonnance*) décernée le (*date*) et que les mensurations ou autres opérations prévues par cette loi n’ont pu être prises pour des motifs exceptionnels ;Il vous est enjoint par les présentes, au nom de Sa Majesté, de comparaître le (*date*), à (*heure*), à (*lieu*), pour l’application de la *Loi sur l’identification des criminels* relativement à (*énoncer brièvement l’infraction dont l’accusé est inculpé ou pour laquelle la culpabilité du contrevenant a été déterminée*).Vous êtes averti que, à moins d’avoir une excuse légitime, vous commettez une infraction visée au paragraphe 145(3) du *Code criminel* si vous omettez de comparaître pour l’application de la *Loi sur l’identification des criminels* comme l’exige la présente sommation.Si vous commettez l’infraction prévue au paragraphe 145(3) du *Code criminel*, un mandat pour votre arrestation peut être décerné (articles 512 ou 512.1 du *Code criminel*) et vous êtes passible d’une peine d’emprisonnement et d’une amende, ou de l’une de ces peines.Si vous êtes en liberté provisoire et que vous ne vous conformez pas à la présente sommation ou si vous êtes accusé d’une infraction après qu’elle vous a été délivrée, toute sommation, citation à comparaître, promesse ou ordonnance de mise en liberté dont vous faites l’objet peut être annulée et, par conséquent, vous pourriez être détenu sous garde (article 524 du *Code criminel*).Signé le (*date*), à (*lieu*).________________________
 
 <details>
 <summary>Historical Note</summary>
 
 - 2022, ch. 17, art. 58
+- 2026, ch. 11, art. 48
 
 </details>
 
@@ -41995,13 +44418,14 @@ Canada,Province de  ... ,(*circonscription territoriale*).Aux agents de la paix 
 
 (articles 493 et 515)
 
-Canada,Province de  ... ,(*circonscription territoriale*).Aux agents de la paix de (*circonscription territoriale*) et au gardien de (*prison*), à  ...  :Le présent mandat est décerné pour l’internement de (*nom de la personne*), de  ... , né(e) le (*date de naissance*), ci-après appelé le prévenu.Attendu que le prévenu a été inculpé d’avoir (*énoncer brièvement l’infraction dont le prévenu est inculpé*);Attendu (*cocher uniquement ce qui s’applique*) :□a) que le poursuivant a fait valoir des motifs justifiant la détention du prévenu sous garde [515(5)];□b) qu’une ordonnance de mise en liberté visant le prévenu a été rendue mais que celui-ci ne s’est pas encore conformé aux conditions de l’ordonnance [519(1), 520(9), 521(10), 524(8), 525(6)];[^]□c) que la demande de révision de l’ordonnance de mise en liberté, présentée par le poursuivant, a été accueillie et l’ordonnance annulée, et que le poursuivant a fait valoir des motifs justifiant la détention du prévenu sous garde [521];□d) que le prévenu a violé ou était sur le point de violer une (sommation *ou* citation à comparaître *ou* promesse *ou* ordonnance de mise en liberté), que celle-ci a été annulée et que la détention du prévenu sous garde est justifiée dans les circonstances [515(10), 523.1(3), 524(3) et(4)];□e) qu’il y a des motifs raisonnables de croire que le prévenu a commis un acte criminel après avoir été visé par une (sommation *ou* citation à comparaître *ou* promesse *ou* ordonnance de mise en liberté) et que la détention du prévenu sous garde est justifiée dans les circonstances [515(10), 524(3) et (4)];□f) (*pour tout cas qui n’est pas visé ci-dessus, reproduire les dispositions de la loi qui autorisent le mandat*).En conséquence, les présentes vous enjoignent, au nom de Sa Majesté, d’arrêter le prévenu et de le conduire sûrement à (*prison*), à  ... , et de l’y livrer au gardien de la prison, avec l’ordre suivant :Il vous est enjoint par les présentes à vous, le gardien, de recevoir le prévenu sous votre garde dans la prison et de l’y détenir sûrement jusqu’à ce qu’il soit livré en d’autres mains selon le cours régulier de la loi.Signé le (*date*), à (*lieu*)....(*Signature du juge, du juge de paix ou du greffier du tribunal*)...(*Nom du juge ou du juge de paix ayant décerné le mandat*)[^nbp_2019-c25_F_hq_24172]: **Si la personne ayant la garde du prévenu est autorisée en vertu de l’alinéa 519(1)b) du *Code criminel* à le mettre en liberté s’il se conforme à une ordonnance de mise en liberté, inscrire l’autorisation sur le présent mandat et y annexer une copie de l’ordonnance.*
+Canada,Province de  ... ,(*circonscription territoriale*).Aux agents de la paix de (*circonscription territoriale*) et au gardien de (*prison*), à  ...  :Le présent mandat est décerné pour l’internement de (*nom de la personne*), de  ... , né(e) le (*date de naissance*), ci-après appelé le prévenu.Attendu que le prévenu a été inculpé d’avoir (*énoncer brièvement l’infraction dont le prévenu est inculpé*);Attendu (*cocher uniquement ce qui s’applique*) :□a) que le poursuivant a fait valoir des motifs justifiant la détention du prévenu sous garde [515(5)];□b) qu’une ordonnance de mise en liberté visant le prévenu a été rendue mais que celui-ci ne s’est pas encore conformé aux conditions de l’ordonnance [519(1), 520(9), 521(10), 524(8), 525(6)];[^]□c) que la demande de révision de l’ordonnance de mise en liberté, présentée par le poursuivant, a été accueillie et l’ordonnance annulée, et que le poursuivant a fait valoir des motifs justifiant la détention du prévenu sous garde [521];□d) que le prévenu a violé ou était sur le point de violer une (sommation *ou* citation à comparaître *ou* promesse *ou* ordonnance de mise en liberté), que celle-ci a été annulée et que la détention du prévenu sous garde est justifiée dans les circonstances [515(10), 523.1(3), 524(3), (4) et (6.2)];□e) qu’il y a des motifs raisonnables de croire que le prévenu a commis une infraction après avoir été visé par une (sommation *ou* citation à comparaître *ou* promesse *ou* ordonnance de mise en liberté) et que la détention du prévenu sous garde est justifiée dans les circonstances [515(10), 524(3), (4) et (6.2)];□f) (*pour tout cas qui n’est pas visé ci-dessus, reproduire les dispositions de la loi qui autorisent le mandat*).En conséquence, les présentes vous enjoignent, au nom de Sa Majesté, d’arrêter le prévenu et de le conduire sûrement à (*prison*), à  ... , et de l’y livrer au gardien de la prison, avec l’ordre suivant :Il vous est enjoint par les présentes à vous, le gardien, de recevoir le prévenu sous votre garde dans la prison et de l’y détenir sûrement jusqu’à ce qu’il soit livré en d’autres mains selon le cours régulier de la loi.Signé le (*date*), à (*lieu*)....(*Signature du juge, du juge de paix ou du greffier du tribunal*)...(*Nom du juge ou du juge de paix ayant décerné le mandat*)[^nbp_2019-c25_F_hq_24172]: **Si la personne ayant la garde du prévenu est autorisée en vertu de l’alinéa 519(1)b) du *Code criminel* à le mettre en liberté s’il se conforme à une ordonnance de mise en liberté, inscrire l’autorisation sur le présent mandat et y annexer une copie de l’ordonnance.*
 
 <details>
 <summary>Historical Note</summary>
 
 - L.R. (1985), ch. C-46, formule 8; L.R. (1985), ch. 27 (1^er^ suppl.), art. 184 et 203
 - 2019, ch. 25, art. 336
+- 2026, ch. 11, art. 49
 
 </details>
 
@@ -42010,13 +44434,14 @@ Canada,Province de  ... ,(*circonscription territoriale*).Aux agents de la paix 
 
 (article 2)
 
-Canada,Province de  ...(*circonscription territoriale*)1*Identification*Nom de famille :  ...  Prénom(s) :  ...Date de naissance :  ...2*Coordonnées*...3*Infraction alléguée*Il est allégué que vous avez commis (*énoncer brièvement l’infraction, notamment toute omission visée à l’article 496, que le prévenu aurait commise*).□(*Cocher s’il y a lieu*) Aucune nouvelle accusation n’est portée contre vous présentement, mais la présente citation vous oblige à comparaître pour manquement au titre de l’article 523.1 en raison d’une omission visée à l’article 496.4*Conditions*Vous devez vous présenter devant le tribunal conformément à ce qui est indiqué ci-dessous et, par la suite, comme l’exige le tribunal :Date :  ...Heure :  ...N^o^ de la salle d’audience :  ...Adresse du tribunal :  ...5*Comparution pour l’application de la *Loi sur l’identification des criminels* (*le cas échéant*)*□Vous êtes tenu de comparaître le (*date*), à (*heure*), à (*lieu*), pour l’application de la *Loi sur l’identification des criminels*.6*Conséquence du non-respect*Vous êtes averti que :a) dans le cas où des accusations ont été portées contre vous, vous commettez une infraction au paragraphe 145(3) du *Code criminel* si vous omettez de comparaître pour l’application de la *Loi sur l’identification des criminels* ou d’être présent au tribunal en conformité avec la présente citation à comparaître, à moins d’avoir une excuse légitime.b) dans le cas où aucune accusation n’est portée contre vous mais vous omettez de comparaître pour manquement conformément à l’article 523.1 selon ce que prévoit la présente citation à comparaître, des accusations pourraient être portées contre vous à l’égard de la prétendue infraction décrite à l’article 3 de la présente citation à comparaître.Si vous commettez l’infraction prévue au paragraphe 145(3) du *Code criminel*, un mandat pour votre arrestation peut être décerné (articles 512 ou 512.2 du *Code criminel*) et vous êtes passible d’une peine d’emprisonnement et d’une amende, ou de l’une de ces peines.Le fait que la présente citation à comparaître indique d’une manière imparfaite l’essentiel de la prétendue infraction ne constitue pas une excuse légitime à l’infraction prévue au paragraphe 145(3) du *Code criminel* (paragraphe 145(6) du *Code criminel*).Si vous ne vous conformez pas à la présente citation à comparaître ou si vous êtes accusé d’un acte criminel après votre mise en liberté, la présente citation à comparaître peut être annulée et, par conséquent, vous pourriez être détenu sous garde (paragraphe 524(4) du *Code criminel*).7*Signatures*PRÉVENU :Je comprends le contenu de la présente citation à comparaître et j’accepte de m’y conformer.Signé le (*date*), à (*lieu*)....(*Signature du prévenu*)AGENT DE LA PAIX :Signé le (*date*), à (*lieu*)....(*Signature de l’agent de la paix*)...(*Nom de l’agent de la paix*)
+Canada,Province de  ...(*circonscription territoriale*)1*Identification*Nom de famille :  ...  Prénom(s) :  ...Date de naissance :  ...2*Coordonnées*...3*Infraction alléguée*Il est allégué que vous avez commis (*énoncer brièvement l’infraction, notamment toute omission visée à l’article 496, que le prévenu aurait commise*).□(*Cocher s’il y a lieu*) Aucune nouvelle accusation n’est portée contre vous présentement, mais la présente citation vous oblige à comparaître pour manquement au titre de l’article 523.1 en raison d’une omission visée à l’article 496.4*Conditions*Vous devez vous présenter devant le tribunal conformément à ce qui est indiqué ci-dessous et, par la suite, comme l’exige le tribunal :Date :  ...Heure :  ...N^o^ de la salle d’audience :  ...Adresse du tribunal :  ...5*Comparution pour l’application de la *Loi sur l’identification des criminels* (*le cas échéant*)*□Vous êtes tenu de comparaître le (*date*), à (*heure*), à (*lieu*), pour l’application de la *Loi sur l’identification des criminels*.6*Conséquence du non-respect*Vous êtes averti que :a) dans le cas où des accusations ont été portées contre vous, vous commettez une infraction au paragraphe 145(3) du *Code criminel* si vous omettez de comparaître pour l’application de la *Loi sur l’identification des criminels* ou d’être présent au tribunal en conformité avec la présente citation à comparaître, à moins d’avoir une excuse légitime.b) dans le cas où aucune accusation n’est portée contre vous mais vous omettez de comparaître pour manquement conformément à l’article 523.1 selon ce que prévoit la présente citation à comparaître, des accusations pourraient être portées contre vous à l’égard de la prétendue infraction décrite à l’article 3 de la présente citation à comparaître.Si vous commettez l’infraction prévue au paragraphe 145(3) du *Code criminel*, un mandat pour votre arrestation peut être décerné (articles 512 ou 512.2 du *Code criminel*) et vous êtes passible d’une peine d’emprisonnement et d’une amende, ou de l’une de ces peines.Le fait que la présente citation à comparaître indique d’une manière imparfaite l’essentiel de la prétendue infraction ne constitue pas une excuse légitime à l’infraction prévue au paragraphe 145(3) du *Code criminel* (paragraphe 145(6) du *Code criminel*).Si vous ne vous conformez pas à la présente citation à comparaître ou si vous êtes accusé d’une infraction après votre mise en liberté, la présente citation à comparaître peut être annulée et, par conséquent, vous pourriez être détenu sous garde (paragraphes 524(4) et (6.2) du *Code criminel*).7*Signatures*PRÉVENU :Je comprends le contenu de la présente citation à comparaître et j’accepte de m’y conformer.Signé le (*date*), à (*lieu*)....(*Signature du prévenu*)AGENT DE LA PAIX :Signé le (*date*), à (*lieu*)....(*Signature de l’agent de la paix*)...(*Nom de l’agent de la paix*)
 
 <details>
 <summary>Historical Note</summary>
 
 - L.R. (1985), ch. C-46, formule 9; L.R. (1985), ch. 27 (1^er^ suppl.), art. 184; 1994, ch. 44, art. 84; 1997, ch. 18, art. 115; 2018, ch. 29, art. 70
 - 2019, ch. 25, art. 337
+- 2026, ch. 11, art. 50
 
 </details>
 
@@ -42025,7 +44450,7 @@ Canada,Province de  ...(*circonscription territoriale*)1*Identification*Nom de f
 
 (article 2)
 
-Canada,Province de  ... ,(*circonscription territoriale*).1*Identification*Nom de famille :  ...  Prénom(s) :  ...Date de naissance :  ...2*Coordonnées*...3*Prétendue(s) infraction(s)* :(*énoncer brièvement l’infraction que le prévenu aurait commise*)4*Condition obligatoire*Vous devez vous présenter devant le tribunal conformément à ce qui est indiqué ci-dessous et, par la suite, comme l’exige le tribunal :Date :  ...Heure :  ...N^o^ de la salle d’audience :  ...Adresse du tribunal :  ...5*Autres conditions*Vous devez également vous conformer aux conditions cochées ci-dessous (*cocher uniquement les conditions raisonnables eu égard aux circonstances entourant l’infraction commise et nécessaires pour assurer la présence du prévenu au tribunal ou la sécurité des victimes ou des témoins de l’infraction ou pour empêcher que l’infraction se poursuive ou se répète ou qu’une autre infraction soit commise*).□a) Vous devez vous présenter à (*nom ou titre*) au (*lieu*) le (*date ou dates*).□b) Vous devez demeurer dans le ressort de la juridiction suivante :  ...□c) Vous devez aviser (*nom ou titre et n^o^ de téléphone*) de tout changement (*d’adresse, d’emploi ou d’occupation*).□d) Vous ne devez pas communiquer, directement ou indirectement, avec  ... , sauf si vous respectez les conditions suivantes :  ...□e) Vous ne devez pas aller dans (*lieux qui sont liés aux personnes mentionnées à la condition figurant à l’alinéa d)*), sauf si vous respectez les conditions suivantes :  ...□f) Vous ne devez pas pénétrer dans les secteurs (*indiquer en détail les limites des secteurs liés aux personnes mentionnées à la condition figurant à l’alinéa d)*), sauf si vous respectez les conditions suivantes :  ...□g) Vous devez remettre tous vos passeports à (*nom ou titre*), au (*lieu*), avant le (*date*).□h) Vous devez résider à (*lieu*), être présent à cette résidence de (*heure*) à (*heure*) et vous présenter à l’entrée de cette résidence lorsqu’un agent de la paix ou (*nom et titre d’une autre personne*) vous le demande durant ces heures.□i) Vous devez vous abstenir de posséder une arme à feu, une arbalète, une arme prohibée, une arme à autorisation restreinte, un dispositif prohibé, une pièce d’arme à feu, des munitions, des munitions prohibées ou des substances explosives et vous devez remettre à (*nom ou titre*) au (*lieu*) ceux qui sont en votre possession, ainsi que les autorisations, permis et certificats d’enregistrement ou tout autre document vous permettant d’acquérir ou de posséder ces objets.□j) Vous vous engagez à verser la somme de  ...  (*ne doit pas dépasser la somme de 500 $*) si vous ne vous conformez pas à l’une des conditions de la présente promesse.□k) Vous devez déposer la somme de  ...  (*ne doit pas dépasser la somme de 500 $*) ou autre valeur ne dépassant pas cette somme auprès de (*nom ou titre*), puisque vous ne résidez pas ordinairement dans cette province ou dans un rayon de 200 km du lieu où vous êtes sous garde.□l) Vous devez vous conformer aux conditions suivantes (*conditions permettant d’assurer la sécurité des victimes ou des témoins de l’infraction*) :  ...6*Comparution pour l’application de la *Loi sur l’identification des criminels**□Vous êtes tenu de comparaître le (*date*), à (*heure*), à (*lieu*) pour l’application de la *Loi sur l’identification des criminels*.7*Modification et substitution*Les conditions de la présente promesse peuvent être modifiées si vous et le poursuivant y consentez par écrit. De plus, vous ou le poursuivant pouvez demander à un juge de paix de remplacer la présente promesse par une ordonnance de mise en liberté visée à l’article 515 du *Code criminel*.8*Période de validité*La condition obligatoire ainsi que les conditions qui sont cochées dans la présente promesse demeurent en vigueur jusqu’à ce qu’elles soient annulées ou modifiées ou jusqu’à ce que vous soyez élargi, condamné ou autrement détenu par le tribunal (articles 763 et 764 du *Code Criminel*).9*Conséquence du non-respect*Vous êtes averti que, à moins d’avoir une excuse légitime, vous commettez une infraction à l’article 145 du *Code criminel* si vous ne respectez pas l’une des conditions énoncées dans la présente promesse, y compris :a)omettre de vous présenter au tribunal lorsque vous êtes tenu de le faire;b)omettre de comparaître lorsque vous êtes tenu de le faire pour l’application de la *Loi sur l’identification des criminels*;c)omettre de demeurer dans le ressort de la juridiction mentionnée à l’article 5 de la présente promesse (*s’il y a lieu*);Si vous commettez l’une des infractions prévues à l’article 145 du *Code criminel*, un mandat pour votre arrestation peut être décerné (articles 512 ou 512.2 du *Code criminel*) et vous êtes passible d’une peine d’emprisonnement et d’une amende, ou de l’une de ces peines.Le fait que la présente promesse indique d’une manière imparfaite l’essentiel de la prétendue infraction ne constitue pas une excuse légitime à l’infraction prévue au paragraphe 145(4) du *Code criminel* (paragraphe 145(6) du *Code criminel*).Si vous ne vous conformez pas à la présente promesse ou si vous êtes accusé d’un acte criminel après votre mise en liberté, la présente promesse peut être annulée et, par conséquent, vous pourriez être détenu sous garde (paragraphe 524(4) du *Code criminel*).Si vous ne vous conformez pas à la présente promesse, les sommes ou valeurs qui ont été engagées ou déposées par vous-même ou votre caution pourraient être confisquées (paragraphe 771(2) du *Code criminel*).10*Signatures*PRÉVENU :Je comprends le contenu de la présente promesse et j’accepte de me conformer à la condition obligatoire ainsi qu’aux conditions qui sont cochées.Je comprends que je ne suis pas obligé d’accepter les conditions, mais qu’à défaut de le faire, je serai conduit devant un juge de paix qui tiendra une audience sur le cautionnement.Signé le (*date*), à (*lieu*)....(*Signature du prévenu*)AGENT DE LA PAIX :Signé le (*date*), à (*lieu*)....(*Signature de l’agent de la paix*)...(*Nom de l’agent de la paix*)
+Canada,Province de  ... ,(*circonscription territoriale*).1*Identification*Nom de famille :  ...  Prénom(s) :  ...Date de naissance :  ...2*Coordonnées*...3*Prétendue(s) infraction(s)* :(*énoncer brièvement l’infraction que le prévenu aurait commise*)4*Condition obligatoire*Vous devez vous présenter devant le tribunal conformément à ce qui est indiqué ci-dessous et, par la suite, comme l’exige le tribunal :Date :  ...Heure :  ...N^o^ de la salle d’audience :  ...Adresse du tribunal :  ...5*Autres conditions*Vous devez également vous conformer aux conditions cochées ci-dessous (*cocher uniquement les conditions raisonnables eu égard aux circonstances entourant l’infraction commise et nécessaires pour assurer la présence du prévenu au tribunal ou la sécurité des victimes ou des témoins de l’infraction ou pour empêcher que l’infraction se poursuive ou se répète ou qu’une autre infraction soit commise*).□a) Vous devez vous présenter à (*nom ou titre*) au (*lieu*) le (*date ou dates*).□b) Vous devez demeurer dans le ressort de la juridiction suivante :  ...□c) Vous devez aviser (*nom ou titre et n^o^ de téléphone*) de tout changement (*d’adresse, d’emploi ou d’occupation*).□d) Vous ne devez pas communiquer, directement ou indirectement, avec  ... , sauf si vous respectez les conditions suivantes :  ...□e) Vous ne devez pas aller dans (*lieux qui sont liés aux personnes mentionnées à la condition figurant à l’alinéa d)*), sauf si vous respectez les conditions suivantes :  ...□f) Vous ne devez pas pénétrer dans les secteurs (*indiquer en détail les limites des secteurs liés aux personnes mentionnées à la condition figurant à l’alinéa d)*), sauf si vous respectez les conditions suivantes :  ...□g) Vous devez remettre tous vos passeports à (*nom ou titre*), au (*lieu*), avant le (*date*).□h) Vous devez résider à (*lieu*), être présent à cette résidence de (*heure*) à (*heure*) et vous présenter à l’entrée de cette résidence lorsqu’un agent de la paix ou (*nom et titre d’une autre personne*) vous le demande durant ces heures.□i) Vous devez vous abstenir de posséder une arme à feu, une arbalète, une arme prohibée, une arme à autorisation restreinte, un dispositif prohibé, une pièce d’arme à feu, des munitions, des munitions prohibées ou des substances explosives et vous devez remettre à (*nom ou titre*) au (*lieu*) ceux qui sont en votre possession, ainsi que les autorisations, permis et certificats d’enregistrement ou tout autre document vous permettant d’acquérir ou de posséder ces objets.□j) Vous vous engagez à verser la somme de  ...  (*ne doit pas dépasser la somme de 500 $*) si vous ne vous conformez pas à l’une des conditions de la présente promesse.□k) Vous devez déposer la somme de  ...  (*ne doit pas dépasser la somme de 500 $*) ou autre valeur ne dépassant pas cette somme auprès de (*nom ou titre*), puisque vous ne résidez pas ordinairement dans cette province ou dans un rayon de 200 km du lieu où vous êtes sous garde.□l) Vous devez vous conformer aux conditions suivantes (*conditions permettant d’assurer la sécurité des victimes ou des témoins de l’infraction*) :  ...6*Comparution pour l’application de la *Loi sur l’identification des criminels**□Vous êtes tenu de comparaître le (*date*), à (*heure*), à (*lieu*) pour l’application de la *Loi sur l’identification des criminels*.7*Modification et substitution*Les conditions de la présente promesse peuvent être modifiées si vous et le poursuivant y consentez par écrit. De plus, vous ou le poursuivant pouvez demander à un juge de paix de remplacer la présente promesse par une ordonnance de mise en liberté visée à l’article 515 du *Code criminel*. Enfin, vous ou le poursuivant pouvez demander à un juge de paix de modifier la présente promesse.8*Période de validité*La condition obligatoire ainsi que les conditions qui sont cochées dans la présente promesse demeurent en vigueur jusqu’à ce qu’elles soient annulées ou modifiées ou jusqu’à ce que vous soyez élargi, condamné ou autrement détenu par le tribunal (articles 763 et 764 du *Code Criminel*).9*Conséquence du non-respect*Vous êtes averti que, à moins d’avoir une excuse légitime, vous commettez une infraction à l’article 145 du *Code criminel* si vous ne respectez pas l’une des conditions énoncées dans la présente promesse, y compris :a)omettre de vous présenter au tribunal lorsque vous êtes tenu de le faire;b)omettre de comparaître lorsque vous êtes tenu de le faire pour l’application de la *Loi sur l’identification des criminels*;c)omettre de demeurer dans le ressort de la juridiction mentionnée à l’article 5 de la présente promesse (*s’il y a lieu*);Si vous commettez l’une des infractions prévues à l’article 145 du *Code criminel*, un mandat pour votre arrestation peut être décerné (articles 512 ou 512.2 du *Code criminel*) et vous êtes passible d’une peine d’emprisonnement et d’une amende, ou de l’une de ces peines.Le fait que la présente promesse indique d’une manière imparfaite l’essentiel de la prétendue infraction ne constitue pas une excuse légitime à l’infraction prévue au paragraphe 145(4) du *Code criminel* (paragraphe 145(6) du *Code criminel*).Si vous ne vous conformez pas à la présente promesse ou si vous êtes accusé d’une infraction après votre mise en liberté, la présente promesse peut être annulée et, par conséquent, vous pourriez être détenu sous garde (paragraphes 524(4) et (6.2) du *Code criminel*).Si vous ne vous conformez pas à la présente promesse, les sommes ou valeurs qui ont été engagées ou déposées par vous-même ou votre caution pourraient être confisquées (paragraphe 771(2) du *Code criminel*).10*Signatures*PRÉVENU :Je comprends le contenu de la présente promesse et j’accepte de me conformer à la condition obligatoire ainsi qu’aux conditions qui sont cochées.Je comprends que je ne suis pas obligé d’accepter les conditions, mais qu’à défaut de le faire, je serai conduit devant un juge de paix qui tiendra une audience sur le cautionnement.Signé le (*date*), à (*lieu*)....(*Signature du prévenu*)AGENT DE LA PAIX :Signé le (*date*), à (*lieu*)....(*Signature de l’agent de la paix*)...(*Nom de l’agent de la paix*)
 
 <details>
 <summary>Historical Note</summary>
@@ -42034,6 +44459,21 @@ Canada,Province de  ... ,(*circonscription territoriale*).1*Identification*Nom d
 - 2019, ch. 25, art. 337
 - 2022, ch. 17, art. 59
 - 2023, ch. 32, art. 13.10
+- 2026, ch. 11, art. 51
+
+</details>
+
+
+## FORMULE 10.1  Promesse — Témoin
+
+(paragraphe 705(4))
+
+Canada,Province de  ... ,(*circonscription territoriale*).1*Identification*Nom de famille :  ...  Prénom(s) :  ...Date de naissance :  ...2*Coordonnées*...3*Procédures à l’égard desquelles vous avez été assigné à comparaître pour témoigner ou à l’égard desquelles vous avez pris l’engagement de vous présenter pour témoigner*Attendu que A.B. a été inculpé d’avoir (*indiquer l’infraction comme dans la dénonciation*), et qu’on a donné à entendre que vous êtes probablement en état de rendre un témoignage essentiel ou d’apporter avec vous des choses en votre possession ou sous votre contrôle qui se rattachent à ladite inculpation.4*Condition obligatoire*Vous devez vous présenter devant le tribunal conformément à ce qui est indiqué ci-dessous et, par la suite, comme l’exige le tribunal :Date :  ...Heure :  ...N^o^ de la salle d’audience :  ...Adresse du tribunal :  ...5*Conditions imposées par le tribunal, le juge, le juge de paix ou le juge de la cour provinciale*Vous devez également vous conformer aux conditions ci-dessous (*reproduire les conditions imposées par le tribunal, le juge, le juge de paix ou le juge de la cour provinciale aux termes de la formule 29.1*).6*Période de validité*La condition obligatoire ainsi que les conditions imposées par le tribunal, le juge, le juge de paix ou le juge de la cour provinciale aux termes de la présente promesse demeurent en vigueur jusqu’à ce qu’elles soient annulées ou modifiées ou jusqu’à ce que vous vous présentiez au tribunal et y demeuriez présent comme le prévoit la condition obligatoire (article 763 du *Code criminel*).7*Modifications*Les conditions auxquelles est assujettie la présente promesse peuvent être modifiées, sur demande, par le tribunal, le juge, le juge de paix ou le juge de la cour provinciale.8*Conséquence du non-respect*Soyez averti que, à moins que vous ayez une excuse légitime, le non-respect de toute condition énoncée dans la présente promesse constitue une infraction à l’article 145 du *Code criminel*, y compris :a)omettre de vous présenter au tribunal lorsque vous êtes tenu de le faire;b)omettre de respecter les conditions imposées par le tribunal, le juge, le juge de paix ou le juge de la cour provinciale.Si vous commettez l’une des infractions prévues à l’article 145 du *Code criminel*, un mandat pour votre arrestation peut être décerné (articles 512 ou 512.2 du *Code criminel*) et vous êtes passible d’une peine d’emprisonnement et d’une amende, ou de l’une de ces peines.9*Signatures*TÉMOIN :Je comprends le contenu de la présente promesse et j’accepte de me conformer à la condition obligatoire ainsi qu’aux conditions imposées par le tribunal, le juge, le juge de paix ou le juge de la cour provinciale.Je comprends que je ne suis pas obligé d’accepter les conditions, mais qu’à défaut de le faire, je serai conduit devant un tribunal, un juge, un juge de paix ou un juge de la cour provinciale en application des articles 705 et 706 du *Code criminel*.Signé le  ... (*date*), à  ... (*lieu*)....(*Signature du témoin*)AGENT DE LA PAIX :Signé le  ... (*date*), à  ... (*lieu*)....(*Signature de l’agent de la paix*) ......(*Nom de l’agent de la paix*)
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 11, art. 52
 
 </details>
 
@@ -42042,7 +44482,7 @@ Canada,Province de  ... ,(*circonscription territoriale*).1*Identification*Nom d
 
 (article 2)
 
-Canada,Province de  ... ,(*circonscription territoriale*).1*Identification*Nom de famille :  ...  Prénom(s) :  ...Date de naissance :  ...2*Coordonnées*...3*Accusation(s)*(*énoncer brièvement l’infraction dont le prévenu est inculpé*)4*Obligations financières*□Vous ne devez vous conformer à aucune obligation financière au titre de la présente ordonnance.ouIl doit être satisfait aux obligations cochées ci-dessous avant que vous puissiez être mis en liberté.□Vous vous engagez à verser la somme de  ...  si vous ne vous conformez pas à l’une des conditions de la présente ordonnance de mise en liberté.□Vous devez déposer auprès du greffier du tribunal la somme de  ...  ou autre valeur d’au plus  ...□Votre caution (*nom de la caution*), né(e) le (*date de naissance*) (*s’engage à verser/dépose*) au tribunal la somme de  ... .5*Conditions*Vous devez vous conformer aux conditions cochées ci-dessous.□Vous devez vous présenter à (*nom ou titre*) au (*lieu*) le (*date ou dates*).□Vous devez demeurer dans le ressort de la juridiction de (du) : (*province ou territoire*).□Vous devez aviser (*nom, titre et n^o^ de téléphone*) de tout changement (*d’adresse, d’emploi ou d’occupation*).□Vous ne devez pas communiquer, directement ou indirectement, avec (*victimes, témoins ou autres personnes*), sauf si vous respectez les conditions suivantes :  ...□Vous ne devez pas aller à (*lieu*) ou pénétrer dans (*secteur géographique*), sauf si vous respectez les conditions suivantes :  ...□Vous devez remettre tous vos passeports à (*nom ou titre*), au (*lieu*), avant le (*date*).□Vous devez vous abstenir de posséder une arme à feu, une arbalète, une arme prohibée, une arme à autorisation restreinte, un dispositif prohibé, une pièce d’arme à feu, des munitions, des munitions prohibées ou des substances explosives et vous devez remettre à (*nom ou titre*) au (*lieu*) de tels objets en votre possession et les autorisations, permis et certificats d’enregistrement ou tout autre document vous permettant d’acquérir ou de posséder des armes à feu.□Vous devez vous conformer aux conditions suivantes (*conditions permettant d’assurer la sécurité des victimes ou des témoins de l’infraction*) :  ...□Vous devez vous conformer aux conditions suivantes :  ...6*Modification*Les conditions de la présente ordonnance de mise en liberté peuvent être modifiées si vous, le poursuivant et vos cautions, le cas échéant, y consentez par écrit. De plus, vous ou le poursuivant pouvez demander à un juge l’annulation ou la modification d’une condition de la présente ordonnance de mise en liberté.7*Période de validité*Les conditions qui sont cochées dans la présente ordonnance de mise en liberté (y compris toutes les obligations imposées à votre caution) demeurent en vigueur jusqu’à ce qu’elles soient annulées ou modifiées ou jusqu’à ce que vous soyez élargi, condamné ou autrement détenu par le tribunal (articles 763 et 764 du *Code Criminel*).8*Conséquence du non-respect*Vous êtes averti que, à moins d’avoir une excuse légitime, vous commettez une infraction à l’article 145 du *Code criminel* si vous ne respectez pas l’une des conditions énoncées dans la présente ordonnance de mise en liberté, dont omettre de vous présenter au tribunal lorsque vous êtes tenu de le faire.Si vous commettez l’une des infractions prévues à l’article 145 du *Code criminel*, un mandat pour votre arrestation peut être décerné (articles 512 et 512.3 du *Code criminel*) et vous êtes passible d’une peine d’emprisonnement et d’une amende, ou de l’une de ces peines.Si vous ne vous conformez pas à la présente ordonnance de mise en liberté ou si vous êtes accusé d’un acte criminel après votre mise en liberté, la présente ordonnance de mise en liberté peut être annulée et, par conséquent, vous pourriez être détenu sous garde (paragraphe 524(4) du *Code criminel*).Si vous ne vous conformez pas à la présente ordonnance de mise en liberté, les sommes ou autres valeurs qui ont été engagées ou déposées par vous-même ou votre caution pourraient être confisquées (paragraphe 771(2) du *Code criminel*).9*Signatures*CAUTION (*s’il y a lieu*) :Je comprends mon rôle et mes responsabilités prévus aux termes de la présente ordonnance de mise en liberté et je consens à agir à titre de caution.J’accepte de (*m’engager à verser / déposer*) au tribunal la somme mentionnée à l’article 4 de la présente ordonnance de mise en liberté.□Déclaration de la caution ci-jointe (article 515.1 du *Code Criminel*)□Exemption de produire une déclaration de la caution (paragraphe 515.1(2) du *Code criminel*)Signé le (*date*), à (*lieu*)....(*Signature de la caution*)PRÉVENU :Je comprends le contenu de la présente formule et j’accepte de me conformer aux conditions qui sont cochées.Je comprends que je ne suis pas obligé d’accepter les conditions, mais qu’à défaut de le faire, je serai détenu.Signé le (*date*), à (*lieu*)....(*Signature du prévenu*)JUGE, JUGE DE PAIX OU GREFFIER DU TRIBUNAL :Signé le (*date*), à (*lieu*)....(*Signature du juge, du juge de paix ou du greffier du tribunal*)...(*Nom du juge ou du juge de paix ayant rendu l’ordonnance*)
+Canada,Province de  ... ,(*circonscription territoriale*).1*Identification*Nom de famille :  ...  Prénom(s) :  ...Date de naissance :  ...2*Coordonnées*...3*Accusation(s)*(*énoncer brièvement l’infraction dont le prévenu est inculpé*)4*Obligations financières*□Vous ne devez vous conformer à aucune obligation financière au titre de la présente ordonnance.ouIl doit être satisfait aux obligations cochées ci-dessous avant que vous puissiez être mis en liberté.□Vous vous engagez à verser la somme de  ...  si vous ne vous conformez pas à l’une des conditions de la présente ordonnance de mise en liberté.□Vous devez déposer auprès du greffier du tribunal la somme de  ...  ou autre valeur d’au plus  ...□Votre caution (*nom de la caution*), né(e) le (*date de naissance*) (*s’engage à verser/dépose*) au tribunal la somme de  ... .5*Conditions*Vous devez vous conformer aux conditions cochées ci-dessous.□Vous devez vous présenter à (*nom ou titre*) au (*lieu*) le (*date ou dates*).□Vous devez demeurer dans le ressort de la juridiction de (du) : (*province ou territoire*).□Vous devez aviser (*nom, titre et n^o^ de téléphone*) de tout changement (*d’adresse, d’emploi ou d’occupation*).□Vous ne devez pas communiquer, directement ou indirectement, avec (*victimes, témoins ou autres personnes*), sauf si vous respectez les conditions suivantes :  ...□Vous ne devez pas aller à (*lieu*) ou pénétrer dans (*secteur géographique*), sauf si vous respectez les conditions suivantes :  ...□Vous devez remettre tous vos passeports à (*nom ou titre*), au (*lieu*), avant le (*date*).□Vous devez vous abstenir de posséder une arme à feu, une arbalète, une arme prohibée, une arme à autorisation restreinte, un dispositif prohibé, une pièce d’arme à feu, des munitions, des munitions prohibées ou des substances explosives et vous devez remettre à (*nom ou titre*) au (*lieu*) de tels objets en votre possession et les autorisations, permis et certificats d’enregistrement ou tout autre document vous permettant d’acquérir ou de posséder des armes à feu.□Vous devez vous conformer aux conditions suivantes (*conditions permettant d’assurer la sécurité des victimes ou des témoins de l’infraction*) :  ...□Vous devez vous conformer aux conditions suivantes :  ...6*Modification*Les conditions de la présente ordonnance de mise en liberté peuvent être modifiées si vous, le poursuivant et vos cautions, le cas échéant, y consentez par écrit. De plus, vous ou le poursuivant pouvez demander à un juge l’annulation ou la modification d’une condition de la présente ordonnance de mise en liberté.7*Période de validité*Les conditions qui sont cochées dans la présente ordonnance de mise en liberté (y compris toutes les obligations imposées à votre caution) demeurent en vigueur jusqu’à ce qu’elles soient annulées ou modifiées ou jusqu’à ce que vous soyez élargi, condamné ou autrement détenu par le tribunal (articles 763 et 764 du *Code Criminel*).8*Conséquence du non-respect*Vous êtes averti que, à moins d’avoir une excuse légitime, vous commettez une infraction à l’article 145 du *Code criminel* si vous ne respectez pas l’une des conditions énoncées dans la présente ordonnance de mise en liberté, dont omettre de vous présenter au tribunal lorsque vous êtes tenu de le faire.Si vous commettez l’une des infractions prévues à l’article 145 du *Code criminel*, un mandat pour votre arrestation peut être décerné (articles 512 et 512.3 du *Code criminel*) et vous êtes passible d’une peine d’emprisonnement et d’une amende, ou de l’une de ces peines.Si vous ne vous conformez pas à la présente ordonnance de mise en liberté ou si vous êtes accusé d’une infraction après votre mise en liberté, la présente ordonnance de mise en liberté peut être annulée et, par conséquent, vous pourriez être détenu sous garde (paragraphes 524(4) et (6.2) du *Code criminel*).Si vous ne vous conformez pas à la présente ordonnance de mise en liberté, les sommes ou autres valeurs qui ont été engagées ou déposées par vous-même ou votre caution pourraient être confisquées (paragraphe 771(2) du *Code criminel*).9*Signatures*CAUTION (*s’il y a lieu*) :Je comprends mon rôle et mes responsabilités prévus aux termes de la présente ordonnance de mise en liberté et je consens à agir à titre de caution.J’accepte de (*m’engager à verser / déposer*) au tribunal la somme mentionnée à l’article 4 de la présente ordonnance de mise en liberté.□Déclaration de la caution ci-jointe (article 515.1 du *Code Criminel*)□Exemption de produire une déclaration de la caution (paragraphe 515.1(2) du *Code criminel*)Signé le (*date*), à (*lieu*)....(*Signature de la caution*)PRÉVENU :Je comprends le contenu de la présente formule et j’accepte de me conformer aux conditions qui sont cochées.Je comprends que je ne suis pas obligé d’accepter les conditions, mais qu’à défaut de le faire, je serai détenu.Signé le (*date*), à (*lieu*)....(*Signature du prévenu*)JUGE, JUGE DE PAIX OU GREFFIER DU TRIBUNAL :Signé le (*date*), à (*lieu*)....(*Signature du juge, du juge de paix ou du greffier du tribunal*)...(*Nom du juge ou du juge de paix ayant rendu l’ordonnance*)
 
 <details>
 <summary>Historical Note</summary>
@@ -42050,6 +44490,7 @@ Canada,Province de  ... ,(*circonscription territoriale*).1*Identification*Nom d
 - L.R. (1985), ch. C-46, formule 11; 1992, ch. 1, art. 58; 1994, ch. 44, art. 84; 1997, ch. 18, art. 115; 2018, ch. 29, art. 70
 - 2019, ch. 25, art. 337
 - 2023, ch. 32, art. 13.11
+- 2026, ch. 11, art. 53
 
 </details>
 
@@ -42074,13 +44515,14 @@ Canada,Province de  ...(*circonscription territoriale*)1*Identification*Nom de f
 
 (article 515.1)
 
-Canada,Province de  ... ,(*circonscription territoriale*).1*Identification*Nom de famille :  ...  Prénom(s) :  ...Date de naissance :  ...Adresse du lieu de résidence :  ...Numéro(s) de téléphone :  ...  (*principal*)  ...  (*autre*)Autres coordonnées (*s’il y a lieu*) :  ...Emploi ou occupation (*s’il y a lieu*) :  ...Nom et coordonnées de l’employeur (*s’il y a lieu*) :  ...2*Renseignements sur le prévenu*Nom de famille :  ...  Prénom(s) :  ...Date de naissance :  ...Numéro du dossier de la cour :  ...3*Autres renseignements exigés*Lien avec le prévenu :  ...J’agis à titre de caution à l’égard d’autres prévenus :□ Oui □ NonSi oui, nom et date de naissance de tout autre prévenu :  ...J’ai un casier judiciaire ou une inculpation pendante :□ Oui □ NonSi oui, description du casier judiciaire, le cas échéant, et de toute inculpation pendante en précisant l’infraction et l’année de la condamnation :  ...4*Inculpation visant le prévenu*Je comprends que le prévenu est accusé de (*énoncer brièvement l’infraction dont le prévenu est inculpé*).5*Autres inculpations pendantes visant le prévenu*□ Je comprends que le prévenu n’est pas accusé d’autres infractions.□ Je comprends que le prévenu est également accusé de (*énoncer brièvement l’infraction dont le prévenu est inculpé*), mais que la présente déclaration n’est pas liée à ces accusations.6*Casier judiciaire du prévenu*□ Je comprends que le prévenu n’a pas de casier judiciaire.□ Je comprends que le prévenu a un casier judiciaire dont la description suit ou dont copie est jointe aux présentes et initialée par moi :...7*Engagement monétaire ou dépôt*En tant que caution pour l’accusé, je suis disposé(e) à (*m’engager à verser / déposer*) au tribunal la somme de  ...8*Reconnaissance*Je comprends que le défaut du prévenu de respecter les conditions de l’ordonnance de mise en liberté ou de son engagement pourrait entraîner la confiscation de la somme engagée ou déposée à titre de caution.Je comprends que je peux en tout temps présenter une demande pour être relevé(e) de mes fonctions en tant que caution (article 766 du *Code criminel*), amener le prévenu devant le tribunal afin d’être libéré(e) de mes obligations (article 767 du *Code criminel*) ou de le faire mettre sous garde (article 768 du *Code criminel*).Je fais cette déclaration volontairement et je choisis librement de me porter caution.9*Signature*Signé le (*date*), à (*lieu*)....(*Signature de la caution*)Fait sous serment devant moi le (*date*), à (*lieu*)....(*Signature de la personne autorisée à recevoir le serment ou la déclaration ou l’affirmation solennelles*)
+Canada,Province de  ... ,(*circonscription territoriale*).1*Identification*Nom de famille :  ...  Prénom(s) :  ...Date de naissance :  ...Adresse du lieu de résidence :  ...Numéro(s) de téléphone :  ...  (*principal*)  ...  (*autre*)Autres coordonnées (*s’il y a lieu*) :  ...Emploi ou occupation (*s’il y a lieu*) :  ...Nom et coordonnées de l’employeur (*s’il y a lieu*) :  ...2*Renseignements sur le prévenu*Nom de famille :  ...  Prénom(s) :  ...Date de naissance :  ...Numéro du dossier de la cour :  ...3*Autres renseignements exigés*Lien avec le prévenu :  ...J’agis à titre de caution à l’égard d’autres prévenus :□ Oui □ NonSi oui, nom et date de naissance de tout autre prévenu :  ...J’ai un casier judiciaire ou une inculpation pendante :□ Oui □ NonSi oui, description du casier judiciaire, le cas échéant, et de toute inculpation pendante en précisant l’infraction et l’année de la condamnation :  ...4*Inculpation visant le prévenu*Je comprends que le prévenu est accusé de (*énoncer brièvement l’infraction dont le prévenu est inculpé*).5*Autres inculpations pendantes visant le prévenu*□ Je comprends que le prévenu n’est pas accusé d’autres infractions.□ Je comprends que le prévenu est également accusé de (*énoncer brièvement l’infraction dont le prévenu est inculpé*), mais que la présente déclaration n’est pas liée à ces accusations.6*Casier judiciaire du prévenu*□ Je comprends que le prévenu n’a pas de casier judiciaire.□ Je comprends que le prévenu a un casier judiciaire dont la description suit ou dont copie est jointe aux présentes et initialée par moi :...7*Engagement monétaire ou dépôt*En tant que caution pour l’accusé, je suis disposé(e) à (*m’engager à verser / déposer*) au tribunal la somme de  ...7.1*Renseignements de nature financière*Revenu annuel ...................Actifs (valeur et nature) ...................Autre ...................8*Reconnaissance*Je comprends que le défaut du prévenu de respecter les conditions de l’ordonnance de mise en liberté ou de son engagement pourrait entraîner la confiscation de la somme engagée ou déposée à titre de caution.Je comprends que je peux en tout temps présenter une demande pour être relevé(e) de mes fonctions en tant que caution (article 766 du *Code criminel*), amener le prévenu devant le tribunal afin d’être libéré(e) de mes obligations (article 767 du *Code criminel*) ou de le faire mettre sous garde (article 768 du *Code criminel*).Je fais cette déclaration volontairement et je choisis librement de me porter caution.9*Signature*Signé le (*date*), à (*lieu*)....(*Signature de la caution*)Fait sous serment devant moi le (*date*), à (*lieu*)....(*Signature de la personne autorisée à recevoir le serment ou la déclaration ou l’affirmation solennelles*)
 
 <details>
 <summary>Historical Note</summary>
 
 - L.R. (1985), ch. C-46, formule 12; L.R. (1985), ch. 27 (1^er^ suppl.), art. 184; 1994, ch. 44, art. 84; 1999, ch. 25, art. 25; 2008, ch. 18, art. 45.1; 2018, ch. 29, art. 72
 - 2019, ch. 25, art. 337
+- 2026, ch. 11, art. 54
 
 </details>
 
@@ -42120,16 +44562,17 @@ Canada,Province de  ... ,(*circonscription territoriale*).À E.F., de  ... , (*p
 </details>
 
 
-## FORMULE 16.1  Assignation à un témoin dans les cas des poursuites pour une infraction visée au paragraphe 278.2(1) du Code criminel
+## FORMULE 16.1  Assignation à un témoin dans les cas des poursuites pour une infraction visée au paragraphe 278.11(1) du *Code criminel*
 
-(paragraphes 278.3(5) et 699(7))
+(paragraphes 278.12(5) et 699(7))
 
-Canada,Province de  ... ,(*circonscription territoriale*).À E.F., de  ... , (*profession ou occupation*) :Attendu que A.B. a été inculpé d’avoir (*indiquer l’infraction comme dans la dénonciation*), et qu’on a donné à entendre que vous êtes probablement en état de rendre un témoignage essentiel pour (la poursuite ou la défense);À ces causes, les présentes ont pour objet de vous enjoindre de comparaître devant (*indiquer le tribunal ou le juge de paix*), le  ...  jour de  ...  en l’an de grâce  ... , à  ...  heures, à  ... , pour témoigner au sujet de ladite inculpation et d’apporter avec vous toutes choses en votre possession ou sous votre contrôle qui se rattachent à ladite inculpation, et en particulier les suivantes : (*indiquer les documents, les objets ou autres choses requises*).VEUILLEZ NOTERCette assignation ne vous oblige qu’à apporter ces choses au tribunal à l’heure et à la date mentionnées ci-dessus. Vous n’êtes pas tenu de les remettre à quiconque ni d’en discuter le contenu avec quiconque tant que le tribunal ne vous a pas ordonné de le faire.Si des choses constituent des dossiers au sens de l’article 278.1 du *Code criminel,* elles pourraient, en vertu des articles 278.1 à 278.91 du *Code criminel*, faire l’objet d’une décision du tribunal quant à la question de savoir si elles devraient être communiquées et quant à la mesure où elles devraient l’être.Si des choses constituent des dossiers, au sens de l’article 278.1 du *Code criminel*, dont la communication est régie par les articles 278.1 à 278.91 du *Code criminel*, cette assignation doit être accompagnée d’une copie d’une demande de communication des dossiers formulée selon l’article 278.3 du *Code criminel* et vous aurez la possibilité de présenter des arguments au tribunal quant à cette communication.Si des choses constituent des dossiers, au sens de l’article 278.1 du *Code criminel*, dont la communication est régie par les articles 278.1 à 278.91 du *Code criminel*, vous n’êtes pas tenu de les apporter avec vous avant qu’une décision soit rendue, en vertu de ces articles, quant à la question de savoir si elles devraient être communiquées et quant à la mesure où elles devraient l’être.Selon l’article 278.1 du *Code criminel*, **dossier** s’entend de toute forme de document contenant des renseignements personnels pour lesquels il existe une attente raisonnable en matière de protection de la vie privée, notamment : le dossier médical, psychiatrique ou thérapeutique, le dossier tenu par les services d’aide à l’enfance, les services sociaux ou les services de consultation, le dossier relatif aux antécédents professionnels et à l’adoption, le journal intime et le document contenant des renseignements personnels et protégé par une autre loi fédérale ou une loi provinciale. N’est pas visé par la présente définition le dossier qui est produit par un responsable de l’enquête ou de la poursuite relativement à l’infraction qui fait l’objet de la procédure.Fait le  ...  jour de  ...  en l’an de grâce  ... , à  ...  .____________(*Sceau, s’il est requis*)
+Canada,Province de  ... ,(*circonscription territoriale*).À E.F., de  ... , (*profession ou occupation*) :Attendu que A.B. a été inculpé d’avoir (*indiquer l’infraction comme dans la dénonciation*), et qu’on a donné à entendre que vous êtes probablement en état de rendre un témoignage essentiel pour (la poursuite ou la défense);À ces causes, les présentes ont pour objet de vous enjoindre de comparaître devant (*indiquer le tribunal ou le juge de paix*), le  ...  jour de  ...  en l’an de grâce  ... , à  ...  heures, à  ... , pour témoigner au sujet de ladite inculpation et d’apporter avec vous toutes choses en votre possession ou sous votre contrôle qui se rattachent à ladite inculpation, et en particulier les suivantes : (*indiquer les documents, les objets ou autres choses requises*).VEUILLEZ NOTERCette assignation ne vous oblige qu’à apporter ces choses au tribunal à l’heure et à la date mentionnées ci-dessus. Vous n’êtes pas tenu de les remettre à quiconque ni d’en discuter le contenu avec quiconque tant que le tribunal ne vous a pas ordonné de le faire.Si des choses constituent des **dossiers** ou des **dossiers thérapeutiques**, au sens de l’article 278.1 du *Code criminel,* elles pourraient, en vertu des articles 278.1 à 278.19 du *Code criminel*, faire l’objet d’une décision du tribunal quant à la question de savoir si elles devraient être communiquées et quant à la mesure où elles devraient l’être.Si des choses constituent des **dossiers** ou des **dossiers thérapeutiques**, au sens de l’article 278.1 du *Code criminel*, dont la communication est régie par les articles 278.1 à 278.19 du *Code criminel*, cette assignation doit être accompagnée d’une copie d’une demande de communication des dossiers ou des dossiers thérapeutiques formulée selon l’article 278.12 du *Code criminel* et vous aurez la possibilité de présenter des arguments au tribunal quant à cette communication.Si des choses constituent des **dossiers** ou des **dossiers thérapeutiques**, au sens de l’article 278.1 du *Code criminel*, dont la communication est régie par les articles 278.1 à 278.19 du *Code criminel*, vous n’êtes pas tenu de les apporter avec vous avant qu’une décision soit rendue, en vertu de ces articles, quant à la question de savoir si elles devraient être communiquées et quant à la mesure où elles devraient l’être.Selon l’article 278.1 du *Code criminel*, **dossier** s’entend de toute forme de document contenant des renseignements personnels pour lesquels il existe une attente raisonnable en matière de protection de la vie privée, notamment : le dossier médical, le dossier scolaire, le dossier tenu par les services d’aide à l’enfance ou les services sociaux, le dossier relatif aux antécédents professionnels et à l’adoption, le journal intime et le document contenant des renseignements personnels et protégé par une autre loi fédérale ou une loi provinciale. N’est pas visé par la présente définition le dossier qui est produit par un responsable de l’enquête ou de la poursuite relativement à l’infraction qui fait l’objet de la procédure.Selon l’article 278.1 du *Code criminel*, **dossier thérapeutique** s’entend de toute forme de document, quel qu’en soit le contenu, créé dans le cadre d’un traitement psychiatrique, d’une thérapie ou de services de consultation fournis par un professionnel de la santé qui est autorisé par le droit d’une province ou d’un État étranger à fournir ce traitement, cette thérapie ou ces services.Fait le  ...  jour de  ...  en l’an de grâce  ... , à  ...  .Juge, Greffier du tribunal, Juge de la Cour provinciale ou Juge de paix(*Sceau, s’il est requis*)
 
 <details>
 <summary>Historical Note</summary>
 
 - 1997, ch. 30, art. 3
+- 2026, ch. 19, art. 84
 
 </details>
 
@@ -42224,7 +44667,7 @@ Canada,Province de  ... ,(*circonscription territoriale*).Aux agents de la paix 
 
 ## FORMULE 23  Mandat de dépôt pour omission de fournir un engagement de ne pas troubler l’ordre public
 
-(articles 810 et 810.1)
+(articles 83.3, 810, 810.01, 810.011, 810.03, 810.1 et 810.2)
 
 Canada,Province de  ... ,(*circonscription territoriale*).Aux agents de la paix de (*circonscription territoriale*) et au gardien de (*prison*), à  ...  :Attendu qu’il a été ordonné à A.B., ci-après appelé le prévenu, de contracter un engagement de ne pas troubler l’ordre public et d’observer une bonne conduite et qu’il a (refusé ou omis) de contracter un engagement en conséquence;Il vous est par les présentes ordonné, au nom de Sa Majesté, d’appréhender le prévenu et de le conduire sûrement à (*prison*), à  ... , et de le remettre au gardien de la prison, avec l’ordre suivant :Il vous est par les présentes ordonné, à vous ledit gardien, de recevoir le prévenu sous votre garde dans ladite prison et de l’y enfermer jusqu’à ce qu’il contracte un engagement susdit ou qu’il en soit libéré selon le cours régulier de la loi.Fait le  ...  jour de  ...  en l’an de grâce  ... , à  ...  .____________(*Sceau, s’il est requis*)
 
@@ -42232,6 +44675,7 @@ Canada,Province de  ... ,(*circonscription territoriale*).Aux agents de la paix 
 <summary>Historical Note</summary>
 
 - L.R. (1985), ch. C-46, formule 23; L.R. (1985), ch. 27 (1^er^ suppl.), art. 184 et 203; 1993, ch. 45, art. 12
+- 2026, ch. 19, art. 85
 
 </details>
 
@@ -42320,6 +44764,20 @@ Canada,Province de  ... ,(*circonscription territoriale*).Attendu que le présen
 </details>
 
 
+## FORMULE 29.1  Visa du mandat — Témoin
+
+(paragraphe 705(4))
+
+Canada,Province de  ... ,(*circonscription territoriale*).Attendu que le présent mandat est décerné en vertu des paragraphes 705(1) ou (2) du *Code criminel* à l’égard d’un témoin qui a été assigné à comparaître pour témoigner dans des procédures ou qui a pris l’engagement de se présenter pour témoigner dans des procédures, j’autorise par les présentes la mise en liberté de cette personne, au titre des paragraphes 705(4) ou (5) de cette loi.Le présent visa est assorti des conditions suivantes : (*préciser les conditions*).Fait le (*date*) ... , à (*lieu*) ...(*Signature du juge, du juge de paix ou du juge de la cour provinciale*)  ...
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 11, art. 55
+
+</details>
+
+
 ## FORMULE 30  Ordre d’amener un prévenu devant un juge de paix avant l’expiration de la période de renvoi
 
 (article 537)
@@ -42346,7 +44804,7 @@ Canada,Province de  ... ,(*circonscription territoriale*).Les présentes sont le
 
 (articles 2, 462.34, 490.9, 550, 683, 706, 707, 779, 810, 810.01, 810.03, 810.1, 810.2, 817 et 832)
 
-Canada,Province de  ...(*circonscription territoriale*).1*Identification*Nom de famille :  ...  Prénom(s) :  ...Date de naissance :  ...Adresse du lieu de résidence :  ...Numéro(s) de téléphone :  ...  (*principal*)  ...  (*autre*)Autres coordonnées (*s’il y a lieu*) :  ...Emploi ou occupation (*s’il y a lieu*) :  ...Nom et coordonnées de l’employeur (*s’il y a lieu*) :  ...2*Engagement monétaire ou dépôt*Aux termes de (du)  ...  (*disposition*) du *Code criminel*, j’accepte de (*m’engager à verser / déposer*) au tribunal la somme de  ... $, ou autre valeur décrite ici :  ... .Je comprends qu’à défaut de respecter les conditions figurant ci-dessous cette somme ou cette autre valeur pourrait être confisquée.3*Conditions*(*Énumérer les conditions imposées par le tribunal et indiquer la durée de chaque condition*.)...4*Modifications*Je comprends que je peux demander à un juge ou à un juge de paix l’annulation ou la modification d’une condition de la présente formule.5*Période de validité*Je comprends que les conditions de la présente formule demeurent en vigueur jusqu’à ce qu’elles soient annulées ou modifiées ou jusqu’à ce que je sois élargi, condamné ou autrement détenu par le tribunal (articles 763 et 764 du *Code Criminel*).6*Signatures*PERSONNE CONTRACTANT L’ENGAGEMENT :Je comprends le contenu de la présente formule et j’accepte de me conformer aux conditions mentionnées ci-dessus.Signé le  ... (*date*), à  ... (*lieu*)....(*Signature de la personne*)...(*Nom en caractères d’imprimerie*)CAUTION (*s’il y a lieu*) :Je comprends mon rôle et mes responsabilités aux termes du présent engagement et je consens à agir à titre de caution.J’accepte de (*m’engager à verser / déposer*) au tribunal la somme de  ...  $.Je comprends que le défaut de la personne contractant l’engagement de respecter les conditions de l’engagement pourrait entraîner la confiscation de la somme engagée ou déposée à titre de caution.Déclaration de la caution (*s’il y a lieu*)□Déclaration de la caution annexée (article 515.1 du *Code criminel*)□Exemption de produire une déclaration de la caution (paragraphe 515.1(2) du *Code criminel*)Signé le  ...  (*date*), à  ...  (*lieu*)....(*Signature de la caution*)...(*Nom en caractères d’imprimerie*)JUGE, JUGE DE LA COUR PROVINCIALE, JUGE DE PAIX OU GREFFIER DU TRIBUNAL :Signé le  ...  (*date*), à ...  (*lieu*)....(*Signature du juge, du juge de la cour provinciale, du juge de paix ou du greffier du tribunal*)...(*Nom en caractères d’imprimerie*)*Liste de conditions*a)Avoir une caution (articles 462.34, 490.9, 550, 779, 810, 817 et 832 du *Code criminel*);b)Ne pas troubler l’ordre public et observer une bonne conduite (articles 83.3, 810, 810.01, 810.03, 810.1 et 810.2 du *Code criminel*);c)S’abstenir de posséder une arme à feu, une arbalète, une arme prohibée, une arme à autorisation restreinte, un dispositif prohibé, une pièce d’arme à feu, des munitions, des munitions prohibées ou des substances explosives et remettre de tels objets qui sont en votre possession, ainsi que les autorisations, permis et certificats d’enregistrement et tout autre document vous permettant d’acquérir ou de posséder des armes à feu (articles 83.3, 810, 810.01, 810.03, 810.1 et 810.2 du *Code criminel*);d)Participer à un programme de traitement (articles 810.01, 810.03, 810.1 et 810.2 du *Code criminel*);e)Porter un dispositif de surveillance à distance (*si le procureur général en fait la demande*) (articles 810.01, 810.1 et 810.2 du *Code criminel*);e.1)Porter un dispositif de surveillance à distance (*si le procureur général a consenti à cette condition*) (article 810.03 du *Code criminel*);e.2)Sauf en conformité avec les conditions prévues que le juge estime nécessaires, de s’abstenir de communiquer, directement ou indirectement, avec son enfant ou avec son partenaire intime ou l’enfant, le parent ou tout proche de celui-ci (article 810.03 du *Code criminel*);f)Rester dans une région donnée, sauf permission écrite du juge (articles 810.01, 810.03 et 810.2 du *Code criminel*);f.1)S’abstenir d’aller dans un lieu précisé, ou de se trouver dans un certain rayon de celui-ci, sauf en conformité avec les conditions prévues et que le juge estime nécessaires (article 810.03 du *Code criminel*);g)Regagner sa résidence et y rester aux moments précisés (articles 810.01, 810.1 et 810.2 du *Code criminel*);h)S’abstenir de consommer des drogues, sauf sur ordonnance médicale (articles 810.01, 810.03, 810.1 et 810.2 du *Code criminel*);i)S’abstenir de consommer de l’alcool ou d’autres substances intoxicantes, sauf sur ordonnance médicale (articles 810.01, 810.03, 810.1 et 810.2 du *Code criminel*);j)Ne pas avoir de contacts — notamment communiquer par quelque moyen que ce soit — avec des personnes âgées de moins de seize ans, à moins de le faire sous la supervision d’une personne que le juge estime convenir en l’occurrence (article 810.1 du *Code criminel*);k)Ne pas utiliser Internet ou tout autre réseau numérique, à moins de le faire en conformité avec les conditions imposées par le juge (article 810.1 du *Code criminel*);l)Ne pas se trouver dans un parc public ou une zone publique où l’on peut se baigner, s’il s’y trouve des personnes âgées de moins de seize ans ou s’il est raisonnable de s’attendre à ce qu’il s’y en trouve, ou dans une garderie, une cour d’école ou un terrain de jeu (article 810.1 du *Code criminel*);m)Comparaître, personnellement ou par l’intermédiaire de son avocat, devant la cour d’appel lors des séances au cours desquelles l’appel doit être entendu (articles 817 et 832 du *Code criminel*);n)Être présent au tribunal lorsque tenu de le faire (articles 550, 706 et 707 du *Code criminel*);o)Dans le cas où un mandat a été délivré en vertu de l’article 462.32 du *Code criminel* ou une ordonnance de blocage a été rendue en vertu du paragraphe 462.33(3) de cette loi à l’égard de certains biens (*insérer une description des biens et indiquer leur emplacement*), s’abstenir de faire quoi que ce soit qui aurait comme conséquence, directe ou indirecte, la disparition des biens visés, une diminution de leur valeur ou leur dissipation de telle façon qu’une ordonnance de confiscation ne pourrait plus être rendue à leur égard en vertu des articles 462.37 ou 462.38 de cette loi ou d’une autre disposition de cette loi ou en vertu d’une autre loi fédérale (article 462.34 du *Code criminel*);p)Accepter de poursuivre le bref de certiorari, à ses propres frais, sans retard volontaire, et, s’il en est requis, de payer la personne en faveur de qui la condamnation, l’ordonnance ou autre procédure est confirmée, tous ses frais et dépens à taxer selon la pratique du tribunal devant lequel la condamnation, l’ordonnance ou la procédure est confirmée (article 779 du *Code criminel*);q)Toute autre condition raisonnable, notamment :–se présenter au moment indiqué à l’agent de la paix ou autre personne désignés;–rester dans les limites de la juridiction territoriale désignée;–aviser l’agent de la paix ou autre personne désignés de tout changement d’adresse, d’emploi ou d’occupation;–s’abstenir de communiquer, directement ou indirectement, avec la victime, le témoin ou toute autre personne désignée, sauf en conformité avec les conditions précisées par le juge, le juge de la cour provinciale ou le juge de paix;–déposer tous ses passeports selon ce qu’ordonne le juge, le juge de la cour provinciale ou le juge de paix.
+Canada,Province de  ...(*circonscription territoriale*).1*Identification*Nom de famille :  ...  Prénom(s) :  ...Date de naissance :  ...Adresse du lieu de résidence :  ...Numéro(s) de téléphone :  ...  (*principal*)  ...  (*autre*)Autres coordonnées (*s’il y a lieu*) :  ...Emploi ou occupation (*s’il y a lieu*) :  ...Nom et coordonnées de l’employeur (*s’il y a lieu*) :  ...2*Engagement monétaire ou dépôt*Aux termes de (du)  ...  (*disposition*) du *Code criminel*, j’accepte de (*m’engager à verser / déposer*) au tribunal la somme de  ... $, ou autre valeur décrite ici :  ... .Je comprends qu’à défaut de respecter les conditions figurant ci-dessous cette somme ou cette autre valeur pourrait être confisquée.3*Conditions*(*Énumérer les conditions imposées par le tribunal et indiquer la durée de chaque condition*.)...4*Modifications*Je comprends que je peux demander à un juge ou à un juge de paix l’annulation ou la modification d’une condition de la présente formule.5*Période de validité*Je comprends que les conditions de la présente formule demeurent en vigueur jusqu’à ce qu’elles soient annulées ou modifiées ou jusqu’à ce que je sois élargi, condamné ou autrement détenu par le tribunal (articles 763 et 764 du *Code Criminel*).6*Signatures*PERSONNE CONTRACTANT L’ENGAGEMENT :Je comprends le contenu de la présente formule et j’accepte de me conformer aux conditions mentionnées ci-dessus.Signé le  ... (*date*), à  ... (*lieu*)....(*Signature de la personne*)...(*Nom en caractères d’imprimerie*)CAUTION (*s’il y a lieu*) :Je comprends mon rôle et mes responsabilités aux termes du présent engagement et je consens à agir à titre de caution.J’accepte de (*m’engager à verser / déposer*) au tribunal la somme de  ...  $.Je comprends que le défaut de la personne contractant l’engagement de respecter les conditions de l’engagement pourrait entraîner la confiscation de la somme engagée ou déposée à titre de caution.Déclaration de la caution (*s’il y a lieu*)□Déclaration de la caution annexée (article 515.1 du *Code criminel*)□Exemption de produire une déclaration de la caution (paragraphe 515.1(2) du *Code criminel*)Signé le  ...  (*date*), à  ...  (*lieu*)....(*Signature de la caution*)...(*Nom en caractères d’imprimerie*)JUGE, JUGE DE LA COUR PROVINCIALE, JUGE DE PAIX OU GREFFIER DU TRIBUNAL :Signé le  ...  (*date*), à ...  (*lieu*)....(*Signature du juge, du juge de la cour provinciale, du juge de paix ou du greffier du tribunal*)...(*Nom en caractères d’imprimerie*)*Liste de conditions*a)Avoir une caution (articles 462.34, 490.9, 550, 779, 810, 817 et 832 du *Code criminel*);b)Ne pas troubler l’ordre public et observer une bonne conduite (articles 83.3, 810, 810.01, 810.03, 810.1 et 810.2 du *Code criminel*);c)S’abstenir de posséder une arme à feu, une arbalète, une arme prohibée, une arme à autorisation restreinte, un dispositif prohibé, une pièce d’arme à feu, des munitions, des munitions prohibées ou des substances explosives et remettre de tels objets qui sont en votre possession, ainsi que les autorisations, permis et certificats d’enregistrement et tout autre document vous permettant d’acquérir ou de posséder des armes à feu (articles 83.3, 810, 810.01, 810.03, 810.1 et 810.2 du *Code criminel*);d)Participer à un programme de traitement (articles 810.01, 810.03, 810.1 et 810.2 du *Code criminel*);e)Porter un dispositif de surveillance à distance (*si le procureur général en fait la demande*) (articles 810.01, 810.1 et 810.2 du *Code criminel*);e.1)Porter un dispositif de surveillance à distance (*si le procureur général a consenti à cette condition*) (article 810.03 du *Code criminel*);e.2)Sauf en conformité avec les conditions prévues que le juge de paix estime nécessaires, de s’abstenir de communiquer, directement ou indirectement, avec son enfant ou avec son partenaire intime ou l’enfant, le parent ou tout proche de celui-ci (article 810.03 du *Code criminel*);f)Rester dans une région donnée, sauf permission écrite du juge ou du juge de paix (articles 810.01, 810.03 et 810.2 du *Code criminel*);f.1)S’abstenir d’aller dans un lieu précisé, ou de se trouver dans un certain rayon de celui-ci, sauf en conformité avec les conditions prévues que le juge de paix estime nécessaires (article 810.03 du *Code criminel*);g)Regagner sa résidence et y rester aux moments précisés (articles 810.01, 810.1 et 810.2 du *Code criminel*);h)S’abstenir de consommer des drogues, sauf sur ordonnance médicale (articles 810.01, 810.03, 810.1 et 810.2 du *Code criminel*);i)S’abstenir de consommer de l’alcool ou d’autres substances intoxicantes, sauf sur ordonnance médicale (articles 810.01, 810.03, 810.1 et 810.2 du *Code criminel*);j)Ne pas avoir de contacts — notamment communiquer par quelque moyen que ce soit — avec des personnes âgées de moins de dix-huit ans, à moins de le faire sous la supervision d’une personne que le juge estime convenir en l’occurrence (article 810.1 du *Code criminel*);k)Ne pas utiliser Internet ou tout autre réseau numérique, à moins de le faire en conformité avec les conditions imposées par le juge (article 810.1 du *Code criminel*);l)Ne pas se trouver dans un parc public ou une zone publique où l’on peut se baigner, s’il s’y trouve des personnes âgées de moins de dix-huit ans ou s’il est raisonnable de s’attendre à ce qu’il s’y en trouve, ou dans une garderie, une cour d’école ou un terrain de jeu (article 810.1 du *Code criminel*);m)Comparaître, personnellement ou par l’intermédiaire de son avocat, devant la cour d’appel lors des séances au cours desquelles l’appel doit être entendu (articles 817 et 832 du *Code criminel*);n)Être présent au tribunal lorsque tenu de le faire (articles 550, 706 et 707 du *Code criminel*);o)Dans le cas où un mandat a été délivré en vertu de l’article 462.32 du *Code criminel* ou une ordonnance de blocage a été rendue en vertu du paragraphe 462.33(3) de cette loi à l’égard de certains biens (*insérer une description des biens et indiquer leur emplacement*), s’abstenir de faire quoi que ce soit qui aurait comme conséquence, directe ou indirecte, la disparition des biens visés, une diminution de leur valeur ou leur dissipation de telle façon qu’une ordonnance de confiscation ne pourrait plus être rendue à leur égard en vertu des articles 462.37 ou 462.38 de cette loi ou d’une autre disposition de cette loi ou en vertu d’une autre loi fédérale (article 462.34 du *Code criminel*);p)Accepter de poursuivre le bref de certiorari, à ses propres frais, sans retard volontaire, et, s’il en est requis, de payer la personne en faveur de qui la condamnation, l’ordonnance ou autre procédure est confirmée, tous ses frais et dépens à taxer selon la pratique du tribunal devant lequel la condamnation, l’ordonnance ou la procédure est confirmée (article 779 du *Code criminel*);q)Toute autre condition raisonnable, notamment :–se présenter au moment indiqué à l’agent de la paix ou autre personne désignés;–rester dans les limites de la juridiction territoriale désignée;–aviser l’agent de la paix ou autre personne désignés de tout changement d’adresse, d’emploi ou d’occupation;–s’abstenir de communiquer, directement ou indirectement, avec la victime, le témoin ou toute autre personne désignée, sauf en conformité avec les conditions précisées par le juge, le juge de la cour provinciale ou le juge de paix;–déposer tous ses passeports selon ce qu’ordonne le juge, le juge de la cour provinciale ou le juge de paix.
 
 <details>
 <summary>Historical Note</summary>
@@ -42357,6 +44815,7 @@ Canada,Province de  ...(*circonscription territoriale*).1*Identification*Nom de 
 - 2023, ch. 32, art. 13.12
 - 2024, ch. 22, art. 6
 - 2024, ch. 22, art. 11
+- 2026, ch. 19, art. 86
 
 </details>
 
@@ -43275,6 +45734,186 @@ Les dispositions du *Code criminel* édictées par les articles 41 et 42 s’app
 
 (3) Il est entendu que les dispositions du *Code criminel* édictées par les articles 10, 34 à 36, 38 et 39 s’appliquent également à l’égard de toute affaire ou procédure qui est en cours à la date d’entrée en vigueur de ces articles.
 
+### — 2026, ch. 12, art. 15
+
+### 15 Détermination de la peine — homicide involontaire coupable
+
+Le paragraphe 236(2) du *Code criminel* ne s’applique pas à l’égard d’une infraction commise avant le trentième jour suivant la date de sanction de la présente loi.
+
+### — 2026, ch. 12, art. 16
+
+### 16 Ordonnance de prolongation — paragraphe 490(2)
+
+Le paragraphe 490(2) du *Code criminel*, modifié par l’article 3, s’applique à l’égard de toute affaire ou procédure qui est en cours le trentième jour suivant la date de sanction de la présente loi.
+
+### — 2026, ch. 15, art. 11.1
+
+### 11.1 Précision — paragraphes 319(2) et (2.2)
+
+(1) Il est entendu que les paragraphes 319(2) et (2.2) du *Code criminel* n’ont pas pour effet d’interdire à une personne de communiquer une déclaration sur une question d’intérêt public, y compris une déclaration de nature éducationnelle, religieuse, politique ou scientifique faite dans le cadre d’une discussion, d’une publication ou d’un débat, si, ce faisant, elle ne fomente pas volontairement la haine contre un groupe identifiable.
+
+**Précision — paragraphe 319(2.1)**
+
+(2) Il est entendu que le paragraphe 319(2.1) du *Code criminel* n’a pas pour effet d’interdire à une personne de communiquer une déclaration sur une question d’intérêt public, y compris une déclaration de nature éducationnelle, religieuse, politique ou scientifique faite dans le cadre d’une discussion, d’une publication ou d’un débat, si, ce faisant, elle ne fomente pas volontairement l’antisémitisme en cautionnant, en niant ou en minimisant l’Holocauste.
+
+### — 2026, ch. 19, art. 87
+
+### 87 Peines minimales existantes
+
+Il est entendu que, à la suite de l’édiction de l’article 718.4 du *Code criminel*, les peines minimales prévues par cette loi ou toute autre loi fédérale sont opérantes.
+
+### — 2026, ch. 19, art. 96
+
+### 96 Définitions
+
+Les définitions qui suivent s’appliquent aux articles 97 à 118.
+
+**date de référence** Le trentième jour suivant la date de sanction de la présente loi. (**commencement day**)
+
+**Loi** Le *Code criminel*. (**Act**)
+
+### — 2026, ch. 19, art. 97
+
+### 97 Infraction relative aux infractions d’ordre sexuel impliquant des enfants
+
+Il est entendu que le paragraphe 7(4.1) de la Loi, édicté par l’article 3, ne s’applique qu’à l’égard des faits commis à la date de référence ou après cette date.
+
+### — 2026, ch. 19, art. 98, modifié par 2026, ch. 12, art. 18
+
+### 98 Détermination de la peine : homicide involontaire coupable
+
+Les alinéas 236(2)b) à d) de la Loi ne s’appliquent pas à l’égard d’une infraction commise avant la date de référence.
+
+### — 2026, ch. 19, art. 99
+
+### 99 Circonstance aggravante : harcèlement criminel
+
+Il est entendu que l’alinéa 264(4)a) de la Loi, édicté par le paragraphe 27(6), s’applique à l’égard de toute affaire ou procédure qui est en cours à la date de référence.
+
+### — 2026, ch. 19, art. 100
+
+### 100 Communication et admissibilité
+
+Les paragraphes 276(1) et (2) de la Loi, modifiés par l’article 31, les articles 276.01 à 276.13 de la Loi, édictés par l’article 32, et les articles 278.1 à 278.38 de la Loi, édictés par l’article 34, ne s’appliquent qu’à l’égard d’une infraction pour laquelle une accusation est portée à la date de référence ou après cette date.
+
+### — 2026, ch. 19, art. 101
+
+### 101 Circonstance aggravante : extorsion
+
+Il est entendu que le paragraphe 346(1.4) de la Loi s’applique à l’égard de toute affaire ou procédure qui est en cours à la date de référence.
+
+### — 2026, ch. 19, art. 102
+
+### 102 Mesures visant à faciliter le témoignage
+
+Il est entendu que les articles 486.1, 486.2 et 486.3 de la Loi, modifiés respectivement par les articles 38, 39 et 40, s’appliquent à l’égard de toute affaire ou procédure qui est en cours à la date de référence.
+
+### — 2026, ch. 19, art. 103
+
+### 103 Exception à l’article 489.1
+
+Le paragraphe 489.1(4) de la Loi s’applique à l’égard de toute affaire ou procédure qui est en cours à la date de référence.
+
+### — 2026, ch. 19, art. 105
+
+### 105 Partie XV.1
+
+Il est entendu que la partie XV.1 de la Loi ne s’applique qu’à l’égard des infractions commises à la date de référence ou après cette date.
+
+### — 2026, ch. 19, art. 106
+
+### 106 Non-application de l’article 507.1
+
+Le paragraphe 507.1(9) de la Loi, édicté par l’article 47, s’applique à l’égard de toute affaire ou procédure qui est en cours à la date de référence.
+
+### — 2026, ch. 19, art. 107
+
+### 107 Mise en liberté provisoire par voie judiciaire
+
+Il est entendu que les alinéas 515(3)a) et b), (4.1)a), (4.3)c) et (6)b.1) et b.2) de la Loi, interprétés à la lumière de l’article 3.01 de la Loi, s’appliquent à l’égard de toute affaire ou procédure qui est en cours à la date de référence.
+
+### — 2026, ch. 19, art. 108
+
+### 108 Ajournement
+
+Il est entendu que les paragraphes 537(1.001), 571(2), 645(3.1), 803(1.1) et 824(2) de la Loi s’appliquent à l’égard de toute affaire ou procédure qui est en cours à la date de référence.
+
+### — 2026, ch. 19, art. 109
+
+### 109 Article 657.4
+
+Il est entendu que l’article 657.4 de la Loi s’applique à l’égard de toute affaire ou procédure qui est en cours à la date de référence.
+
+### — 2026, ch. 19, art. 110
+
+### 110 Révocation ou modification de l’ordonnance de non-publication
+
+L’article 672.5011 de la Loi s’applique à l’égard des ordonnances rendues en vertu de l’article 672.501 de la Loi avant la date de référence.
+
+### — 2026, ch. 19, art. 111
+
+### 111 Mesures de rechange
+
+(1) Tout recours à des mesures de rechange à l’égard d’une personne à qui est imputée une infraction, en application de l’un des articles 717 à 717.4 de la Loi, dans leur version antérieure à la date de référence, est réputé être, à compter de cette date, un recours à des **mesures de rechange**, au sens de l’article 715.44 de la Loi.
+
+**Application**
+
+(2) Les dispositions édictées par les articles 59, 64 et 65 s’appliquent à l’égard de toute affaire ou procédure qui est en cours à la date de référence.
+
+### — 2026, ch. 19, art. 112
+
+### 112 Déclarations de la victime et de la collectivité
+
+Il est entendu que les articles 722 et 722.2 de la Loi, modifiés respectivement par les articles 66 et 67, s’appliquent à l’égard de toute affaire ou procédure qui est en cours à la date de référence.
+
+### — 2026, ch. 19, art. 113
+
+### 113 Mention : violence contre un partenaire intime
+
+Il est entendu que l’article 726.21 de la Loi s’applique à l’égard de toute affaire ou procédure qui est en cours à la date de référence.
+
+### — 2026, ch. 19, art. 114
+
+### 114 Ordonnance de non-communication
+
+Il est entendu que l’article 729.2 de la Loi ne s’applique que relativement à des infractions commises à la date de référence ou après celle-ci.
+
+### — 2026, ch. 19, art. 115
+
+### 115 Ordonnance de dédommagement
+
+Il est entendu que l’article 740.1 de la Loi ne s’applique qu’aux ordonnances visées aux articles 732.1 ou 742.3 de la Loi, dans leur version à la date de référence, relativement à des infractions commises à cette date ou après celle-ci.
+
+### — 2026, ch. 19, art. 116
+
+### 116 Obligation du poursuivant d’aviser le tribunal
+
+L’article 752.01 de la Loi, édicté par l’article 77, ne s’applique qu’à l’égard des infractions commises à la date de référence ou après celle-ci.
+
+### — 2026, ch. 19, art. 117
+
+### 117 Engagements : article 810.03
+
+L’article 810.03 de la Loi, modifié par l’article 81, s’applique à l’égard de toute affaire ou procédure qui est en cours à la date de référence.
+
+### — 2026, ch. 19, art. 118
+
+### 118 Engagement : article 810.1
+
+L’article 810.1 de la Loi, modifié par l’article 82, s’applique à l’égard de toute affaire ou procédure qui est en cours à la date de référence.
+
+### — 2026, ch. 19, art. 118.1
+
+### 118.1 Examen par le Sénat et la Chambre des communes
+
+Cinq ans après la date de sanction de la présente loi, ou aussitôt que possible après cette date, le comité soit du Sénat, soit de la Chambre des communes, soit mixte, que le Sénat, la Chambre des communes ou le Sénat et la Chambre des communes, selon le cas, désignent ou constituent à cette fin, commence un examen approfondi de l’article 264.01 du *Code criminel* et de son application. L’examen considère, entre autres, la criminalisation d’un comportement contrôlant ou coercitif dans les relations autres que les relations entre partenaires intimes.
+
+### — 2026, ch. 19, art. 119
+
+### 119 Examen par le Sénat et la Chambre des communes
+
+Cinq ans après la date d’entrée en vigueur de la partie XV.1 du *Code criminel*, ou aussitôt que possible après cette date, le comité soit du Sénat, soit de la Chambre des communes, soit mixte, que le Sénat, la Chambre des communes ou le Sénat et la Chambre des communes, selon le cas, désignent ou constituent à cette fin commence un examen approfondi des dispositions de cette partie et de son application.
+
 
 ## MODIFICATIONS NON EN VIGUEUR
 
@@ -43412,626 +46051,6 @@ Le consentement donné au titre des articles 9 ou 11 est irrévocable.
 
 Il est entendu que le rejet par le ministre d’une demande présentée en vertu de l’ancien régime n’empêche pas la présentation d’une demande en vertu du nouveau régime.
 
-### — 2026, ch. 11, art. 2
-
-### 2
-
-(1) L’alinéa c) de la définition de **cour supérieure de juridiction criminelle**, à l’article 2 du *Code criminel*, est remplacé par ce qui suit :
-
-(2) L’alinéa e) de la définition de **cour supérieure de juridiction criminelle**, à l’article 2 de la même loi, est remplacé par ce qui suit :
-
-### — 2026, ch. 11, art. 3
-
-### 3
-
-Les alinéas d) et e) de la définition de **cour supérieure**, au paragraphe 84(1) de la même loi, sont remplacés par ce qui suit :
-
-### — 2026, ch. 11, art. 4
-
-### 4
-
-L’alinéa 145(5)b) de la même loi est remplacé par ce qui suit :
-
-### — 2026, ch. 11, art. 5
-
-### 5
-
-Les alinéas c) et d) de la définition de **tribunal**, au paragraphe 164(8) de la même loi, sont remplacés par ce qui suit :
-
-### — 2026, ch. 11, art. 6
-
-### 6
-
-(1) L’alinéa 188(4)c) de la même loi est remplacé par ce qui suit :
-
-(2) L’alinéa 188(4)e) de la même loi est abrogé.
-
-### — 2026, ch. 11, art. 6.1
-
-### 6.1
-
-(1) Le paragraphe 269.01(1) de la même loi est remplacé par ce qui suit :
-
-(2) La définition de **conducteur de véhicule de transport en commun**, au paragraphe 269.01(2) de la même loi, est remplacée par ce qui suit :
-
-### — 2026, ch. 11, art. 7
-
-### 7
-
-Les alinéas c) et d) de la définition de **tribunal**, au paragraphe 320(8) de la même loi, sont remplacés par ce qui suit :
-
-### — 2026, ch. 11, art. 8
-
-### 8
-
-Le paragraphe 320.24(4) de la même loi est remplacé par ce qui suit :
-
-### — 2026, ch. 11, art. 9
-
-### 9
-
-La même loi est modifiée par adjonction, après l’article 333.1, de ce qui suit :
-
-### — 2026, ch. 11, art. 10
-
-### 10
-
-La même loi est modifiée par adjonction, après l’article 334, de ce qui suit :
-
-### — 2026, ch. 11, art. 11
-
-### 11
-
-La même loi est modifiée par adjonction, après l’article 346, de ce qui suit :
-
-### — 2026, ch. 11, art. 11.1
-
-### 11.1
-
-L’alinéa 485.2(7)c) de la même loi est remplacé par ce qui suit :
-
-### — 2026, ch. 11, art. 12
-
-### 12
-
-L’intertitre précédant l’article 493 de la version française de la même loi est remplacé par ce qui suit :
-
-### — 2026, ch. 11, art. 13
-
-### 13
-
-La même loi est modifiée par adjonction, après l’article 493, de ce qui suit :
-
-### — 2026, ch. 11, art. 14
-
-### 14
-
-La même loi est modifiée par adjonction, après l’article 493.1, de ce qui suit :
-
-### — 2026, ch. 11, art. 15
-
-### 15
-
-L’article 495.1 de la même loi est remplacé par ce qui suit :
-
-### — 2026, ch. 11, art. 15.1
-
-### 15.1
-
-Le paragraphe 500(2) de la même loi est remplacé par ce qui suit :
-
-### — 2026, ch. 11, art. 15.2
-
-### 15.2
-
-L’alinéa 501(1)c) de la même loi est remplacé par ce qui suit :
-
-### — 2026, ch. 11, art. 16
-
-### 16
-
-Le paragraphe 502(2) de la même loi est remplacé par ce qui suit :
-
-### — 2026, ch. 11, art. 17
-
-### 17
-
-Le passage du paragraphe 503(1) de la même loi précédant l’alinéa a) est remplacé par ce qui suit :
-
-### — 2026, ch. 11, art. 18
-
-### 18
-
-Le paragraphe 507(1) de la même loi est modifié par adjonction, après l’alinéa a), de ce qui suit :
-
-### — 2026, ch. 11, art. 19
-
-### 19
-
-L’alinéa 507.1(3)a) de la même loi est remplacé par ce qui suit :
-
-### — 2026, ch. 11, art. 20
-
-### 20
-
-(1) Le paragraphe 508(1) de la même loi est modifié par adjonction, après l’alinéa a), de ce qui suit :
-
-(2) L’alinéa 508(1)b) de la même loi est modifié par adjonction, après le sous-alinéa (ii), de ce qui suit :
-
-### — 2026, ch. 11, art. 20.1
-
-### 20.1
-
-Le paragraphe 509(4) de la même loi est remplacé par ce qui suit :
-
-### — 2026, ch. 11, art. 21
-
-### 21
-
-L’article 511 de la même loi est modifié par adjonction, après le paragraphe (2), de ce qui suit :
-
-### — 2026, ch. 11, art. 22
-
-### 22
-
-L’article 512.3 de la même loi est remplacé par ce qui suit :
-
-### — 2026, ch. 11, art. 23
-
-### 23
-
-(1) L’article 515 de la même loi est modifié par adjonction, après le paragraphe (2.03), de ce qui suit :
-
-(1.1) L’article 515 de la même loi est modifié par adjonction, après le paragraphe (2.1), de ce qui suit :
-
-(2) Le paragraphe 515(3) de la même loi est modifié par adjonction, après l’alinéa a), de ce qui suit :
-
-(3) Le paragraphe 515(4.1) de la même loi est remplacé par ce qui suit :
-
-(4) Le paragraphe 515(4.3) de la même loi est modifié par adjonction, après l’alinéa a), de ce qui suit :
-
-(5) L’alinéa 515(4.3)b) de la même loi est modifié par remplacement de « 264 » par « 264, 346 ».
-
-(6) L’article 515 de la même loi est modifié par adjonction, après le paragraphe (4.3), de ce qui suit :
-
-(7) Le passage du paragraphe 515(6) de la même loi précédant l’alinéa a) est remplacé par ce qui suit :
-
-(8) Le sous-alinéa 515(6)a)(iv) de la version anglaise de la même loi est remplacé par ce qui suit :
-
-(9) L’alinéa 515(6)a) de la même loi est modifié par adjonction, après le sous-alinéa (viii), de ce qui suit :
-
-(10) L’alinéa 515(6)b.2) de la même loi est remplacé par ce qui suit :
-
-(11) L’alinéa 515(10)c) de la même loi est modifié par adjonction, après le sous-alinéa (iv), de ce qui suit :
-
-### — 2026, ch. 11, art. 24
-
-### 24
-
-L’article 516 de la même loi est remplacé par ce qui suit :
-
-### — 2026, ch. 11, art. 25
-
-### 25
-
-(1) Le paragraphe 520(1) de la même loi est remplacé par ce qui suit :
-
-(2) L’alinéa 520(7)e) de la même loi est remplacé par ce qui suit :
-
-(3) Le paragraphe 520(8) de la même loi est remplacé par ce qui suit :
-
-### — 2026, ch. 11, art. 26
-
-### 26
-
-(1) Le paragraphe 521(1) de la même loi est remplacé par ce qui suit :
-
-(2) L’alinéa 521(8)e) de la même loi est remplacé par ce qui suit :
-
-(3) Le paragraphe 521(9) de la même loi est remplacé par ce qui suit :
-
-### — 2026, ch. 11, art. 27
-
-### 27
-
-(1) Le paragraphe 522(2) de la même loi est remplacé par ce qui suit :
-
-(2) L’article 522 de la même loi est modifié par adjonction, après le paragraphe (3), de ce qui suit :
-
-### — 2026, ch. 11, art. 28
-
-### 28
-
-(1) Le paragraphe 523(1) de la même loi est remplacé par ce qui suit :
-
-(2) L’alinéa 523(2)a) de la même loi est remplacé par ce qui suit :
-
-(3) L’alinéa 523(2)c) de la même loi est remplacé par ce qui suit :
-
-(4) L’article 523 de la même loi est modifié par adjonction, après le paragraphe (2), de ce qui suit :
-
-### — 2026, ch. 11, art. 29
-
-### 29
-
-(1) L’alinéa 524(2)b) de la même loi est remplacé par ce qui suit :
-
-(2) L’alinéa 524(3)b) de la même loi est remplacé par ce qui suit :
-
-(3) Le paragraphe 524(4) de la même loi est remplacé par ce qui suit :
-
-(4) L’article 524 de la même loi est modifié par adjonction, après le paragraphe (5), de ce qui suit :
-
-(5) L’article 524 de la même loi est modifié par adjonction, après le paragraphe (6), de ce qui suit :
-
-(6) Les paragraphes 524(9) et (10) de la même loi sont remplacés par ce qui suit :
-
-### — 2026, ch. 11, art. 30
-
-### 30
-
-(1) L’article 525 de la même loi est modifié par adjonction, après le paragraphe (4), de ce qui suit :
-
-(2) L’article 525 de la même loi est modifié par adjonction, après le paragraphe (5), de ce qui suit :
-
-### — 2026, ch. 11, art. 31
-
-### 31
-
-Le passage du paragraphe 527(5) de la version anglaise de la même loi précédant l’alinéa a) est remplacé par ce qui suit :
-
-### — 2026, ch. 11, art. 32
-
-### 32
-
-L’alinéa h.1) de la définition de **juge**, à l’article 552 de la même loi, est remplacé par ce qui suit :
-
-### — 2026, ch. 11, art. 33
-
-### 33
-
-Le sous-alinéa 561(1)b)(ii) de la version française de la même loi est remplacé par ce qui suit :
-
-### — 2026, ch. 11, art. 34
-
-### 34
-
-Le paragraphe 672.5(13) de la même loi est remplacé par ce qui suit :
-
-### — 2026, ch. 11, art. 34.1
-
-### 34.1
-
-Le passage du paragraphe 680(1) de la même loi précédant l’alinéa a) est remplacé par ce qui suit :
-
-### — 2026, ch. 11, art. 35
-
-### 35
-
-L’article 705 de la même loi est modifié par adjonction, après le paragraphe (3), de ce qui suit :
-
-### — 2026, ch. 11, art. 36
-
-### 36
-
-La même loi est modifiée par adjonction, après l’article 705, de ce qui suit :
-
-### — 2026, ch. 11, art. 37
-
-### 37
-
-Le paragraphe 708(2) de la même loi est remplacé par ce qui suit :
-
-### — 2026, ch. 11, art. 38
-
-### 38
-
-La même loi est modifiée par adjonction, après l’article 718.04, de ce qui suit :
-
-### — 2026, ch. 11, art. 39
-
-### 39
-
-(1) Le sous-alinéa 718.2a)(iii.2) de la même loi est remplacé par ce qui suit :
-
-(2) L’alinéa 718.2a) de la même loi est modifié par adjonction, après le sous-alinéa (vii), de ce qui suit :
-
-### — 2026, ch. 11, art. 40
-
-### 40
-
-L’alinéa 718.3(4)b) de la même loi est modifié par adjonction, après le sous-alinéa (iii), de ce qui suit :
-
-### — 2026, ch. 11, art. 41
-
-### 41
-
-L’article 734.5 de la même loi est modifié par adjonction, après l’alinéa b), de ce qui suit :
-
-### — 2026, ch. 11, art. 42
-
-### 42
-
-La même loi est modifiée par adjonction, après l’article 734.5, de ce qui suit :
-
-### — 2026, ch. 11, art. 43
-
-### 43
-
-(1) L’alinéa 742.1c) de la même loi est modifié par adjonction, après le sous-alinéa (ii), de ce qui suit :
-
-(2) L’article 742.1 de la même loi est modifié par adjonction, après l’alinéa c), de ce qui suit :
-
-### — 2026, ch. 11, art. 44
-
-### 44
-
-(1) L’alinéa 745.6(3)c) de la même loi est abrogé.
-
-(2) L’alinéa 745.6(3)e) de la même loi est remplacé par ce qui suit :
-
-### — 2026, ch. 11, art. 45
-
-### 45
-
-(1) L’alinéa 812(1)c) de la même loi est remplacé par ce qui suit :
-
-(2) L’alinéa 812(1)g) de la même loi est abrogé.
-
-### — 2026, ch. 11, art. 46
-
-### 46
-
-Dans la colonne II de l’annexe de la partie XXV de la même loi, la mention « La Section de première instance de la Cour suprême », figurant en regard de la mention « Terre-Neuve-et-Labrador » dans la colonne I, est remplacée par la mention « La Cour suprême ».
-
-### — 2026, ch. 11, art. 47
-
-### 47
-
-Le paragraphe de la formule 6 de la partie XXVIII de la même loi commençant par « Si vous ne vous conformez pas » et se terminant par « (paragraphe 524(4) du *Code criminel*). » est remplacé par ce qui suit :
-
-### — 2026, ch. 11, art. 48
-
-### 48
-
-Le paragraphe de la formule 6.2 de la partie XXVIII de la même loi commençant par « Si vous êtes en liberté provisoire » et se terminant par « (article 524 du *Code criminel*). » est remplacé par ce qui suit :
-
-### — 2026, ch. 11, art. 49
-
-### 49
-
-Les alinéas d) et e) de la formule 8 de la partie XXVIII de la même loi sont remplacés par ce qui suit :
-
-### — 2026, ch. 11, art. 50
-
-### 50
-
-Le paragraphe de l’article 6 de la formule 9 de la partie XXVIII de la même loi commençant par « Si vous ne vous conformez pas » et se terminant par « (paragraphe 524(4) du *Code criminel*). » est remplacé par ce qui suit :
-
-### — 2026, ch. 11, art. 51
-
-### 51
-
-(1) L’article 7 de la formule 10 de la partie XXVIII de la même loi est remplacé par ce qui suit :
-
-(2) Le paragraphe de l’article 9 de la formule 10 de la partie XXVIII de la même loi commençant par « Si vous ne vous conformez pas » et se terminant par « (paragraphe 524(4) du *Code criminel*). » est remplacé par ce qui suit :
-
-### — 2026, ch. 11, art. 52
-
-### 52
-
-La partie XXVIII de la même loi est modifiée par adjonction, après la formule 10, de ce qui suit :
-
-### — 2026, ch. 11, art. 53
-
-### 53
-
-Le paragraphe de l’article 8 de la formule 11 de la partie XXVIII de la même loi commençant par « Si vous ne vous conformez pas » et se terminant par « (paragraphe 524(4) du *Code criminel*). » est remplacé par ce qui suit :
-
-### — 2026, ch. 11, art. 54
-
-### 54
-
-La formule 12 de la partie XXVIII de la même loi est modifiée par adjonction, après l’article 7, de ce qui suit :
-
-### — 2026, ch. 11, art. 55
-
-### 55
-
-La partie XXVIII de la même loi est modifiée par adjonction, après la formule 29, de ce qui suit :
-
-### — 2026, ch. 12, art. 1
-
-### 1
-
-L’article 231 du *Code criminel* est modifié par adjonction, après le paragraphe (3), de ce qui suit :
-
-### — 2026, ch. 12, art. 1.1
-
-### 1.1
-
-L’article 236 de la même loi devient le paragraphe 236(1) et est modifié par adjonction de ce qui suit :
-
-### — 2026, ch. 12, art. 2
-
-### 2
-
-La même loi est modifiée par adjonction, après l’article 263, de ce qui suit :
-
-### — 2026, ch. 12, art. 3
-
-### 3
-
-Le passage du paragraphe 490(2) de la même loi précédant l’alinéa a) est remplacé par ce qui suit :
-
-### — 2026, ch. 12, art. 4
-
-### 4
-
-L’alinéa 515(6)b.1) de la même loi est remplacé par ce qui suit :
-
-### — 2026, ch. 12, art. 5
-
-### 5
-
-L’article 662 de la même loi est modifié par adjonction, après le paragraphe (5), de ce qui suit :
-
-### — 2026, ch. 12, art. 6
-
-### 6
-
-L’alinéa b) de la définition de **sentence**, **peine** ou **condamnation**, à l’article 673 de la même loi, est remplacé par ce qui suit :
-
-### — 2026, ch. 12, art. 7
-
-### 7
-
-(1) Le paragraphe 675(2) de la même loi est remplacé par ce qui suit :
-
-(2) Le paragraphe 675(2.2) de la même loi est remplacé par ce qui suit :
-
-### — 2026, ch. 12, art. 8
-
-### 8
-
-Le paragraphe 676(4) de la même loi est remplacé par ce qui suit :
-
-### — 2026, ch. 12, art. 9
-
-### 9
-
-Le paragraphe 718.3(8) de la même loi est abrogé.
-
-### — 2026, ch. 12, art. 10
-
-### 10
-
-La même loi est modifiée par adjonction, après l’article 726.1, de ce qui suit :
-
-### — 2026, ch. 12, art. 11
-
-### 11
-
-L’article 745 de la même loi est modifié par adjonction, après l’alinéa c), de ce qui suit :
-
-### — 2026, ch. 12, art. 12
-
-### 12
-
-(1) Le passage de l’article 745.1 de la même loi précédant l’alinéa a) est remplacé par ce qui suit :
-
-(2) L’alinéa 745.1c) de la même loi est remplacé par ce qui suit :
-
-### — 2026, ch. 12, art. 13
-
-### 13
-
-La même loi est modifiée par adjonction, après l’article 745.51, de ce qui suit :
-
-### — 2026, ch. 12, art. 14
-
-### 14
-
-Le passage de l’article 746 de la même loi précédant l’alinéa a) est remplacé par ce qui suit :
-
-### — 2026, ch. 12, art. 15
-
-### 15 Détermination de la peine — homicide involontaire coupable
-
-Le paragraphe 236(2) du *Code criminel* ne s’applique pas à l’égard d’une infraction commise avant le trentième jour suivant la date de sanction de la présente loi.
-
-### — 2026, ch. 12, art. 16
-
-### 16 Ordonnance de prolongation — paragraphe 490(2)
-
-Le paragraphe 490(2) du *Code criminel*, modifié par l’article 3, s’applique à l’égard de toute affaire ou procédure qui est en cours le trentième jour suivant la date de sanction de la présente loi.
-
-### — 2026, ch. 12, art. 17
-
-### 17 Dispositions de coordination avec le projet de loi C-16 — meurtre au premier degré
-
-(1) Le présent article s’applique en cas de sanction du projet de loi C-16, déposé au cours de la 1^re^ session de la 45^e^ législature et intitulé *Loi visant à protéger les victimes* (appelé « autre loi » au présent article).
-
-(2) Si l’article 25 de l’autre loi entre en vigueur avant l’article 1 de la présente loi, cet article 1 est abrogé.
-
-(3) Si l’article 1 de la présente loi entre en vigueur avant l’article 25 de l’autre loi, à la date d’entrée en vigueur de cet article 25, le paragraphe 231(3.1) du *Code criminel* est abrogé.
-
-(4) Si l’entrée en vigueur de l’article 25 de l’autre loi et celle de l’article 1 de la présente loi sont concomitantes, cet article 1 est réputé ne pas être entré en vigueur et est abrogé.
-
-### — 2026, ch. 15, art. 2
-
-### 2
-
-L’alinéa a) de la définition de **infraction**, à l’article 183 du *Code criminel*, est modifié par adjonction, après le sous-alinéa (lxxi.1), de ce qui suit :
-
-### — 2026, ch. 15, art. 3
-
-### 3
-
-Le paragraphe 318(3) de la même loi est remplacé par ce qui suit :
-
-### — 2026, ch. 15, art. 4
-
-### 4
-
-(1) L’article 319 de la même loi est modifié par adjonction, après le paragraphe (2.1), de ce qui suit :
-
-(1.1) L’alinéa 319(3)b) de la même loi est abrogé.
-
-(1.2) L’alinéa 319(3.1)b) de la même loi est abrogé.
-
-(2) Les paragraphes 319(4) à (6) de la même loi sont remplacés par ce qui suit :
-
-(3) Le paragraphe 319(7) de la même loi est modifié par adjonction, selon l’ordre alphabétique, de ce qui suit :
-
-### — 2026, ch. 15, art. 5
-
-### 5
-
-La même loi est modifiée par adjonction, après l’article 320.1, de ce qui suit :
-
-### — 2026, ch. 15, art. 6
-
-### 6
-
-La même loi est modifiée par adjonction, après l’article 423.2, de ce qui suit :
-
-### — 2026, ch. 15, art. 8
-
-### 8
-
-L’alinéa c) de la définition de **infraction secondaire**, à l’article 487.‍04 de la même loi, est modifié par adjonction, après le sous-alinéa (xi.01), de ce qui suit :
-
-### — 2026, ch. 15, art. 9, modifié par 2026, ch. 11, par. 83(3) et (5)
-
-### 9
-
-(1) Le paragraphe 515(4.1) de la même loi est modifié par adjonction, après l’alinéa g), de ce qui suit :
-
-(2) L’alinéa 515(4.3)b) de la même loi est remplacé par ce qui suit :
-
-### — 2026, ch. 15, art. 10
-
-### 10
-
-L’article 662 de la même loi est modifié par adjonction, après le paragraphe (6), de ce qui suit :
-
-### — 2026, ch. 15, art. 11
-
-### 11
-
-La même loi est modifiée par adjonction, après l’article 726.2, de ce qui suit :
-
-### — 2026, ch. 15, art. 11.1
-
-### 11.1 Précision — paragraphes 319(2) et (2.2)
-
-(1) Il est entendu que les paragraphes 319(2) et (2.2) du *Code criminel* n’ont pas pour effet d’interdire à une personne de communiquer une déclaration sur une question d’intérêt public, y compris une déclaration de nature éducationnelle, religieuse, politique ou scientifique faite dans le cadre d’une discussion, d’une publication ou d’un débat, si, ce faisant, elle ne fomente pas volontairement la haine contre un groupe identifiable.
-
-**Précision — paragraphe 319(2.1)**
-
-(2) Il est entendu que le paragraphe 319(2.1) du *Code criminel* n’a pas pour effet d’interdire à une personne de communiquer une déclaration sur une question d’intérêt public, y compris une déclaration de nature éducationnelle, religieuse, politique ou scientifique faite dans le cadre d’une discussion, d’une publication ou d’un débat, si, ce faisant, elle ne fomente pas volontairement l’antisémitisme en cautionnant, en niant ou en minimisant l’Holocauste.
-
 ### — 2026, ch. 16, art. 48
 
 ### 48
@@ -44084,25 +46103,11 @@ Le paragraphe 490.06(2) de la même loi est remplacé par ce qui suit :
 
 À l’article 5 de la formule 52 de la partie XXVIII de la même loi « grand prévôt des Forces canadiennes » est remplacé par « grand prévôt général ».
 
-### — 2026, ch. 19, art. 2
+### — 2026, ch. 19, par. 2(2)
 
 ### 2
 
-(1) Le *Code criminel* est modifié par adjonction, après l’article 3, de ce qui suit :
-
 (2) Le paragraphe 3.01(1) de la même loi est modifié par adjonction, après l’alinéa b), de ce qui suit :
-
-### — 2026, ch. 19, art. 3
-
-### 3
-
-Le paragraphe 7(4.1) de la même loi est remplacé par ce qui suit :
-
-### — 2026, ch. 19, art. 3.1
-
-### 3.1
-
-La même loi est modifiée par adjonction, après l’article 11, de ce qui suit :
 
 ### — 2026, ch. 19, art. 4
 
@@ -44110,197 +46115,11 @@ La même loi est modifiée par adjonction, après l’article 11, de ce qui suit
 
 L’alinéa 109(1)b) de la même loi est remplacé par ce qui suit :
 
-### — 2026, ch. 19, art. 5
-
-### 5
-
-Au paragraphe 113(4) de la même loi, « du paragraphe 810(3) » est remplacé par « des articles 810 ou 810.03 ».
-
-### — 2026, ch. 19, art. 6
-
-### 6
-
-L’article 150 de la même loi est modifié par adjonction, selon l’ordre alphabétique, de ce qui suit :
-
-### — 2026, ch. 19, art. 7
-
-### 7
-
-Le paragraphe 150.1(5) de la même loi est remplacé par ce qui suit :
-
-### — 2026, ch. 19, art. 8
-
-### 8
-
-Dans le passage de l’article 151 de la version française de la même loi précédant l’alinéa a), « à des fins d’ordre sexuel » est remplacé par « dans un but sexuel ».
-
-### — 2026, ch. 19, art. 9
-
-### 9
-
-Le passage de l’article 152 de la même loi précédant l’alinéa a) est remplacé par ce qui suit :
-
-### — 2026, ch. 19, art. 10
-
-### 10
-
-(1) L’alinéa 153(1)a) de la version française de la même loi est remplacé par ce qui suit :
-
-(2) L’alinéa 153(1)b) de la même loi est remplacé par ce qui suit :
-
-### — 2026, ch. 19, art. 11
-
-### 11
-
-Le passage du paragraphe 153.1(1) de la même loi précédant l’alinéa a) est remplacé par ce qui suit :
-
-### — 2026, ch. 19, art. 12
-
-### 12
-
-(1) L’article 160 de la même loi est modifié par adjonction, après le paragraphe (3), de ce qui suit :
-
-(2) Le passage du paragraphe 160(4) de la même loi précédant l’alinéa a) est remplacé par ce qui suit :
-
-### — 2026, ch. 19, art. 13
-
-### 13
-
-(1) Le passage du paragraphe 161(1) de la même loi précédant l’alinéa a.1) est remplacé par ce qui suit :
-
-(2) Les alinéas 161(1)b) et c) de la même loi sont remplacés par ce qui suit :
-
-(3) L’alinéa 161(1.1)a) de la même loi est remplacé par ce qui suit :
-
-### — 2026, ch. 19, art. 14
-
-### 14
-
-(1) Les alinéas 162(1)a) et b) de la même loi sont remplacés par ce qui suit :
-
-(2) L’alinéa 162(5)a) de la même loi est remplacé par ce qui suit :
-
-### — 2026, ch. 19, art. 15
-
-### 15
-
-(1) L’alinéa 162.1(1)a) de la même loi est remplacé par ce qui suit :
-
-(2) Le paragraphe 162.1(2) de la même loi est remplacé par ce qui suit :
-
-### — 2026, ch. 19, art. 16
-
-### 16
-
-Le paragraphe 162.2(1) de la même loi est remplacé par ce qui suit :
-
-### — 2026, ch. 19, art. 17
-
-### 17
-
-(1) Le sous-alinéa 163.1(1)a)(ii) de la même loi est remplacé par ce qui suit :
-
-(2) L’article 163.1 de la même loi est modifié par adjonction, après le paragraphe (4.2), de ce qui suit :
-
-### — 2026, ch. 19, art. 18
-
-### 18
-
-(1) Les paragraphes 164(1) à (5) de la même loi sont remplacés par ce qui suit :
-
-(2) Le paragraphe 164(7) de la même loi est remplacé par ce qui suit :
-
-(3) Les définitions de **enregistrement voyeuriste**, **image intime**, **publicité de services sexuels** et **publicité de thérapie de conversion**, au paragraphe 164(8) de la même loi, sont abrogées.
-
-(4) Le paragraphe 164(8) de la même loi est modifié par adjonction, selon l’ordre alphabétique, de ce qui suit :
-
-### — 2026, ch. 19, art. 19
-
-### 19
-
-(1) Le passage du paragraphe 164.1(1) de la même loi précédant l’alinéa a) est remplacé par ce qui suit :
-
-(2) Le paragraphe 164.1(5) de la même loi est remplacé par ce qui suit :
-
-(3) Les paragraphes 164.1(7) et (8) de la même loi sont remplacés par ce qui suit :
-
-(4) L’article 164.1 de la même loi est modifié par adjonction, après le paragraphe (9), de ce qui suit :
-
-### — 2026, ch. 19, art. 20
-
-### 20
-
-La même loi est modifiée par adjonction, après l’article 169, de ce qui suit :
-
-### — 2026, ch. 19, art. 21
-
-### 21
-
-(1) Le sous-alinéa 171.1(5)a)(ii) de la même loi est remplacé par ce qui suit :
-
-(2) Les alinéas 171.1(5)b) et c) de la même loi sont remplacés par ce qui suit :
-
-(3) L’article 171.1 de la même loi est modifié par adjonction, après le paragraphe (5), de ce qui suit :
-
-### — 2026, ch. 19, art. 22
-
-### 22
-
-L’alinéa 172.1(1)a) de la même loi est remplacé par ce qui suit :
-
-### — 2026, ch. 19, art. 23
-
-### 23
-
-(1) Le passage du paragraphe 173(2) de la même loi précédant l’alinéa a) est remplacé par ce qui suit :
-
-(2) À l’alinéa 173(2)a) de la même loi, « deux ans » est remplacé par « dix ans ».
-
-(3) À l’alinéa 173(2)b) de la même loi, « six mois » est remplacé par « deux ans moins un jour ».
-
-### — 2026, ch. 19, art. 24
+### — 2026, ch. 19, par. 24(5)
 
 ### 24
 
-(1) L’alinéa a) de la définition de **infraction**, à l’article 183 de la même loi, est modifié par adjonction, après le sous-alinéa a)(xxvii), de ce qui suit :
-
-(2) Le sous-alinéa a)(xxvii.2) de la définition de **infraction**, à l’article 183 de la même loi, est remplacé par ce qui suit :
-
-(3) L’alinéa a) de la définition de **infraction**, à l’article 183 de la même loi, est modifié par adjonction, après le sous-alinéa a)(xxix), de ce qui suit :
-
-(4) L’alinéa a) de la définition de **infraction**, à l’article 183 de la même loi, est modifié par adjonction, après le sous-alinéa a)(xxxix.2), de ce qui suit :
-
 (5) L’alinéa a) de la définition de **infraction**, à l’article 183 de la même loi, est modifié par adjonction, après le sous-alinéa a)(xxxix.3), de ce qui suit :
-
-### — 2026, ch. 19, art. 25
-
-### 25
-
-Le paragraphe 231(6) de la même loi est remplacé par ce qui suit :
-
-### — 2026, ch. 19, art. 26
-
-### 26
-
-L’article 236 de la même loi devient le paragraphe 236(1) et est modifié par adjonction de ce qui suit :
-
-### — 2026, ch. 19, art. 27
-
-### 27
-
-(1) Le paragraphe 264(1) de la même loi est remplacé par ce qui suit :
-
-(2) Le passage du paragraphe 264(2) de la même loi précédant l’alinéa a) est remplacé par ce qui suit :
-
-(3) Le paragraphe 264(2) de la même loi est modifié par adjonction, après l’alinéa a), de ce qui suit :
-
-(4) L’alinéa 264(2)d) de la même loi est remplacé par ce qui suit :
-
-(5) Le paragraphe 264(3) de la version anglaise de la même loi est remplacé par ce qui suit :
-
-(6) L’alinéa 264(4)a) de la même loi est remplacé par ce qui suit :
-
-(7) L’article 264 de la même loi est modifié par adjonction, après le paragraphe (5), de ce qui suit :
 
 ### — 2026, ch. 19, art. 28
 
@@ -44308,642 +46127,14 @@ L’article 236 de la même loi devient le paragraphe 236(1) et est modifié par
 
 La même loi est modifiée par adjonction, après l’article 264, de ce qui suit :
 
-### — 2026, ch. 19, art. 29
-
-### 29
-
-À l’alinéa 271b) de la même loi, « dix-huit mois » est remplacé par « deux ans moins un jour ».
-
-### — 2026, ch. 19, art. 30
-
-### 30
-
-La même loi est modifiée par adjonction, après l’article 275, de ce qui suit  :
-
-### — 2026, ch. 19, art. 31
-
-### 31
-
-(1) Le passage du paragraphe 276(1) de la même loi précédant l’alinéa a) est remplacé par ce qui suit :
-
-(2) Le paragraphe 276(2) de la même loi est remplacé par ce qui suit :
-
-(3) Le paragraphe 276(4) de la version française de la même loi est remplacé par ce qui suit :
-
-(4) L’article 276 de la même loi est modifié par adjonction, après le paragraphe (4), de ce qui suit :
-
-### — 2026, ch. 19, art. 32
-
-### 32
-
-La même loi est modifiée par adjonction, après l’article 276, de ce qui suit :
-
-### — 2026, ch. 19, art. 33
-
-### 33
-
-La même loi est modifiée par adjonction, après l’article 277, de ce qui suit :
-
-### — 2026, ch. 19, art. 34
-
-### 34
-
-Les articles 278.1 à 278.97 de la même loi sont remplacés par ce qui suit :
-
-### — 2026, ch. 19, art. 35
-
-### 35
-
-(1) Le paragraphe 279.04(2) de la même loi est remplacé par ce qui suit :
-
-(2) L’article 279.04 de la même loi est modifié par adjonction, après le paragraphe (3), de ce qui suit :
-
-### — 2026, ch. 19, art. 36
-
-### 36
-
-Au paragraphe 286.1(2) de la même loi, « d’un emprisonnement maximal de dix ans » est remplacé par « d’un emprisonnement maximal de quatorze ans ».
-
-### — 2026, ch. 19, art. 37
-
-### 37
-
-L’article 346 de la même loi est modifié par adjonction, après le paragraphe (1.3), de ce qui suit :
-
-### — 2026, ch. 19, art. 38
-
-### 38
-
-(1) Les paragraphes 486.1(1) et (2) de la même loi sont remplacés par ce qui suit :
-
-(2) Le paragraphe 486.1(2.1) de la version anglaise de la même loi est remplacé par ce qui suit :
-
-(3) L’article 486.1 de la même loi est modifié par adjonction, après le paragraphe (6), de ce qui suit :
-
-### — 2026, ch. 19, art. 39
-
-### 39
-
-(1) Les paragraphes 486.2(1) et (2) de la même loi sont remplacés par ce qui suit :
-
-(2) Le paragraphe 486.2(2.1) de la version anglaise de la même loi est remplacé par ce qui suit :
-
-(3) Les paragraphes 486.2(5) et (6) de la même loi sont remplacés par ce qui suit :
-
-### — 2026, ch. 19, art. 40
-
-### 40
-
-(1) Le paragraphe 486.3(2) de la même loi est remplacé par ce qui suit :
-
-(2) L’article 486.3 de la même loi est modifié par adjonction, après le paragraphe (5), de ce qui suit :
-
-### — 2026, ch. 19, art. 41
-
-### 41
-
-La même loi est modifiée par adjonction, après l’article 486.7, de ce qui suit :
-
 ### — 2026, ch. 19, art. 42
 
 ### 42
 
 L’alinéa c) de la définition de **infraction secondaire**, à l’article 487.04 de la même loi, est modifié par adjonction, après le sous-alinéa c)(v), de ce qui suit :
 
-### — 2026, ch. 19, art. 43
-
-### 43
-
-L’article 489.1 de la même loi est modifié par adjonction, après le paragraphe (3), de ce qui suit :
-
-### — 2026, ch. 19, art. 44
-
-### 44
-
-Le passage du paragraphe 490(2) de la même loi précédant l’alinéa a) est remplacé par ce qui suit :
-
-### — 2026, ch. 19, art. 45
+### — 2026, ch. 19, par. 45(2)
 
 ### 45
 
-(1) Le sous-alinéa a)(x) de la définition de **infraction primaire**, au paragraphe 490.011(1) de la même loi, est remplacé par ce qui suit :
-
 (2) L’alinéa a) de la définition de **infraction secondaire**, au paragraphe 490.011(1) de la même loi, est modifié par adjonction, après le sous-alinéa a)(ix), de ce qui suit :
-
-### — 2026, ch. 19, art. 46
-
-### 46
-
-La même loi est modifiée par adjonction, après l’article 492.2, de ce qui suit :
-
-### — 2026, ch. 19, art. 47
-
-### 47
-
-Le paragraphe 507.1(9) de la même loi est remplacé par ce qui suit :
-
-### — 2026, ch. 19, art. 48
-
-### 48
-
-(1) Le paragraphe 515(4.1) de la même loi est modifié par remplacement de « aux articles 264 (harcèlement criminel) ou » par « à l’article ».
-
-(2) L’alinéa 515(4.3)b) de la même loi est modifié par suppression de « 264 », avec les adaptations nécessaires.
-
-(3) L’alinéa 515(4.3)c) de la version française de la même loi est remplacé par ce qui suit :
-
-### — 2026, ch. 19, art. 49
-
-### 49
-
-L’article 537 de la même loi est modifié par adjonction, après le paragraphe (1), de ce qui suit :
-
-### — 2026, ch. 19, art. 50
-
-### 50
-
-L’article 571 de la même loi devient le paragraphe 571(1) et est modifié par adjonction de ce qui suit :
-
-### — 2026, ch. 19, art. 51
-
-### 51
-
-L’article 645 de la même loi est modifié par adjonction, après le paragraphe (3), de ce qui suit :
-
-### — 2026, ch. 19, art. 52
-
-### 52
-
-La même loi est modifiée par adjonction, après l’article 657.3, de ce qui suit :
-
-### — 2026, ch. 19, art. 53
-
-### 53
-
-La même loi est modifiée par adjonction, après l’article 672.501, de ce qui suit :
-
-### — 2026, ch. 19, art. 54
-
-### 54
-
-L’alinéa 672.81(1.3)a) de la même loi est remplacé par ce qui suit :
-
-### — 2026, ch. 19, art. 55
-
-### 55
-
-L’alinéa b) de la définition de **sentence**, **peine** ou **condamnation**, à l’article 673 de la même loi, est remplacé par ce qui suit :
-
-### — 2026, ch. 19, art. 56
-
-### 56
-
-(1) Le paragraphe 675(2) de la même loi est remplacé par ce qui suit :
-
-(2) Le paragraphe 675(2.2) de la même loi est remplacé par ce qui suit :
-
-### — 2026, ch. 19, art. 57
-
-### 57
-
-Le paragraphe 676(4) de la même loi est remplacé par ce qui suit :
-
-### — 2026, ch. 19, art. 58
-
-### 58
-
-(1) Le paragraphe 699(5.1) de la même loi est remplacé par ce qui suit :
-
-(2) Le paragraphe 699(7) de la même loi est remplacé par ce qui suit :
-
-### — 2026, ch. 19, art. 59
-
-### 59
-
-La même loi est modifiée par adjonction, après l’article 715.43, de ce qui suit :
-
-### — 2026, ch. 19, art. 60
-
-### 60
-
-La définition de **mesures de rechange**, à l’article 716 de la même loi, est abrogée.
-
-### — 2026, ch. 19, art. 61
-
-### 61
-
-L’intertitre précédant l’article 717 et les articles 717 à 717.4 de la même loi sont abrogés.
-
-### — 2026, ch. 19, art. 62
-
-### 62
-
-Le sous-alinéa 718.2a)(ii.2) de la même loi est remplacé par ce qui suit :
-
-### — 2026, ch. 19, art. 63
-
-### 63
-
-La même loi est modifiée par adjonction, après l’article 718.3, de ce qui suit :
-
-### — 2026, ch. 19, art. 64
-
-### 64
-
-Le paragraphe 720(2) de la même loi est remplacé par ce qui suit :
-
-### — 2026, ch. 19, art. 65
-
-### 65
-
-L’alinéa 721(3)c) de la même loi est remplacé par ce qui suit :
-
-### — 2026, ch. 19, art. 66
-
-### 66
-
-(1) L’alinéa 722(5)b) de la même loi est remplacé par ce qui suit :
-
-(2) Le paragraphe 722(7) de la même loi est remplacé par ce qui suit :
-
-### — 2026, ch. 19, art. 67
-
-### 67
-
-(1) L’article 722.2 de la même loi est modifié par adjonction, après le paragraphe (1), de ce qui suit :
-
-(2) L’alinéa 722.2(3)b) de la même loi est remplacé par ce qui suit :
-
-(3) Le paragraphe 722.2(4) de la même loi est remplacé par ce qui suit :
-
-(4) L’article 722.2 de la même loi est modifié par adjonction, après le paragraphe (5), de ce qui suit :
-
-### — 2026, ch. 19, art. 68
-
-### 68
-
-La même loi est modifiée par adjonction, après l’article 726.2, de ce qui suit :
-
-### — 2026, ch. 19, art. 69
-
-### 69
-
-La même loi est modifiée par adjonction, après l’article 729.1, de ce qui suit :
-
-### — 2026, ch. 19, art. 70
-
-### 70
-
-L’alinéa 738(1)c) de la même loi est remplacé par ce qui suit :
-
-### — 2026, ch. 19, art. 71
-
-### 71
-
-La même loi est modifiée par adjonction, après l’article 740, de ce qui suit :
-
-### — 2026, ch. 19, art. 72
-
-### 72
-
-L’article 745 de la même loi est modifié par adjonction, après l’alinéa c), de ce qui suit :
-
-### — 2026, ch. 19, art. 73
-
-### 73
-
-(1) Le passage de l’article 745.1 de la même loi précédant l’alinéa a) est remplacé par ce qui suit :
-
-(2) L’alinéa 745.1c) de la même loi est remplacé par ce qui suit :
-
-### — 2026, ch. 19, art. 74
-
-### 74
-
-La même loi est modifiée par adjonction, après l’article 745.51, de ce qui suit :
-
-### — 2026, ch. 19, art. 75
-
-### 75
-
-Le passage de l’article 746 de la même loi précédant l’alinéa a) est remplacé par ce qui suit :
-
-### — 2026, ch. 19, art. 76
-
-### 76
-
-Les alinéas a) et b) de la définition de **sévices graves à la personne**, à l’article 752 de la même loi, sont remplacés par ce qui suit :
-
-### — 2026, ch. 19, art. 77
-
-### 77
-
-L’article 752.01 de la même loi est remplacé par ce qui suit :
-
-### — 2026, ch. 19, art. 78
-
-### 78
-
-À l’alinéa 753.1(2)a) de la même loi, « 152 (incitation à des contacts sexuels) ou 153 (exploitation sexuelle), aux paragraphes 163.1(2) (production de matériel d’abus et d’exploitation pédosexuels), 163.1(3) (distribution de matériel d’abus et d’exploitation pédosexuels), 163.1(4) (possession de matériel d’abus et d’exploitation pédosexuels) ou 163.1(4.1) (accès au matériel d’abus et d’exploitation pédosexuels), aux articles 170 » est remplacé par « 152 (incitation à des contacts sexuels ou à s’exhiber), 153 (exploitation sexuelle), 153.1 (exploitation sexuelle d’une personne handicapée), 163.1 (matériel d’abus et d’exploitation pédosexuels), 170 ».
-
-### — 2026, ch. 19, art. 79
-
-### 79
-
-L’article 803 de la même loi est modifié par adjonction, après le paragraphe (1), de ce qui suit :
-
-### — 2026, ch. 19, art. 80
-
-### 80
-
-L’alinéa 810(1)b) de la version française de la même loi est remplacé par ce qui suit :
-
-### — 2026, ch. 19, art. 81
-
-### 81
-
-(1) Les paragraphes 810.03(1) à (5) de la même loi sont remplacés par ce qui suit :
-
-(2) Le passage du paragraphe 810.03(6) de la même loi précédant l’alinéa d) est remplacé par ce qui suit :
-
-(3) L’alinéa 810.03(6)e) de la même loi est remplacé par ce qui suit :
-
-(4) Le paragraphe 810.03(7) de la même loi est remplacé par ce qui suit :
-
-(5) Le paragraphe 810.03(8) de la version anglaise de la même loi est remplacé par ce qui suit :
-
-(6) Les paragraphes 810.03(9) à (11) de la même loi sont remplacés par ce qui suit :
-
-(7) L’article 810.03 de la même loi est modifié par adjonction, après le paragraphe (12), de ce qui suit :
-
-### — 2026, ch. 19, art. 82
-
-### 82
-
-(1) Le paragraphe 810.1(1) de la même loi est remplacé par ce qui suit :
-
-(2) Le paragraphe 810.1(3.01) de la même loi est remplacé par ce qui suit :
-
-(3) L’alinéa 810.1(3.02)a) de la même loi est remplacé par ce qui suit :
-
-(4) L’alinéa 810.1(3.02)b) de la même loi est remplacé par ce qui suit :
-
-### — 2026, ch. 19, art. 83
-
-### 83
-
-L’article 824 de la même loi devient le paragraphe 824(1) et est modifié par adjonction de ce qui suit :
-
-### — 2026, ch. 19, art. 84
-
-### 84
-
-La formule 16.1 de la partie XXVIII de la même loi est remplacée par ce qui suit :
-
-### — 2026, ch. 19, art. 85
-
-### 85
-
-Les renvois qui suivent le titre « FORMULE 23 », à la formule 23 de la partie XXVIII de la même loi, sont remplacés par ce qui suit :
-
-### — 2026, ch. 19, art. 86
-
-### 86
-
-(1) Les alinéas e.2) à f.1) qui suivent l’intertitre « Liste de conditions » de la formule 32 de la partie XXVIIIde la même loi sont remplacés par ce qui suit :
-
-(2) L’alinéa j) qui suit l’intertitre « Liste de conditions » de la formule 32 de la partie XXVIII de la même loi est remplacé par ce qui suit :
-
-(3) L’alinéa l) qui suit l’intertitre « Liste de conditions » de la formule 32 de la partie XXVIII de la même loi est remplacé par ce qui suit :
-
-### — 2026, ch. 19, art. 87
-
-### 87 Peines minimales existantes
-
-Il est entendu que, à la suite de l’édiction de l’article 718.4 du *Code criminel*, les peines minimales prévues par cette loi ou toute autre loi fédérale sont opérantes.
-
-### — 2026, ch. 19, art. 94
-
-### 94 Remplacements — renvois à l’article 152 du *Code criminel*
-
-Dans les passages ci-après, « incitation à des contacts sexuels » est remplacé par « incitation à des contacts sexuels ou à s’exhiber » :
-
-- a) dans le *Code criminel* :
-  - (i) le sous-alinéa a)(i.2) de la définition de **infraction primaire** à l’article 487.04,
-  - (ii) le sous-alinéa 487.055(3)a)(ii),
-  - (iii) le sous-alinéa a)(iii) de la définition de **infraction primaire** au paragraphe 490.011(1),
-  - (iv) le sous-alinéa a)(ii) de la définition de **infraction primaire** à l’article 752;
-
-- b) le sous-alinéa 1a)(ii) de l’annexe 1 de la *Loi sur le casier judiciaire*;
-
-- c) dans la *Loi sur le système correctionnel et la mise en liberté sous condition* :
-  - (i) le sous-alinéa a)(ii) de la définition de **infraction d’ordre sexuel à l’égard d’un enfant** au paragraphe 129(9),
-  - (ii) l’alinéa 1f) de l’annexe I;
-
-- d) l’alinéa 1d) de l’annexe de la *Loi sur le système de justice pénale pour les adolescents*.
-
-### — 2026, ch. 19, art. 95
-
-### 95 Remplacements — renvois à l’article 153.1 du *Code criminel*
-
-Dans les passages ci-après, « exploitation d’une personne handicapée à des fins sexuelles », « personne en situation d’autorité par rapport à une personne ayant une déficience » et « personnes en situation d’autorité » sont remplacés par « exploitation sexuelle d’une personne handicapée » :
-
-- a) dans la version française du *Code criminel* :
-  - (i) le sous-alinéa a)(v) de la définition de **infraction primaire** au paragraphe 490.011(1),
-  - (ii) le sous-alinéa b)(v) de la définition de **infraction désignée** à l’article 752;
-
-- b) dans la version française de la *Loi sur le casier judiciaire* :
-  - (i) le sous-alinéa 2a)(i) de l’annexe 1,
-  - (ii) le sous-alinéa 1a)(i) de l’annexe 2;
-
-- c) l’alinéa 1g.1) de l’annexe I de la version française de la *Loi sur le système correctionnel et la mise en liberté sous condition*.
-
-### — 2026, ch. 19, art. 96
-
-### 96 Définitions
-
-Les définitions qui suivent s’appliquent aux articles 97 à 118.
-
-**date de référence** Le trentième jour suivant la date de sanction de la présente loi. (**commencement day**)
-
-**Loi** Le *Code criminel*. (**Act**)
-
-### — 2026, ch. 19, art. 97
-
-### 97 Infraction relative aux infractions d’ordre sexuel impliquant des enfants
-
-Il est entendu que le paragraphe 7(4.1) de la Loi, édicté par l’article 3, ne s’applique qu’à l’égard des faits commis à la date de référence ou après cette date.
-
-### — 2026, ch. 19, art. 98
-
-### 98 Détermination de la peine : homicide involontaire coupable
-
-Le paragraphe 236(2) de la Loi ne s’applique qu’à l’égard d’une infraction commise à la date de référence ou après cette date.
-
-### — 2026, ch. 19, art. 99
-
-### 99 Circonstance aggravante : harcèlement criminel
-
-Il est entendu que l’alinéa 264(4)a) de la Loi, édicté par le paragraphe 27(6), s’applique à l’égard de toute affaire ou procédure qui est en cours à la date de référence.
-
-### — 2026, ch. 19, art. 100
-
-### 100 Communication et admissibilité
-
-Les paragraphes 276(1) et (2) de la Loi, modifiés par l’article 31, les articles 276.01 à 276.13 de la Loi, édictés par l’article 32, et les articles 278.1 à 278.38 de la Loi, édictés par l’article 34, ne s’appliquent qu’à l’égard d’une infraction pour laquelle une accusation est portée à la date de référence ou après cette date.
-
-### — 2026, ch. 19, art. 101
-
-### 101 Circonstance aggravante : extorsion
-
-Il est entendu que le paragraphe 346(1.4) de la Loi s’applique à l’égard de toute affaire ou procédure qui est en cours à la date de référence.
-
-### — 2026, ch. 19, art. 102
-
-### 102 Mesures visant à faciliter le témoignage
-
-Il est entendu que les articles 486.1, 486.2 et 486.3 de la Loi, modifiés respectivement par les articles 38, 39 et 40, s’appliquent à l’égard de toute affaire ou procédure qui est en cours à la date de référence.
-
-### — 2026, ch. 19, art. 103
-
-### 103 Exception à l’article 489.1
-
-Le paragraphe 489.1(4) de la Loi s’applique à l’égard de toute affaire ou procédure qui est en cours à la date de référence.
-
-### — 2026, ch. 19, art. 104
-
-### 104 Ordonnance de prolongation : paragraphe 490(2)
-
-Le paragraphe 490(2) de la Loi, modifié par l’article 44, s’applique à l’égard de toute affaire ou procédure qui est en cours à la date de référence.
-
-### — 2026, ch. 19, art. 105
-
-### 105 Partie XV.1
-
-Il est entendu que la partie XV.1 de la Loi ne s’applique qu’à l’égard des infractions commises à la date de référence ou après cette date.
-
-### — 2026, ch. 19, art. 106
-
-### 106 Non-application de l’article 507.1
-
-Le paragraphe 507.1(9) de la Loi, édicté par l’article 47, s’applique à l’égard de toute affaire ou procédure qui est en cours à la date de référence.
-
-### — 2026, ch. 19, art. 107
-
-### 107 Mise en liberté provisoire par voie judiciaire
-
-Il est entendu que les alinéas 515(3)a) et b), (4.1)a), (4.3)c) et (6)b.1) et b.2) de la Loi, interprétés à la lumière de l’article 3.01 de la Loi, s’appliquent à l’égard de toute affaire ou procédure qui est en cours à la date de référence.
-
-### — 2026, ch. 19, art. 108
-
-### 108 Ajournement
-
-Il est entendu que les paragraphes 537(1.001), 571(2), 645(3.1), 803(1.1) et 824(2) de la Loi s’appliquent à l’égard de toute affaire ou procédure qui est en cours à la date de référence.
-
-### — 2026, ch. 19, art. 109
-
-### 109 Article 657.4
-
-Il est entendu que l’article 657.4 de la Loi s’applique à l’égard de toute affaire ou procédure qui est en cours à la date de référence.
-
-### — 2026, ch. 19, art. 110
-
-### 110 Révocation ou modification de l’ordonnance de non-publication
-
-L’article 672.5011 de la Loi s’applique à l’égard des ordonnances rendues en vertu de l’article 672.501 de la Loi avant la date de référence.
-
-### — 2026, ch. 19, art. 111
-
-### 111 Mesures de rechange
-
-(1) Tout recours à des mesures de rechange à l’égard d’une personne à qui est imputée une infraction, en application de l’un des articles 717 à 717.4 de la Loi, dans leur version antérieure à la date de référence, est réputé être, à compter de cette date, un recours à des **mesures de rechange**, au sens de l’article 715.44 de la Loi.
-
-**Application**
-
-(2) Les dispositions édictées par les articles 59, 64 et 65 s’appliquent à l’égard de toute affaire ou procédure qui est en cours à la date de référence.
-
-### — 2026, ch. 19, art. 112
-
-### 112 Déclarations de la victime et de la collectivité
-
-Il est entendu que les articles 722 et 722.2 de la Loi, modifiés respectivement par les articles 66 et 67, s’appliquent à l’égard de toute affaire ou procédure qui est en cours à la date de référence.
-
-### — 2026, ch. 19, art. 113
-
-### 113 Mention : violence contre un partenaire intime
-
-Il est entendu que l’article 726.21 de la Loi s’applique à l’égard de toute affaire ou procédure qui est en cours à la date de référence.
-
-### — 2026, ch. 19, art. 114
-
-### 114 Ordonnance de non-communication
-
-Il est entendu que l’article 729.2 de la Loi ne s’applique que relativement à des infractions commises à la date de référence ou après celle-ci.
-
-### — 2026, ch. 19, art. 115
-
-### 115 Ordonnance de dédommagement
-
-Il est entendu que l’article 740.1 de la Loi ne s’applique qu’aux ordonnances visées aux articles 732.1 ou 742.3 de la Loi, dans leur version à la date de référence, relativement à des infractions commises à cette date ou après celle-ci.
-
-### — 2026, ch. 19, art. 116
-
-### 116 Obligation du poursuivant d’aviser le tribunal
-
-L’article 752.01 de la Loi, édicté par l’article 77, ne s’applique qu’à l’égard des infractions commises à la date de référence ou après celle-ci.
-
-### — 2026, ch. 19, art. 117
-
-### 117 Engagements : article 810.03
-
-L’article 810.03 de la Loi, modifié par l’article 81, s’applique à l’égard de toute affaire ou procédure qui est en cours à la date de référence.
-
-### — 2026, ch. 19, art. 118
-
-### 118 Engagement : article 810.1
-
-L’article 810.1 de la Loi, modifié par l’article 82, s’applique à l’égard de toute affaire ou procédure qui est en cours à la date de référence.
-
-### — 2026, ch. 19, art. 118.1
-
-### 118.1 Examen par le Sénat et la Chambre des communes
-
-Cinq ans après la date de sanction de la présente loi, ou aussitôt que possible après cette date, le comité soit du Sénat, soit de la Chambre des communes, soit mixte, que le Sénat, la Chambre des communes ou le Sénat et la Chambre des communes, selon le cas, désignent ou constituent à cette fin, commence un examen approfondi de l’article 264.01 du *Code criminel* et de son application. L’examen considère, entre autres, la criminalisation d’un comportement contrôlant ou coercitif dans les relations autres que les relations entre partenaires intimes.
-
-### — 2026, ch. 19, art. 119
-
-### 119 Examen par le Sénat et la Chambre des communes
-
-Cinq ans après la date d’entrée en vigueur de la partie XV.1 du *Code criminel*, ou aussitôt que possible après cette date, le comité soit du Sénat, soit de la Chambre des communes, soit mixte, que le Sénat, la Chambre des communes ou le Sénat et la Chambre des communes, selon le cas, désignent ou constituent à cette fin commence un examen approfondi des dispositions de cette partie et de son application.
-
-### — 2026, ch. 19, art. 201
-
-### 201 Projet de loi C-9
-
-(1) Les paragraphes (2) et (3) s’appliquent en cas de sanction du projet de loi C-9, déposé au cours de la 1^re^ session de la 45^e^ législature et intitulé *Loi visant à lutter contre la haine* (appelé « autre loi » au présent article).
-
-(2) Si le paragraphe 48(2) de la présente loi entre en vigueur avant le paragraphe 9(2) de l’autre loi, à la date d’entrée en vigueur de ce paragraphe 9(2), l’alinéa 515(4.3)b) du *Code criminel* est modifié par suppression de « 264 », avec les adaptations nécessaires.
-
-(3) Si l’entrée en vigueur du paragraphe 9(2) de l’autre loi et celle du paragraphe 48(2) de la présente loi sont concomitantes, ce paragraphe 9(2) est réputé être entré en vigueur avant ce paragraphe 48(2).
-
-(4) Dès le premier jour où l’article 11 de l’autre loi et l’article 68 de la présente loi sont tous deux en vigueur, l’article 726.21 du *Code criminel*, édicté par l’article 11 de l’autre loi, devient l’article 726.22 et, au besoin, est déplacé en conséquence.
-
-### — 2026, ch. 19, art. 203
-
-### 203 Projet de loi C-14
-
-(1) Les paragraphes (2) à (8) s’appliquent en cas de sanction du projet de loi C-14, déposé au cours de la 1^re^ session de la 45^e^ législature et intitulé *Loi sur des mesures de réforme concernant la mise en liberté sous caution et la détermination de la peine* (appelé « autre loi » au présent article).
-
-(2) Si le paragraphe 23(3) de l’autre loi entre en vigueur avant le paragraphe 48(1) de la présente loi, ce paragraphe 48(1) est remplacé par ce qui suit :
-
-(3) Si le paragraphe 48(1) de la présente loi entre en vigueur avant le paragraphe 23(3) de l’autre loi, à la date d’entrée en vigueur de ce paragraphe 23(3), l’alinéa 515(4.1)d) du *Code criminel* est abrogé.
-
-(4) Si l’entrée en vigueur du paragraphe 23(3) de l’autre loi et celle du paragraphe 48(1) de la présente loi sont concomitantes, ce paragraphe 23(3) est réputé être entré en vigueur avant ce paragraphe 48(1), le paragraphe (2) s’appliquant en conséquence.
-
-(5) Si le paragraphe 48(2) de la présente loi entre en vigueur avant le paragraphe 23(5) de l’autre loi, ce paragraphe 23(5) est remplacé par ce qui suit :
-
-(6) Si l’entrée en vigueur du paragraphe 23(5) de l’autre loi et celle du paragraphe 48(2) de la présente loi sont concomitantes, ce paragraphe 23(5) est réputé être entré en vigueur avant ce paragraphe 48(2).
-
-(7) Si l’article 124 de la présente loi entre en vigueur avant l’article 60 de l’autre loi, cet article 60 est abrogé.
-
-(8) Si l’entrée en vigueur de l’article 60 de l’autre loi et celle de l’article 124 de la présente loi sont concomitantes, cet article 60 est réputé être entré en vigueur avant cet article 124.

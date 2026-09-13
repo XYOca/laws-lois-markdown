@@ -147,15 +147,15 @@ L’Office de commercialisation fournit à l’Office tout renseignement que cel
 |  | Colonne 1 | Colonne 2 |
 | Article | Province | Livres de dindon |
 | --- | --- | --- |
-| 1 | Ontario | 186 650 107 |
-| 2 | Québec | 77 802 532 |
-| 3 | Nouvelle-Écosse | 9 603 025 |
-| 4 | Nouveau-Brunswick | 7 649 728 |
-| 5 | Manitoba | 30 774 752 |
-| 6 | Colombie-Britannique | 41 774 616 |
-| 7 | Saskatchewan | 11 443 438 |
-| 8 | Alberta | 31 505 925 |
-| TOTAL |  | 397 204 123 |
+| 1 | Ontario | 189 002 606 |
+| 2 | Québec | 78 804 553 |
+| 3 | Nouvelle-Écosse | 9 730 874 |
+| 4 | Nouveau-Brunswick | 7 751 702 |
+| 5 | Manitoba | 31 039 638 |
+| 6 | Colombie-Britannique | 42 355 591 |
+| 7 | Saskatchewan | 11 594 386 |
+| 8 | Alberta | 31 924 918 |
+| TOTAL |  | 402 204 268 |
 
 <details>
 <summary>Historical Note</summary>
@@ -183,14 +183,6 @@ L’Office de commercialisation fournit à l’Office tout renseignement que cel
 - DORS/2025-249, art. 1
 - DORS/2026-3, art. 1
 - DORS/2026-65, art. 1
+- DORS/2026-105, art. 1
 
 </details>
-
-
-## MODIFICATIONS NON EN VIGUEUR
-
-### — DORS/2026-105, art. 1
-
-### 1
-
-L’annexe du *Règlement canadien sur le contingentement de la commercialisation du dindon (1990)*[^] est remplacée par l’annexe figurant à l’annexe du présent règlement.

@@ -76,6 +76,8 @@ This Act may be cited as the *National Defence Act*.
 
 **Her Majesty’s Forces** means the armed forces of Her Majesty wherever raised, and includes the Canadian Forces; (**forces de Sa Majesté**)
 
+**intimate partner** has the same meaning as in section 2 of the *Criminal Code*; (**partenaire intime**)
+
 **man**[Repealed, R.S., 1985, c. 31 (1st Supp.), s. 42]
 
 **materiel** means all public property, other than real property, immovables and money, provided for the Canadian Forces or for any other purpose under this Act, and includes any vessel, vehicle, aircraft, animal, missile, arms, ammunition, clothing, stores, provisions or equipment so provided; (**matériels**)
@@ -147,10 +149,10 @@ This Act may be cited as the *National Defence Act*.
 **serious offence** means an offence under this Act or an indictable offence under any other Act of Parliament, for which the maximum punishment is imprisonment for five years or more, or an offence that is prescribed by regulation under subsection 467.1(4) of the *Criminal Code*; (**infraction grave**)
 
 **serious personal injury offence** means
-  - (a) a serious offence, or an offence referred to in section 77, 86, 87, 92, 95, 113, 120, 124 or 127, involving
-    - (i) the use or attempted use of violence against another person, or
-    - (ii) conduct endangering or likely to endanger the life or safety of another person or inflicting or likely to inflict severe psychological damage upon another person, or
-  - (b) an offence punishable under section 130 that is an offence under section 151, 152, 153, 153.1, 155, 160, 170, 171, 172, 271, 272 or 273 of the *Criminal Code*, or an attempt to commit such an offence; (**infraction grave contre la personne**)
+  - (a) a serious offence, or an offence referred to in section 77, 86, 87, 92, 95, 113, 120, 124 or 127, involving any of the following in respect of another person, including the accused person’s intimate partner, a member of the intimate partner’s family and a member of the accused person’s family:
+    - (i) the use or attempted use of violence against the other person, or
+    - (ii) conduct endangering or likely to endanger the life or safety of — or conduct inflicting or likely to inflict severe psychological damage on — the other person, or
+  - (b) an offence punishable under section 130 that is an offence under section 151, 152, 153, 153.1, 155, 160, 170, 171, 171.1, 172, 172.1, 172.2, 271, 272 or 273 of the *Criminal Code*, or an attempt to commit such an offence; (**infraction grave contre la personne**)
 
 **service convict** means a person who is under a sentence that includes a punishment of imprisonment for life or for two years or more imposed on that person pursuant to the Code of Service Discipline; (**condamné militaire**)
 
@@ -233,6 +235,7 @@ This Act may be cited as the *National Defence Act*.
 - 2019, c. 15, s. 2
 - 2019, c. 15, s. 64
 - 2019, c. 15, s. 65
+- 2026, c. 19, s. 144
 
 </details>
 
@@ -1977,28 +1980,57 @@ For the purposes of this Division, **military justice system** means
 
 #### Rights
 
+#### Respect
+
+### 71.011 Respect, courtesy, compassion and fairness
+
+Every victim has the right to be treated with respect, courtesy, compassion and fairness by the appropriate authorities in the military justice system.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 145
+
+</details>
+
+#### Timely Justice
+
+### 71.012 Timely trial and resolution
+
+Every victim has the right to have taken into consideration their interest in a timely trial and the timely resolution of matters relating to the service offence.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 145
+
+</details>
+
 #### Information
 
 ### 71.02 General information
 
-Every victim has the right, on request, to information about
+Every victim has the right to information about
 
 - (a) the military justice system and the role of victims in it;
 
-- (b) the services and programs available to them as a victim; and
+- (b) the services and programs available to them as a victim;
 
-- (c) their right to file a complaint for an infringement or denial of any of their rights under this Division.
+- (c) their right to file a complaint for an infringement or denial of any of their rights under this Division; and
+
+- (d) their rights under this Division.
 
 <details>
 <summary>Historical Note</summary>
 
 - 2019, c. 15, s. 7
+- 2026, c. 19, s. 146
 
 </details>
 
 ### 71.03 Investigation and proceedings
 
-Every victim has the right, on request, to information about
+Every victim has the right to information about
 
 - (a) the status and outcome of the investigation into the service offence; and
 
@@ -2008,12 +2040,24 @@ Every victim has the right, on request, to information about
 <summary>Historical Note</summary>
 
 - 2019, c. 15, s. 7
+- 2026, c. 19, s. 147
+
+</details>
+
+### 71.031 Protection measures
+
+Every victim has the right to information about the protection measures available to them in the military justice system.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 148
 
 </details>
 
 ### 71.04 Information about offender or accused
 
-(1) Every victim has the right, on request, to information about
+(1) Every victim has the right to information about
 
 - (a) the offender while they are in a service prison or detention barrack;
 
@@ -2034,6 +2078,35 @@ Every victim has the right, on request, to information about
 
 - 2019, c. 15, s. 7
 - 2019, c. 15, s. 64
+- 2026, c. 19, s. 149
+
+</details>
+
+### 71.041 Authorities in the military justice system
+
+The authorities in the military justice system from which victims have a right to receive the information referred to in sections 71.02 to 71.04 include
+
+- (a) the Director of Military Prosecutions;
+
+- (b) the Provost Marshal; and
+
+- (c) a commanding officer, including the commanding officer of a service prison or detention barrack.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 150
+
+</details>
+
+### 71.042 Information about rights
+
+The appropriate authorities in the military justice system, including the ones referred to in section 71.041, shall ensure that information about the rights of victims under this Division is made readily available.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 150
 
 </details>
 
@@ -2074,12 +2147,21 @@ Every victim has the right to have their privacy considered by the appropriate a
 
 ### 71.08 Identity protection
 
-Every victim has the right to request that their identity be protected if they are a complainant in respect of the service offence or a witness in proceedings relating to the service offence.
+Every victim, if they are a complainant in respect of the service offence or a witness in proceedings relating to the service offence, has the right to
+
+- (a) be asked whether they wish to have their identity protected;
+
+- (b) request that their identity be protected;
+
+- (c) be informed when an order is made to protect their identity; and
+
+- (d) be informed of their right to apply to revoke or vary an order made to protect their identity.
 
 <details>
 <summary>Historical Note</summary>
 
 - 2019, c. 15, s. 7
+- 2026, c. 19, s. 151
 
 </details>
 
@@ -3254,6 +3336,19 @@ Every person who, when examined on oath or solemn affirmation before a tribunal,
 
 </details>
 
+#### Offence in Relation to Orders Prohibiting Contact
+
+### 119.01 Failure to comply — orders under section 203.73
+
+Every person who, without reasonable excuse, fails to comply with an order made under section 203.73 is guilty of an offence and on conviction is liable to imprisonment for a term not exceeding two years or to less punishment.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 152
+
+</details>
+
 #### Offence in Relation to the *Sex Offender Information Registration Act*
 
 ### 119.1 Failure to comply with order or obligation
@@ -4344,7 +4439,7 @@ If a charge is not laid within seventy-two hours after the person in custody was
 
 **Copy to victim**
 
-(1.2) The custody review officer shall, on request by a victim of the alleged offence, cause a copy of the direction to be given to the victim.
+(1.2) The custody review officer shall cause a copy of the direction to be given to a victim of the alleged offence if the victim wishes to receive it.
 
 **Review**
 
@@ -4363,6 +4458,7 @@ If a charge is not laid within seventy-two hours after the person in custody was
 
 - 1998, c. 35, s. 42; 2013, c. 24, s. 30(F)
 - 2019, c. 15, s. 19
+- 2026, c. 19, s. 153
 
 </details>
 
@@ -4543,13 +4639,14 @@ The military judge may adjourn the hearing on the military judge’s own motion 
 
 **Copy to victim**
 
-(3) The military judge shall, on request by a victim of the alleged offence, cause a copy of the direction to be given to the victim.
+(3) The military judge shall cause a copy of the direction to be given to a victim of the alleged offence if the victim wishes to receive it.
 
 <details>
 <summary>Historical Note</summary>
 
 - 1998, c. 35, s. 42
 - 2019, c. 15, s. 23
+- 2026, c. 19, s. 154
 
 </details>
 
@@ -6019,102 +6116,366 @@ A Standing Court Martial that tries a person other than an officer or a non-comm
 
 </details>
 
-#### Production of certain records
+#### Admissibility of Sexual Activity Evidence
 
-### 180.01 Definition of **record**
+### 180.001 Evidence of complainant’s sexual activity
 
-For the purposes of sections 180.02 to 180.08, **record** means any form of record that contains personal information for which there is a reasonable expectation of privacy and includes medical, psychiatric, therapeutic, counselling, education, employment, child welfare, adoption and social services records, personal journals and diaries, and records containing personal information the production or disclosure of which is protected by any other Act of Parliament or of a provincial legislature, but does not include records made by persons responsible for the investigation or prosecution of the service offence.
+(1) In proceedings in respect of an offence punishable under section 130 that is an offence under section 151, 152, 153, 153.1 or 155, subsection 160(2) or (3) or section 170, 171, 172, 173, 271, 272 or 273 of the *Criminal Code* or any other offence under that Act or any other Act of Parliament that is of a sexual nature or that is committed for a sexual purpose, evidence that the complainant has engaged in sexual activity, whether with the accused person or with any other person, is not admissible to support an inference that, by reason of the sexual nature of that activity, the complainant
+
+- (a) is more likely to have consented to the sexual activity that forms the subject matter of the charge; or
+
+- (b) is less worthy of belief.
+
+**Conditions for admissibility**
+
+(2) In proceedings in respect of an offence referred to in subsection (1), evidence that the complainant has engaged in sexual activity, other than the sexual activity that forms the subject matter of the charge, whether with the accused person or with any other person, shall not be adduced unless the military judge determines, in accordance with the procedures set out in sections 180.002, 180.003, 180.005, 180.007, 180.17 or 180.2, as the case may be, that the evidence is not being adduced for the purpose of supporting an inference described in subsection (1), is relevant to an issue at trial, is of specific instances of sexual activity and
+
+- (a) if sought to be adduced by the accused person, has significant probative value that is not substantially outweighed by the danger of prejudice to the proper administration of military justice; or
+
+- (b) if sought to be adduced by the prosecutor, has probative value that is not outweighed by the danger of prejudice to the proper administration of military justice.
+
+**Factors to be considered**
+
+(3) In determining whether evidence is admissible under subsection (2), the military judge shall take into account the following factors:
+
+- (a) the interests of military justice, including the right of the accused person to make a full answer and defence;
+
+- (b) society’s interest in encouraging the reporting of sexual assault offences;
+
+- (c) whether there is a reasonable prospect that the evidence will assist in arriving at a just determination in the case;
+
+- (d) the need to remove from the fact-finding process any discriminatory belief or bias;
+
+- (e) the risk that the evidence may unduly arouse sentiments of prejudice, sympathy or hostility in the panel;
+
+- (f) the potential prejudice to the complainant’s personal dignity and right of privacy;
+
+- (g) the right of the complainant and of every individual to personal security and to the full protection and benefit of the law; and
+
+- (h) any other factor that the military judge considers relevant.
+
+**Interpretation**
+
+(4) For the purpose of this section, **sexual activity** includes any communication made for a sexual purpose or whose content is of a sexual nature.
+
+**For greater certainty**
+
+(5) For the purposes of this section, and for greater certainty, evidence of sexual activity includes evidence of sexual inactivity.
 
 <details>
 <summary>Historical Note</summary>
 
-- 2019, c. 15, s. 27
+- 2026, c. 19, s. 155
 
 </details>
 
-### 180.02 Production of record to accused
+#### Procedure for Accused Person
 
-(1) Except in accordance with sections 180.03 to 180.08, no record relating to a complainant or a witness shall be produced to an accused person in any proceedings in respect of any of the following offences or in any proceedings in respect of two or more offences at least one of which is any of the following offences:
+### 180.002 Application for hearing
 
-- (a) an offence punishable under section 130 that is an offence under section 151, 152, 153, 153.1, 155, 160, 170, 171, 172, 173, 210, 211, 213, 271, 272, 273, 279.01, 279.011, 279.02, 279.03, 286.1, 286.2 or 286.3 of the *Criminal Code*;
+(1) The accused person may apply to a military judge or, if the court martial has been convened, to the military judge assigned to preside at the court martial, for a hearing under section 180.003 to determine whether evidence is admissible under subsection 180.001(2).
 
-- (b) any offence under the *Criminal Code*, as it read at any time before the day on which this paragraph comes into force, if the conduct alleged involved a violation of the complainant’s sexual integrity and would be an offence referred to in paragraph (a) if it had occurred on or after that day.
+**Form and content**
 
-**Application of provisions**
+(2) The application must be made in writing and be accompanied by an affidavit setting out detailed particulars of the evidence that the accused person seeks to adduce and the relevance of that evidence to an issue at trial, and a copy of the application and the affidavit must be given to the prosecutor and filed with the Court Martial Administrator.
 
-(2) Section 180.01, this section and sections 180.03 to 180.08 and 303 apply in respect of a record relating to the complainant or a witness that is in the possession or control of any person, including the prosecutor in the proceedings, unless, in the case of a record in the possession or control of the prosecutor, the complainant or witness, as the case may be, has expressly waived the application of those sections.
+**Panel and public excluded**
 
-**Duty of prosecutor to give notice**
+(3) The military judge shall consider the application with the panel and the public excluded.
 
-(3) In the case of a record in respect of which this section applies that is in the possession or control of the prosecutor, the prosecutor shall notify the accused person that the record is in the prosecutor’s possession or control, but, in doing so, the prosecutor shall not disclose the record’s contents.
+**Hearing**
+
+(4) If the military judge is satisfied that the application was made in accordance with subsection (2), that a copy of the application was given to the prosecutor and filed with the Court Martial Administrator at least 60 days previously or within any shorter interval that the military judge may allow in the interests of military justice, and that the evidence sought to be adduced is capable of being admissible under subsection 180.001(2), the military judge shall grant the application and hold a hearing under section 180.003 to determine whether the evidence is admissible under subsection 180.001(2).
+
+**Copy to complainant**
+
+(5) If the military judge grants the application and agrees to hold the hearing, the accused person shall cause a copy of the application to be given to the complainant by a person other than the accused person.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 155
+
+</details>
+
+### 180.003 Hearing — panel and public excluded
+
+(1) The panel and the public shall be excluded from a hearing to determine whether evidence is admissible under subsection 180.001(2).
+
+**Complainant not compellable**
+
+(2) The complainant is not a compellable witness at the hearing but may appear and make submissions.
+
+**Right to counsel**
+
+(3) The military judge shall, as soon as feasible, inform the complainant who participates in the hearing of their right to be represented by counsel.
+
+**Determination and reasons**
+
+(4) At the conclusion of the hearing, the military judge shall determine whether the evidence, or any part of it, is admissible under subsection 180.001(2) and shall provide reasons in writing for that determination, and
+
+- (a) if not all of the evidence is to be admitted, the reasons must state the part of the evidence that is to be admitted;
+
+- (b) the reasons must state the factors referred to in subsection 180.001(3) that affected the determination; and
+
+- (c) if all or any part of the evidence is to be admitted, the reasons must state the manner in which that evidence is expected to be relevant to an issue at trial.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 155
+
+</details>
+
+### 180.004 Instruction to panel — use of evidence
+
+If evidence is admitted at trial on the basis of a determination made under subsection 180.003(4), the military judge shall instruct the panel as to the uses that the panel may and may not make of that evidence.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 155
+
+</details>
+
+#### Procedure for Prosecutor
+
+### 180.005 Application
+
+(1) The prosecutor may apply to a military judge or, if the court martial has been convened, to the military judge assigned to preside at the court martial, to determine whether evidence is admissible under subsection 180.001(2).
+
+**Form and content**
+
+(2) The application must be made in writing and must set out detailed particulars of the evidence that the prosecutor seeks to adduce and the relevance of that evidence to an issue at trial.
+
+**Clarification**
+
+(3) The application need not be supported by any affidavit or oral testimony of the complainant or of any other person with knowledge of the complainant’s sexual history or any sworn police or military police statement.
+
+**Copy of the application**
+
+(4) A copy of the application must be given to the accused person and filed with the Court Martial Administrator at least 60 days before the hearing or within any shorter interval that the military judge may allow in the interests of military justice.
+
+**Panel and public excluded**
+
+(5) The panel and the public shall be excluded from the hearing.
+
+**Complainant not compellable**
+
+(6) The complainant is not a compellable witness at the hearing.
+
+**Determination and reasons**
+
+(7) At the conclusion of the hearing, the military judge shall determine whether the evidence, or any part of it, is admissible under subsection 180.001(2) and shall provide reasons in writing for that determination, and
+
+- (a) if not all of the evidence is to be admitted, the reasons must state the part of the evidence that is to be admitted;
+
+- (b) the reasons must state the factors referred to in subsection 180.001(3) that affected the determination; and
+
+- (c) if all or any part of the evidence is to be admitted, the reasons must state the manner in which that evidence is expected to be relevant to an issue at trial.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 155
+
+</details>
+
+### 180.006 Instruction to panel — use of evidence
+
+If evidence is admitted at trial on the basis of a determination made under subsection 180.005(7), the military judge shall instruct the panel as to the uses that the panel may and may not make of that evidence.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 155
+
+</details>
+
+#### Joint Application
+
+### 180.007 Admissibility of sexual activity evidence
+
+(1) The prosecutor, the accused person and the complainant may jointly apply to a military judge or, if the court martial has been convened, to the military judge assigned to preside at the court martial, for a determination as to whether any evidence referred to in subsection 180.001(1) is admissible under subsection 180.001(2) without holding a hearing under section 180.003.
+
+**Form and content**
+
+(2) The application must be made in writing and signed by the applicants and must set out the detailed particulars of the evidence and
+
+- (a) the relevance of that evidence to an issue at trial;
+
+- (b) how the conditions for admissibility referred to in subsection 180.001(2) are satisfied; and
+
+- (c) any information the applicants consider necessary to assist the military judge when the military judge takes into account the factors referred to in subsection 180.001(3).
+
+**Copy to Court Martial Administrator**
+
+(3) A copy of the application must be filed with the Court Martial Administrator at least 60 days before the trial.
+
+**Determination and reasons**
+
+(4) The military judge shall, in the absence of the applicants, and without holding a hearing, consider the application and make a determination no later than 30 days after the day on which the application is made as to whether the evidence, or any part of it, is admissible under subsection 180.001(2) and shall provide reasons in writing for that determination, and
+
+- (a) if not all of the evidence is to be admitted, the reasons must state the part of the evidence that is to be admitted;
+
+- (b) the reasons must state the factors referred to in subsection 180.001(3) that affected the determination; and
+
+- (c) if all or any part of the evidence is to be admitted, the reasons must state the manner in which that evidence is expected to be relevant to an issue at trial.
+
+**Power to grant application or hold hearing**
+
+(5) If the military judge is satisfied that the evidence of sexual activity is admissible under subsection 180.001(2), taking into account the factors set out in subsection 180.001(3), they shall grant the application. If they are not so satisfied, they shall hold a hearing under section 180.003 to determine whether the evidence is admissible under subsection 180.001(2).
+
+**Use of evidence**
+
+(6) If evidence of sexual activity is determined to be admissible, the military judge shall direct the applicants as to the uses that they may and may not make of that evidence.
+
+**For greater certainty**
+
+(7) For greater certainty, the complainant has the right to be represented by counsel.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 155
+
+</details>
+
+### 180.008 Instruction to panel — use of evidence
+
+If evidence is admitted at trial on the basis of a determination made under subsection 180.007(4), the military judge shall instruct the panel as to the uses that the panel may and may not make of that evidence.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 155
+
+</details>
+
+### 180.009 Reputation evidence
+
+In proceedings in respect of an offence punishable under section 130 that is an offence under section 151, 152, 153, 153.1 or 155, subsection 160(2) or (3) or section 170, 171, 172, 173, 271, 272 or 273 of the *Criminal Code*, evidence of sexual reputation, whether general or specific, is not admissible for the purpose of challenging or supporting the credibility of the complainant.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 155
+
+</details>
+
+#### Production and Admissibility of Records and Therapeutic Records
+
+#### Definitions
+
+### 180.01 Definitions
+
+The following definitions apply in sections 180.02 to 180.2.
+
+**record** means any form of record that contains personal information for which there is a reasonable expectation of privacy and includes medical, education, employment, child welfare, adoption and social services records, personal journals and diaries, and any record containing personal information the production or disclosure of which is protected by any other Act of Parliament or a provincial legislature, but does not include records made by persons responsible for the investigation or prosecution of the service offence. (**dossier**)
+
+**therapeutic record** means any form of record, regardless of its contents, that was produced in the course of psychiatric treatment or any therapy or counselling provided by a health care professional who is entitled under the laws of a province or of a foreign state to provide the treatment, therapy or counselling. (**dossier thérapeutique**)
 
 <details>
 <summary>Historical Note</summary>
 
 - 2019, c. 15, s. 27
+- 2026, c. 19, s. 155
+
+</details>
+
+#### Production to Accused Person of Records and Therapeutic Records in Possession of Third Party
+
+### 180.02 Records and therapeutic records possessed by third party
+
+(1) Except in accordance with sections 180.03 to 180.08, no record or therapeutic record relating to a complainant or a witness that is in the possession or control of a third party shall be produced to an accused person in any proceedings in respect of any of the following offences or in any proceedings in respect of two or more offences at least one of which is any of the following offences:
+
+- (a) an offence punishable under section 130 that is an offence under section 151, 152, 153, 153.1, 155, 160, 170, 171, 172, 173, 213, 271, 272, 273, 279.01, 279.011, 279.02, 279.03, 286.1, 286.2 or 286.3 of the *Criminal Code* or any other offence under that Act, or any other Act of Parliament, that is of a sexual nature or that is committed for a sexual purpose;
+
+- (b) any offence under that Act, as it read from time to time before the day on which this paragraph comes into force, if the conduct alleged would be an offence referred to in paragraph (a) if it occurred on or after that day.
+
+**Definition of **third party****
+
+(2) In subsection (1), **third party** means a person other than the prosecutor or the accused person.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2019, c. 15, s. 27
+- 2026, c. 19, s. 155
 
 </details>
 
 ### 180.03 Application for production
 
-(1) An accused person who seeks the production of a record may make an application for its production to a military judge or, if the court martial has been convened, to the military judge assigned to preside at the court martial.
+(1) An accused person who seeks production of a record or therapeutic record referred to in section 180.02 must make an application for its production to a military judge or, if the court martial has been convened, to the military judge assigned to preside at the court martial.
 
-**Form and content of application**
+**Clarification**
 
-(2) The application must be made in writing and set out
+(2) For greater certainty, the application referred to in subsection (1) must not be made in any other proceedings.
 
-- (a) particulars identifying the record that the accused person seeks to have produced and the name of the person who has possession or control of the record; and
+**Form and content**
 
-- (b) the grounds on which the accused person relies to establish that the record is likely relevant to an issue at trial or to the competence of a witness to testify.
+(3) The application must be made in writing and must set out
+
+- (a) particulars identifying the record or the therapeutic record that the accused person seeks to have produced and the name of the person who has possession or control of it;
+
+- (b) in the case of a record, the grounds on which the accused person relies to establish that the record is likely relevant to an issue at trial or to the competence of a witness to testify; and
+
+- (c) in the case of a therapeutic record, the grounds on which the accused person relies to establish that the therapeutic record contains evidence that could raise a reasonable doubt as to the accused person’s guilt.
 
 **Insufficient grounds**
 
-(3) Any one or more of the following assertions by the accused person are not sufficient on their own to establish that the record is likely relevant to an issue at trial or to the competence of a witness to testify:
+(4) Any one or more of the following assertions by the accused person are not sufficient on their own to establish that the record is likely relevant to an issue at trial or to the competence of a witness to testify or that the therapeutic record contains evidence that could raise a reasonable doubt as to the accused persons’s guilt:
 
-- (a) the record exists;
+- (a) that the record or therapeutic record exists;
 
-- (b) the record relates to medical or psychiatric treatment, therapy or counselling that the complainant or witness has received or is receiving;
+- (b) that the record or therapeutic record relates to medical or psychiatric treatment, therapy or counselling that the complainant or witness has received or is receiving;
 
-- (c) the record relates to the incident that is the subject matter of the proceedings;
+- (c) that the record or therapeutic record relates to the incident that is the subject matter of the proceedings;
 
-- (d) the record may disclose a prior inconsistent statement of the complainant or witness;
+- (d) that the record or therapeutic record may disclose a prior inconsistent statement of the complainant or witness;
 
-- (e) the record may relate to the credibility of the complainant or witness;
+- (e) that the record or therapeutic record may relate to the credibility of the complainant or witness;
 
-- (f) the record may relate to the reliability of the testimony of the complainant or witness merely because the complainant or witness has received or is receiving psychiatric treatment, therapy or counselling;
+- (f) that the record or therapeutic record may relate to the reliability of the testimony of the complainant or witness merely because the complainant or witness has received or is receiving psychiatric treatment, therapy or counselling;
 
-- (g) the record may reveal allegations of sexual abuse of the complainant by a person other than the accused person;
+- (g) that the record or therapeutic record may reveal allegations of sexual abuse of the complainant by a person other than the accused person;
 
-- (h) the record relates to the sexual activity of the complainant with any person, including the accused person;
+- (h) that the record or therapeutic record relates to the sexual activity of the complainant with any person, including the accused person;
 
-- (i) the record relates to the presence or absence of a recent complaint;
+- (i) that the record or therapeutic record relates to the presence or absence of a recent complaint;
 
-- (j) the record relates to the complainant’s sexual reputation;
+- (j) that the record or therapeutic record relates to the complainant’s sexual reputation;
 
-- (k) the record was made close in time to the complaint or to the activity that forms the subject matter of the charge against the accused person.
+- (k) that the record or therapeutic record was made close in time to a complaint or to the activity that forms the subject matter of the charge against the accused person.
 
-**Service of application**
+**Service of application and summons**
 
-(4) The accused person shall serve the application on the prosecutor, on the person who has possession or control of the record, on the complainant or witness, as the case may be, and on any other person to whom, to the knowledge of the accused person, the record relates, at least 14 days before the hearing referred to in subsection 180.04(1) begins or any shorter interval that the military judge may allow in the interests of military justice.
+(5) The accused person shall serve the application on the prosecutor, on the person who has possession or control of the record or therapeutic record, on the complainant or witness, as the case may be, and on any other person to whom, to the knowledge of the accused person, the record or therapeutic record relates, at least 60 days before the hearing referred to in subsection 180.04(1) or within any shorter interval that the military judge may allow in the interests of military justice. The accused person shall also serve a summons on the person who has possession or control of the record or therapeutic record at the same time as the application is served.
 
 **Service on other persons**
 
-(5) The military judge may, at any time, order that the application be served on any person to whom he or she considers the record may relate.
+(6) The military judge may at any time order that the application be served on any person to whom the military judge considers the record or therapeutic record may relate.
+
+**Service on complainant**
+
+(7) The service requirement on the accused person in subsection (5) is not fulfilled if the accused personally serves the application or a summons on the complainant.
 
 <details>
 <summary>Historical Note</summary>
 
 - 2019, c. 15, s. 27
+- 2026, c. 19, s. 155
 
 </details>
 
 ### 180.04 Hearing in private
 
-(1) The military judge shall hold a hearing in private to determine whether to order the person who has possession or control of the record to produce it to the military judge for review.
+(1) The military judge shall hold a hearing in private to determine whether to order the person who has possession or control of the record or therapeutic record to produce it to the military judge for review.
 
 **Persons who may appear at hearing**
 
-(2) The person who has possession or control of the record, the complainant or witness, as the case may be, and any other person to whom the record relates may appear and make submissions at the hearing, but they are not compellable as witnesses at the hearing.
+(2) The person who has possession or control of the record or therapeutic record, the complainant or witness, as the case may be, and any other person to whom the record or therapeutic record relates may appear and make submissions at the hearing, but they are not compellable as witnesses at the hearing.
 
 **Right to counsel**
 
@@ -6122,38 +6483,39 @@ For the purposes of sections 180.02 to 180.08, **record** means any form of reco
 
 **Costs**
 
-(4) No order for costs may be made against a person referred to in subsection (2) in respect of their participation in the hearing.
+(4) An order for costs must not be made against a person referred to in subsection (2) in respect of their participation in the hearing.
 
 <details>
 <summary>Historical Note</summary>
 
 - 2019, c. 15, s. 27
+- 2026, c. 19, s. 155
 
 </details>
 
-### 180.05 Order to produce record for review
+### 180.05 Order — production to military judge
 
-(1) The military judge may order the person who has possession or control of the record to produce the record or a part of the record to the military judge for review if, after the hearing, the military judge is satisfied that
+(1) The military judge may order the person who has possession or control of the record or therapeutic record to produce it, or any part of it, to the military judge for review if, after the hearing referred to in section 180.04, the military judge is satisfied that
 
-- (a) the application was made in accordance with subsections 180.03(2) to (5);
+- (a) the application was made in accordance with subsections 180.03(2) to (7);
 
-- (b) the accused person has established that the record is likely relevant to an issue at trial or to the competence of a witness to testify; and
+- (b) in the case of a record, the accused person has established that it is likely relevant to an issue at trial or to the competence of a witness to testify or, in the case of a therapeutic record, the accused person has established that it contains evidence that could raise a reasonable doubt as to the accused person’s guilt; and
 
-- (c) the production of the record is necessary in the interests of military justice.
+- (c) the production of all or any part of the record or therapeutic record is necessary in the interests of military justice.
 
 **Factors to be considered**
 
-(2) In determining whether to make the order, the military judge shall consider the salutary and deleterious effects of the determination on the accused person’s right to make a full answer and defence and on the right to privacy, personal security and equality of the complainant or witness, as the case may be, and of any other person to whom the record relates. In particular, the military judge shall take the following factors into account:
+(2) In determining whether to order the production of the record or therapeutic record, or part of it, for review, the military judge shall consider the salutary and deleterious effects of the determination on the accused person’s right to make a full answer and defence and on the right to privacy, personal security and equality of the complainant or witness, as the case may be, and of any other person to whom the record or therapeutic record relates. In particular, the military judge shall take the following factors into account:
 
-- (a) the extent to which the record is necessary for the accused person to make a full answer and defence;
+- (a) the extent to which the record or therapeutic record is necessary for the accused person to make a full answer and defence;
 
-- (b) the probative value of the record;
+- (b) the probative value of the record or therapeutic record;
 
-- (c) the nature and extent of the reasonable expectation of privacy with respect to the record;
+- (c) the nature and extent of the reasonable expectation of privacy with respect to the record or therapeutic record;
 
-- (d) whether production of the record is based on a discriminatory belief or bias;
+- (d) whether production of the record or therapeutic record is based on a discriminatory belief or bias;
 
-- (e) the potential prejudice to the personal dignity and right to privacy of any person to whom the record relates;
+- (e) the potential prejudice to the personal dignity and right to privacy of any person to whom the record or therapeutic record relates;
 
 - (f) society’s interest in encouraging the reporting of sexual offences;
 
@@ -6165,79 +6527,512 @@ For the purposes of sections 180.02 to 180.08, **record** means any form of reco
 <summary>Historical Note</summary>
 
 - 2019, c. 15, s. 27
+- 2026, c. 19, s. 155
 
 </details>
 
 ### 180.06 Review of record by military judge
 
-(1) If the military judge has ordered the production of the record or a part of the record for review, the military judge shall review it in the absence of the parties to determine whether the record or the part of the record should be produced to the accused person.
+(1) If the military judge has ordered the production of the record or therapeutic record, or part of it, for review, the military judge shall review it, or the part of it, in the absence of the parties in order to determine whether the record or therapeutic record, or the part, should be produced to the accused person.
 
 **Hearing in private**
 
-(2) The military judge may hold a hearing in private if he or she considers that it will assist in making the determination.
+(2) The military judge may hold a hearing in private if the military judge considers that it will assist in making the determination.
 
-**Provisions re hearing**
+**Provisions that apply to hearing**
 
-(3) Subsections 180.04(2) to (4) apply in the case of a hearing held under subsection (2).
+(3) Subsections 180.04(2) to (4) apply in the case of a hearing under subsection (2).
 
 <details>
 <summary>Historical Note</summary>
 
 - 2019, c. 15, s. 27
+- 2026, c. 19, s. 155
 
 </details>
 
-### 180.07 Order to produce
+### 180.07 Order — production of record to accused person
 
-(1) If the military judge is satisfied that the record or a part of the record is likely relevant to an issue at trial or to the competence of a witness to testify and that its production is necessary in the interests of military justice, the military judge may order that the record or the part of the record, as the case may be, be produced to the accused person, subject to any conditions that may be imposed under subsection (3).
+(1) If the military judge is satisfied that the record, or part of it, is likely relevant to an issue at trial or to the competence of a witness to testify and that its production is necessary in the interests of military justice, the military judge may order that the record, or the part, that is likely relevant be produced to the accused person, subject to any conditions that may be imposed under subsection (4).
+
+**Order — production of therapeutic record to accused person**
+
+(2) If the military judge is satisfied that the therapeutic record, or part of it, contains evidence that is likely to raise a reasonable doubt as to the accused person’s guilt and that is not available from any other source, the military judge may order that the therapeutic record, or the part, be produced to the accused person, subject to any conditions that may be imposed under subsection (4).
 
 **Factors to be considered**
 
-(2) In determining whether to make the order, the military judge shall consider the salutary and deleterious effects of the determination on the accused person’s right to make a full answer and defence and on the right to privacy, personal security and equality of the complainant or witness, as the case may be, and of any other person to whom the record relates and, in particular, the military judge shall take the factors specified in paragraphs 180.05(2)(a) to (h) into account.
+(3) In determining whether to order the production of the record or therapeutic record, or part of it, to the accused person, the military judge shall consider the salutary and deleterious effects of the determination on the accused person’s right to make a full answer and defence and on the right to privacy, personal security and equality of the complainant or witness, as the case may be, and of any other person to whom the record or therapeutic record relates and, in particular, the military judge shall take the factors set out in subsection 180.05(2) into account.
 
-**Conditions on production**
+**Conditions**
 
-(3) The military judge who orders the production of the record or a part of the record to the accused person, may impose conditions on the production to protect the interests of military justice and, to the greatest extent possible, the privacy, personal security and equality interests of the complainant or witness, as the case may be, and of any other person to whom the record relates, including the following conditions:
+(4) If the military judge orders the production of the record or therapeutic record, or part of it, to the accused person, the military judge may impose conditions on the production to protect the interests of military justice and, to the greatest extent possible, the privacy, personal security and equality interests of the complainant or witness, as the case may be, and of any other person to whom the record or therapeutic record relates, including, for example, the following conditions:
 
-- (a) the record is to be edited as directed by the military judge;
+- (a) that the record or therapeutic record be edited as directed by the military judge;
 
-- (b) a copy of the record, rather than the original, is to be produced;
+- (b) that a copy of the record or therapeutic record, rather than the original, be produced;
 
-- (c) the accused person and counsel for the accused person are not to disclose the contents of the record to any other person, except with the approval of the military judge;
+- (c) that the accused person and counsel for the accused person not disclose the contents of the record or therapeutic record to any other person, except with the approval of the military judge;
 
-- (d) the record is to be viewed only at a location specified by the military judge;
+- (d) that the record or therapeutic record be viewed only at a location specified by the military judge;
 
-- (e) no copies of the record are to be made or only the number of copies specified by the military judge may be made; and
+- (e) that no copies of the record or therapeutic record be made or that restrictions be imposed on the number of copies of it that may be made; and
 
-- (f) information regarding any person named in the record, such as their address, telephone number and place of employment, is to be severed from the record.
+- (f) that information regarding any person named in the record or therapeutic record, such as their address, telephone number and place of employment, be severed from the record or therapeutic record.
 
 **Copy to prosecutor**
 
-(4) If the military judge orders the production of the record or a part of the record to the accused person, the military judge shall direct that a copy of the record or the part of the record, as the case may be, be provided to the prosecutor, unless the military judge determines that it is not in the interests of military justice to do so.
+(5) If the military judge orders the production of the record or therapeutic record, or part of it, to the accused person, the military judge shall direct that a copy of the record or therapeutic record, or the part, be provided to the prosecutor, unless the military judge determines that it is not in the interests of military justice to do so.
 
-**Record not used in other proceedings**
+**Restriction on use**
 
-(5) The record or the part of the record that is produced to the accused person under an order made under subsection (1) must not be used in any other disciplinary, criminal, civil or administrative proceedings.
+(6) The record or therapeutic record, or the part of it, that is produced to the accused person under an order made under subsection (1) must not be used in any other proceedings.
 
-**Retention of record by court**
+**Retention by military judge**
 
-(6) If the military judge refuses to order the production of the record or a part of the record to the accused person, the record or the part of the record, as the case may be, must, unless the military judge orders otherwise, be kept by the military judge in a sealed package until the later of the expiry of the time for any appeal and the completion of any appeal in the proceedings against the accused person, at which time the record or the part of the record must be returned to the person lawfully entitled to possession or control of it.
+(7) If the military judge refuses to order the production of the record or therapeutic record, or part of it, to the accused person, the record or therapeutic record, or the part, must, unless a military judge orders otherwise, be kept by the military judge in a sealed package until the later of the end of the time for any appeal and the completion of any appeal in the proceedings against the accused person, at which time the record or therapeutic record, or the part, must be returned to the person lawfully entitled to possession or control of it.
 
 <details>
 <summary>Historical Note</summary>
 
 - 2019, c. 15, s. 27
+- 2026, c. 19, s. 155
 
 </details>
 
 ### 180.08 Reasons for decision
 
-The military judge shall provide reasons in writing for ordering or not ordering the production of the record or a part of the record under subsection 180.05(1) or 180.07(1).
+The military judge shall provide reasons in writing for ordering or not ordering the production of the record or therapeutic record, or part of it, under subsection 180.05(1) or 180.07(1) or (2).
 
 <details>
 <summary>Historical Note</summary>
 
 - 2019, c. 15, s. 27
+- 2026, c. 19, s. 155
+
+</details>
+
+#### Production to Accused Person of Records and Therapeutic Records in Possession of Prosecutor
+
+### 180.09 Records and therapeutic records possessed by prosecutor
+
+(1) Except in accordance with sections 180.1 to 180.15, no record or therapeutic record relating to a complainant or a witness that is in the possession or control of the prosecutor shall be produced to an accused person in any proceedings in respect of any of the following offences or in any proceedings in respect of two or more offences at least one of which is any of the following offences:
+
+- (a) an offence punishable under section 130 that is an offence under section 151, 152, 153, 153.1, 155, 160, 170, 171, 172, 173, 213, 271, 272, 273, 279.01, 279.011, 279.02, 279.03, 286.1, 286.2 or 286.3 of the *Criminal Code* or any other offence under that Act, or any other Act of Parliament, that is of a sexual nature or that is committed for a sexual purpose;
+
+- (b) any offence under that Act, as it read from time to time before the day on which this paragraph comes into force, if the conduct alleged would be an offence referred to in paragraph (a) if it occurred on or after that day.
+
+**Permitted production**
+
+(2) The prosecutor may produce to the accused person
+
+- (a) a record or part of a record, if the prosecutor intends to adduce the record or part in court or if the record or part directly relates to the activity that forms the subject matter of the charge against the accused person;
+
+- (b) a record or therapeutic record, or a part of one, if the complainant or witness to whom it relates agrees to its disclosure to the accused person; and
+
+- (c) any communication between the accused person and the complainant.
+
+**Duty of prosecutor to give notice**
+
+(3) Subject to subsection (2), if a record or therapeutic record in respect of which this section applies is in the possession or control of the prosecutor, the prosecutor shall notify the accused person that it is in the prosecutor’s possession or control but, in doing so, the prosecutor shall not disclose its contents.
+
+**Application of certain provisions**
+
+(4) Production under subsection (2) does not affect the application of any of sections 180.16 to 180.21, paragraphs 230(i.01) and (i.1) and 230.1(j.01) and (j.1) and section 303.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 155
+
+</details>
+
+### 180.1 Application for production
+
+(1) An accused person who seeks production of a record or therapeutic record referred to in subsection 180.09(1) must make an application for its production to a military judge or, if the court martial has been convened, to the military judge assigned to preside at the court martial.
+
+**Clarification**
+
+(2) For greater certainty, the application referred to in subsection (1) must not be made to a military judge presiding at any other proceedings.
+
+**Form and content**
+
+(3) The application must be made in writing and must set out
+
+- (a) particulars identifying the record or the therapeutic record that the accused person seeks to have produced;
+
+- (b) in the case of a record, the grounds on which the accused person relies to establish that the record is likely relevant to an issue at trial or to the competence of a witness to testify; and
+
+- (c) in the case of a therapeutic record, the grounds on which the accused person relies to establish that the therapeutic record contains evidence that could raise a reasonable doubt as to the accused person’s guilt.
+
+**Insufficient grounds**
+
+(4) Any one or more of the following assertions by the accused person are not sufficient on their own to establish that the record is likely relevant to an issue at trial or to the competence of a witness to testify or that the therapeutic record contains evidence that could raise a reasonable doubt as to the accused person’s guilt:
+
+- (a) that the record or therapeutic record exists;
+
+- (b) that the record or therapeutic record relates to medical or psychiatric treatment, therapy or counselling that the complainant or witness has received or is receiving;
+
+- (c) that the record or therapeutic record relates to the incident that is the subject matter of the proceedings;
+
+- (d) that the record or therapeutic record may disclose a prior inconsistent statement of the complainant or witness;
+
+- (e) that the record or therapeutic record may relate to the credibility of the complainant or witness;
+
+- (f) that the record or therapeutic record may relate to the reliability of the testimony of the complainant or witness merely because the complainant or witness has received or is receiving psychiatric treatment, therapy or counselling;
+
+- (g) that the record or therapeutic record may reveal allegations of sexual abuse of the complainant by a person other than the accused person;
+
+- (h) that the record or therapeutic record relates to the sexual activity of the complainant with any person, including the accused person;
+
+- (i) that the record or therapeutic record relates to the presence or absence of a recent complaint;
+
+- (j) that the record or therapeutic record relates to the complainant’s sexual reputation;
+
+- (k) that the record or therapeutic record was made close in time to a complaint or to the activity that forms the subject matter of the charge against the accused person.
+
+**Service of application**
+
+(5) The accused person shall serve the application on the prosecutor, on the complainant or witness, as the case may be, and on any other person to whom, to the knowledge of the accused person, the record or therapeutic record relates, at least 60 days before the hearing referred to in subsection 180.11(1) or within any shorter interval that the military judge may allow in the interests of military justice.
+
+**Service on other persons**
+
+(6) The military judge may at any time order that the application be served on any person to whom the military judge considers the record or therapeutic record may relate.
+
+**Service on complainant**
+
+(7) The service requirement on the accused person in subsection (5) is not fulfilled if the accused person personally serves the application on the complainant.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 155
+
+</details>
+
+### 180.11 Hearing in private
+
+(1) The military judge shall hold a hearing in private to determine whether to order the prosecutor to produce the record or therapeutic record for review by the military judge.
+
+**Persons who may appear at hearing**
+
+(2) The complainant or witness, as the case may be, and any other person to whom the record or therapeutic record relates may appear and make submissions at the hearing, but they are not compellable as witnesses at the hearing.
+
+**Right to counsel**
+
+(3) The military judge shall, as soon as feasible, inform any person referred to in subsection (2) who participates in the hearing of their right to be represented by counsel.
+
+**Costs**
+
+(4) An order for costs must not be made against a person referred to in subsection (2) in respect of their participation in the hearing.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 155
+
+</details>
+
+### 180.12 Order — production to military judge
+
+(1) The military judge may order the prosecutor to produce the record or therapeutic record, or any part of it, to the military judge for review if, after the hearing referred to in section 180.11, the military judge is satisfied that
+
+- (a) the application was made in accordance with subsections 180.1(2) to (6);
+
+- (b) in the case of a record, the accused person has established that it is likely relevant to an issue at trial or to the competence of a witness to testify or, in the case of a therapeutic record, the accused person has established that it contains evidence that could raise a reasonable doubt as to the accused person’s guilt; and
+
+- (c) the production of all or any part of the record or therapeutic record is necessary in the interests of military justice.
+
+**Factors to be considered**
+
+(2) In determining whether to order the production of the record or therapeutic record, or part of it, for review, the military judge shall consider the salutary and deleterious effects of the determination on the accused person’s right to make a full answer and defence and on the right to privacy, personal security and equality of the complainant or witness, as the case may be, and of any other person to whom the record or therapeutic record relates. In particular, the military judge shall take the following factors into account:
+
+- (a) the extent to which the record or therapeutic record is necessary for the accused person to make a full answer and defence;
+
+- (b) the probative value of the record or therapeutic record;
+
+- (c) the nature and extent of the reasonable expectation of privacy with respect to the record or therapeutic record;
+
+- (d) whether production of the record or therapeutic record is based on a discriminatory belief or bias;
+
+- (e) the potential prejudice to the personal dignity and right to privacy of any person to whom the record or therapeutic record relates;
+
+- (f) society’s interest in encouraging the reporting of sexual offences;
+
+- (g) society’s interest in encouraging the obtaining of treatment by complainants of sexual offences; and
+
+- (h) the effect of the determination on the integrity of the trial process.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 155
+
+</details>
+
+### 180.13 Review by military judge
+
+(1) If the military judge has ordered the production of the record or therapeutic record, or part of it, for review, the military judge shall review it, or the part of it, in the absence of the parties in order to determine whether it, or the part, should be produced to the accused person.
+
+**Hearing in private**
+
+(2) The military judge may hold a hearing in private if the military judge considers that it will assist in making the determination.
+
+**Provisions that apply to hearing**
+
+(3) Subsections 180.11(2) to (4) apply in the case of a hearing under subsection (2).
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 155
+
+</details>
+
+### 180.14 Order to produce record to accused person
+
+(1) If the military judge is satisfied that the record, or part of it, is likely relevant to an issue at trial or to the competence of a witness to testify and its production is necessary in the interests of military justice, the military judge may order that the record, or the part, that is likely relevant be produced to the accused person, subject to any conditions that may be imposed under subsection (4).
+
+**Order to produce therapeutic record to accused person**
+
+(2) If the military judge is satisfied that the therapeutic record, or part of it, contains evidence that is likely to raise a reasonable doubt as to the accused person’s guilt and that is not available from any other source, the military judge may order that the therapeutic record, or the part, be produced to the accused person, subject to any conditions that may be imposed under subsection (4).
+
+**Factors to be considered**
+
+(3) In determining whether to order the production of the record or therapeutic record, or part of it, to the accused person, the military judge shall consider the salutary and deleterious effects of the determination on the accused person’s right to make a full answer and defence and on the right to privacy, personal security and equality of the complainant or witness, as the case may be, and of any other person to whom the record or therapeutic record relates and, in particular, shall take the factors set out in subsection 180.12(2) into account.
+
+**Conditions**
+
+(4) If the military judge orders the production of the record or therapeutic record, or part of it, to the accused person, the military judge may impose conditions on the production to protect the interests of military justice and, to the greatest extent possible, the privacy, personal security and equality interests of the complainant or witness, as the case may be, and of any other person to whom the record or therapeutic record relates, including, for example, the following conditions:
+
+- (a) that the record or therapeutic record be edited as directed by the military judge;
+
+- (b) that a copy of the record or therapeutic record, rather than the original, be produced;
+
+- (c) that the accused person and counsel for the accused person not disclose the contents of the record or therapeutic record to any other person, except with the approval of the military judge;
+
+- (d) that the record or therapeutic record be viewed only at a location specified by the military judge;
+
+- (e) that no copies of the record or therapeutic record be made or that restrictions be imposed on the number of copies of it that may be made; and
+
+- (f) that information regarding any person named in the record or therapeutic record, such as their address, telephone number and place of employment, be severed from the record or therapeutic record.
+
+**Restriction on use**
+
+(5) The record or therapeutic record, or the part of it, that is produced to the accused person under an order under subsection (1) must not be used in any other proceedings.
+
+**Retention by military judge**
+
+(6) If the military judge refuses to order the production of the record or therapeutic record, or part of it, to the accused person, the record or therapeutic record, or the part, must, unless a military judge orders otherwise, be kept by the military judge in a sealed package until the later of the end of the time for any appeal and the completion of any appeal in the proceedings against the accused person, at which time the record or therapeutic record, or the part, must be returned to the prosecutor or the person lawfully entitled to possession or control of it.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 155
+
+</details>
+
+### 180.15 Reasons for decision
+
+The military judge shall provide reasons in writing for ordering or not ordering the production of the record or therapeutic record, or part of it, under subsection 180.12(1) or 180.14(1) or (2).
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 155
+
+</details>
+
+#### Admissibility of Records and Therapeutic Records in Possession of Accused Person
+
+### 180.16 Admissibility — possession by accused person
+
+(1) Except in accordance with this section, no record or therapeutic record relating to a complainant that is in the possession or control of the accused person — and which the accused person intends to adduce — shall be admitted in evidence in any proceedings in respect of any of the following offences or in any proceedings in respect of two or more offences at least one of which is any of the following offences:
+
+- (a) an offence punishable under section 130 that is an offence under section 151, 152, 153, 153.1, 155, 160, 170, 171, 172, 173, 213, 271, 272, 273, 279.01, 279.011, 279.02, 279.03, 286.1, 286.2 or 286.3 of the *Criminal Code* or any other offence under that Act or any other Act of Parliament that is of a sexual nature or that is committed for a sexual purpose; or
+
+- (b) any offence under that Act, as it read from time to time before the day on which this paragraph comes into force, if the conduct alleged would be an offence referred to in paragraph (a) if it occurred on or after that day.
+
+**Requirements for admissibility**
+
+(2) The record or therapeutic record is inadmissible in whole or in part unless the military judge determines, in accordance with the procedures set out in sections 180.17, 180.18 or 180.2,
+
+- (a) if the admissibility of the record or therapeutic record, or part of it, is subject to section 180.001, that the evidence meets the conditions set out in subsection 180.001(2) while taking into account the factors set out in subsection (3);
+
+- (b) that the record, or part of it, is relevant to an issue at trial and has significant probative value that is not substantially outweighed by the danger of prejudice to the proper administration of military justice; and
+
+- (c) that the therapeutic record, or part of it, is evidence that is likely to raise a reasonable doubt as to the accused person’s guilt and there is no other evidence that is capable of raising a reasonable doubt as to the accused person’s guilt.
+
+**Factors to be considered**
+
+(3) In determining whether the record or therapeutic record, or part of it, is admissible under subsection (2), the military judge shall take into account the following factors:
+
+- (a) the interests of military justice, including the right of the accused person to make a full answer and defence;
+
+- (b) society’s interest in encouraging the reporting of sexual assault offences;
+
+- (c) society’s interest in encouraging the obtaining of treatment by complainants of sexual offences;
+
+- (d) whether there is a reasonable prospect that the record or therapeutic record, or part of it, will assist in arriving at a just determination in the case;
+
+- (e) the need to remove from the fact-finding process any discriminatory belief or bias;
+
+- (f) the risk that the evidence may unduly arouse sentiments of prejudice, sympathy or hostility in the panel;
+
+- (g) the potential prejudice to the complainant’s personal dignity and right of privacy;
+
+- (h) the right of the complainant and of every individual to personal security and to the full protection and benefit of the law; and
+
+- (i) any other factor that the military judge considers relevant.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 155
+
+</details>
+
+### 180.17 Application for hearing
+
+(1) The accused person may apply to a military judge or, if the court martial has been convened, to the military judge assigned to preside at the court martial, for a hearing under section 180.18 to determine whether the record or therapeutic record, or part of it, is admissible under subsection 180.16(2).
+
+**Form and content**
+
+(2) The application must be made in writing and must be accompanied by an affidavit setting out
+
+- (a) detailed particulars of the record or the therapeutic record, or the part of it, that the accused person seeks to adduce;
+
+- (b) in the case of a record, or a part of one, the relevance of that evidence to an issue at trial; and
+
+- (c) in the case of a therapeutic record, or a part of one, how that evidence is likely to raise a reasonable doubt as to the accused person’s guilt.
+
+**Copy of the application**
+
+(3) A copy of the application and the affidavit must be given to the prosecutor and filed with the Court Martial Administrator.
+
+**Panel and public excluded**
+
+(4) The military judge shall consider the application with the panel and the public excluded.
+
+**Hearing**
+
+(5) If the military judge is satisfied that the application was made in accordance with subsection (2), that a copy of the application was given to the prosecutor and filed with the Court Martial Administrator at least 60 days previously or within any shorter interval that the military judge may allow in the interests of military justice, and that the record or therapeutic record, or the part of it, sought to be adduced is capable of being admissible, the military judge shall grant the application and hold a hearing under section 180.18 to determine whether the evidence is admissible under subsection 180.16(2).
+
+**Copy to complainant**
+
+(6) If the military judge grants the application and agrees to hold the hearing, the accused person shall cause a copy of the application to be given to the complainant by a person other than the accused person.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 155
+
+</details>
+
+### 180.18 Hearing — panel and public excluded
+
+(1) The panel and the public shall be excluded from a hearing to determine whether the record or therapeutic record, or part of it, is admissible under subsection 180.16(2).
+
+**Complainant not compellable**
+
+(2) The complainant is not a compellable witness at the hearing but may appear and make submissions.
+
+**Right to counsel**
+
+(3) The military judge shall, as soon as feasible, inform the complainant who participates in the hearing of their right to be represented by counsel.
+
+**Determination and reasons**
+
+(4) At the conclusion of the hearing, the military judge shall determine whether the record or therapeutic record, or part of it, is admissible under subsection 180.16(2) and shall provide reasons in writing for that determination, and
+
+- (a) if not all of the record or therapeutic record is to be admitted, the reasons must state the part of it that is to be admitted;
+
+- (b) the reasons must state the factors referred to in subsection 180.16(3) that affected the determination;
+
+- (c) if all or any part of the record is to be admitted, the reasons must state the manner in which it is expected to be relevant to an issue at trial; and
+
+- (d) if all or any part of the therapeutic record is to be admitted, the reasons must state how it is likely to raise a reasonable doubt as to the accused person’s guilt and why the military judge is of the opinion that there is no other evidence that is capable of raising a reasonable doubt as to the accused person’s guilt.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 155
+
+</details>
+
+### 180.19 Instruction to panel — use of evidence
+
+If evidence is admitted at trial on the basis of a determination made under subsection 180.18(4), the military judge shall instruct the panel as to the uses that the panel may and may not make of that evidence.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 155
+
+</details>
+
+#### Joint Application
+
+### 180.2 Admissibility of record
+
+(1) The prosecutor and the accused person, together with the complainant or any witness to which a record, or part of it, relates, may jointly apply to a military judge or, if the court martial has been convened, to the military judge assigned to preside at the court martial, for a determination as to whether the record, or part of it, is admissible under subsection 180.16(2) without holding a hearing under section 180.18.
+
+**Form and content**
+
+(2) The application must be made in writing and signed by the applicants and must set out the detailed particulars of the record or part and
+
+- (a) the relevance of that record or part to an issue at trial;
+
+- (b) if the admissibility of the record or part is subject to section 180.001, how it meets the conditions set out in subsection 180.001(2) while taking into account the factors set out in subsection 180.16(3);
+
+- (c) that the record or part has significant probative value that is not substantially outweighed by the danger of prejudice to the proper administration of military justice; and
+
+- (d) any information the applicants consider necessary to assist the military judge when the military judge takes into account the factors referred to in subsection 180.16(3).
+
+**Copy to Court Martial Administrator**
+
+(3) A copy of the application must be filed with the Court Martial Administrator at least 60 days before the trial.
+
+**Determination and reasons**
+
+(4) The military judge shall, in the absence of the applicants, and without holding a hearing, consider the application and make a determination no later than 30 days after the day on which the application is made as to whether the evidence, or any part of it, is admissible under subsection 180.16(2) and shall provide reasons in writing for that determination, and
+
+- (a) if not all of the evidence is to be admitted, the reasons must state the part of the evidence that is to be admitted;
+
+- (b) the reasons must state the factors referred to in subsection 180.001(3) or 180.16(3) that affected the determination; and
+
+- (c) if all or any part of the evidence is to be admitted, the reasons must state the manner in which that evidence is expected to be relevant to an issue at trial.
+
+**Power to grant application or hold hearing**
+
+(5) If the military judge is satisfied that the record, or part of it, is admissible under subsection 180.16(2), the military judge shall grant the application. If the military judge is not so satisfied, they shall hold a hearing under section 180.18 to determine whether the evidence is admissible under subsection 180.16(2).
+
+**Use of evidence**
+
+(6) If the record, or part of it, is determined to be admissible, the military judge shall direct the applicants as to the uses that they may and may not make of that record or part.
+
+**For greater certainty — therapeutic record**
+
+(7) For greater certainty, this section does not apply to a therapeutic record.
+
+**For greater certainty — right to counsel**
+
+(8) For greater certainty, the complainant or any witness has the right to be represented by counsel.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 155
+
+</details>
+
+### 180.21 Instruction to panel — use of evidence
+
+If evidence is admitted at trial on the basis of a determination made under subsection 180.2(4), the military judge shall instruct the panel as to the uses that the panel may and may not make of that evidence.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 155
 
 </details>
 
@@ -6308,13 +7103,21 @@ The military judge shall provide reasons in writing for ordering or not ordering
 
 </details>
 
-### 183.1 Support person — witnesses under 18 or with disability
+### 183.1 Support person or animal — witnesses under 18 or who have disability
 
-(1) In proceedings against an accused person in respect of a service offence, a military judge or, if the court martial has been convened, the military judge assigned to preside at the court martial shall, on application of the prosecutor in respect of a witness who is under the age of 18 years or who has a mental or physical disability, or on application of such a witness, order that a support person of the witness’s choice be permitted to be present and to be close to the witness while the witness testifies, unless the military judge is of the opinion that the order would interfere with the proper administration of military justice.
+(1) In proceedings against an accused person in respect of a service offence, a military judge or, if the court martial has been convened, the military judge assigned to preside at the court martial shall, on application of the prosecutor in respect of a witness who is under the age of 18 years or who has a mental or physical disability, or on application of such a witness, order that a support person of the witness’s choice or a support animal be permitted to be present and to be close to the witness while the witness testifies, unless the military judge is of the opinion that the order would interfere with the proper administration of military justice.
+
+**Victims — certain offences**
+
+(1.1) In proceedings against an accused person in respect of an offence punishable under section 130 that is an offence under the *Criminal Code* and that is also an offence of a sexual nature or committed for a sexual purpose, an offence related to criminal harassment or trafficking in persons or an offence committed against their intimate partner, a military judge — or, if the court martial has been convened, the military judge assigned to preside at the court martial — shall, on application of the prosecutor in respect of a witness who is a victim of such an offence or on application of such a witness, order that a support person of the witness’s choice or a support animal be permitted to be present and to be close to the witness while the witness testifies, unless the military judge is of the opinion that the order would interfere with the proper administration of military justice.
+
+**Inquiry by court**
+
+(1.2) If an application for an order under subsection (1) or (1.1) is not made, the military judge shall inquire of the prosecutor whether reasonable steps have been taken to inform the witness that such an application may be made.
 
 **Other witnesses**
 
-(2) In proceedings against an accused person in respect of a service offence, a military judge or, if the court martial has been convened, the military judge assigned to preside at the court martial may, on application of the prosecutor in respect of a witness, or on application of a witness, order that a support person of the witness’s choice be permitted to be present and to be close to the witness while the witness testifies, if the military judge is of the opinion that the order would facilitate the giving of a full and candid account by the witness of the acts complained of or would otherwise be in the interest of the proper administration of military justice.
+(2) In proceedings against an accused person in respect of a service offence, a military judge or, if the court martial has been convened, the military judge assigned to preside at the court martial may, on application of the prosecutor in respect of a witness, or on application of a witness, order that a support person of the witness’s choice or a support animal be permitted to be present and to be close to the witness while the witness testifies, if the military judge is of the opinion that the order would facilitate the giving of a full and candid account by the witness of the acts complained of or would otherwise be in the interest of the proper administration of military justice.
 
 **Factors to be considered**
 
@@ -6344,22 +7147,31 @@ The military judge shall provide reasons in writing for ordering or not ordering
 
 **No adverse inference**
 
-(6) No adverse inference may be drawn from the fact that an order is, or is not, made under subsection (2).
+(6) No adverse inference shall be drawn from the fact that an order is, or is not, made under this section.
 
 <details>
 <summary>Historical Note</summary>
 
 - 2019, c. 15, s. 28
+- 2026, c. 19, s. 156
 
 </details>
 
-### 183.2 Testimony outside courtroom — witnesses under 18 or with disability
+### 183.2 Testimony outside courtroom — witnesses under 18 or who have disability
 
-(1) In proceedings against an accused person in respect of a service offence, a military judge or, if the court martial has been convened, the military judge assigned to preside at the court martial shall, on application of the prosecutor in respect of a witness who is under the age of 18 years or who is able to communicate evidence but may have difficulty doing so by reason of a mental or physical disability, or on application of such a witness, order that the witness testify outside the courtroom or behind a screen or other device that would allow the witness not to see the accused person, unless the military judge is of the opinion that the order would interfere with the proper administration of military justice.
+(1) In proceedings against an accused person in respect of a service offence, a military judge or, if the court martial has been convened, the military judge assigned to preside at the court martial shall, on application of the prosecutor in respect of a witness who is under the age of 18 years or who is able to communicate evidence but may have difficulty doing so by reason of a mental or physical disability, or on application of such a witness, order that the witness testify, at the option of the witness, either outside the courtroom or behind a screen or other device that would allow the witness not to see the accused person, unless the military judge is of the opinion that the order would interfere with the proper administration of military justice.
+
+**Victims — certain offences**
+
+(1.1) In proceedings against an accused person in respect of an offence punishable under section 130 that is an offence under the *Criminal Code* and that is also an offence of a sexual nature or committed for a sexual purpose, an offence related to criminal harassment or trafficking in persons or an offence committed against their intimate partner, a military judge — or, if the court martial has been convened, the military judge assigned to preside at the court martial — shall, on application of the prosecutor in respect of a witness who is a victim of such an offence, or on application of such a witness, order that the witness testify, at the option of the witness, either outside the courtroom or behind a screen or other device that would allow the witness not to see the accused person, unless the military judge is of the opinion that the order would interfere with the proper administration of military justice.
+
+**Inquiry by court**
+
+(1.2) If an application for an order under subsection (1) or (1.1) is not made, the military judge shall inquire of the prosecutor whether reasonable steps have been taken to inform the witness that such an application may be made.
 
 **Other witnesses**
 
-(2) In proceedings against an accused person in respect of a service offence, a military judge or, if the court martial has been convened, the military judge assigned to preside at the court martial may, on application of the prosecutor in respect of a witness, or on application of a witness, order that the witness testify outside the courtroom or behind a screen or other device that would allow the witness not to see the accused person, if the military judge is of the opinion that the order would facilitate the giving of a full and candid account by the witness of the acts complained of or would otherwise be in the interest of the proper administration of military justice.
+(2) In proceedings against an accused person in respect of a service offence, a military judge or, if the court martial has been convened, the military judge assigned to preside at the court martial may, on application of the prosecutor in respect of a witness, or on application of a witness, order that the witness testify at the option of the witness, either outside the courtroom or behind a screen or other device that would allow the witness not to see the accused person, if the military judge is of the opinion that the order would facilitate the giving of a full and candid account by the witness of the acts complained of or would otherwise be in the interest of the proper administration of military justice.
 
 **Factors to be considered**
 
@@ -6389,16 +7201,17 @@ The military judge shall provide reasons in writing for ordering or not ordering
 
 **Conditions of exclusion**
 
-(5) A witness shall not testify outside the courtroom in accordance with an order made under subsection (1) or (2) unless arrangements are made for the accused person, the military judge and, if a General Court Martial has been convened, its panel to watch the testimony of the witness by means of closed-circuit television or otherwise and the accused person is permitted to communicate with counsel while watching the testimony.
+(5) A witness shall not testify outside the courtroom in accordance with an order made under subsection (1), (1.1) or (2) unless arrangements are made for the accused person, the military judge and, if a General Court Martial has been convened, its panel to watch the testimony of the witness by means of closed-circuit television or otherwise and the accused person is permitted to communicate with counsel while watching the testimony.
 
 **No adverse inference**
 
-(6) No adverse inference may be drawn from the fact that an order is, or is not, made under subsection (2).
+(6) No adverse inference shall be drawn from the fact that an order is, or is not, made under this section.
 
 <details>
 <summary>Historical Note</summary>
 
 - 2019, c. 15, s. 28
+- 2026, c. 19, s. 157
 
 </details>
 
@@ -6406,9 +7219,13 @@ The military judge shall provide reasons in writing for ordering or not ordering
 
 (1) In proceedings against an accused person in respect of a service offence, a military judge or, if the court martial has been convened, the military judge assigned to preside at the court martial shall, on application of the prosecutor in respect of a witness who is under the age of 18 years, or on application of such a witness, order that the accused person not personally cross-examine the witness, unless the military judge is of the opinion that the proper administration of military justice requires the accused person to personally conduct the cross-examination. If such an order is made, the military judge shall direct the Director of Defence Counsel Services to provide counsel to conduct the cross-examination.
 
-**Accused not to cross-examine complainant — certain offences**
+**Accused not to cross-examine victim — certain offences**
 
-(2) In proceedings against an accused person in respect of an offence punishable under section 130 that is an offence under section 264, 271, 272 or 273 of the *Criminal Code*, a military judge shall, on application of the prosecutor in respect of a witness who is a victim, or on application of such a witness, order that the accused person not personally cross-examine the witness, unless the military judge is of the opinion that the proper administration of military justice requires the accused person to personally conduct the cross-examination. If such an order is made, the military judge shall direct the Director of Defence Counsel Services to provide counsel to conduct the cross-examination.
+(2) In proceedings against an accused person in respect of an offence punishable under section 130 that is an offence under the *Criminal Code* and that is also an offence of a sexual nature or committed for a sexual purpose, an offence related to criminal harassment or trafficking in persons or an offence committed against their intimate partner, the military judge shall, on application of the prosecutor in respect of a witness who is a victim, or on application of such a witness, order that the accused person not personally cross-examine the witness, unless the military judge is of the opinion that the proper administration of military justice requires the accused person to personally conduct the cross-examination. If such an order is made, the military judge shall direct the Director of Defence Counsel Services to provide counsel to conduct the cross-examination.
+
+**Inquiry by court**
+
+(2.1) If an application for an order under subsection (1) or (2) is not made, the military judge shall inquire of the prosecutor whether reasonable steps have been taken to inform the witness that such an application may be made.
 
 **Other witnesses**
 
@@ -6440,6 +7257,7 @@ The military judge shall provide reasons in writing for ordering or not ordering
 <summary>Historical Note</summary>
 
 - 2019, c. 15, s. 28
+- 2026, c. 19, s. 158
 
 </details>
 
@@ -6751,12 +7569,17 @@ At any time after a charge has been preferred but before the commencement of the
 
 ### 189 Adjournment
 
-A court martial may adjourn its proceedings whenever the court martial considers adjournment desirable.
+(1) A court martial may adjourn its proceedings whenever the court martial considers adjournment desirable.
+
+**Considerations**
+
+(2) In deciding whether to adjourn the proceedings, the court martial shall consider the interests of military justice, including the interests of any victim of the service offence in question if information related to the victim’s interests is readily available.
 
 <details>
 <summary>Historical Note</summary>
 
 - R.S., 1985, c. N-5, s. 189; 1998, c. 35, s. 46
+- 2026, c. 19, s. 159
 
 </details>
 
@@ -7016,6 +7839,207 @@ The finding and sentence of a court martial shall, at the conclusion of the tria
 <summary>Historical Note</summary>
 
 - 1998, c. 35, s. 47; 2008, c. 29, s. 16
+
+</details>
+
+### Unreasonable Delay
+
+#### Definition
+
+### 196.101 Definition of **unreasonable delay**
+
+In this Division, **unreasonable delay** means a delay that exceeds the reasonable time for a person charged with an offence to be tried in accordance with paragraph 11(b) of the *Canadian Charter of Rights and Freedoms*.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 160
+
+</details>
+
+#### Jurisdiction
+
+### 196.102 Jurisdiction not lost
+
+A finding of unreasonable delay in respect of any proceedings does not deprive a court martial seized with those proceedings of jurisdiction in respect of the offence, the accused person or the offender.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 160
+
+</details>
+
+#### Application
+
+### 196.103 Stay of proceedings
+
+A court martial shall not order a stay of proceedings as a result of a finding of unreasonable delay except in accordance with this Division.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 160
+
+</details>
+
+### 196.104 Common law rules and principles
+
+Rules and principles of the common law in respect of a determination of unreasonable delay continue to apply except insofar as they are altered by or are inconsistent with this Division.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 160
+
+</details>
+
+#### Notice to Victims
+
+### 196.105 Reasonable steps to inform
+
+(1) If an application for a finding of unreasonable delay is filed with the court martial, the prosecutor shall, as soon as feasible, take reasonable steps to inform any victim of the offence referred to in the application of the filing of the application.
+
+**Court martial to inquire if notice given**
+
+(2) The court martial shall, at the time the application is heard, inquire of the prosecutor if reasonable steps have been taken to inform the victims, if any, of the filing of the application.
+
+**Notice of court martial’s decision**
+
+(3) The prosecutor shall, as soon as feasible after a decision has been made on the application, take reasonable steps to inform the victims, if any, of the decision.
+
+**Decision not precluded**
+
+(4) The failure of the prosecutor to take reasonable steps to inform the victims, if any, of the application does not preclude the court martial from making a decision in respect of the application.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 160
+
+</details>
+
+#### Case Complexity
+
+### 196.106 Case complexity — factors
+
+(1) In determining whether there has been or will be unreasonable delay, the court martial shall consider whether there are any relevant factors that contributed or will contribute to making the case complex.
+
+**Applications and motions — factors**
+
+(2) If the case involved or will involve applications or motions, either before, during or after the trial, the court martial shall also consider the following factors in assessing whether the case is complex:
+
+- (a) the number of applications or motions;
+
+- (b) whether any of the applications or motions required or will require scheduling court martial dates separately and in advance of trial dates;
+
+- (c) whether any adjournments were or will be required in order to complete the steps required by any of the applications or motions;
+
+- (d) whether more than one judicial decision was or will be needed to complete the steps required by any of the applications or motions;
+
+- (e) the amount of cumulative court time that was or will be required to adjudicate the applications or motions;
+
+- (f) the need for trial continuation dates arising from the applications or motions that required more time than anticipated;
+
+- (g) the need for trial continuation dates arising from the applications or motions that were not scheduled in advance of the trial; and
+
+- (h) any factor that the court martial finds relevant in assessing the complexity of the applications or motions.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 160
+
+</details>
+
+#### Days to Be Excluded
+
+### 196.107 Exclusions — sexual offence proceedings
+
+Subject to section 196.1091, in determining whether there has been or will be unreasonable delay, the court martial shall not take into account any day within any of the following periods:
+
+- (a) in respect of any application made under section 180.002, if a copy of the application was not filed with the Court Martial Administrator at least 60 days before the hearing referred to in section 180.003,
+  - (i) the period that consists of the cumulative number of days it took to hear the application, and
+  - (ii) any other period, as determined by the court martial, that is attributable to the fact that a copy of the application was not filed with the Court Martial Administrator at least 60 days before the hearing, including any delay caused by the adjournment of any proceeding that is attributable to the late filing of the application;
+
+- (b) in respect of any application made under section 180.03 or 180.1, if a copy of the application was not served at least 60 days before the hearing referred to in subsection 180.04(1) or 180.11(1) to the persons referred to in subsection 180.03(5) or 180.1(5),
+  - (i) the period that consists of the cumulative number of days it took to hear the application, and
+  - (ii) any other period, as determined by the court martial, that is attributable to the fact that a copy of the application was not served at least 60 days before the hearing, including any delay caused by the adjournment of any proceeding that is attributable to the late filing of the application;
+
+- (c) in respect of any application made under section 180.17, if a copy of the application was not filed with the Court Martial Administrator at least 60 days before the hearing referred to in section 180.18,
+  - (i) the period that consists of the cumulative number of days it took to hear the application, and
+  - (ii) any other period, as determined by the court martial, that is attributable to the fact that a copy of the application was not filed with the Court Martial Administrator at least 60 days before the hearing, including any delay caused by the adjournment of any proceeding that is attributable to the late filing of the application.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 160
+
+</details>
+
+### 196.108 Exclusions — *Canada Evidence Act*
+
+Subject to section 196.1091, in determining whether there has been or will be unreasonable delay, the court martial shall not take into account any day within any of the following periods:
+
+- (a) in the case where an objection was made under subsection 37(1) of the *Canada Evidence Act* before a court martial and an application was made under subsection 37(3) of that Act in respect of the objection, the period that begins on the day the objection was made and ends on the day the application was finally determined;
+
+- (b) in the case of an application made under subsection 38.04(1) or (2) of that Act in respect of a notice arising from the prosecution of the offence given under any of subsections 38.01(1) to (4) of that Act, the period that begins on the day the application was made and ends on the day the application was finally determined.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 160
+
+</details>
+
+### 196.109 Exclusion — *Canadian Security Intelligence Service Act*
+
+Subject to section 196.1091, in determining whether there has been or will be unreasonable delay, the court martial shall not take into account any day within the period that begins on the day any application under subsection 18.1(4) of the *Canadian Security Intelligence Service Act* was made and ends on the day it was finally determined.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 160
+
+</details>
+
+### 196.1091 Actions not made in good faith
+
+For greater certainty, in determining the days that are not to be taken into account in relation to applications or objections referred to in sections 196.107 to 196.109, the court martial shall take into account any frivolous or dilatory action, or any action not made in good faith, taken by the prosecutor, by counsel representing the Attorney General of Canada or by any person acting on behalf of the prosecutor or the Attorney General of Canada.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 160
+
+</details>
+
+#### Alternative Remedies to Stay of Proceedings
+
+### 196.1092 Alternative remedies to be considered
+
+(1) A court martial shall not order a stay of proceedings as a result of a finding of unreasonable delay unless it is satisfied that no other remedy would be appropriate and just in the circumstances.
+
+**Factors to be considered**
+
+(2) In determining whether a remedy other than a stay of proceedings is appropriate and just, the court martial shall take into account the following factors:
+
+- (a) the stage of the proceedings during which the finding of unreasonable delay is made or during which the delay became unreasonable;
+
+- (b) the impact that a stay of proceedings is likely to have on any victim of the offence;
+
+- (c) the prejudice that has been or would be suffered by the accused person or offender as a result of unreasonable delay;
+
+- (d) the public’s trust in the administration of military justice;
+
+- (e) the maintenance of discipline, efficiency and morale of the Canadian Forces; and
+
+- (f) the interest that society has in having a final decision on the merits.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 160
 
 </details>
 
@@ -8538,6 +9562,10 @@ Sentences must be imposed in accordance with the following other principles:
   - (ii) the offence was motivated by bias, prejudice or hate based on race, national or ethnic origin, language, colour, religion, sex, age, mental or physical disability, sexual orientation, or gender identity or expression, or on any other similar factor,
   - (iii) the offender, in committing the offence, abused their spouse or common-law partner,
   - (iv) the offender, in committing the offence, abused a person under the age of 18 years,
+  - (iv.1) the offence was committed against a person who, in the performance of their duties and functions, was providing services as a first responder,
+  - (iv.2) the offence was committed with the use of violence, threats or attempts of violence against another person and the offender has been convicted, within the previous five years, of one or more such offences,
+  - (iv.3) in the case of an offence under section 114 or 115, it was committed with intent to sell or barter the stolen property or to fraudulently return it to a retail merchant,
+  - (iv.4) in the case of an offence under any of sections 113 to 116, the offence interfered with the access to or functioning of an **essential infrastructure**, as defined in subsection 52.1(2) of the *Criminal Code*, or caused it to be unsafe or unfit for use,
   - (v) the commission of the offence resulted in substantial harm to the conduct of a military operation,
   - (vi) the offence was committed in a theatre of hostilities,
   - (vii) the offence was committed for the benefit of, at the direction of or in association with a criminal organization, or
@@ -8558,6 +9586,7 @@ Sentences must be imposed in accordance with the following other principles:
 
 - 2013, c. 24, s. 62
 - 2019, c. 15, s. 63
+- 2026, c. 11, s. 79
 
 </details>
 
@@ -8570,6 +9599,17 @@ When a court martial imposes a sentence for an offence that involved the abuse o
 
 - 2013, c. 24, s. 62
 - 2019, c. 15, s. 63
+
+</details>
+
+### 203.41 Objectives — offence for the benefit of a criminal organization
+
+When a court martial imposes a sentence for an offence that is committed for the benefit of, at the direction of, or in association with, a criminal organization, the court martial shall give primary consideration to the objectives of denunciation and deterrence of the conduct that forms the basis of the offence.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 11, s. 80
 
 </details>
 
@@ -8616,7 +9656,7 @@ When a court martial imposes a sentence for an offence that involved the abuse o
 
 - (a) reading it;
 
-- (b) reading it in the presence and close proximity of any support person of the victim’s choice;
+- (b) reading it in the presence and close proximity of any support person of the victim’s choice or a support animal;
 
 - (c) subject to subsection 203.7(4), reading it outside the courtroom or behind a screen or other device that would allow the victim not to see the offender; or
 
@@ -8631,6 +9671,7 @@ When a court martial imposes a sentence for an offence that involved the abuse o
 
 - 2013, c. 24, s. 62
 - 2019, c. 15, s. 63
+- 2026, c. 19, s. 161
 
 </details>
 
@@ -8672,6 +9713,14 @@ When a court martial imposes a sentence for an offence that involved the abuse o
 
 (1) When determining the sentence to be imposed on an offender or determining whether the offender should be discharged absolutely in respect of any service offence, the court martial shall consider any statement made on the behalf of the Canadian Forces describing the harm done to discipline, efficiency or morale as a result of the commission of the offence and the impact of the offence on discipline, efficiency or morale.
 
+**Inquiry by court martial**
+
+(1.1) As soon as feasible after a finding of guilt and in any event before imposing a sentence, the court martial shall inquire of the prosecutor whether reasonable steps have been taken to provide an opportunity for the preparation of a statement referred to in subsection (1).
+
+**Adjournment**
+
+(1.2) On application of the prosecutor or a person acting on behalf of the Canadian Forces or on its own motion, the court martial may adjourn the proceedings to provide an opportunity for the preparation of a statement referred to in subsection (1) or to present evidence in accordance with subsection (5) if the court martial is satisfied that the adjournment would not interfere with the proper administration of military justice.
+
 **Filing of statement**
 
 (2) The statement must be prepared by an officer or non-commissioned member who is authorized to do so by regulations made by the Governor in Council and it must be filed in accordance with regulations made by the Governor in Council.
@@ -8684,10 +9733,15 @@ When a court martial imposes a sentence for an offence that involved the abuse o
 
 (4) The court martial shall, as soon as feasible after a finding of guilt, cause a copy of the statement to be provided to the prosecutor and to the offender or counsel for the offender.
 
+**Evidence concerning Canadian Forces admissible**
+
+(5) Whether or not a statement has been prepared and filed in accordance with this section, the court martial may consider any other evidence concerning the Canadian Forces for the purpose of determining the sentence to be imposed on the offender or determining whether the offender should be discharged absolutely.
+
 <details>
 <summary>Historical Note</summary>
 
 - 2019, c. 15, s. 63
+- 2026, c. 19, s. 162
 
 </details>
 
@@ -8697,17 +9751,25 @@ When a court martial imposes a sentence for an offence that involved the abuse o
 
 (1) When determining the sentence to be imposed on an offender or determining whether the offender should be discharged absolutely in respect of any service offence, the court martial shall consider any statement made by an individual on a community’s behalf, describing the harm or loss suffered by the community as a result of the commission of the offence and the impact of the offence on the community.
 
+**Inquiry by court martial**
+
+(1.1) As soon as feasible after a finding of guilt and in any event before imposing a sentence, the court martial shall inquire of the prosecutor whether reasonable steps have been taken to provide an opportunity for the preparation of a statement referred to in subsection (1).
+
+**Adjournment**
+
+(1.2) On application of the prosecutor or the community or on its own motion, the court martial may adjourn the proceedings to provide an opportunity for the preparation of a statement referred to in subsection (1) or to present evidence in accordance with subsection (6) if the court martial is satisfied that the adjournment would not interfere with the proper administration of military justice.
+
 **Filing of statement**
 
 (2) The statement must be filed in accordance with regulations made by the Governor in Council.
 
 **Presentation of statement**
 
-(3) The court martial shall, at the request of the individual who made the statement, permit the individual to present the statement by
+(3) Unless the court martial considers that it would not be in the best interests of the administration of military justice, the court martial shall, at the request of the individual who made the statement, permit the individual to present the statement by
 
 - (a) reading it;
 
-- (b) reading it in the presence and close proximity of any support person of the individual’s choice;
+- (b) reading it in the presence and close proximity of any support person of the individual’s choice or a support animal;
 
 - (c) subject to subsection (4), reading it outside the courtroom or behind a screen or other device that would allow the individual not to see the offender; or
 
@@ -8721,10 +9783,48 @@ When a court martial imposes a sentence for an offence that involved the abuse o
 
 (5) The court martial shall, as soon as feasible after a finding of guilt, cause a copy of the statement to be provided to the prosecutor and to the offender or counsel for the offender.
 
+**Evidence concerning community admissible**
+
+(6) Whether or not a statement has been prepared and filed in accordance with this section, the court martial may consider any other evidence concerning the community for the purpose of determining the sentence to be imposed on the offender or determining whether the offender should be discharged absolutely.
+
 <details>
 <summary>Historical Note</summary>
 
 - 2019, c. 15, s. 63
+- 2026, c. 19, s. 163
+
+</details>
+
+#### Order Prohibiting Contact
+
+### 203.73 Order prohibiting contact
+
+(1) When an offender is convicted of an offence punishable under section 130 that is an offence under the *Criminal Code* and that is also an offence of a sexual nature or committed for a sexual purpose, an offence related to criminal harassment or trafficking in persons or an offence committed against their intimate partner, the court martial that imposes a sentence on the offender may make an order prohibiting the offender from having any contact — including by communicating by any means — with any victim, witness or other person identified in the order except in accordance with any conditions specified in the order that the court martial considers necessary.
+
+**Duration of prohibition**
+
+(2) The prohibition may be for life or for any shorter duration that the court martial considers desirable.
+
+**Application to vary order**
+
+(3) The person identified in the order or the prosecutor may at any time make an application to vary the order.
+
+**Jurisdiction**
+
+(4) The application shall be made to the Chief Military Judge if the offender is subject to the Code of Service Discipline or is an officer, or non-commissioned member, of the primary reserve at the time. In any other case, the application shall be made to a court under section 729.2 of the *Criminal Code*.
+
+**Court martial**
+
+(5) On receipt of the application, the Chief Military Judge shall cause the Court Martial Administrator to convene a Standing Court Martial to try the issue.
+
+**Variation of order**
+
+(6) A court martial may require the offender to appear before it and, after giving the offender and the applicant an opportunity to make representations, may vary the order if, in its opinion, the variation is desirable because of changed circumstances after the conditions were prescribed.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 164
 
 </details>
 
@@ -8950,7 +10050,7 @@ Only one sentence shall be passed on an offender at a trial under the Code of Se
 
 **Copy to victim**
 
-(1.2) The court martial or the Court Martial Appeal Court, as the case may be, shall, on request by a victim of the offence, cause a copy of the decision to be given to the victim.
+(1.2) The court martial or the Court Martial Appeal Court, as the case may be, shall cause a copy of the decision to be given to a victim of the offence if the victim wishes to receive it.
 
 **Conditions**
 
@@ -8972,6 +10072,7 @@ Only one sentence shall be passed on an offender at a trial under the Code of Se
 - R.S., 1985, c. N-5, s. 215; 1998, c. 35, s. 60; 2013, c. 24, s. 64
 - 2019, c. 15, s. 34
 - 2019, c. 15, s. 63
+- 2026, c. 19, s. 165
 
 </details>
 
@@ -9988,7 +11089,9 @@ Every person subject to the Code of Service Discipline has, subject to subsectio
 
 - (i) the legality of an order made under section 148 and the legality or, with leave of the Court or a judge of the Court, the severity of any condition imposed under that section;
 
-- (i.1) the legality of a decision not to make an order under subsection 180.05(1) or of a decision to make or not to make an order under subsection 180.07(1);
+- (i.01) the legality of a decision under subsection 180.003(4), 180.005(7), 180.007(4) or (5), 180.18(4) or 180.2(4) or (5);
+
+- (i.1) the legality of a decision not to make an order under subsection 180.05(1) or 180.12(1) or of a decision to make or not to make an order under subsection 180.07(1) or (2) or 180.14(1) or (2);
 
 - (j) the legality or, with leave of the Court or a judge of the Court, the severity of a restitution order made under section 203.9 or the legality of an order made under section 249.25; or
 
@@ -10001,6 +11104,7 @@ Every person subject to the Code of Service Discipline has, subject to subsectio
 - 2014, c. 6, s. 29
 - 2019, c. 15, s. 37
 - 2019, c. 15, s. 63
+- 2026, c. 19, s. 166
 
 </details>
 
@@ -10034,7 +11138,9 @@ The Minister, or counsel instructed by the Minister for that purpose, has, subje
 
 - (j) the legality of an order made under section 148 and the legality or, with leave of the Court or a judge of the Court, the severity of any condition imposed under that section;
 
-- (j.1) the legality of a decision to make an order under subsection 180.05(1) or 180.07(1);
+- (j.01) the legality of a decision under subsection 180.003(4), 180.005(7), 180.007(4) or (5), 180.18(4) or 180.2(4) or (5);
+
+- (j.1) the legality of a decision to make an order under subsection 180.05(1), 180.07(1) or (2), 180.12(1) or 180.14(1) or (2);
 
 - (k) the legality or, with leave of the Court or a judge of the Court, the severity of a restitution order made under section 203.9 or the legality of an order made under section 249.25; or
 
@@ -10047,6 +11153,7 @@ The Minister, or counsel instructed by the Minister for that purpose, has, subje
 - 2014, c. 6, s. 30
 - 2019, c. 15, s. 38
 - 2019, c. 15, s. 63
+- 2026, c. 19, s. 167
 
 </details>
 
@@ -10599,13 +11706,14 @@ Every person sentenced to a period of detention or imprisonment by a court marti
 
 **Copy to victim**
 
-(3) The court martial, military judge or judge, as the case may be, shall, on request by a victim of the alleged offence, cause a copy of the direction to be given to the victim.
+(3) The court martial, military judge or judge, as the case may be, shall cause a copy of the direction to be given to a victim of the alleged offence if the victim wishes to receive it.
 
 <details>
 <summary>Historical Note</summary>
 
 - R.S., 1985, c. 31 (1st Supp.), s. 57; 1998, c. 35, s. 75
 - 2019, c. 15, s. 40
+- 2026, c. 19, s. 168
 
 </details>
 
@@ -12929,7 +14037,7 @@ is guilty of an offence and liable, on summary conviction, to a fine not exceedi
 
 ### 302 Offences of contempt
 
-Every person is guilty of an offence and liable, on summary conviction, to a fine of not more than five hundred dollars or to imprisonment for a term of not more than six months or to both, where the person
+Every person is guilty of an offence and liable, on summary conviction, to a fine of not more than $5,000 or to imprisonment for less than two years, or to both, if the person
 
 - (a) on being duly summoned as a witness under Part II, III or IV makes default in attending;
 
@@ -12949,6 +14057,7 @@ Every person is guilty of an offence and liable, on summary conviction, to a fin
 
 - R.S., 1985, c. N-5, s. 302; 1998, c. 35, s. 90; 2013, c. 24, ss. 104, 106(E)
 - 2019, c. 15, s. 44
+- 2026, c. 11, s. 81
 
 </details>
 
@@ -12956,25 +14065,42 @@ Every person is guilty of an offence and liable, on summary conviction, to a fin
 
 (1) No person shall publish in any document, or broadcast or transmit in any way, any of the following:
 
-- (a) the contents of an application made under section 180.03;
+- (a) the contents of an application made under subsection 180.002(1), 180.005(1), 180.007(1), 180.03(1), 180.1(1), 180.17(1) or 180.2(1);
 
-- (b) any evidence taken, information given or submissions made at a hearing under subsection 180.04(1) or 180.06(2);
+- (b) any evidence taken, the information given or the representations made at the consideration of an application made under subsection 180.002(1), 180.005(1), 180.007(1), 180.17(1) or 180.2(1) or at a hearing under subsection 180.003(1), section 180.005, subsection 180.04(1), 180.06(2), 180.11(1) or 180.13(2) or section 180.18;
 
-- (c) the determination of a military judge in respect of the making of an order under subsection 180.05(1) or 180.07(1) and the reasons provided under section 180.08, unless the military judge, after taking into account the interests of military justice and the right to privacy of the person to whom the record relates, orders that the determination and the reasons may be published, broadcast or transmitted.
+- (c) the determination made under subsection 180.002(4) or 180.17(5) unless the military judge, after taking into account the complainant’s right to privacy and the interests of military justice, orders that the decision and the reasons may be published, broadcast or transmitted;
+
+- (d) the determination made and the reasons provided under subsection 180.003(4) or 180.005(7) or section 180.007 unless that determination is that evidence is admissible or the military judge, after taking into account the complainant’s right to privacy and the interests of military justice, orders that the determination and the reasons may be published, broadcast or transmitted;
+
+- (e) the determination made under subsection 180.05(1), 180.07(1) or (2), 180.12(1) or 180.14(1) or (2) and the reasons provided under section 180.08 or 180.15, unless the military judge, after taking into account the right to privacy of the person to whom the record or therapeutic record relates and the interests of military justice, orders that the determination and the reasons may be published, broadcast or transmitted;
+
+- (f) the determination made and the reasons provided under subsection 180.18(4) or section 180.2, unless that determination is that evidence is admissible or the military judge, after taking into account the complainant’s right to privacy and the interests of military justice, orders that the determination and the reasons may be published, broadcast or transmitted.
+
+**Exception**
+
+(1.1) Subsection (1) does not apply if the disclosure of any information referred to in paragraphs (1)(a) to (f) is
+
+- (a) made in the course of the administration of military justice and it is made for a purpose other than to make the information known in the community;
+
+- (b) made by the complainant or any witness and about that complainant or witness and their particulars, in any forum and for any purpose, and they did not intentionally or recklessly reveal the identity of or reveal particulars likely to identify any other person whose identity is protected by this section; or
+
+- (c) made by the complainant or any witness and it is made for a purpose other than to make the information known in the community, including when the disclosure is made to a legal professional, a health care professional or a person in a relationship of trust with the complainant or the witness.
 
 **Offence**
 
 (2) Every person who contravenes subsection (1) is guilty of an offence punishable on summary conviction.
 
-**Definition of **record****
+**Definitions**
 
-(3) In this section, **record** has the same meaning as in section 180.01.
+(3) In this section, **record** and **therapeutic record** have the same meanings as in section 180.01.
 
 <details>
 <summary>Historical Note</summary>
 
 - R.S., 1985, c. N-5, s. 303; R.S., 1985, c. 22 (4th Supp.), s. 78
 - 2019, c. 15, s. 45
+- 2026, c. 19, s. 169
 
 </details>
 
@@ -12990,6 +14116,21 @@ Every person is guilty of an offence and liable, on summary conviction, to a fin
 <summary>Historical Note</summary>
 
 - 2019, c. 15, s. 45
+
+</details>
+
+### 303.2 Failure to comply — orders under section 203.73
+
+Every person who fails, without lawful excuse, to comply with an order made under section 203.73 is
+
+- (a) guilty of an indictable offence and liable to imprisonment for a term not exceeding two years; or
+
+- (b) guilty of an offence punishable on summary conviction.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 170
 
 </details>
 
@@ -13329,6 +14470,52 @@ No charge alleging the commission of a service infraction, laid before the day o
 
 (6) If the report indicates that the Minister of National Defence is of the opinion that paragraphs 70(d) to (h) and sections 70.1 to 70.3 of the *National Defence Act* should be repealed, the Minister may cause to be filed with the Speaker of the Senate and the Speaker of the House of Commons a motion for the adoption by each House of Parliament of a resolution that that House agrees with the Minister’s opinion and calls on the government to introduce a bill to repeal those paragraphs and sections.
 
+### — 2026, c. 19, s. 171
+
+### 171 Definitions
+
+The following definitions apply in sections 172 to 177.
+
+**Act** means the *National Defence Act*. (**Loi**)
+
+**commencement day** means the 30th day after the day on which this Act receives royal assent. (**date de référence**)
+
+### — 2026, c. 19, s. 172
+
+### 172 Production and admissibility
+
+Sections 180.001 to 180.21 of the Act, as enacted by section 155, paragraphs 230(i.01) and (i.1) of the Act, as enacted by section 166, paragraphs 230.1(j.01) and (j.1) of the Act, as enacted by section 167 and subsections 303(1) and (3) of the Act, as enacted by section 169, apply only to a service offence in respect of which a charge is laid on or after the commencement day.
+
+### — 2026, c. 19, s. 173
+
+### 173 Testimonial aids
+
+For greater certainty, sections 183.1, 183.2 and 183.3 of the Act, as amended by sections 156, 157 and 158, respectively, apply with respect to any matter or proceeding that is ongoing on commencement day.
+
+### — 2026, c. 19, s. 174
+
+### 174 Adjournment
+
+For greater certainty, subsection 189(2) of the Act applies with respect to any matter or proceeding that is ongoing on commencement day.
+
+### — 2026, c. 19, s. 175
+
+### 175 Division 6.01
+
+For greater certainty, Division 6.01 of the Act applies only with respect to an offence that is committed on or after the commencement day.
+
+### — 2026, c. 19, s. 176
+
+### 176 Victim, military and community impact statements
+
+For greater certainty, paragraph 203.6(3)(b) of the Act, as enacted by section 161, and sections 203.71 and 203.72 of the Act, as amended by sections 162 and 163, respectively, apply with respect to any matter or proceeding that is ongoing on commencement day.
+
+### — 2026, c. 19, s. 177
+
+### 177 Order prohibiting contact
+
+For greater certainty, section 203.73 of the Act applies only with respect to an offence that is committed on or after commencement day.
+
 
 ## AMENDMENTS NOT IN FORCE
 
@@ -13349,24 +14536,6 @@ Subsection 35(1) of the Act is replaced by the following:
 ### 46
 
 The Act is amended by adding the following after section 165.37:
-
-### — 2026, c. 11, s. 79
-
-### 79
-
-Paragraph 203.3(a) of the *National Defence Act* is amended by adding the following after subparagraph (iv):
-
-### — 2026, c. 11, s. 80
-
-### 80
-
-The Act is amended by adding the following after section 203.4:
-
-### — 2026, c. 11, s. 81
-
-### 81
-
-The portion of section 302 of the Act before paragraph (a) is replaced by the following:
 
 ### — 2026, c. 16, s. 2
 
@@ -13793,232 +14962,6 @@ On the first day on which both sections 35 and 47 of this Act are in force,
 ### 68 2024, c. 23
 
 On the first day on which both subsection 1(1) of *An Act to amend the Criminal Code and to make consequential amendments to other Acts (child sexual abuse and exploitation material)*, chapter 23 of the Statutes of Canada, 2024, and section 7 of this Act are in force, subparagraph 70(d)(xi) of the *National Defence Act* is replaced by the following:
-
-### — 2026, c. 19, s. 144
-
-### 144
-
-(1) Paragraphs (a) and (b) of the definition **serious personal injury offence** in subsection 2(1) of the *National Defence Act* are replaced by the following:
-
-(2) Subsection 2(1) of the Act is amended by adding the following in alphabetical order:
-
-### — 2026, c. 19, s. 145
-
-### 145
-
-The Act is amended by adding the following after the heading “Rights” after section 71.01:
-
-### — 2026, c. 19, s. 146
-
-### 146
-
-(1) The portion of section 71.02 of the Act before paragraph (a) is replaced by the following:
-
-(2) Section 71.02 of the Act is amended by striking out “and” at the end of paragraph (b), by adding “and” at the end of paragraph (c) and by adding the following after paragraph (c):
-
-### — 2026, c. 19, s. 147
-
-### 147
-
-The portion of section 71.03 of the Act before paragraph (a) is replaced by the following:
-
-### — 2026, c. 19, s. 148
-
-### 148
-
-The Act is amended by adding the following after section 71.03:
-
-### — 2026, c. 19, s. 149
-
-### 149
-
-The portion of subsection 71.04(1) of the Act before paragraph (a) is replaced by the following:
-
-### — 2026, c. 19, s. 150
-
-### 150
-
-The Act is amended by adding the following after section 71.04:
-
-### — 2026, c. 19, s. 151
-
-### 151
-
-Section 71.08 of the Act is replaced by the following:
-
-### — 2026, c. 19, s. 152
-
-### 152
-
-The Act is amended by adding the following after section 119:
-
-### — 2026, c. 19, s. 153
-
-### 153
-
-Subsection 158.6(1.2) of the Act is replaced by the following:
-
-### — 2026, c. 19, s. 154
-
-### 154
-
-Subsection 159.7(3) of the Act is replaced by the following:
-
-### — 2026, c. 19, s. 155
-
-### 155
-
-The heading before section 180.01 and sections 180.01 to 180.08 of the Act are replaced by the following:
-
-### — 2026, c. 19, s. 156
-
-### 156
-
-(1) Subsections 183.1(1) and (2) of the Act are replaced by the following:
-
-(2) Subsection 183.1(6) of the Act is replaced by the following:
-
-### — 2026, c. 19, s. 157
-
-### 157
-
-(1) Subsections 183.2(1) and (2) of the Act are replaced by the following:
-
-(2) Subsections 183.2(5) and (6) of the Act are replaced by the following:
-
-### — 2026, c. 19, s. 158
-
-### 158
-
-Subsection 183.3(2) of the Act is replaced by the following:
-
-### — 2026, c. 19, s. 159
-
-### 159
-
-Section 189 of the Act is renumbered as subsection 189(1) and is amended by adding the following:
-
-### — 2026, c. 19, s. 160
-
-### 160
-
-The Act is amended by adding the following after section 196.1:
-
-### — 2026, c. 19, s. 161
-
-### 161
-
-Paragraph 203.6(3)(b) of the Act is replaced by the following:
-
-### — 2026, c. 19, s. 162
-
-### 162
-
-(1) Section 203.71 of the Act is amended by adding the following after subsection (1):
-
-(2) Section 203.71 of the Act is amended by adding the following after subsection (4):
-
-### — 2026, c. 19, s. 163
-
-### 163
-
-(1) Section 203.72 of the Act is amended by adding the following after subsection (1):
-
-(2) The portion of subsection 203.72(3) of the Act before paragraph (a) is replaced by the following:
-
-(3) Paragraph 203.72(3)(b) of the Act is replaced by the following:
-
-(4) Section 203.72 of the Act is amended by adding the following after subsection (5):
-
-### — 2026, c. 19, s. 164
-
-### 164
-
-The Act is amended by adding the following after section 203.72:
-
-### — 2026, c. 19, s. 165
-
-### 165
-
-Subsection 215(1.2) of the Act is replaced by the following:
-
-### — 2026, c. 19, s. 166
-
-### 166
-
-Paragraph 230(i.1) of the Act is replaced by the following:
-
-### — 2026, c. 19, s. 167
-
-### 167
-
-Paragraph 230.1(j.1) of the Act is replaced by the following:
-
-### — 2026, c. 19, s. 168
-
-### 168
-
-Subsection 248.3(3) of the Act is replaced by the following:
-
-### — 2026, c. 19, s. 169
-
-### 169
-
-(1) Subsection 303(1) of the Act is replaced by the following:
-
-(2) Subsection 303(3) of the Act is replaced by the following:
-
-### — 2026, c. 19, s. 170
-
-### 170
-
-The Act is amended by adding the following after section 303.1:
-
-### — 2026, c. 19, s. 171
-
-### 171 Definitions
-
-The following definitions apply in sections 172 to 177.
-
-**Act** means the *National Defence Act*. (**Loi**)
-
-**commencement day** means the 30th day after the day on which this Act receives royal assent. (**date de référence**)
-
-### — 2026, c. 19, s. 172
-
-### 172 Production and admissibility
-
-Sections 180.001 to 180.21 of the Act, as enacted by section 155, paragraphs 230(i.01) and (i.1) of the Act, as enacted by section 166, paragraphs 230.1(j.01) and (j.1) of the Act, as enacted by section 167 and subsections 303(1) and (3) of the Act, as enacted by section 169, apply only to a service offence in respect of which a charge is laid on or after the commencement day.
-
-### — 2026, c. 19, s. 173
-
-### 173 Testimonial aids
-
-For greater certainty, sections 183.1, 183.2 and 183.3 of the Act, as amended by sections 156, 157 and 158, respectively, apply with respect to any matter or proceeding that is ongoing on commencement day.
-
-### — 2026, c. 19, s. 174
-
-### 174 Adjournment
-
-For greater certainty, subsection 189(2) of the Act applies with respect to any matter or proceeding that is ongoing on commencement day.
-
-### — 2026, c. 19, s. 175
-
-### 175 Division 6.01
-
-For greater certainty, Division 6.01 of the Act applies only with respect to an offence that is committed on or after the commencement day.
-
-### — 2026, c. 19, s. 176
-
-### 176 Victim, military and community impact statements
-
-For greater certainty, paragraph 203.6(3)(b) of the Act, as enacted by section 161, and sections 203.71 and 203.72 of the Act, as amended by sections 162 and 163, respectively, apply with respect to any matter or proceeding that is ongoing on commencement day.
-
-### — 2026, c. 19, s. 177
-
-### 177 Order prohibiting contact
-
-For greater certainty, section 203.73 of the Act applies only with respect to an offence that is committed on or after commencement day.
 
 ### — 2026, c. 19, s. 202
 

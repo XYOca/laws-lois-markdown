@@ -5611,6 +5611,7 @@ Est visé par la présente définition tout ensemble de dispositifs connectés o
 
 - L.R. (1985), ch. F-11, ann. III; L.R. (1985), ch. 17 (1^er^ suppl.), art. 24, ch. 39 (1^er^ suppl.), art. 1, ch. 44 (1^er^ suppl.), art. 3, ch. 46 (1^er^ suppl.), art. 8; DORS/85-162, 208, 1138; L.R. (1985), ch. 15 (2^e^ suppl.), art. 1, ch. 28 (2^e^ suppl.), art. 2; DORS/86-483, 953; L.R. (1985), ch. 9 (3^e^ suppl.), art. 1 et 2, ch. 31 (3^e^ suppl.), art. 1; DORS/87-128; L.R. (1985), ch. 7 (4^e^ suppl.), art. 5, ch. 35 (4^e^ suppl.), art. 13, ch. 41 (4^e^ suppl.), art. 51; DORS/88-36; DORS/89-295; 1990, ch. 3, art. 32; 1991, ch. 10, art. 18 et 20, ch. 38, art. 6, 9, 27, 36 et 46; DORS/91-460; 1993, ch. 1, art. 28; DORS/93-347; 1995, ch. 24, art. 18, ch. 28, art. 50 et 51, ch. 29, art. 82; 1998, ch. 10, art. 174 à 178 et 180; DORS/98-565; 2000, ch. 23, art. 19, ch. 28, art. 49; 2001, ch. 22, art. 14 et 15, ch. 33, art. 21 et 22; 2002, ch. 9, art. 3; DORS/2002-173; 2005, ch. 9, art. 149; 2006, ch. 4, art. 211; 2008, ch. 9, art. 7, ch. 28, art. 134; DORS/2008-110; 2010, ch. 7, art. 8; 2012, ch. 19, art. 676, ch. 31, art. 461; DORS/2012-223; 2013, ch. 38, art. 12 et 13, ch. 40, art. 261 et 284; 2014, ch. 20, art. 189; DORS/2016-210; 2017, ch. 20, art. 405; DORS/2018-187, 230
 - DORS/2020-128, art. 1
+- 2026, ch. 18, art. 49
 
 </details>
 

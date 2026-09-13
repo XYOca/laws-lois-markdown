@@ -5698,6 +5698,13 @@ A document purporting to be a copy of an entry in the records of the Treasury Bo
 
 </details>
 
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 18, s. 49
+
+</details>
+
 
 ## SCHEDULE IV  Portions of the Core Public Administration
 
@@ -6187,9 +6194,3 @@ Schedule VII to the *Financial Administration Act* is amended by replacing “Co
 ### 16
 
 Schedule VII to the *Financial Administration Act* is amended by adding the following in alphabetical order:
-
-### — 2026, c. 18, s. 49
-
-### 49
-
-Part I of Schedule III to the *Financial Administration Act* is amended by adding the following in alphabetical order:

@@ -2006,3 +2006,12 @@ For the purpose of determining the characteristics of a grain, any value that is
 ### 10
 
 (2) Subsection (1) applies only in respect of licences issued on or after the day on which these Regulations come into force.
+
+
+## AMENDMENTS NOT IN FORCE
+
+### — SOR/2026-138, s. 1
+
+### 1
+
+The heading of the subcolumn entitled “Contrasting Classes” in the column under the heading “Standard of Quality” in Table 36 of Schedule 3 to the *Canada Grain Regulations*[^] is replaced by “Contrasting Colours”.

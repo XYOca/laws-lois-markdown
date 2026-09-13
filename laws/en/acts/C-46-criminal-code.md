@@ -265,9 +265,9 @@ intended to be used as money or as the equivalent of money, immediately on issue
 **superior court of criminal jurisdiction** means
   - (a) in the Province of Ontario, the Court of Appeal or the Superior Court of Justice,
   - (b) in the Province of Quebec, the Superior Court,
-  - (c) in the Provinces of Nova Scotia, British Columbia and Prince Edward Island, the Court of Appeal or the Supreme Court,
+  - (c) in the Provinces of Nova Scotia, British Columbia, Prince Edward Island and Newfoundland and Labrador, the Court of Appeal or the Supreme Court,
   - (d) in the Provinces of New Brunswick, Manitoba, Saskatchewan and Alberta, the Court of Appeal or the Court of Queen’s Bench,
-  - (e) in the Province of Newfoundland and Labrador, Yukon and the Northwest Territories, the Supreme Court, and
+  - (e) in Yukon and the Northwest Territories, the Supreme Court, and
   - (f) in Nunavut, the Nunavut Court of Justice; (**cour supérieure de juridiction criminelle**)
   - (g) and (h) [Repealed, 2015, c. 3, s. 44]
 
@@ -331,6 +331,7 @@ and, without restricting the generality of the foregoing, includes a firearm and
 - 2019, c. 13, s. 140
 - 2019, c. 25, s. 1
 - 2022, c. 17, s. 1
+- 2026, c. 11, s. 2
 
 </details>
 
@@ -425,6 +426,44 @@ Where, in any provision of this Act, a reference to another provision of this Ac
 <summary>Historical Note</summary>
 
 - 1976-77, c. 53, s. 2
+
+</details>
+
+### 3.01 Violence in commission of offence, including against intimate partner
+
+(1) In a provision listed in subsection (2), a reference to an offence in the commission of which violence is used, threatened or attempted against any person or class of persons includes a reference to any of the following offences:
+
+- (a) an offence that is of a sexual nature or that is committed for a sexual purpose;
+
+- (b) an offence under section 264 (criminal harassment);
+
+- (c) an offence under section 279.01 (trafficking in persons);
+
+- (d) an offence under section 279.011 (trafficking of a person under the age of 18 years).
+
+**Provisions**
+
+(2) Subsection (1) applies with respect to
+
+- (a) subsection 109(1);
+
+- (b) subsections 110(1) and (2.1);
+
+- (b.1) subsection 263.1(1);
+
+- (c) subsections 515(3), (4.1), (4.3) and (6);
+
+- (d) subsection 718.3(8);
+
+- (e) section 726.21; and
+
+- (f) subsection 810.03(4).
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 2
+- 2026, c. 12, s. 19
 
 </details>
 
@@ -867,7 +906,7 @@ shall be deemed to have committed that act or omission in Canada if the person i
 
 **Offence in relation to sexual offences against children**
 
-(4.1) Notwithstanding anything in this Act or any other Act, every one who, outside Canada, commits an act or omission that if committed in Canada would be an offence against section 151, 152, 153 or 155, subsection 160(2) or (3), section 163.1, 170, 171, 171.1, 172.1, 172.2 or 173 or subsection 286.1(2) shall be deemed to commit that act or omission in Canada if the person who commits the act or omission is a Canadian citizen or a **permanent resident** within the meaning of subsection 2(1) of the *Immigration and Refugee Protection Act*.
+(4.1) Despite anything in this Act or any other Act, every one who, outside Canada, commits an act or omission against a person who is under the age of 18, that, if committed in Canada, would be an offence under section 151, 152, 153 or 155, subsection 160(2) or (3), section 163.1, 170, 171, 171.1, 172.1, 172.2, 173, 271, 272 or 273 or subsection 286.1(2) shall be deemed to commit that act or omission in Canada if the person who commits the act or omission is a Canadian citizen or a **permanent resident** as defined in subsection 2(1) of the *Immigration and Refugee Protection Act*.
 
 **Offence in relation to trafficking in persons**
 
@@ -946,6 +985,7 @@ is admissible in evidence in any proceedings without proof of the signature or a
 - 2019, c. 25, s. 4
 - 2022, c. 10, s. 296
 - 2022, c. 18, s. 1
+- 2026, c. 19, s. 3
 
 </details>
 
@@ -1028,6 +1068,17 @@ No civil remedy for an act or omission is suspended or affected by reason that t
 <summary>Historical Note</summary>
 
 - R.S., c. C-34, s. 10
+
+</details>
+
+### 11.1 Non-disclosure agreement — no effect
+
+For greater certainty, no agreement may prevent or restrict a person from disclosing any information that relates to the commission of an offence to a police officer.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 3.1
 
 </details>
 
@@ -4642,9 +4693,9 @@ A sentence, other than one of life imprisonment, imposed on a person for an offe
 **superior court** means
   - (a) in Ontario, the Superior Court of Justice, sitting in the region, district or county or group of counties where the relevant adjudication was made,
   - (b) in Quebec, the Superior Court,
-  - (c) in New Brunswick, Manitoba, Saskatchewan and Alberta, the Court of Queen’s Bench,
-  - (d) in Nova Scotia, British Columbia, Prince Edward Island and a territory, the Supreme Court, and
-  - (e) in Newfoundland and Labrador, the Trial Division of the Supreme Court; (**cour supérieure**)
+  - (c) in New Brunswick, Manitoba, Saskatchewan and Alberta, the Court of Queen’s Bench, and
+  - (d) in Nova Scotia, British Columbia, Prince Edward Island, Newfoundland and Labrador and a territory, the Supreme Court; (**cour supérieure**)
+  - (e) [Repealed, 2026, c. 11, s. 3]
 
 **transfer** means sell, provide, barter, give, lend, rent, send, transport, ship, distribute or deliver. (**cession**)
 
@@ -4713,6 +4764,7 @@ However, an earlier offence shall not be taken into account if 10 years have ela
 - 2019, c. 9, s. 16
 - 2022, c. 15, s. 1
 - 2023, c. 32, s. 1
+- 2026, c. 11, s. 3
 
 </details>
 
@@ -5799,7 +5851,7 @@ the competent authority may, notwithstanding that the person is or will be subje
 
 **When order can be made**
 
-(4) For greater certainty, an order under subsection (1) may be made during proceedings for an order under subsection 109(1), 110(1), 110.1(3), 111(5), 117.05(4) or 515(2), paragraph 732.1(3)(d) or subsection 810(3).
+(4) For greater certainty, an order under subsection (1) may be made during proceedings for an order under subsection 109(1), 110(1), 110.1(3), 111(5), 117.05(4) or 515(2), paragraph 732.1(3)(d) or section 810 or 810.03.
 
 **Meaning of **competent authority****
 
@@ -5810,6 +5862,7 @@ the competent authority may, notwithstanding that the person is or will be subje
 
 - R.S., 1985, c. C-46, s. 113; 1991, c. 40, s. 27(E); 1995, c. 22, s. 10, c. 39, ss. 139, 190
 - 2023, c. 32, s. 7
+- 2026, c. 19, s. 5
 
 </details>
 
@@ -7207,7 +7260,7 @@ Every person is guilty of an indictable offence and liable to imprisonment for a
 
 - (a) is at large on a release order and who fails, without lawful excuse, to comply with a condition of that release order other than the condition to attend court; or
 
-- (b) is bound to comply with an order under subsection 515(12), 516(2) or 522(2.1) and who fails, without lawful excuse, to comply with that order.
+- (b) is bound to comply with an order under subsection 515(12), 516.1(1) or 522(2.1) and who fails, without lawful excuse, to comply with that order.
 
 (5.1) [Repealed, 2019, c. 25, s. 47]
 
@@ -7247,6 +7300,7 @@ Every person is guilty of an indictable offence and liable to imprisonment for a
 - R.S., 1985, c. C-46, s. 145; R.S., 1985, c. 27 (1st Supp.), s. 20; 1992, c. 47, s. 68; 1994, c. 44, s. 8; 1996, c. 7, s. 38; 1997, c. 18, s. 3; 2008, c. 18, s. 3; 2018, c. 29, s. 9
 - 2019, c. 25, s. 47
 - 2022, c. 17, s. 4
+- 2026, c. 11, s. 4
 
 </details>
 
@@ -7329,12 +7383,15 @@ In this Part,
 
 **public place** includes any place to which the public have access as of right or by invitation, express or implied; (**endroit public**)
 
+**sexual organs** includes genital organs, breasts that are or appear to be female breasts and the anal region; (**organes sexuels**)
+
 **theatre** includes any place that is open to the public where entertainments are given, whether or not any charge is made for admission. (**théâtre**)
 
 <details>
 <summary>Historical Note</summary>
 
-- R.S., c. C-34, s. 138
+- R.S., 1985, c. C-46, s. 150
+- 2026, c. 19, s. 6
 
 </details>
 
@@ -7382,7 +7439,7 @@ In this Part,
 
 **Idem**
 
-(5) It is not a defence to a charge under section 153, 170, 171 or 172 or subsection 286.1(2), 286.2(2) or 286.3(2) that the accused believed that the complainant was 18 years of age or more at the time the offence is alleged to have been committed unless the accused took all reasonable steps to ascertain the age of the complainant.
+(5) It is not a defence to a charge under section 153, 170, 171, 172 or 279.011 or subsection 279.02(2), 279.03(2), 286.1(2), 286.2(2) or 286.3(2) that the accused believed that the complainant was 18 years of age or more at the time the offence is alleged to have been committed unless the accused took all reasonable steps to ascertain the age of the complainant.
 
 **Mistake of age**
 
@@ -7393,6 +7450,7 @@ In this Part,
 
 - R.S., 1985, c. 19 (3rd Supp.), s. 1; 2005, c. 32, s. 2; 2008, c. 6, ss. 13, 54; 2014, c. 25, s. 4; 2015, c. 29, s. 6
 - 2019, c. 25, s. 51
+- 2026, c. 19, s. 7
 
 </details>
 
@@ -7408,12 +7466,21 @@ Every person who, for a sexual purpose, touches, directly or indirectly, with a 
 <summary>Historical Note</summary>
 
 - R.S., 1985, c. C-46, s. 151; R.S., 1985, c. 19 (3rd Supp.), s. 1; 2005, c. 32, s. 3; 2008, c. 6, s. 54; 2012, c. 1, s. 11; 2015, c. 23, s. 2
+- 2026, c. 19, s. 8(F)
 
 </details>
 
-### 152 Invitation to sexual touching
+### 152 Invitation to sexual touching or exposure
 
-Every person who, for a sexual purpose, invites, counsels or incites a person under the age of 16 years to touch, directly or indirectly, with a part of the body or with an object, the body of any person, including the body of the person who so invites, counsels or incites and the body of the person under the age of 16 years,
+(1) Every person commits an offence who, for a sexual purpose, invites, counsels or incites a person under the age of 16 years to
+
+- (a) touch, directly or indirectly, with a part of the body or with an object, their own body, the body of the person who so invites, counsels or incites or the body of any other person; or
+
+- (b) expose their own sexual organs.
+
+**Punishment**
+
+(2) Every person who commits an offence under subsection (1)
 
 - (a) is guilty of an indictable offence and is liable to imprisonment for a term of not more than 14 years and to a minimum punishment of imprisonment for a term of one year; or
 
@@ -7423,6 +7490,7 @@ Every person who, for a sexual purpose, invites, counsels or incites a person un
 <summary>Historical Note</summary>
 
 - R.S., 1985, c. C-46, s. 152; R.S., 1985, c. 19 (3rd Supp.), s. 1; 2005, c. 32, s. 3; 2008, c. 6, s. 54; 2012, c. 1, s. 12; 2015, c. 23, s. 3
+- 2026, c. 19, s. 9
 
 </details>
 
@@ -7430,9 +7498,11 @@ Every person who, for a sexual purpose, invites, counsels or incites a person un
 
 (1) Every person commits an offence who is in a position of trust or authority towards a young person, who is a person with whom the young person is in a relationship of dependency or who is in a relationship with a young person that is exploitative of the young person, and who
 
-- (a) for a sexual purpose, touches, directly or indirectly, with a part of the body or with an object, any part of the body of the young person; or
+- (a) for a sexual purpose, touches, directly or indirectly, with a part of the body or with an object, any part of the body of the young person;
 
-- (b) for a sexual purpose, invites, counsels or incites a young person to touch, directly or indirectly, with a part of the body or with an object, the body of any person, including the body of the person who so invites, counsels or incites and the body of the young person.
+- (b) for a sexual purpose, invites, counsels or incites a young person to touch, directly or indirectly, with a part of the body or with an object, their own body, the body of the person who so invites, counsels or incites or the body of any other person; or
+
+- (c) for a sexual purpose, invites, counsels or incites the young person to expose their own sexual organs.
 
 **Punishment**
 
@@ -7462,12 +7532,21 @@ Every person who, for a sexual purpose, invites, counsels or incites a person un
 <summary>Historical Note</summary>
 
 - R.S., 1985, c. C-46, s. 153; R.S., 1985, c. 19 (3rd Supp.), s. 1; 2005, c. 32, s. 4; 2008, c. 6, s. 54; 2012, c. 1, s. 13; 2015, c. 23, s. 4
+- 2026, c. 19, s. 10
 
 </details>
 
 ### 153.1 Sexual exploitation of person with disability
 
-(1) Every person who is in a position of trust or authority towards a person with a mental or physical disability or who is a person with whom a person with a mental or physical disability is in a relationship of dependency and who, for a sexual purpose, counsels or incites that person to touch, without that person’s consent, his or her own body, the body of the person who so counsels or incites, or the body of any other person, directly or indirectly, with a part of the body or with an object, is guilty of
+(1) Every person commits an offence who is in a position of trust or authority towards a person with a mental or physical disability or who is a person with whom a person with a mental or physical disability is in a relationship of dependency and who, for a sexual purpose, counsels or incites that person to, without that person’s consent,
+
+- (a) touch their own body, the body of the person who so counsels or incites or the body of any other person, directly or indirectly, with a part of the body or with an object; or
+
+- (b) expose their own sexual organs.
+
+**Punishment**
+
+(1.1) Every person who commits an offence under subsection (1) is guilty of
 
 - (a) an indictable offence and liable to imprisonment for a term not exceeding 10 years; or
 
@@ -7528,6 +7607,7 @@ Every person who, for a sexual purpose, invites, counsels or incites a person un
 - 1998, c. 9, s. 2; 2018, c. 29, s. 10
 - 2019, c. 25, s. 52
 - 2023, c. 28, s. 1
+- 2026, c. 19, s. 11
 
 </details>
 
@@ -7594,9 +7674,33 @@ No person shall be convicted of any sexual offence under this Act as it read fro
 
 - (b) is guilty of an offence punishable on summary conviction and is liable to imprisonment for a term of not more than two years less a day and to a minimum punishment of imprisonment for a term of six months.
 
+**Representation of bestiality**
+
+(3.1) Every person commits an offence who knowingly publishes, distributes, transmits, sells, makes available or advertises any visual representation that is or is likely to be mistaken for a photographic, film, video or other visual recording of a person committing bestiality.
+
+**Defence of public good**
+
+(3.2) No person shall be convicted of an offence under subsection (3.1) if the conduct that forms the subject-matter of the charge served the public good and did not extend beyond what served the public good.
+
+**Question of law and fact, motives**
+
+(3.3) For the purposes of subsection (3.2),
+
+- (a) it is a question of law whether the conduct served the public good and whether there is evidence that the conduct alleged went beyond what served the public good, but it is a question of fact whether the conduct did or did not extend beyond what served the public good; and
+
+- (b) the motives of the accused are irrelevant.
+
+**Punishment — representation of bestiality**
+
+(3.4) Every person who commits an offence under subsection (3.1)
+
+- (a) is guilty of an indictable offence and is liable to imprisonment for a term of not more than five years; or
+
+- (b) is guilty of an offence punishable on summary conviction.
+
 **Order of prohibition or restitution**
 
-(4) The court may, in addition to any other sentence that it may impose under any of subsections (1) to (3),
+(4) The court may, in addition to any other sentence that it may impose under any of subsections (1) to (3) and (3.4),
 
 - (a) make an order prohibiting the accused from owning, having the custody or control of or residing in the same premises as an animal during any period that the court considers appropriate but, in the case of a second or subsequent offence, for a minimum of five years; and
 
@@ -7619,20 +7723,21 @@ No person shall be convicted of any sexual offence under this Act as it read fro
 
 - R.S., 1985, c. C-46, s. 160; R.S., 1985, c. 19 (3rd Supp.), s. 3; 2008, c. 6, s. 54; 2012, c. 1, s. 15; 2015, c. 23, s. 5
 - 2019, c. 17, s. 1
+- 2026, c. 19, s. 12
 
 </details>
 
 ### 161 Order of prohibition
 
-(1) When an offender is convicted, or is discharged on the conditions prescribed in a probation order under section 730, of an offence referred to in subsection (1.1) in respect of a person who is under the age of 16 years, the court that sentences the offender or directs that the accused be discharged, as the case may be, in addition to any other punishment that may be imposed for that offence or any other condition prescribed in the order of discharge, shall consider making and may make, subject to the conditions or exemptions that the court directs, an order prohibiting the offender from
+(1) When an offender is convicted, or is discharged on the conditions prescribed in a probation order under section 730, of an offence referred to in subsection (1.1) in respect of a person who is under the age of 18 years, the court that sentences the offender or directs that the accused be discharged, as the case may be, in addition to any other punishment that may be imposed for that offence or any other condition prescribed in the order of discharge, shall consider making and may make, subject to the conditions or exemptions that the court directs, an order prohibiting the offender from
 
-- (a) attending a public park or public swimming area where persons under the age of 16 years are present or can reasonably be expected to be present, or a daycare centre, schoolground, playground or community centre;
+- (a) attending a public park or public swimming area where persons under the age of 18 years are present or can reasonably be expected to be present, or a daycare centre, schoolground, playground or community centre;
 
 - (a.1) being within two kilometres, or any other distance specified in the order, of any dwelling-house where the victim identified in the order ordinarily resides or of any other place specified in the order;
 
-- (b) seeking, obtaining or continuing any employment, whether or not the employment is remunerated, or becoming or being a volunteer in a capacity, that involves being in a position of trust or authority towards persons under the age of 16 years;
+- (b) seeking, obtaining or continuing any employment, whether or not the employment is remunerated, or becoming or being a volunteer in a capacity, that involves being in a position of trust or authority towards persons under the age of 18 years;
 
-- (c) having any contact — including communicating by any means — with a person who is under the age of 16 years, unless the offender does so under the supervision of a person whom the court considers appropriate; or
+- (c) having any contact — including communicating by any means — with a person who is under the age of 18 years, unless the offender does so under the supervision of a person whom the court considers appropriate; or
 
 - (d) using the Internet or other digital network, unless the offender does so in accordance with conditions set by the court.
 
@@ -7640,7 +7745,7 @@ No person shall be convicted of any sexual offence under this Act as it read fro
 
 (1.1) The offences for the purpose of subsection (1) are
 
-- (a) an offence under section 151, 152 or 155, subsection 160(2) or (3), section 163.1, 170, 171, 171.1, 172.1 or 172.2, subsection 173(2), section 271, 272, 273 or 279.011, subsection 279.02(2) or 279.03(2), section 280 or 281 or subsection 286.1(2), 286.2(2) or 286.3(2);
+- (a) an offence under section 151, 152, 153 or 155, subsection 160(2) or (3), section 163.1, 170, 171, 171.1, 172.1 or 172.2, subsection 173(2), section 271, 272, 273 or 279.011, subsection 279.02(2) or 279.03(2), section 280 or 281 or subsection 286.1(2), 286.2(2) or 286.3(2);
 
 - (b) an offence under section 144 (rape), 145 (attempt to commit rape), 149 (indecent assault on female), 156 (indecent assault on male) or 245 (common assault) or subsection 246(1) (assault with intent) of the *Criminal Code*, chapter C-34 of the Revised Statutes of Canada, 1970, as it read immediately before January 4, 1983;
 
@@ -7673,6 +7778,7 @@ No person shall be convicted of any sexual offence under this Act as it read fro
 
 - R.S., 1985, c. C-46, s. 161; R.S., 1985, c. 19 (3rd Supp.), s. 4; 1993, c. 45, s. 1; 1995, c. 22, s. 18; 1997, c. 18, s. 4; 1999, c. 31, s. 67; 2002, c. 13, s. 4; 2005, c. 32, s. 5; 2008, c. 6, s. 54; 2012, c. 1, s. 16; 2014, c. 21, s. 1, c. 25, s. 5; 2015, c. 23, s. 6
 - 2019, c. 25, s. 55
+- 2026, c. 19, s. 13
 
 </details>
 
@@ -7680,9 +7786,9 @@ No person shall be convicted of any sexual offence under this Act as it read fro
 
 (1) Every one commits an offence who, surreptitiously, observes — including by mechanical or electronic means — or makes a visual recording of a person who is in circumstances that give rise to a reasonable expectation of privacy, if
 
-- (a) the person is in a place in which a person can reasonably be expected to be nude, to expose his or her genital organs or anal region or her breasts, or to be engaged in explicit sexual activity;
+- (a) the person is in a place in which a person can reasonably be expected to be nude or nearly nude, to expose their sexual organs or to be engaged in explicit sexual activity;
 
-- (b) the person is nude, is exposing his or her genital organs or anal region or her breasts, or is engaged in explicit sexual activity, and the observation or recording is done for the purpose of observing or recording a person in such a state or engaged in such an activity; or
+- (b) the person is nude, is nearly nude, is exposing their sexual organs, or is engaged in explicit sexual activity, and the observation or recording is done for the purpose of observing or recording a person in such a state or engaged in such an activity; or
 
 - (c) the observation or recording is done for a sexual purpose.
 
@@ -7702,7 +7808,7 @@ No person shall be convicted of any sexual offence under this Act as it read fro
 
 (5) Every one who commits an offence under subsection (1) or (4)
 
-- (a) is guilty of an indictable offence and liable to imprisonment for a term not exceeding five years; or
+- (a) is guilty of an indictable offence and liable to imprisonment for a term of not more than 10 years; or
 
 - (b) is guilty of an offence punishable on summary conviction.
 
@@ -7722,6 +7828,7 @@ No person shall be convicted of any sexual offence under this Act as it read fro
 <summary>Historical Note</summary>
 
 - R.S., 1985, c. C-46, s. 162; R.S., 1985, c. 19 (3rd Supp.), s. 4; 2005, c. 32, s. 6
+- 2026, c. 19, s. 14
 
 </details>
 
@@ -7729,19 +7836,30 @@ No person shall be convicted of any sexual offence under this Act as it read fro
 
 (1) Everyone who knowingly publishes, distributes, transmits, sells, makes available or advertises an intimate image of a person knowing that the person depicted in the image did not give their consent to that conduct, or being reckless as to whether or not that person gave their consent to that conduct, is guilty
 
-- (a) of an indictable offence and liable to imprisonment for a term of not more than five years; or
+- (a) of an indictable offence and liable to imprisonment
+  - (i) for a term of not more than 10 years, or
+  - (ii) for a term of not more than 14 years if the accused knew or ought to have known that, at the time the intimate image was made, aggravated sexual assault was being, or had just been, committed against the person depicted in the image; or
 
 - (b) of an offence punishable on summary conviction.
 
+**Threat to publish, etc.**
+
+(1.1) Everyone who, with the intent to intimidate or to be taken seriously, knowingly threatens to publish, distribute, transmit, sell, make available or advertise an intimate image of a person knowing that the person depicted in the image would not give their consent to that conduct, or being reckless as to whether or not that person would give their consent to that conduct, is
+
+- (a) guilty of an indictable offence and liable to imprisonment for a term of not more than 10 years; or
+
+- (b) guilty of an offence punishable on summary conviction.
+
 **Definition of **intimate image****
 
-(2) In this section, **intimate image** means a visual recording of a person made by any means including a photographic, film or video recording,
+(2) In this section, **intimate image** means
 
-- (a) in which the person is nude, is exposing his or her genital organs or anal region or her breasts or is engaged in explicit sexual activity;
+- (a) a visual recording of a person made by any means including a photographic, film or video recording,
+  - (i) in which the person is nude, is nearly nude, is exposing their sexual organs or is engaged in explicit sexual activity,
+  - (ii) in respect of which, at the time of the recording, there were circumstances that gave rise to a reasonable expectation of privacy, and
+  - (iii) in respect of which the person depicted retains a reasonable expectation of privacy at the time the offence is committed; or
 
-- (b) in respect of which, at the time of the recording, there were circumstances that gave rise to a reasonable expectation of privacy; and
-
-- (c) in respect of which the person depicted retains a reasonable expectation of privacy at the time the offence is committed.
+- (b) a visual representation that is made by any electronic or mechanical means, including by means of artificial intelligence software, and that shows an identifiable person who is depicted as nude, as nearly nude, as exposing their sexual organs or as engaged in explicit sexual activity, if the depiction is likely to be mistaken for a visual recording of that person.
 
 **Defence**
 
@@ -7759,12 +7877,13 @@ No person shall be convicted of any sexual offence under this Act as it read fro
 <summary>Historical Note</summary>
 
 - 2014, c. 31, s. 3
+- 2026, c. 19, s. 15
 
 </details>
 
 ### 162.2 Prohibition order
 
-(1) When an offender is convicted, or is discharged on the conditions prescribed in a probation order under section 730, of an offence referred to in subsection 162.1(1), the court that sentences or discharges the offender, in addition to any other punishment that may be imposed for that offence or any other condition prescribed in the order of discharge, may make, subject to the conditions or exemptions that the court directs, an order prohibiting the offender from using the Internet or other digital network, unless the offender does so in accordance with conditions set by the court.
+(1) When an offender is convicted, or is discharged on the conditions prescribed in a probation order under section 730, of an offence under subsection 160(3.1) or section 162.1, the court that sentences or discharges the offender, in addition to any other punishment that may be imposed for that offence or any other condition prescribed in the order of discharge, may make, subject to the conditions or exemptions that the court directs, an order prohibiting the offender from using the Internet or other digital network, unless the offender does so in accordance with conditions set by the court.
 
 **Duration of prohibition**
 
@@ -7787,6 +7906,7 @@ No person shall be convicted of any sexual offence under this Act as it read fro
 
 - 2014, c. 31, s. 3; 2015, c. 23, s. 33
 - 2019, c. 25, s. 56
+- 2026, c. 19, s. 16
 
 </details>
 
@@ -7839,7 +7959,7 @@ No person shall be convicted of any sexual offence under this Act as it read fro
 
 - (a) a photographic, film, video or other visual representation, whether or not it was made by electronic or mechanical means,
   - (i) that shows a person who is or is depicted as being under the age of eighteen years and is engaged in or is depicted as engaged in explicit sexual activity, or
-  - (ii) the dominant characteristic of which is the depiction, for a sexual purpose, of a sexual organ or the anal region of a person under the age of eighteen years;
+  - (ii) the dominant characteristic of which is the depiction, for a sexual purpose, of a sexual organ of a person under the age of eighteen years;
 
 - (b) any written material, visual representation or audio recording that advocates or counsels sexual activity with a person under the age of eighteen years that would be an offence under this Act;
 
@@ -7875,6 +7995,14 @@ No person shall be convicted of any sexual offence under this Act as it read fro
 
 (4.2) For the purposes of subsection (4.1), a person accesses child sexual abuse and exploitation material who knowingly causes child sexual abuse and exploitation material to be viewed by, or transmitted to, himself or herself.
 
+**Threat to publish, etc.**
+
+(4.21) Every person who, with the intent to intimidate or to be taken seriously, knowingly threatens to publish, distribute, transmit, sell, make available or advertise any child sexual abuse and exploitation material
+
+- (a) is guilty of an indictable offence and is liable to imprisonment for a term of not more than 10 years and to a minimum punishment of imprisonment for a term of one year; or
+
+- (b) is guilty of an offence punishable on summary conviction and liable to imprisonment for a term of not more than two years less a day and to a minimum punishment of imprisonment for a term of six months.
+
 **Aggravating factor**
 
 (4.3) If a person is convicted of an offence under this section, the court that imposes the sentence shall consider as an aggravating factor the fact that the person committed the offence with intent to make a profit.
@@ -7900,40 +8028,33 @@ No person shall be convicted of any sexual offence under this Act as it read fro
 
 - 1993, c. 46, s. 2; 2002, c. 13, s. 5; 2005, c. 32, s. 7; 2012, c. 1, s. 17; 2015, c. 23, s. 7
 - 2024, c. 23, s. 1
+- 2026, c. 19, s. 17
 
 </details>
 
 ### 164 Warrant of seizure
 
-(1) A judge may issue a warrant authorizing seizure of copies of a recording, a publication, a representation or any written material, if the judge is satisfied by information on oath that there are reasonable grounds to believe that
+(1) A judge may issue a warrant authorizing seizure of copies of any material — including a recording, publication or written material, or representation — if the judge is satisfied by information on oath that there are reasonable grounds to believe that
 
-- (a) the recording, copies of which are kept for sale or distribution in premises within the jurisdiction of the court, is a voyeuristic recording;
+- (a) the material is illicit material; and
 
-- (b) the recording, copies of which are kept for sale or distribution in premises within the jurisdiction of the court, is an intimate image;
-
-- (c) the publication, copies of which are kept for sale or distribution in premises within the jurisdiction of the court, is **obscene**, within the meaning of subsection 163(8);
-
-- (d) the representation, written material or recording, copies of which are kept in premises within the jurisdiction of the court, is **child sexual abuse and exploitation material** as defined in section 163.1;
-
-- (e) the representation, written material or recording, copies of which are kept in premises within the jurisdiction of the court, is an advertisement of sexual services; or
-
-- (f) the representation, written material or recording, copies of which are kept in premises within the jurisdiction of the court, is an advertisement for conversion therapy.
+- (b) copies of the material are kept in premises within the jurisdiction of the court and, in the case of material alleged to be illicit material described in any of paragraphs (a) to (d) of the definition of that term in subsection (8), are so kept for sale or distribution.
 
 **Summons to occupier**
 
-(2) Within seven days of the issue of a warrant under subsection (1), the judge shall issue a summons to the occupier of the premises requiring him to appear before the court and show cause why the matter seized should not be forfeited to Her Majesty.
+(2) Within seven days of the day on which the warrant is issued, the judge shall issue a summons to the occupier of the premises requiring them to appear before the court and show cause why the seized thing should not be forfeited to His Majesty.
 
 **Owner and maker may appear**
 
-(3) The owner and the maker of the matter seized under subsection (1), and alleged to be obscene, child sexual abuse and exploitation material, a voyeuristic recording, an intimate image, an advertisement of sexual services or an advertisement for conversion therapy, may appear and be represented in the proceedings to oppose the making of an order for the forfeiture of the matter.
+(3) The owner and the maker of the seized thing that is alleged to be illicit material may appear and be represented in the proceedings to oppose the making of an order for the forfeiture of the thing.
 
 **Order of forfeiture**
 
-(4) If the court is satisfied, on a balance of probabilities, that the publication, representation, written material or recording referred to in subsection (1) is obscene, child sexual abuse and exploitation material, a voyeuristic recording, an intimate image, an advertisement of sexual services or an advertisement for conversion therapy, it may make an order declaring the matter forfeited to His Majesty in right of the province in which the proceedings take place, for disposal as the Attorney General may direct.
+(4) If the court is satisfied, on a balance of probabilities, that the seized thing is illicit material, it may make an order declaring the thing to be forfeited to His Majesty in right of the province in which the proceedings take place, for disposal as the Attorney General may direct.
 
-**Disposal of matter**
+**Restoration**
 
-(5) If the court is not satisfied that the publication, representation, written material or recording referred to in subsection (1) is obscene, child sexual abuse and exploitation material, a voyeuristic recording, an intimate image, an advertisement of sexual services or an advertisement for conversion therapy, it shall order that the matter be restored to the person from whom it was seized without delay after the time for final appeal has expired.
+(5) If the court is not satisfied that the seized thing is illicit material, it shall order that the thing be restored to the person from whom it was seized without delay after the time for final appeal has expired.
 
 **Appeal**
 
@@ -7949,32 +8070,41 @@ as if it were an appeal against conviction or against a judgment or verdict of a
 
 **Consent**
 
-(7) If an order is made under this section by a judge in a province with respect to one or more copies of a publication, a representation, written material or a recording, no proceedings shall be instituted or continued in that province under section 162, 162.1, 163, 163.1, 286.4 or 320.103 with respect to those or other copies of the same publication, representation, written material or recording without the consent of the Attorney General.
+(7) If an order is made under this section by a judge in a province with respect to one or more copies of any material, no proceedings shall be instituted or continued in that province under subsection 160(3.1) or section 162, 162.1, 163, 163.1, 286.4 or 320.103 with respect to those or other copies of the same material without the consent of the Attorney General.
 
 **Definitions**
 
 (8) In this section,
 
-**advertisement for conversion therapy** means any material — including a photographic, film, video, audio or other recording, made by any means, a visual representation or any written material — that is used to promote or advertise conversion therapy contrary to section 320.103; (**publicité de thérapie de conversion**)
+**advertisement for conversion therapy**[Repealed, 2026, c. 19, s. 18]
 
-**advertisement of sexual services** means any material  —  including a photographic, film, video, audio or other recording, made by any means, a visual representation or any written material  —  that is used to advertise sexual services contrary to section 286.4; (**publicité de services sexuels**)
+**advertisement of sexual services**[Repealed, 2026, c. 19, s. 18]
 
 **court** means
   - (a) in the Province of Quebec, the Court of Quebec, the municipal court of Montreal and the municipal court of Quebec,
   - (a.1) in the Province of Ontario, the Superior Court of Justice,
   - (b) in the Provinces of New Brunswick, Manitoba, Saskatchewan and Alberta, the Court of Queen’s Bench,
-  - (c) in the Province of Newfoundland and Labrador, the Trial Division of the Supreme Court,
+  - (c) [Repealed, 2026, c. 11, s. 5]
   - (c.1) [Repealed, 1992, c. 51, s. 34]
-  - (d) in the Provinces of Nova Scotia, British Columbia and Prince Edward Island, in Yukon and in the Northwest Territories, the Supreme Court, and
+  - (d) in the Provinces of Nova Scotia, British Columbia, Prince Edward Island and Newfoundland and Labrador, in Yukon and in the Northwest Territories, the Supreme Court, and
   - (e) in Nunavut, the Nunavut Court of Justice; (**tribunal**)
 
 **crime comic**[Repealed, 2018, c. 29, s. 12]
 
-**intimate image** has the same meaning as in subsection 162.1(2); (**image intime**)
+**illicit material** means
+  - (a) any visual representation that is or is likely to be mistaken for a photographic, film, video or other visual recording of a person committing **bestiality**, as defined in subsection 160(7),
+  - (b) a **visual recording**, as defined in subsection 162(2), that is made as described in subsection 162(1),
+  - (c) an **intimate image**, as defined in subsection 162.1(2), in relation to which an offence was committed under section 162.1,
+  - (d) a publication that is obscene, within the meaning of subsection 163(8),
+  - (e) **child sexual abuse and exploitation material**, as defined in subsection 163.1(1),
+  - (f) any material — including a photographic, film, video, audio or other recording, made by any means, a visual representation or any written material — that is used to advertise sexual services contrary to section 286.4, or
+  - (g) any material — including a photographic, film, video, audio or other recording, made by any means, a visual representation or any written material — that is used to promote or advertise conversion therapy contrary to section 320.103; (**matériel illicite**)
 
-**judge** means a judge of a court; (**juge**)
+**intimate image**[Repealed, 2026, c. 19, s. 18]
 
-**voyeuristic recording** means a visual recording within the meaning of subsection 162(2) that is made as described in subsection 162(1). (**enregistrement voyeuriste**)
+**judge** means a judge of a court. (**juge**)
+
+**voyeuristic recording**[Repealed, 2026, c. 19, s. 18]
 
 <details>
 <summary>Historical Note</summary>
@@ -7982,12 +8112,14 @@ as if it were an appeal against conviction or against a judgment or verdict of a
 - R.S., 1985, c. C-46, s. 164; R.S., 1985, c. 27 (2nd Supp.), s. 10, c. 40 (4th Supp.), s. 2; 1990, c. 16, s. 3, c. 17, s. 9; 1992, c. 1, s. 58, c. 51, s. 34; 1993, c. 46, s. 3; 1997, c. 18, s. 5; 1998, c. 30, s. 14; 1999, c. 3, s. 27; 2002, c. 7, s. 139, c. 13, s. 6; 2005, c. 32, s. 8; 2014, c. 25, ss. 6, 46, c. 31, s. 4; 2015, c. 3, s. 46; 2018, c. 29, s. 12
 - 2021, c. 24, s. 1
 - 2024, c. 23, s. 2
+- 2026, c. 11, s. 5
+- 2026, c. 19, s. 18
 
 </details>
 
-### 164.1 Warrant of seizure
+### 164.1 Warrant of seizure — material on computer system
 
-(1) If a judge is satisfied by information on oath that there are reasonable grounds to believe that there is material — namely, **child sexual abuse and exploitation material** as defined in section 163.1, a voyeuristic recording, an intimate image, an advertisement of sexual services or an advertisement for conversion therapy, or **computer data** as defined in subsection 342.1(2) that makes child sexual abuse and exploitation material, a voyeuristic recording, an intimate image, an advertisement of sexual services or an advertisement for conversion therapy available — that is stored on and made available through a **computer system** as defined in subsection 342.1(2) that is within the jurisdiction of the court, the judge may order the custodian of the computer system to
+(1) If a judge is satisfied by information on oath that there are reasonable grounds to believe that material, consisting of illicit material or of computer data that makes illicit material available, is stored on and made available through a computer system that is within the jurisdiction of the court, the judge may order the custodian of the computer system to
 
 - (a) give an electronic copy of the material to the court;
 
@@ -8009,7 +8141,11 @@ as if it were an appeal against conviction or against a judgment or verdict of a
 
 **Order**
 
-(5) If the court is satisfied, on a balance of probabilities, that the material is **child sexual abuse and exploitation material** as defined in section 163.1, a voyeuristic recording, an intimate image, an advertisement of sexual services or an advertisement for conversion therapy, or **computer data** as defined in subsection 342.1(2) that makes child sexual abuse and exploitation material, the voyeuristic recording, the intimate image, the advertisement of sexual services or the advertisement for conversion therapy available, it may order the custodian of the computer system to delete the material.
+(5) If the court is satisfied, on a balance of probabilities, that the material is illicit material or computer data that makes illicit material available, it may order the custodian of the computer system to delete the material.
+
+**Order — intimate image**
+
+(5.1) If the illicit material is an **intimate image**, as defined in subsection 162.1(2), in relation to which an offence was committed under section 162.1, the court must order the custodian of the computer system to delete the material within 48 hours after the order is made.
 
 **Destruction of copy**
 
@@ -8017,15 +8153,19 @@ as if it were an appeal against conviction or against a judgment or verdict of a
 
 **Return of material**
 
-(7) If the court is not satisfied that the material is **child sexual abuse and exploitation material** as defined in section 163.1, a voyeuristic recording, an intimate image, an advertisement of sexual services or an advertisement for conversion therapy, or **computer data** as defined in subsection 342.1(2) that makes child sexual abuse and exploitation material, the voyeuristic recording, the intimate image, the advertisement of sexual services or the advertisement for conversion therapy available, the court shall order that the electronic copy be returned to the custodian of the computer system and terminate the order under paragraph (1)(b).
+(7) If the court is not satisfied that the material is illicit material or computer data that makes illicit material available, the court shall order that the electronic copy be returned to the custodian of the computer system and terminate the order made under paragraph (1)(b).
 
 **Other provisions to apply**
 
-(8) Subsections 164(6) to (8) apply, with any modifications that the circumstances require, to this section.
+(8) Subsections 164(6) and (7) apply, with any modifications that the circumstances require, to this section.
 
 **When order takes effect**
 
 (9) No order made under subsections (5) to (7) takes effect until the time for final appeal has expired.
+
+**Definitions**
+
+(10) In this section, **computer data** and **computer system** have the same meanings as in subsection 342.1(2) and **court**, **illicit material** and **judge** have the same meanings as in subsection 164(8).
 
 <details>
 <summary>Historical Note</summary>
@@ -8033,6 +8173,7 @@ as if it were an appeal against conviction or against a judgment or verdict of a
 - 2002, c. 13, s. 7; 2005, c. 32, s. 9; 2014, c. 25, ss. 7, 46, c. 31, s. 5
 - 2021, c. 24, s. 2
 - 2024, c. 23, s. 3
+- 2026, c. 19, s. 19
 
 </details>
 
@@ -8169,6 +8310,37 @@ Every one who commits an offence under section 163, 165, 167 or 168 is guilty of
 
 </details>
 
+### 169.1 Recruitment — young person
+
+(1) Every person is guilty of an offence who — being in a position of trust, power or authority towards a young person and knowing that the young person is under 18 years of age or being reckless as to that fact — recruits, counsels, encourages or invites the young person to be a party to an offence under this Act or the *Controlled Drugs and Substances Act* if the young person is afterwards a party to that offence or an offence related to that offence.
+
+**Position of trust, power or authority**
+
+(2) For the purposes of subsection (1), a person is considered to be in a position of trust, power or authority towards a young person by reason, among others, of being 18 years of age or more.
+
+**No defence**
+
+(3) It is not a defence to a charge under subsection (1) that the accused believed that the young person was at least 18 years of age unless the accused took reasonable steps to ascertain the age of the young person.
+
+**Punishment**
+
+(4) Every person who commits an offence under subsection (1) is
+
+- (a) guilty of an indictable offence and liable to imprisonment for a term of not more than five years; or
+
+- (b) guilty of an offence punishable on summary conviction.
+
+**Definition of **young person****
+
+(5) In this section, **young person** means a person under the age of 18 years.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 20
+
+</details>
+
 ### 170 Parent or guardian procuring sexual activity
 
 Every parent or guardian of a person under the age of 18 years who procures the person for the purpose of engaging in any sexual activity prohibited by this Act with a person other than the parent or guardian is guilty of an indictable offence and liable to imprisonment for a term of not more than 14 years and to a minimum punishment of imprisonment for a term of one year.
@@ -8223,17 +8395,22 @@ Every owner, occupier or manager of premises, or any other person who has contro
 
 - (a) a photographic, film, video or other visual representation, whether or not it was made by electronic or mechanical means,
   - (i) that shows a person who is engaged in or is depicted as engaged in explicit sexual activity, or
-  - (ii) the dominant characteristic of which is the depiction, for a sexual purpose, of a person’s genital organs or anal region or, if the person is female, her breasts;
+  - (ii) the dominant characteristic of which is the depiction, for a sexual purpose, of a person’s sexual organs;
 
-- (b) written material whose dominant characteristic is the description, for a sexual purpose, of explicit sexual activity with a person; or
+- (b) written material whose dominant characteristic is the description, for a sexual purpose, of explicit sexual activity involving a person; or
 
-- (c) an audio recording whose dominant characteristic is the description, presentation or representation, for a sexual purpose, of explicit sexual activity with a person.
+- (c) an audio recording whose dominant characteristic is the description, presentation or representation, for a sexual purpose, of explicit sexual activity involving a person.
+
+**For greater certainty**
+
+(6) For greater certainty, a reference to sexual activity in subsection (5) includes a reference to an act of **bestiality**, as defined in subsection 160(7).
 
 <details>
 <summary>Historical Note</summary>
 
 - 2012, c. 1, s. 21; 2014, c. 25, s. 8; 2015, c. 23, s. 10
 - 2024, c. 23, s. 4
+- 2026, c. 19, s. 21
 
 </details>
 
@@ -8267,7 +8444,7 @@ Every owner, occupier or manager of premises, or any other person who has contro
 
 (1) Every person commits an offence who, by a means of telecommunication, communicates with
 
-- (a) a person who is, or who the accused believes is, under the age of 18 years, for the purpose of facilitating the commission of an offence with respect to that person under subsection 153(1), section 155, 163.1, 170, 171 or 279.011 or subsection 279.02(2), 279.03(2), 286.1(2), 286.2(2) or 286.3(2);
+- (a) a person who is, or who the accused believes is, under the age of 18 years, for the purpose of facilitating the commission of an offence with respect to that person under subsection 153(1), section 155, 163.1, 170, 171 or 279.011 or subsection 279.02(2), 279.03(2), 286.1(2), 286.2(2) or 286.3(2) or the commission of an offence with respect to that person under section 346 of a sexual nature or for a sexual purpose;
 
 - (b) a person who is, or who the accused believes is, under the age of 16 years, for the purpose of facilitating the commission of an offence under section 151 or 152, subsection 160(3) or 173(2) or section 271, 272, 273 or 280 with respect to that person; or
 
@@ -8293,6 +8470,7 @@ Every owner, occupier or manager of premises, or any other person who has contro
 <summary>Historical Note</summary>
 
 - 2002, c. 13, s. 8; 2007, c. 20, s. 1; 2008, c. 6, s. 14; 2012, c. 1, s. 22; 2014, c. 25, s. 9; 2015, c. 23, s. 11
+- 2026, c. 19, s. 22
 
 </details>
 
@@ -8349,17 +8527,18 @@ Every owner, occupier or manager of premises, or any other person who has contro
 
 **Exposure**
 
-(2) Every person who, in any place, for a sexual purpose, exposes his or her genital organs to a person who is under the age of 16 years
+(2) Every person who, in any place, for a sexual purpose, exposes their sexual organs to a person who is under the age of 16 years
 
-- (a) is guilty of an indictable offence and is liable to imprisonment for a term of not more than two years and to a minimum punishment of imprisonment for a term of 90 days; or
+- (a) is guilty of an indictable offence and is liable to imprisonment for a term of not more than 10 years and to a minimum punishment of imprisonment for a term of 90 days; or
 
-- (b) is guilty of an offence punishable on summary conviction and is liable to imprisonment for a term of not more than six months and to a minimum punishment of imprisonment for a term of 30 days.
+- (b) is guilty of an offence punishable on summary conviction and is liable to imprisonment for a term of not more than two years less a day and to a minimum punishment of imprisonment for a term of 30 days.
 
 <details>
 <summary>Historical Note</summary>
 
 - R.S., 1985, c. C-46, s. 173; R.S., 1985, c. 19 (3rd Supp.), s. 7; 2008, c. 6, s. 54; 2010, c. 17, s. 2; 2012, c. 1, s. 23
 - 2019, c. 25, s. 58
+- 2026, c. 19, s. 23
 
 </details>
 
@@ -8579,10 +8758,13 @@ In this Part,
     - (xxv) section 139 (obstructing justice),
     - (xxvi) section 144 (prison breach),
     - (xxvii) subsection 145(1) (escape, etc.),
+    - (xxvii.01) subsection 160(3.1) (representation of bestiality),
     - (xxvii.1) section 162 (voyeurism),
-    - (xxvii.2) section 162.1 (intimate image),
+    - (xxvii.2) subsection 162.1(1) (intimate image — publication, etc.),
+    - (xxvii.3) subsection 162.1(1.1) (intimate image — threat to publish, etc.),
     - (xxviii) subsection 163(1) (obscene materials),
     - (xxix) section 163.1 (child sexual abuse and exploitation material),
+    - (xxix.01) section 169.1 (recruitment — young person),
     - (xxix.1) section 170 (parent or guardian procuring sexual activity),
     - (xxix.2) section 171 (householder permitting sexual activity),
     - (xxix.3) section 171.1 (making sexually explicit material available to child),
@@ -8597,6 +8779,7 @@ In this Part,
     - (xxxix) section 235 (murder),
     - (xxxix.1) section 244 (discharging firearm with intent),
     - (xxxix.2) section 244.2 (discharging firearm — recklessness),
+    - (xxxix.3) section 264 (criminal harassment),
     - (xl) section 264.1 (uttering threats),
     - (xli) section 267 (assault with a weapon or causing bodily harm),
     - (xlii) section 268 (aggravated assault),
@@ -8654,6 +8837,7 @@ In this Part,
     - (lxx.3) section 403 (identity fraud),
     - (lxxi) section 423.1 (intimidation of justice system participant or journalist),
     - (lxxi.1) section 423.2 (intimidation — health services),
+    - (lxxi.2) section 423.3 (intimidation — building used for religious worship, etc.),
     - (lxxii) section 424 (threat to commit offences against internationally protected person),
     - (lxxii.1) section 424.1 (threat against United Nations or associated personnel),
     - (lxxiii) section 426 (secret commissions),
@@ -8760,6 +8944,8 @@ and includes any other offence that there are reasonable grounds to believe is a
 - 2024, c. 16, s. 62
 - 2024, c. 17, s. 368
 - 2024, c. 23, s. 5
+- 2026, c. 15, s. 2
+- 2026, c. 19, s. 24
 
 </details>
 
@@ -9264,11 +9450,11 @@ if the urgency of the situation requires interception of private communications 
 
 - (b) in the Province of Quebec, the Chief Justice of the Superior Court;
 
-- (c) in the Provinces of Nova Scotia, British Columbia and Prince Edward Island, and in the Yukon and the Northwest Territories, the Chief Justice of the Supreme Court;
+- (c) in the Provinces of Nova Scotia, British Columbia, Prince Edward Island and Newfoundland and Labrador, in Yukon and in the Northwest Territories, the Chief Justice of the Supreme Court;
 
 - (d) in the Provinces of New Brunswick, Manitoba, Saskatchewan and Alberta, the Chief Justice of the Court of Queen’s Bench;
 
-- (e) in the Province of Newfoundland and Labrador, the Chief Justice of the Supreme Court, Trial Division; and
+- (e) [Repealed, 2026, c. 11, s. 6]
 
 - (f) in Nunavut, the Chief Justice of the Nunavut Court of Justice.
 
@@ -9284,6 +9470,7 @@ if the urgency of the situation requires interception of private communications 
 <summary>Historical Note</summary>
 
 - R.S., 1985, c. C-46, s. 188; R.S., 1985, c. 27 (1st Supp.), ss. 25, 185(F), c. 27 (2nd Supp.), s. 10; 1990, c. 17, s. 10; 1992, c. 1, s. 58, c. 51, s. 35; 1993, c. 40, s. 8; 1999, c. 3, s. 28; 2002, c. 7, s. 140; 2005, c. 10, s. 34; 2014, c. 31, s. 11; 2015, c. 3, s. 47; 2017, c. 33, s. 255
+- 2026, c. 11, s. 6
 
 </details>
 
@@ -10638,6 +10825,8 @@ Culpable homicide is murder
 
 (3) Without limiting the generality of subsection (2), murder is planned and deliberate when it is committed pursuant to an arrangement under which money or anything of value passes or is intended to pass from one person to another, or is promised by one person to another, as consideration for that other’s causing or assisting in causing the death of anyone or counselling another person to do any act causing or assisting in causing that death.
 
+(3.1) [Repealed, 2026, c. 12, s. 17]
+
 **Murder of peace officer, etc.**
 
 (4) Irrespective of whether a murder is planned and deliberate on the part of any person, murder is first degree murder when the victim is
@@ -10664,9 +10853,21 @@ Culpable homicide is murder
 
 - (f) section 279.1 (hostage taking).
 
+**Femicide, including of intimate partner, and other aggravated circumstances**
+
+(5.1) Irrespective of whether a murder is planned and deliberate on the part of any person, murder is first degree murder when the death is caused by that person
+
+- (a) while engaging in, or after having engaged in, a pattern of coercive or controlling conduct with intent to cause the victim to believe that the victim’s physical or psychological safety is threatened, in the case where the victim is that person’s intimate partner;
+
+- (b) while exercising control, direction or influence over the movements of the victim with intent to exploit the victim, within the meaning of section 279.04;
+
+- (c) while committing or attempting to commit an offence of a sexual nature or an offence for a sexual purpose; or
+
+- (d) while motivated by hate based on colour, race, religion, national or ethnic origin, age, sex, sexual orientation, gender identity or expression, or mental or physical disability.
+
 **Criminal harassment**
 
-(6) Irrespective of whether a murder is planned and deliberate on the part of any person, murder is first degree murder when the death is caused by that person while committing or attempting to commit an offence under section 264 and the person committing that offence intended to cause the person murdered to fear for the safety of the person murdered or the safety of anyone known to the person murdered.
+(6) Irrespective of whether a murder is planned and deliberate on the part of any person, murder is first degree murder when the death is caused by that person while committing or attempting to commit an offence under section 264 (criminal harassment) with intent to cause the victim to believe that the victim’s physical or psychological safety, or the physical or psychological safety of anyone known to the victim, is threatened.
 
 **Murder — terrorist activity**
 
@@ -10692,6 +10893,9 @@ Culpable homicide is murder
 <summary>Historical Note</summary>
 
 - R.S., 1985, c. C-46, s. 231; R.S., 1985, c. 27 (1st Supp.), ss. 7, 35, 40, 185(F), c. 1 (4th Supp.), s. 18(F); 1997, c. 16, s. 3, c. 23, s. 8; 2001, c. 32, s. 9, c. 41, s. 9; 2009, c. 22, s. 5
+- 2026, c. 12, s. 1
+- 2026, c. 12, s. 17
+- 2026, c. 19, s. 25
 
 </details>
 
@@ -10763,16 +10967,31 @@ Culpable homicide that is not murder or infanticide is manslaughter.
 
 ### 236 Manslaughter
 
-Every person who commits manslaughter is guilty of an indictable offence and liable
+(1) Every person who commits manslaughter is guilty of an indictable offence and liable
 
 - (a) where a firearm is used in the commission of the offence, to imprisonment for life and to a minimum punishment of imprisonment for a term of four years; and
 
 - (b) in any other case, to imprisonment for life.
 
+**Femicide, including of intimate partner, and other aggravated circumstances**
+
+(2) The court that imposes a sentence for manslaughter shall consider imposing a sentence of imprisonment for life if the person committed the manslaughter
+
+- (a) while engaging in, or after having engaged in, a pattern of coercive or controlling conduct with intent to cause the victim to believe that the victim’s physical or psychological safety is threatened, in the case where the victim is that person’s intimate partner;
+
+- (b) while exercising control, direction or influence over the movements of the victim with intent to exploit the victim, within the meaning of section 279.04;
+
+- (c) while committing or attempting to commit an offence of a sexual nature or an offence for a sexual purpose; or
+
+- (d) while motivated by hate based on colour, race, religion, national or ethnic origin, age, sex, sexual orientation, gender identity or expression, or mental or physical disability.
+
 <details>
 <summary>Historical Note</summary>
 
 - R.S., 1985, c. C-46, s. 236; 1995, c. 39, s. 142
+- 2026, c. 12, s. 1.1
+- 2026, c. 12, s. 18
+- 2026, c. 19, s. 26
 
 </details>
 
@@ -11604,35 +11823,76 @@ Every person is guilty of an indictable offence and liable to imprisonment for a
 
 </details>
 
+### 263.1 Violence against intimate partner
+
+(1) Everyone who commits an offence — referred to in this section as the “included offence” — in which violence is used, threatened or attempted against their intimate partner is
+
+- (a) guilty of an indictable offence and liable to the punishment provided for in subsection (3); or
+
+- (b) guilty of an offence punishable on summary conviction.
+
+**Limitation**
+
+(2) No proceedings under subsection (1) shall be
+
+- (a) commenced by way of indictment if the included offence may be prosecuted only by way of summary conviction proceedings; or
+
+- (b) commenced by way of summary conviction proceedings if the included offence may be prosecuted only by way of indictment.
+
+**Punishment**
+
+(3) Everyone who is found guilty of an indictable offence under subsection (1) is liable to a term of imprisonment of not more than
+
+- (a) five years, if the maximum term of imprisonment for the included offence is two years or more but less than five years;
+
+- (b) 10 years, if the maximum term of imprisonment for the included offence is five years or more but less than 10 years;
+
+- (c) 14 years, if the maximum term of imprisonment for the included offence is 10 years or more but less than 14 years; or
+
+- (d) life, if the maximum term of imprisonment for the included offence is 14 years or more and up to imprisonment for life.
+
+**Applicable provisions**
+
+(4) Subject to paragraphs (1)(a) and (b) and subsections (2) and (3), any provision of this Act or any other Act of Parliament — including one in respect of procedure, orders or consequences — that would have been applicable in relation to the included offence applies in relation to an offence under subsection (1).
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 12, s. 2
+
+</details>
+
 ### 264 Criminal harassment
 
-(1) No person shall, without lawful authority and knowing that another person is harassed or recklessly as to whether the other person is harassed, engage in conduct referred to in subsection (2) that causes that other person reasonably, in all the circumstances, to fear for their safety or the safety of anyone known to them.
+(1) Everyone commits an offence who, with intent to harass another person or knowing that, or being reckless as to whether, they would be harassing another person, engages without lawful authority in conduct referred to in subsection (2) if, in all the circumstances, the conduct could reasonably be expected to cause that other person to believe that the other person’s safety, or the safety of anyone known to the other person, is threatened.
 
 **Prohibited conduct**
 
-(2) The conduct mentioned in subsection (1) consists of
+(2) The conduct mentioned in subsection (1) consists of doing any of the following in person, by a means of telecommunication or by any other means:
 
 - (a) repeatedly following from place to place the other person or anyone known to them;
+
+- (a.1) monitoring the location, movements, actions or social interactions of the other person or of anyone known to them;
 
 - (b) repeatedly communicating with, either directly or indirectly, the other person or anyone known to them;
 
 - (c) besetting or watching the dwelling-house, or place where the other person, or anyone known to them, resides, works, carries on business or happens to be; or
 
-- (d) engaging in threatening conduct directed at the other person or any member of their family.
+- (d) engaging in threatening conduct directed at the other person or at anyone or any animal known to them.
 
 **Punishment**
 
-(3) Every person who contravenes this section is guilty of
+(3) Every person who commits an offence under this section is
 
-- (a) an indictable offence and is liable to imprisonment for a term not exceeding ten years; or
+- (a) guilty of an indictable offence and liable to imprisonment for a term of not more than 10 years; or
 
-- (b) an offence punishable on summary conviction.
+- (b) guilty of an offence punishable on summary conviction.
 
 **Factors to be considered**
 
 (4) Where a person is convicted of an offence under this section, the court imposing the sentence on the person shall consider as an aggravating factor that, at the time the offence was committed, the person contravened
 
-- (a) the terms or conditions of an order made pursuant to section 161 or a recognizance entered into pursuant to section 810, 810.1 or 810.2; or
+- (a) the terms or conditions of an order made under section 161 or a recognizance entered into under section 810, 810.03, 810.1 or 810.2; or
 
 - (b) the terms or conditions of any other order or recognizance, or of an undertaking, made or entered into under the common law, this Act or any other Act of Parliament or of a provincial legislature that is similar in effect to an order or recognizance referred to in paragraph (a).
 
@@ -11640,11 +11900,16 @@ Every person is guilty of an indictable offence and liable to imprisonment for a
 
 (5) Where the court is satisfied of the existence of an aggravating factor referred to in subsection (4), but decides not to give effect to it for sentencing purposes, the court shall give reasons for its decision.
 
+**For greater certainty**
+
+(6) For the purposes of this section, and for greater certainty, a person’s safety includes their psychological safety.
+
 <details>
 <summary>Historical Note</summary>
 
 - R.S., 1985, c. C-46, s. 264; R.S., 1985, c. 27 (1st Supp.), s. 37; 1993, c. 45, s. 2; 1997, c. 16, s. 4, c. 17, s. 9; 2002, c. 13, s. 10
 - 2019, c. 25, s. 91
+- 2026, c. 19, s. 27
 
 </details>
 
@@ -11812,15 +12077,15 @@ Every one who unlawfully causes bodily harm to any person is guilty of
 
 </details>
 
-### 269.01 Aggravating circumstance — assault against a public transit operator
+### 269.01 Aggravating circumstance — assault against a public transit employee
 
-(1) When a court imposes a sentence for an offence referred to in paragraph 264.1(1)(a) or any of sections 266 to 269, it shall consider as an aggravating circumstance the fact that the victim of the offence was, at the time of the commission of the offence, a public transit operator engaged in the performance of his or her duty.
+(1) When a court imposes a sentence for an offence referred to in paragraph 264.1(1)(a) or any of sections 266 to 269, it shall consider as an aggravating circumstance the fact that the victim of the offence was, at the time of the commission of the offence, a public transit employee engaged in the performance of his or her duty.
 
 **Definitions**
 
 (2) The following definitions apply in this section.
 
-**public transit operator** means an individual who operates a vehicle used in the provision of passenger transportation services to the public, and includes an individual who operates a school bus. (**conducteur de véhicule de transport en commun**)
+**public transit employee** means an individual who works for, or is contracted to work for, an organization that provides passenger transportation services to the public. (**employé des services de transport en commun**)
 
 **vehicle** includes a bus, paratransit vehicle, licensed taxi cab, train, subway, tram and ferry. (**véhicule**)
 
@@ -11828,6 +12093,7 @@ Every one who unlawfully causes bodily harm to any person is guilty of
 <summary>Historical Note</summary>
 
 - 2015, c. 1, s. 1
+- 2026, c. 11, s. 6.1
 
 </details>
 
@@ -11972,12 +12238,13 @@ Everyone who commits a sexual assault is guilty of
 
 - (a) an indictable offence and is liable to imprisonment for a term of not more than 10 years or, if the complainant is under the age of 16 years, to imprisonment for a term of not more than 14 years and to a minimum punishment of imprisonment for a term of one year; or
 
-- (b) an offence punishable on summary conviction and is liable to imprisonment for a term of not more than 18 months or, if the complainant is under the age of 16 years, to imprisonment for a term of not more than two years less a day and to a minimum punishment of imprisonment for a term of six months.
+- (b) an offence punishable on summary conviction and is liable to imprisonment for a term of not more than two years less a day or, if the complainant is under the age of 16 years, to imprisonment for a term of not more than two years less a day and to a minimum punishment of imprisonment for a term of six months.
 
 <details>
 <summary>Historical Note</summary>
 
 - R.S., 1985, c. C-46, s. 271; R.S., 1985, c. 19 (3rd Supp.), s. 10; 1994, c. 44, s. 19; 2012, c. 1, s. 25; 2015, c. 23, s. 14
+- 2026, c. 19, s. 29
 
 </details>
 
@@ -12186,9 +12453,11 @@ The rules relating to evidence of recent complaint are hereby abrogated with res
 
 </details>
 
+#### Admissibility of Sexual Activity Evidence
+
 ### 276 Evidence of complainant’s sexual activity
 
-(1) In proceedings in respect of an offence under section 151, 152, 153, 153.1 or 155, subsection 160(2) or (3) or section 170, 171, 172, 173, 271, 272 or 273, evidence that the complainant has engaged in sexual activity, whether with the accused or with any other person, is not admissible to support an inference that, by reason of the sexual nature of that activity, the complainant
+(1) In proceedings in respect of an offence under section 151, 152, 153, 153.1 or 155, subsection 160(2) or (3) or section 170, 171, 172, 173, 271, 272 or 273 or any other offence under this Act, or any other Act of Parliament, that is of a sexual nature or that is committed for a sexual purpose, evidence that the complainant has engaged in sexual activity, whether with the accused or with any other person, is not admissible to support an inference that, by reason of the sexual nature of that activity, the complainant
 
 - (a) is more likely to have consented to the sexual activity that forms the subject-matter of the charge; or
 
@@ -12196,15 +12465,11 @@ The rules relating to evidence of recent complaint are hereby abrogated with res
 
 **Conditions for admissibility**
 
-(2) In proceedings in respect of an offence referred to in subsection (1), evidence shall not be adduced by or on behalf of the accused that the complainant has engaged in sexual activity other than the sexual activity that forms the subject-matter of the charge, whether with the accused or with any other person, unless the judge, provincial court judge or justice determines, in accordance with the procedures set out in sections 278.93 and 278.94, that the evidence
+(2) In proceedings in respect of an offence referred to in subsection (1), evidence that the complainant has engaged in sexual activity, other than the sexual activity that forms the subject matter of the charge, whether with the accused or with any other person, shall not be adduced unless the judge, provincial court judge or justice determines, in accordance with the procedures set out in sections 276.01, 276.02, 276.06, 276.1, 278.3 and 278.35, as the case may be, that the evidence is not being adduced for the purpose of supporting an inference described in subsection (1), is relevant to an issue at trial, is of specific instances of sexual activity and
 
-- (a) is not being adduced for the purpose of supporting an inference described in subsection (1);
+- (a) if sought to be adduced by or on behalf of the accused, has significant probative value that is not substantially outweighed by the danger of prejudice to the proper administration of justice; or
 
-- (b) is relevant to an issue at trial; and
-
-- (c) is of specific instances of sexual activity; and
-
-- (d) has significant probative value that is not substantially outweighed by the danger of prejudice to the proper administration of justice.
+- (b) if sought to be adduced by or on behalf of the prosecutor, has probative value that is not outweighed by the danger of prejudice to the proper administration of justice.
 
 **Factors that judge must consider**
 
@@ -12230,17 +12495,338 @@ The rules relating to evidence of recent complaint are hereby abrogated with res
 
 (4) For the purpose of this section, **sexual activity** includes any communication made for a sexual purpose or whose content is of a sexual nature.
 
+**For greater certainty**
+
+(5) For the purposes of this section, and for greater certainty, evidence of sexual activity includes evidence of sexual inactivity.
+
 <details>
 <summary>Historical Note</summary>
 
 - R.S., 1985, c. C-46, s. 276; R.S., 1985, c. 19 (3rd Supp.), s. 12; 1992, c. 38, s. 2; 2002, c. 13, s. 13; 2018, c. 29, s. 21
 - 2019, c. 25, s. 100
+- 2026, c. 19, s. 31
 
 </details>
 
-### 276.1
+#### Procedure for Accused
 
-[Repealed, 2018, c. 29, s. 22]
+### 276.01 Application for hearing
+
+(1) Application may be made to the judge, provincial court judge or justice by or on behalf of the accused for a hearing under section 276.02 to determine whether evidence is admissible under subsection 276(2).
+
+**Form and content**
+
+(2) The application must be made in writing and be accompanied by an affidavit setting out detailed particulars of the evidence that the accused seeks to adduce and the relevance of that evidence to an issue at trial, and a copy of the application and the affidavit must be given to the prosecutor and filed with the clerk of the court.
+
+**Jury and public excluded**
+
+(3) The judge, provincial court judge or justice shall consider the application with the jury and the public excluded.
+
+**Hearing**
+
+(4) If the judge, provincial court judge or justice is satisfied that the application was made in accordance with subsection (2), that a copy of the application was given to the prosecutor and filed with the clerk of the court at least 60 days previously or within any shorter interval that the judge, provincial court judge or justice may allow in the interests of justice, and that the evidence sought to be adduced is capable of being admissible under subsection 276(2), the judge, provincial court judge or justice shall grant the application and hold a hearing under section 276.02 to determine whether the evidence is admissible under subsection 276(2).
+
+**Copy to complainant**
+
+(5) If the judge, provincial court judge or justice grants the application and agrees to hold the hearing, the accused shall cause a copy of the application to be given to the complainant by a person other than the accused.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 32
+
+</details>
+
+### 276.02 Hearing — jury and public excluded
+
+(1) The jury and the public shall be excluded from a hearing to determine whether evidence is admissible under subsection 276(2).
+
+**Complainant not compellable**
+
+(2) The complainant is not a compellable witness at the hearing but may appear and make submissions.
+
+**Right to counsel**
+
+(3) The judge, provincial court judge or justice shall, as soon as feasible, inform the complainant who participates in the hearing of their right to be represented by counsel.
+
+**Determination and reasons**
+
+(4) At the conclusion of the hearing, the judge, provincial court judge or justice shall determine whether the evidence, or any part of it, is admissible under subsection 276(2) and shall provide reasons for that determination, and
+
+- (a) if not all of the evidence is to be admitted, the reasons must state the part of the evidence that is to be admitted;
+
+- (b) the reasons must state the factors referred to in subsection 276(3) that affected the determination; and
+
+- (c) if all or any part of the evidence is to be admitted, the reasons must state the manner in which that evidence is expected to be relevant to an issue at trial.
+
+**Record of reasons**
+
+(5) The reasons provided under subsection (4) must be entered in the record of the proceedings or, if the proceedings are not recorded, must be provided in writing.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 32
+
+</details>
+
+### 276.03 Publication prohibited
+
+(1) A person shall not publish in any document, or broadcast or transmit in any way, any of the following:
+
+- (a) the contents of an application made under subsection 276.01(1);
+
+- (b) any evidence taken, the information given or the representations made at the consideration of an application made under subsection 276.01(1) or at a hearing under section 276.02;
+
+- (c) the decision of a judge, provincial court judge or justice under subsection 276.01(4), unless the judge, provincial court judge or justice, after taking into account the complainant’s right of privacy and the interests of justice, orders that the decision may be published, broadcast or transmitted;
+
+- (d) the determination made and the reasons provided under subsection 276.02(4), unless that determination is that evidence is admissible or the judge, provincial court judge or justice, after taking into account the complainant’s right of privacy and the interests of justice, orders that the determination and the reasons may be published, broadcast or transmitted.
+
+**Exception**
+
+(1.1) Subsection (1) does not apply if the disclosure of any information referred to in paragraphs (1)(a) to (d) is
+
+- (a) made in the course of the administration of justice when the purpose of the disclosure is not one of making the information known in the community;
+
+- (b) made by the complainant or any witness and about that complainant or witness and their particulars, in any forum and for any purpose, and they did not intentionally or recklessly reveal the identity of or reveal particulars likely to identify any other person whose identity is protected by this section; or
+
+- (c) made by the complainant or any witness when the purpose of the disclosure is not one of making the information known to the public, including when the disclosure is made to a legal professional, a health care professional or a person in a relationship of trust with the complainant or the witness.
+
+**Offence**
+
+(2) Every person who contravenes subsection (1) is guilty of an offence punishable on summary conviction.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 32
+
+</details>
+
+### 276.04 Instruction to jury — use of evidence
+
+If evidence is admitted at trial on the basis of a determination made under subsection 276.02(4), the judge shall instruct the jury as to the uses that the jury may and may not make of that evidence.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 32
+
+</details>
+
+### 276.05 Appeal
+
+For the purposes of sections 675 and 676, a determination made under subsection 276.02(4) is deemed to be a question of law.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 32
+
+</details>
+
+#### Procedure for Prosecutor
+
+### 276.06 Application
+
+(1) Application may be made to the judge, provincial court judge or justice by the prosecutor to determine whether evidence is admissible under subsection 276(2).
+
+**Form and content**
+
+(2) The application must be made in writing and must set out detailed particulars of the evidence that the prosecutor seeks to adduce and the relevance of that evidence to an issue at trial.
+
+**Clarification**
+
+(3) The application need not be supported by any affidavit or oral testimony of the complainant or of any other person with knowledge of the complainant’s sexual history, any transcript from any preliminary inquiry or any sworn police statement.
+
+**Copy of the application**
+
+(4) A copy of the application must be given to the accused and filed with the clerk of the court at least 60 days before the hearing or within any shorter interval that the judge, provincial court judge or justice may allow in the interests of justice.
+
+**Jury and public excluded**
+
+(5) The jury and the public shall be excluded from the hearing.
+
+**Complainant not compellable**
+
+(6) The complainant is not a compellable witness at the hearing.
+
+**Determination and reasons**
+
+(7) At the conclusion of the hearing, the judge, provincial court judge or justice shall determine whether the evidence, or any part of it, is admissible under subsection 276(2) and shall provide reasons for that determination, and
+
+- (a) if not all of the evidence is to be admitted, the reasons must state the part of the evidence that is to be admitted;
+
+- (b) the reasons must state the factors referred to in subsection 276(3) that affected the determination; and
+
+- (c) if all or any part of the evidence is to be admitted, the reasons must state the manner in which that evidence is expected to be relevant to an issue at trial.
+
+**Record of reasons**
+
+(8) The reasons provided under subsection (7) must be entered in the record of the proceedings or, if the proceedings are not recorded, must be provided in writing.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 32
+
+</details>
+
+### 276.07 Publication prohibited
+
+(1) A person shall not publish in any document, or broadcast or transmit in any way, any of the following:
+
+- (a) the contents of an application made under subsection 276.06(1);
+
+- (b) any evidence taken, the information given or the representations made at the consideration of an application made under subsection 276.06(1) or at a hearing under section 276.06;
+
+- (c) the determination made and the reasons provided under subsection 276.06(7), unless that determination is that evidence is admissible or the judge, provincial court judge or justice, after taking into account the complainant’s right of privacy and the interests of justice, orders that the determination and the reasons may be published, broadcast or transmitted.
+
+**Exception**
+
+(1.1) Subsection (1) does not apply if the disclosure of any information referred to in paragraphs (1)(a) to (c) is
+
+- (a) made in the course of the administration of justice when the purpose of the disclosure is not one of making the information known in the community;
+
+- (b) made by the complainant or any witness and about that complainant or witness and their particulars, in any forum and for any purpose, and they did not intentionally or recklessly reveal the identity of or reveal particulars likely to identify any other person whose identity is protected by this section; or
+
+- (c) made by the complainant or any witness when the purpose of the disclosure is not one of making the information known to the public, including when the disclosure is made to a legal professional, a health care professional or a person in a relationship of trust with the complainant or the witness.
+
+**Offence**
+
+(2) Every person who contravenes subsection (1) is guilty of an offence punishable on summary conviction.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 32
+
+</details>
+
+### 276.08 Instruction to jury — use of evidence
+
+If evidence is admitted at trial on the basis of a determination made under subsection 276.06(7), the judge shall instruct the jury as to the uses that the jury may and may not make of that evidence.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 32
+
+</details>
+
+### 276.09 Appeal
+
+For the purposes of sections 675 and 676, a determination made under subsection 276.06(7) is deemed to be a question of law.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 32
+
+</details>
+
+#### Joint Application
+
+### 276.1 Admissibility of sexual activity evidence
+
+(1) The prosecutor, the accused and the complainant may jointly apply to the judge, provincial court judge or justice for a determination as to whether any evidence referred to in subsection 276(1) is admissible under subsection 276(2) without holding a hearing under section 276.02.
+
+**Form and content**
+
+(2) The application must be made in writing and signed by the applicants and must set out the detailed particulars of the evidence and
+
+- (a) the relevance of that evidence to an issue at trial;
+
+- (b) how the conditions for admissibility referred to in subsection 276(2) are satisfied; and
+
+- (c) any information the applicants consider necessary to assist the judge, provincial court judge or justice when the judge, provincial court judge or justice takes into account the factors referred to in subsection 276(3).
+
+**Copy to clerk**
+
+(3) A copy of the application must be filed with the clerk of the court at least 60 days before the trial.
+
+**Determination and reasons**
+
+(4) The judge, provincial court judge or justice shall, in the absence of the applicants, and without holding a hearing, consider the application and make a determination no later than 30 days after the day on which the application is made as to whether the evidence, or any part of it, is admissible under subsection 276(2) and shall provide reasons for that determination, and
+
+- (a) if not all of the evidence is to be admitted, the reasons must state the part of the evidence that is to be admitted;
+
+- (b) the reasons must state the factors referred to in subsection 276(3) that affected the determination; and
+
+- (c) if all or any part of the evidence is to be admitted, the reasons must state the manner in which that evidence is expected to be relevant to an issue at trial.
+
+**Power to grant application or hold hearing**
+
+(5) If the judge, provincial court judge or justice is satisfied that the evidence of sexual activity is admissible under subsection 276(2), taking into account the factors set out in subsection 276(3), they shall grant the application. If they are not so satisfied, they shall hold a hearing under section 276.02 to determine whether the evidence is admissible under subsection 276(2).
+
+**Use of evidence**
+
+(6) If evidence of sexual activity is determined to be admissible, the judge, provincial court judge or justice shall direct the applicants as to the uses that they may and may not make of that evidence.
+
+**For greater certainty**
+
+(7) For greater certainty, the complainant has the right to be represented by counsel.
+
+<details>
+<summary>Historical Note</summary>
+
+- 1992, c. 38, s. 2; 2018, c. 29, s. 22
+- 2026, c. 19, s. 32
+
+</details>
+
+### 276.11 Publication prohibited
+
+(1) A person shall not publish in any document, or broadcast or transmit in any way, any of the following:
+
+- (a) the contents of an application made under subsection 276.1(1);
+
+- (b) any evidence taken, the information given or the representations made at the consideration of an application made under subsection 276.1(1);
+
+- (c) the determination made and the reasons provided under section 276.1, unless that determination is that evidence is admissible or the judge, provincial court judge or justice, after taking into account the complainant’s right of privacy and the interests of justice, orders that the determination and the reasons may be published, broadcast or transmitted.
+
+**Exception**
+
+(1.1) Subsection (1) does not apply if the disclosure of any information referred to in paragraphs (1)(a) to (c) is
+
+- (a) made in the course of the administration of justice when the purpose of the disclosure is not one of making the information known in the community;
+
+- (b) made by the complainant or any witness and about that complainant or witness and their particulars, in any forum and for any purpose, and they did not intentionally or recklessly reveal the identity of or reveal particulars likely to identify any other person whose identity is protected by this section; or
+
+- (c) made by the complainant or any witness when the purpose of the disclosure is not one of making the information known to the public, including when the disclosure is made to a legal professional, a health care professional or a person in a relationship of trust with the complainant or the witness.
+
+**Offence**
+
+(2) Every person who contravenes subsection (1) is guilty of an offence punishable on summary conviction.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 32
+
+</details>
+
+### 276.12 Instruction to jury — use of evidence
+
+If evidence is admitted at trial on the basis of a determination made under subsection 276.1(4), the judge shall instruct the jury as to the uses that the jury may and may not make of that evidence.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 32
+
+</details>
+
+### 276.13 Appeal
+
+For the purposes of sections 675 and 676, a determination made under subsection 276.1(4) or (5) is deemed to be a question of law.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 32
+
+</details>
 
 ### 276.2
 
@@ -12258,6 +12844,8 @@ The rules relating to evidence of recent complaint are hereby abrogated with res
 
 [Repealed, 2018, c. 29, s. 22]
 
+#### Reputation Evidence
+
 ### 277 Reputation evidence
 
 In proceedings in respect of an offence under section 151, 152, 153, 153.1 or 155, subsection 160(2) or (3) or section 170, 171, 172, 173, 271, 272 or 273, evidence of sexual reputation, whether general or specific, is not admissible for the purpose of challenging or supporting the credibility of the complainant.
@@ -12270,6 +12858,8 @@ In proceedings in respect of an offence under section 151, 152, 153, 153.1 or 15
 
 </details>
 
+#### Spouse May Be Charged
+
 ### 278 Spouse may be charged
 
 A husband or wife may be charged with an offence under section 271, 272 or 273 in respect of his or her spouse, whether or not the spouses were living together at the time the activity that forms the subject-matter of the charge occurred.
@@ -12281,144 +12871,156 @@ A husband or wife may be charged with an offence under section 271, 272 or 273 i
 
 </details>
 
-### 278.1 Definition of **record**
+#### Production and Admissibility of Records and Therapeutic Records
 
-For the purposes of sections 278.2 to 278.92, **record** means any form of record that contains personal information for which there is a reasonable expectation of privacy and includes medical, psychiatric, therapeutic, counselling, education, employment, child welfare, adoption and social services records, personal journals and diaries, and records containing personal information the production or disclosure of which is protected by any other Act of Parliament or a provincial legislature, but does not include records made by persons responsible for the investigation or prosecution of the offence.
+#### Definitions
+
+### 278.1 Definitions
+
+The following definitions apply in sections 278.11 to 278.36.
+
+**record** means any form of record that contains personal information for which there is a reasonable expectation of privacy and includes medical, education, employment, child welfare, adoption and social services records, personal journals and diaries, and any record containing personal information the production or disclosure of which is protected by any other Act of Parliament or a provincial legislature, but does not include records made by persons responsible for the investigation or prosecution of the offence. (**dossier**)
+
+**therapeutic record** means any form of record, regardless of its contents, that was produced in the course of psychiatric treatment or any therapy or counselling provided by a health care professional who is entitled under the laws of a province or of a foreign state to provide the treatment, therapy or counselling. (**dossier thérapeutique**)
 
 <details>
 <summary>Historical Note</summary>
 
 - 1997, c. 30, s. 1; 2018, c. 29, s. 23
+- 2026, c. 19, s. 34
 
 </details>
 
-### 278.2 Production of record to accused
+#### Production to Accused of Records and Therapeutic Records in the Possession of Third Party
 
-(1) Except in accordance with sections 278.3 to 278.91, no record relating to a complainant or a witness shall be produced to an accused in any proceedings in respect of any of the following offences or in any proceedings in respect of two or more offences at least one of which is any of the following offences:
+### 278.11 Records and therapeutic records possessed by third party
 
-- (a) an offence under section 151, 152, 153, 153.1, 155, 160, 170, 171, 172, 173, 213, 271, 272, 273, 279.01, 279.011, 279.02, 279.03, 286.1, 286.2 or 286.3; or
+(1) Except in accordance with sections 278.12 to 278.19, no record or therapeutic record relating to a complainant or a witness that is in the possession or control of a third party shall be produced to an accused in any proceedings in respect of any of the following offences or in any proceedings in respect of two or more offences at least one of which is any of the following offences:
+
+- (a) an offence under section 151, 152, 153, 153.1, 155, 160, 170, 171, 172, 173, 213, 271, 272, 273, 279.01, 279.011, 279.02, 279.03, 286.1, 286.2 or 286.3 or any other offence under this Act, or any other Act of Parliament, that is of a sexual nature or that is committed for a sexual purpose;
 
 - (b) any offence under this Act, as it read from time to time before the day on which this paragraph comes into force, if the conduct alleged would be an offence referred to in paragraph (a) if it occurred on or after that day.
 
-**Application of provisions**
+**Definition of **third party****
 
-(2) Section 278.1, this section and sections 278.3 to 278.91 apply where a record is in the possession or control of any person, including the prosecutor in the proceedings, unless, in the case of a record in the possession or control of the prosecutor, the complainant or witness to whom the record relates has expressly waived the application of those sections.
-
-**Duty of prosecutor to give notice**
-
-(3) In the case of a record in respect of which this section applies that is in the possession or control of the prosecutor, the prosecutor shall notify the accused that the record is in the prosecutor’s possession but, in doing so, the prosecutor shall not disclose the record’s contents.
+(2) In subsection (1), **third party** means a person other than the prosecutor or the accused.
 
 <details>
 <summary>Historical Note</summary>
 
-- 1997, c. 30, s. 1; 1998, c. 9, s. 3; 2014, c. 25, ss. 17, 48; 2015, c. 13, s. 5
-- 2019, c. 25, s. 102
+- 2026, c. 19, s. 34
 
 </details>
 
-### 278.3 Application for production
+### 278.12 Application for production
 
-(1) An accused who seeks production of a record referred to in subsection 278.2(1) must make an application to the judge before whom the accused is to be, or is being, tried.
+(1) An accused who seeks production of a record or therapeutic record referred to in section 278.11 must make an application for its production to the judge before whom the accused is to be, or is being, tried.
 
 **No application in other proceedings**
 
-(2) For greater certainty, an application under subsection (1) may not be made to a judge or justice presiding at any other proceedings, including a preliminary inquiry.
+(2) For greater certainty, the application referred to in subsection (1) must not be made to a judge, provincial court judge or justice presiding at any other proceedings, including a preliminary inquiry.
 
-**Form and content of application**
+**Form and content**
 
-(3) An application must be made in writing and set out
+(3) The application must be made in writing and must set out
 
-- (a) particulars identifying the record that the accused seeks to have produced and the name of the person who has possession or control of the record; and
+- (a) particulars identifying the record or the therapeutic record that the accused seeks to have produced and the name of the person who has possession or control of it;
 
-- (b) the grounds on which the accused relies to establish that the record is likely relevant to an issue at trial or to the competence of a witness to testify.
+- (b) in the case of a record, the grounds on which the accused relies to establish that the record is likely relevant to an issue at trial or to the competence of a witness to testify; and
+
+- (c) in the case of a therapeutic record, the grounds on which the accused relies to establish that the therapeutic record contains evidence that could raise a reasonable doubt as to the accused’s guilt.
 
 **Insufficient grounds**
 
-(4) Any one or more of the following assertions by the accused are not sufficient on their own to establish that the record is likely relevant to an issue at trial or to the competence of a witness to testify:
+(4) Any one or more of the following assertions by the accused are not sufficient on their own to establish that the record is likely relevant to an issue at trial or to the competence of a witness to testify or that the therapeutic record contains evidence that could raise a reasonable doubt as to the accused’s guilt:
 
-- (a) that the record exists;
+- (a) that the record or therapeutic record exists;
 
-- (b) that the record relates to medical or psychiatric treatment, therapy or counselling that the complainant or witness has received or is receiving;
+- (b) that the record or therapeutic record relates to medical or psychiatric treatment, therapy or counselling that the complainant or witness has received or is receiving;
 
-- (c) that the record relates to the incident that is the subject-matter of the proceedings;
+- (c) that the record or therapeutic record relates to the incident that is the subject matter of the proceedings;
 
-- (d) that the record may disclose a prior inconsistent statement of the complainant or witness;
+- (d) that the record or therapeutic record may disclose a prior inconsistent statement of the complainant or witness;
 
-- (e) that the record may relate to the credibility of the complainant or witness;
+- (e) that the record or therapeutic record may relate to the credibility of the complainant or witness;
 
-- (f) that the record may relate to the reliability of the testimony of the complainant or witness merely because the complainant or witness has received or is receiving psychiatric treatment, therapy or counselling;
+- (f) that the record or therapeutic record may relate to the reliability of the testimony of the complainant or witness merely because the complainant or witness has received or is receiving psychiatric treatment, therapy or counselling;
 
-- (g) that the record may reveal allegations of sexual abuse of the complainant by a person other than the accused;
+- (g) that the record or therapeutic record may reveal allegations of sexual abuse of the complainant by a person other than the accused;
 
-- (h) that the record relates to the sexual activity of the complainant with any person, including the accused;
+- (h) that the record or therapeutic record relates to the sexual activity of the complainant with any person, including the accused;
 
-- (i) that the record relates to the presence or absence of a recent complaint;
+- (i) that the record or therapeutic record relates to the presence or absence of a recent complaint;
 
-- (j) that the record relates to the complainant’s sexual reputation; or
+- (j) that the record or therapeutic record relates to the complainant’s sexual reputation;
 
-- (k) that the record was made close in time to a complaint or to the activity that forms the subject-matter of the charge against the accused.
+- (k) that the record or therapeutic record was made close in time to a complaint or to the activity that forms the subject matter of the charge against the accused.
 
 **Service of application and subpoena**
 
-(5) The accused shall serve the application on the prosecutor, on the person who has possession or control of the record, on the complainant or witness, as the case may be, and on any other person to whom, to the knowledge of the accused, the record relates, at least 60 days before the hearing referred to in subsection 278.4(1) or any shorter interval that the judge may allow in the interests of justice. The accused shall also serve a subpoena issued under Part XXII in Form 16.1 on the person who has possession or control of the record at the same time as the application is served.
+(5) The accused shall serve the application on the prosecutor, on the person who has possession or control of the record or therapeutic record, on the complainant or witness, as the case may be, and on any other person to whom, to the knowledge of the accused, the record or therapeutic record relates, at least 60 days before the hearing referred to in subsection 278.13(1) or within any shorter interval that the judge may allow in the interests of justice. The accused shall also serve a subpoena issued under Part XXII in Form 16.1 on the person who has possession or control of the record or therapeutic record at the same time as the application is served.
 
 **Service on other persons**
 
-(6) The judge may at any time order that the application be served on any person to whom the judge considers the record may relate.
+(6) The judge may at any time order that the application be served on any person to whom the judge considers the record or therapeutic record may relate.
+
+**Service on complainant**
+
+(7) The service requirement on the accused in subsection (5) is not fulfilled if the accused personally serves the application or a subpoena on the complainant.
 
 <details>
 <summary>Historical Note</summary>
 
-- 1997, c. 30, s. 1; 2015, c. 13, s. 6; 2018, c. 29, s. 24
+- 2026, c. 19, s. 34
 
 </details>
 
-### 278.4 Hearing in camera
+### 278.13 Hearing in camera
 
-(1) The judge shall hold a hearing in camera to determine whether to order the person who has possession or control of the record to produce it to the court for review by the judge.
+(1) The judge shall hold a hearing in camera to determine whether to order the person who has possession or control of the record or therapeutic record to produce it to the court for review by the judge.
 
 **Persons who may appear at hearing**
 
-(2) The person who has possession or control of the record, the complainant or witness, as the case may be, and any other person to whom the record relates may appear and make submissions at the hearing, but they are not compellable as witnesses at the hearing.
+(2) The person who has possession or control of the record or therapeutic record, the complainant or witness, as the case may be, and any other person to whom the record or therapeutic record relates may appear and make submissions at the hearing, but they are not compellable as witnesses at the hearing.
 
 **Right to counsel**
 
-(2.1) The judge shall, as soon as feasible, inform any person referred to in subsection (2) who participates in the hearing of their right to be represented by counsel.
+(3) The judge shall, as soon as feasible, inform any person referred to in subsection (2) who participates in the hearing of their right to be represented by counsel.
 
 **Costs**
 
-(3) No order for costs may be made against a person referred to in subsection (2) in respect of their participation in the hearing.
+(4) An order for costs must not be made against a person referred to in subsection (2) in respect of their participation in the hearing.
 
 <details>
 <summary>Historical Note</summary>
 
-- 1997, c. 30, s. 1; 2015, c. 13, s. 7
+- 2026, c. 19, s. 34
 
 </details>
 
-### 278.5 Judge may order production of record for review
+### 278.14 Order — production to judge
 
-(1) The judge may order the person who has possession or control of the record to produce the record or part of the record to the court for review by the judge if, after the hearing referred to in subsection 278.4(1), the judge is satisfied that
+(1) The judge may order the person who has possession or control of the record or therapeutic record to produce it, or any part of it, to the court for review by the judge if, after the hearing referred to in section 278.13, the judge is satisfied that
 
-- (a) the application was made in accordance with subsections 278.3(2) to (6);
+- (a) the application was made in accordance with subsections 278.12(2) to (6);
 
-- (b) the accused has established that the record is likely relevant to an issue at trial or to the competence of a witness to testify; and
+- (b) in the case of a record, the accused has established that it is likely relevant to an issue at trial or to the competence of a witness to testify or, in case of a therapeutic record, the accused has established that it contains evidence that could raise a reasonable doubt as to the accused’s guilt; and
 
-- (c) the production of the record is necessary in the interests of justice.
+- (c) the production of all or any part of the record or therapeutic record is necessary in the interests of justice.
 
 **Factors to be considered**
 
-(2) In determining whether to order the production of the record or part of the record for review pursuant to subsection (1), the judge shall consider the salutary and deleterious effects of the determination on the accused’s right to make a full answer and defence and on the right to privacy, personal security and equality of the complainant or witness, as the case may be, and of any other person to whom the record relates. In particular, the judge shall take the following factors into account:
+(2) In determining whether to order the production of the record or therapeutic record, or part of it, for review, the judge shall consider the salutary and deleterious effects of the determination on the accused’s right to make a full answer and defence and on the right to privacy, personal security and equality of the complainant or witness, as the case may be, and of any other person to whom the record or therapeutic record relates. In particular, the judge shall take the following factors into account:
 
-- (a) the extent to which the record is necessary for the accused to make a full answer and defence;
+- (a) the extent to which the record or therapeutic record is necessary for the accused to make a full answer and defence;
 
-- (b) the probative value of the record;
+- (b) the probative value of the record or therapeutic record;
 
-- (c) the nature and extent of the reasonable expectation of privacy with respect to the record;
+- (c) the nature and extent of the reasonable expectation of privacy with respect to the record or therapeutic record;
 
-- (d) whether production of the record is based on a discriminatory belief or bias;
+- (d) whether production of the record or therapeutic record is based on a discriminatory belief or bias;
 
-- (e) the potential prejudice to the personal dignity and right to privacy of any person to whom the record relates;
+- (e) the potential prejudice to the personal dignity and right to privacy of any person to whom the record or therapeutic record relates;
 
 - (f) society’s interest in encouraging the reporting of sexual offences;
 
@@ -12429,96 +13031,110 @@ For the purposes of sections 278.2 to 278.92, **record** means any form of recor
 <details>
 <summary>Historical Note</summary>
 
-- 1997, c. 30, s. 1; 2015, c. 13, s. 8
+- 2026, c. 19, s. 34
 
 </details>
 
-### 278.6 Review of record by judge
+### 278.15 Review of record by judge
 
-(1) Where the judge has ordered the production of the record or part of the record for review, the judge shall review it in the absence of the parties in order to determine whether the record or part of the record should be produced to the accused.
+(1) If the judge has ordered the production of the record or therapeutic record, or part of it, for review, the judge shall review it, or the part of it, in the absence of the parties in order to determine whether the record or therapeutic record, or the part, should be produced to the accused.
 
 **Hearing in camera**
 
 (2) The judge may hold a hearing in camera if the judge considers that it will assist in making the determination.
 
-**Provisions re hearing**
+**Provisions that apply to hearing**
 
-(3) Subsections 278.4(2) to (3) apply in the case of a hearing under subsection (2).
+(3) Subsections 278.13(2) to (4) apply in the case of a hearing under subsection (2).
 
 <details>
 <summary>Historical Note</summary>
 
-- 1997, c. 30, s. 1; 2015, c. 13, s. 9
+- 2026, c. 19, s. 34
 
 </details>
 
-### 278.7 Judge may order production of record to accused
+### 278.16 Order — Production of record to accused
 
-(1) Where the judge is satisfied that the record or part of the record is likely relevant to an issue at trial or to the competence of a witness to testify and its production is necessary in the interests of justice, the judge may order that the record or part of the record that is likely relevant be produced to the accused, subject to any conditions that may be imposed pursuant to subsection (3).
+(1) If the judge is satisfied that the record, or part of it, is likely relevant to an issue at trial or to the competence of a witness to testify and that its production is necessary in the interests of justice, the judge may order that the record, or the part, that is likely relevant be produced to the accused, subject to any conditions that may be imposed under subsection (4).
+
+**Order — Production of therapeutic record to accused**
+
+(2) If the judge is satisfied that the therapeutic record, or part of it, contains evidence that is likely to raise a reasonable doubt as to the accused’s guilt and that is not available from any other source, the judge may order that the therapeutic record, or the part, be produced to the accused, subject to any conditions that may be imposed under subsection (4).
 
 **Factors to be considered**
 
-(2) In determining whether to order the production of the record or part of the record to the accused, the judge shall consider the salutary and deleterious effects of the determination on the accused’s right to make a full answer and defence and on the right to privacy, personal security and equality of the complainant or witness, as the case may be, and of any other person to whom the record relates and, in particular, shall take the factors specified in paragraphs 278.5(2)(a) to (h) into account.
+(3) In determining whether to order the production of the record or therapeutic record, or part of it, to the accused, the judge shall consider the salutary and deleterious effects of the determination on the accused’s right to make a full answer and defence and on the right to privacy, personal security and equality of the complainant or witness, as the case may be, and of any other person to whom the record or therapeutic record relates and, in particular, shall take the factors set out in paragraphs 278.14(2)(a) to (h) into account.
 
-**Conditions on production**
+**Conditions**
 
-(3) If the judge orders the production of the record or part of the record to the accused, the judge may impose conditions on the production to protect the interests of justice and, to the greatest extent possible, the privacy, personal security and equality interests of the complainant or witness, as the case may be, and of any other person to whom the record relates, including, for example, the following conditions:
+(4) If the judge orders the production of the record or therapeutic record, or part of it, to the accused, the judge may impose conditions on the production to protect the interests of justice and, to the greatest extent possible, the privacy, personal security and equality interests of the complainant or witness, as the case may be, and of any other person to whom the record or therapeutic record relates, including, for example, the following conditions:
 
-- (a) that the record be edited as directed by the judge;
+- (a) that the record or therapeutic record be edited as directed by the judge;
 
-- (b) that a copy of the record, rather than the original, be produced;
+- (b) that a copy of the record or therapeutic record, rather than the original, be produced;
 
-- (c) that the accused and counsel for the accused not disclose the contents of the record to any other person, except with the approval of the court;
+- (c) that the accused and counsel for the accused not disclose the contents of the record or therapeutic record to any other person, except with the approval of the court;
 
-- (d) that the record be viewed only at the offices of the court;
+- (d) that the record or therapeutic record be viewed only at the offices of the court;
 
-- (e) that no copies of the record be made or that restrictions be imposed on the number of copies of the record that may be made; and
+- (e) that no copies of the record or therapeutic record be made or that restrictions be imposed on the number of copies of it that may be made; and
 
-- (f) that information regarding any person named in the record, such as their address, telephone number and place of employment, be severed from the record.
+- (f) that information regarding any person named in the record or therapeutic record, such as their address, telephone number and place of employment, be severed from the record or therapeutic record.
 
 **Copy to prosecutor**
 
-(4) Where the judge orders the production of the record or part of the record to the accused, the judge shall direct that a copy of the record or part of the record be provided to the prosecutor, unless the judge determines that it is not in the interests of justice to do so.
+(5) If the judge orders the production of the record or therapeutic record, or part of it, to the accused, the judge shall direct that a copy of the record or therapeutic record, or the part, be provided to the prosecutor, unless the judge determines that it is not in the interests of justice to do so.
 
-**Record not to be used in other proceedings**
+**Restriction on use**
 
-(5) The record or part of the record that is produced to the accused pursuant to an order under subsection (1) shall not be used in any other proceedings.
+(6) The record or therapeutic record, or the part of it, that is produced to the accused under an order under subsection (1) must not be used in any other proceedings.
 
-**Retention of record by court**
+**Retention by court**
 
-(6) Where the judge refuses to order the production of the record or part of the record to the accused, the record or part of the record shall, unless a court orders otherwise, be kept in a sealed package by the court until the later of the expiration of the time for any appeal and the completion of any appeal in the proceedings against the accused, whereupon the record or part of the record shall be returned to the person lawfully entitled to possession or control of it.
+(7) If the judge refuses to order the production of the record or therapeutic record, or part of it, to the accused, the record or therapeutic record, or the part, must, unless a court orders otherwise, be kept in a sealed package by the court until the later of the end of the time for any appeal and the completion of any appeal in the proceedings against the accused, at which time the record or therapeutic record, or the part, must be returned to the person lawfully entitled to possession or control of it.
 
 <details>
 <summary>Historical Note</summary>
 
-- 1997, c. 30, s. 1; 2015, c. 13, s. 10
+- 2026, c. 19, s. 34
 
 </details>
 
-### 278.8 Reasons for decision
+### 278.17 Reasons for decision
 
-(1) The judge shall provide reasons for ordering or refusing to order the production of the record or part of the record pursuant to subsection 278.5(1) or 278.7(1).
+(1) The judge shall provide reasons for ordering or refusing to order the production of the record or therapeutic record, or part of it, under subsection 278.14(1) or 278.16(1) or (2).
 
 **Record of reasons**
 
-(2) The reasons referred to in subsection (1) shall be entered in the record of the proceedings or, where the proceedings are not recorded, shall be provided in writing.
+(2) The reasons provided under subsection (1) must be entered in the record of the proceedings or, if the proceedings are not recorded, must be provided in writing.
 
 <details>
 <summary>Historical Note</summary>
 
-- 1997, c. 30, s. 1
+- 2026, c. 19, s. 34
 
 </details>
 
-### 278.9 Publication prohibited
+### 278.18 Publication prohibited
 
 (1) No person shall publish in any document, or broadcast or transmit in any way, any of the following:
 
-- (a) the contents of an application made under section 278.3;
+- (a) the contents of an application made under subsection 278.12(1);
 
-- (b) any evidence taken, information given or submissions made at a hearing under subsection 278.4(1) or 278.6(2); or
+- (b) any evidence taken, information given or submissions made at a hearing under subsection 278.13(1) or 278.15(2);
 
-- (c) the determination of the judge pursuant to subsection 278.5(1) or 278.7(1) and the reasons provided pursuant to section 278.8, unless the judge, after taking into account the interests of justice and the right to privacy of the person to whom the record relates, orders that the determination may be published.
+- (c) the determination of the judge under subsection 278.14(1) or 278.16(1) or (2) and the reasons provided under section 278.17, unless the judge, after taking into account the interests of justice and the right to privacy of the person to whom the record or therapeutic record relates, orders that the determination and the reasons may be published, broadcast or transmitted.
+
+**Exception**
+
+(1.1) Subsection (1) does not apply if the disclosure of any information referred to in paragraphs (1)(a) to (c) is
+
+- (a) made in the course of the administration of justice when the purpose of the disclosure is not one of making the information known in the community;
+
+- (b) made by the complainant or any witness and about that complainant or witness and their particulars, in any forum and for any purpose, and they did not intentionally or recklessly reveal the identity of or reveal particulars likely to identify any other person whose identity is protected by this section; or
+
+- (c) made by the complainant or any witness when the purpose of the disclosure is not one of making the information known to the public, including when the disclosure is made to a legal professional, a health care professional or a person in a relationship of trust with the complainant or the witness.
 
 **Offence**
 
@@ -12527,40 +13143,323 @@ For the purposes of sections 278.2 to 278.92, **record** means any form of recor
 <details>
 <summary>Historical Note</summary>
 
-- 1997, c. 30, s. 1; 2005, c. 32, s. 14
+- 2026, c. 19, s. 34
 
 </details>
 
-### 278.91 Appeal
+### 278.19 Appeal
 
-For the purposes of sections 675 and 676, a determination to make or refuse to make an order pursuant to subsection 278.5(1) or 278.7(1) is deemed to be a question of law.
+For the purposes of sections 675 and 676, a determination to make or refuse to make an order under subsection 278.14(1) or 278.16(1) or (2) is deemed to be a question of law.
 
 <details>
 <summary>Historical Note</summary>
 
-- 1997, c. 30, s. 1
+- 2026, c. 19, s. 34
 
 </details>
 
-### 278.92 Admissibility — accused in possession of records relating to complainant
+#### Production to Accused of Records and Therapeutic Records in the Possession of the Prosecutor
 
-(1) Except in accordance with this section, no record relating to a complainant that is in the possession or control of the accused — and which the accused intends to adduce — shall be admitted in evidence in any proceedings in respect of any of the following offences or in any proceedings in respect of two or more offences at least one of which is any of the following offences:
+### 278.2 Records and therapeutic records possessed by prosecutor
 
-- (a) an offence under section 151, 152, 153, 153.1, 155, 160, 170, 171, 172, 173, 213, 271, 272, 273, 279.01, 279.011, 279.02, 279.03, 286.1, 286.2 or 286.3; or
+(1) Except in accordance with sections 278.21 to 278.28, no record or therapeutic record relating to a complainant or a witness that is in the possession or control of the prosecutor shall be produced to an accused in any proceedings in respect of any of the following offences or in any proceedings in respect of two or more offences at least one of which is any of the following offences:
+
+- (a) an offence under section 151, 152, 153, 153.1, 155, 160, 170, 171, 172, 173, 213, 271, 272, 273, 279.01, 279.011, 279.02, 279.03, 286.1, 286.2 or 286.3 or any other offence under this Act, or any other Act of Parliament, that is of a sexual nature or that is committed for a sexual purpose; or
+
+- (b) any offence under this Act, as it read from time to time before the day on which this paragraph comes into force, if the conduct alleged would be an offence referred to in paragraph (a) if it occurred on or after that day.
+
+**Permitted production**
+
+(2) The prosecutor may produce to the accused
+
+- (a) a record or part of a record, if the prosecutor intends to adduce the record or part in court or if the record or part directly relates to the activity that forms the subject matter of the charge against the accused;
+
+- (b) a record or therapeutic record, or a part of one, if the complainant or witness to whom it relates agrees to its disclosure to the accused; and
+
+- (c) any communication between the accused and the complainant.
+
+**Duty of prosecutor to give notice**
+
+(3) Subject to subsection (2), if a record or therapeutic record in respect of which this section applies is in the possession or control of the prosecutor, the prosecutor shall notify the accused that it is in the prosecutor’s possession or control but, in doing so, the prosecutor shall not disclose its contents.
+
+**Application of sections 278.29 to 278.38**
+
+(4) Production under subsection (2) does not affect the application of sections 278.29 to 278.38.
+
+<details>
+<summary>Historical Note</summary>
+
+- 1997, c. 30, s. 1; 1998, c. 9, s. 3; 2014, c. 25, ss. 17, 48; 2015, c. 13, s. 5
+- 2019, c. 25, s. 102
+- 2026, c. 19, s. 34
+
+</details>
+
+### 278.21 Application for production
+
+(1) An accused who seeks production of a record or therapeutic record referred to in subsection 278.2(1) must make an application for its production to the judge before whom the accused is to be, or is being, tried.
+
+**No application in other proceedings**
+
+(2) For greater certainty, the application referred to in subsection (1) must not be made to a judge, provincial court judge or justice presiding at any other proceedings, including a preliminary inquiry.
+
+**Form and content**
+
+(3) The application must be made in writing and must set out
+
+- (a) particulars identifying the record or the therapeutic record that the accused seeks to have produced;
+
+- (b) in the case of a record, the grounds on which the accused relies to establish that the record is likely relevant to an issue at trial or to the competence of a witness to testify; and
+
+- (c) in the case of a therapeutic record, the grounds on which the accused relies to establish that the therapeutic record contains evidence that could raise a reasonable doubt as to the accused’s guilt.
+
+**Insufficient grounds**
+
+(4) Any one or more of the following assertions by the accused are not sufficient on their own to establish that the record is likely relevant to an issue at trial or to the competence of a witness to testify or that the therapeutic record contains evidence that could raise a reasonable doubt as to the accused’s guilt:
+
+- (a) that the record or therapeutic record exists;
+
+- (b) that the record or therapeutic record relates to medical or psychiatric treatment, therapy or counselling that the complainant or witness has received or is receiving;
+
+- (c) that the record or therapeutic record relates to the incident that is the subject matter of the proceedings;
+
+- (d) that the record or therapeutic record may disclose a prior inconsistent statement of the complainant or witness;
+
+- (e) that the record or therapeutic record may relate to the credibility of the complainant or witness;
+
+- (f) that the record or therapeutic record may relate to the reliability of the testimony of the complainant or witness merely because the complainant or witness has received or is receiving psychiatric treatment, therapy or counselling;
+
+- (g) that the record or therapeutic record may reveal allegations of sexual abuse of the complainant by a person other than the accused;
+
+- (h) that the record or therapeutic record relates to the sexual activity of the complainant with any person, including the accused;
+
+- (i) that the record or therapeutic record relates to the presence or absence of a recent complaint;
+
+- (j) that the record or therapeutic record relates to the complainant’s sexual reputation;
+
+- (k) that the record or therapeutic record was made close in time to a complaint or to the activity that forms the subject matter of the charge against the accused.
+
+**Service of application**
+
+(5) The accused shall serve the application on the prosecutor, on the complainant or witness, as the case may be, and on any other person to whom, to the knowledge of the accused, the record or therapeutic record relates, at least 60 days before the hearing referred to in subsection 278.22(1) or within any shorter interval that the judge may allow in the interests of justice.
+
+**Service on other persons**
+
+(6) The judge may at any time order that the application be served on any person to whom the judge considers the record or therapeutic record may relate.
+
+**Service on complainant**
+
+(7) The service requirement on the accused in subsection (5) is not fulfilled if the accused personally serves the application the complainant.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 34
+
+</details>
+
+### 278.22 Hearing in camera
+
+(1) The judge shall hold a hearing in camera to determine whether to order the prosecutor to produce the record or therapeutic record to the court for review by the judge.
+
+**Persons who may appear at hearing**
+
+(2) The complainant or witness, as the case may be, and any other person to whom the record or therapeutic record relates may appear and make submissions at the hearing, but they are not compellable as witnesses at the hearing.
+
+**Right to counsel**
+
+(3) The judge shall, as soon as feasible, inform any person referred to in subsection (2) who participates in the hearing of their right to be represented by counsel.
+
+**Costs**
+
+(4) An order for costs must not be made against a person referred to in subsection (2) in respect of their participation in the hearing.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 34
+
+</details>
+
+### 278.23 Order — production to judge
+
+(1) The judge may order the prosecutor to produce the record or therapeutic record, or any part of it, to the court for review by the judge if, after the hearing referred to in section 278.22, the judge is satisfied that
+
+- (a) the application was made in accordance with subsections 278.21(2) to (6);
+
+- (b) in the case of a record, the accused has established that it is likely relevant to an issue at trial or to the competence of a witness to testify or, in the case of a therapeutic record, the accused person has established that it contains evidence that could raise a reasonable doubt as to the accused’s guilt; and
+
+- (c) the production of all or any part of the record or therapeutic record is necessary in the interests of justice.
+
+**Factors to be considered**
+
+(2) In determining whether to order the production of the record or therapeutic record, or part of it, for review, the judge shall consider the salutary and deleterious effects of the determination on the accused’s right to make a full answer and defence and on the right to privacy, personal security and equality of the complainant or witness, as the case may be, and of any other person to whom the record or therapeutic record relates. In particular, the judge shall take the following factors into account:
+
+- (a) the extent to which the record or therapeutic record is necessary for the accused to make a full answer and defence;
+
+- (b) the probative value of the record or therapeutic record;
+
+- (c) the nature and extent of the reasonable expectation of privacy with respect to the record or therapeutic record;
+
+- (d) whether production of the record or therapeutic record is based on a discriminatory belief or bias;
+
+- (e) the potential prejudice to the personal dignity and right to privacy of any person to whom the record or therapeutic record relates;
+
+- (f) society’s interest in encouraging the reporting of sexual offences;
+
+- (g) society’s interest in encouraging the obtaining of treatment by complainants of sexual offences; and
+
+- (h) the effect of the determination on the integrity of the trial process.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 34
+
+</details>
+
+### 278.24 Review by judge
+
+(1) If the judge has ordered the production of the record or therapeutic record, or part of it, for review, the judge shall review it, or the part of it, in the absence of the parties in order to determine whether it, or the part, should be produced to the accused.
+
+**Hearing in camera**
+
+(2) The judge may hold a hearing in camera if the judge considers that it will assist in making the determination.
+
+**Provisions that apply to hearing**
+
+(3) Subsections 278.22(2) to (4) apply in the case of a hearing under subsection (2).
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 34
+
+</details>
+
+### 278.25 Order — production of record to accused
+
+(1) If the judge is satisfied that the record, or part of it, is likely relevant to an issue at trial or to the competence of a witness to testify and its production is necessary in the interests of justice, the judge may order that the record, or the part, that is likely relevant be produced to the accused, subject to any conditions that may be imposed under subsection (4).
+
+**Order — production of therapeutic record to accused**
+
+(2) If the judge is satisfied that the therapeutic record, or part of it, contains evidence that is likely to raise a reasonable doubt as to the accused’s guilt and that is not available from any other source, the judge may order that the therapeutic record, or the part, be produced to the accused, subject to any conditions that may be imposed under subsection (4).
+
+**Factors to be considered**
+
+(3) In determining whether to order the production of the record or therapeutic record, or part of it, to the accused, the judge shall consider the salutary and deleterious effects of the determination on the accused’s right to make a full answer and defence and on the right to privacy, personal security and equality of the complainant or witness, as the case may be, and of any other person to whom the record or therapeutic record relates and, in particular, shall take the factors set out in paragraphs 278.23(2)(a) to (h) into account.
+
+**Conditions**
+
+(4) If the judge orders the production of the record or therapeutic record, or part of it, to the accused, the judge may impose conditions on the production to protect the interests of justice and, to the greatest extent possible, the privacy, personal security and equality interests of the complainant or witness, as the case may be, and of any other person to whom the record or therapeutic record relates, including, for example, the following conditions:
+
+- (a) that the record or therapeutic record be edited as directed by the judge;
+
+- (b) that a copy of the record or therapeutic record, rather than the original, be produced;
+
+- (c) that the accused and counsel for the accused not disclose the contents of the record or therapeutic record to any other person, except with the approval of the court;
+
+- (d) that the record or therapeutic record be viewed only at the offices of the court;
+
+- (e) that no copies of the record or therapeutic record be made or that restrictions be imposed on the number of copies of it that may be made; and
+
+- (f) that information regarding any person named in the record or therapeutic record, such as their address, telephone number and place of employment, be severed from the record or therapeutic record.
+
+**Restriction on use**
+
+(5) The record or therapeutic record, or the part of it, that is produced to the accused under an order under subsection (1) must not be used in any other proceedings.
+
+**Retention by court**
+
+(6) If the judge refuses to order the production of the record or therapeutic record, or part of it, to the accused, the record or therapeutic record, or the part, must, unless a court orders otherwise, be kept in a sealed package by the court until the later of the end of the time for any appeal and the completion of any appeal in the proceedings against the accused, at which time the record or therapeutic record, or the part, must be returned to the prosecutor or the person lawfully entitled to possession or control of it.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 34
+
+</details>
+
+### 278.26 Reasons for decision
+
+(1) The judge shall provide reasons for ordering or refusing to order the production of the record or therapeutic record, or part of it, under subsection 278.23(1) or 278.25(1) or (2).
+
+**Record of reasons**
+
+(2) The reasons provided under subsection (1) must be entered in the record of the proceedings or, if the proceedings are not recorded, they must be provided in writing.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 34
+
+</details>
+
+### 278.27 Publication prohibited
+
+(1) No person shall publish in any document, or broadcast or transmit in any way, any of the following:
+
+- (a) the contents of an application made under subsection 278.21(1);
+
+- (b) any evidence taken, information given or submissions made at a hearing under subsection 278.22(1) or 278.24(2);
+
+- (c) the determination of the judge under subsection 278.23(1) or 278.25(1) or (2) and the reasons provided under section 278.26, unless the judge, after taking into account the interests of justice and the right to privacy of the person to whom the record or therapeutic record relates, orders that the determination and the reasons may be published, broadcast or transmitted.
+
+**Exception**
+
+(1.1) Subsection (1) does not apply if the disclosure of any information referred to in paragraphs (1)(a) to (c) is
+
+- (a) made in the course of the administration of justice when the purpose of the disclosure is not one of making the information known in the community;
+
+- (b) made by the complainant or any witness and about that complainant or witness and their particulars, in any forum and for any purpose, and they did not intentionally or recklessly reveal the identity of or reveal particulars likely to identify any other person whose identity is protected by this section; or
+
+- (c) made by the complainant or any witness when the purpose of the disclosure is not one of making the information known to the public, including when the disclosure is made to a legal professional, a health care professional or a person in a relationship of trust with the complainant or the witness.
+
+**Offence**
+
+(2) Every person who contravenes subsection (1) is guilty of an offence punishable on summary conviction.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 34
+
+</details>
+
+### 278.28 Appeal
+
+For the purposes of sections 675 and 676, a determination to make or refuse to make an order under subsection 278.23(1) or 278.25(1) or (2) is deemed to be a question of law.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 34
+
+</details>
+
+#### Admissibility of Records and Therapeutic Records in the Possession of the Accused
+
+### 278.29 Admissibility — possession by accused
+
+(1) Except in accordance with this section, no record or therapeutic record relating to a complainant that is in the possession or control of the accused — and which the accused intends to adduce — shall be admitted in evidence in any proceedings in respect of any of the following offences or in any proceedings in respect of two or more offences at least one of which is any of the following offences:
+
+- (a) an offence under section 151, 152, 153, 153.1, 155, 160, 170, 171, 172, 173, 213, 271, 272, 273, 279.01, 279.011, 279.02, 279.03, 286.1, 286.2 or 286.3 or any other offence under this Act, or any other Act of Parliament, that is of a sexual nature or that is committed for a sexual purpose; or
 
 - (b) any offence under this Act, as it read from time to time before the day on which this paragraph comes into force, if the conduct alleged would be an offence referred to in paragraph (a) if it occurred on or after that day.
 
 **Requirements for admissibility**
 
-(2) The evidence is inadmissible unless the judge, provincial court judge or justice determines, in accordance with the procedures set out in sections 278.93 and 278.94,
+(2) The record or therapeutic record is inadmissible in whole or in part unless the judge, provincial court judge or justice determines, in accordance with the procedures set out in sections 278.3, 278.31 or 278.35,
 
-- (a) if the admissibility of the evidence is subject to section 276, that the evidence meets the conditions set out in subsection 276(2) while taking into account the factors set out in subsection (3); or
+- (a) if the admissibility of the record or therapeutic record, or part of it, is subject to section 276, that the evidence meets the conditions set out in subsection 276(2) while taking into account the factors set out in subsection (3);
 
-- (b) in any other case, that the evidence is relevant to an issue at trial and has significant probative value that is not substantially outweighed by the danger of prejudice to the proper administration of justice.
+- (b) that the record, or part of it, is relevant to an issue at trial and has significant probative value that is not substantially outweighed by the danger of prejudice to the proper administration of justice; and
 
-**Factors that judge shall consider**
+- (c) that the therapeutic record, or part of it, is evidence that is likely to raise a reasonable doubt as to the accused’s guilt and there is no other evidence that is capable of raising a reasonable doubt as to the accused’s guilt.
 
-(3) In determining whether evidence is admissible under subsection (2), the judge, provincial court judge or justice shall take into account
+**Factors to be considered**
+
+(3) In determining whether the record or therapeutic record, or part of it, is admissible under subsection (2), the judge, provincial court judge or justice shall take into account the following factors:
 
 - (a) the interests of justice, including the right of the accused to make a full answer and defence;
 
@@ -12568,7 +13467,7 @@ For the purposes of sections 675 and 676, a determination to make or refuse to m
 
 - (c) society’s interest in encouraging the obtaining of treatment by complainants of sexual offences;
 
-- (d) whether there is a reasonable prospect that the evidence will assist in arriving at a just determination in the case;
+- (d) whether there is a reasonable prospect that the record or therapeutic record, or part of it, will assist in arriving at a just determination in the case;
 
 - (e) the need to remove from the fact-finding process any discriminatory belief or bias;
 
@@ -12583,37 +13482,51 @@ For the purposes of sections 675 and 676, a determination to make or refuse to m
 <details>
 <summary>Historical Note</summary>
 
-- 2018, c. 29, s. 25
-- 2019, c. 25, s. 403
+- 2026, c. 19, s. 34
 
 </details>
 
-### 278.93 Application for hearing — sections 276 and 278.92
+### 278.3 Application for hearing
 
-(1) Application may be made to the judge, provincial court judge or justice by or on behalf of the accused for a hearing under section 278.94 to determine whether evidence is admissible under subsection 276(2) or 278.92(2).
+(1) Application may be made to the judge, provincial court judge or justice by or on behalf of the accused for a hearing under section 278.31 to determine whether the record or therapeutic record, or part of it, is admissible under subsection 278.29(2).
 
-**Form and content of application**
+**Form and content**
 
-(2) An application referred to in subsection (1) must be made in writing, setting out detailed particulars of the evidence that the accused seeks to adduce and the relevance of that evidence to an issue at trial, and a copy of the application must be given to the prosecutor and to the clerk of the court.
+(2) The application must be made in writing and must be accompanied by an affidavit setting out
+
+- (a) detailed particulars of the record or the therapeutic record, or the part of it, that the accused seeks to adduce;
+
+- (b) in the case of a record, or a part of one, the relevance of that evidence to an issue at trial; and
+
+- (c) in the case of a therapeutic record, or a part of one, how that evidence is likely to raise a reasonable doubt as to the accused’s guilt.
+
+**Copy of the application**
+
+(3) A copy of the application and the affidavit must be given to the prosecutor and filed with the clerk of the court.
 
 **Jury and public excluded**
 
-(3) The judge, provincial court judge or justice shall consider the application with the jury and the public excluded.
+(4) The judge, provincial court judge or justice shall consider the application with the jury and the public excluded.
 
-**Judge may decide to hold hearing**
+**Hearing**
 
-(4) If the judge, provincial court judge or justice is satisfied that the application was made in accordance with subsection (2), that a copy of the application was given to the prosecutor and to the clerk of the court at least seven days previously, or any shorter interval that the judge, provincial court judge or justice may allow in the interests of justice and that the evidence sought to be adduced is capable of being admissible under subsection 276(2), the judge, provincial court judge or justice shall grant the application and hold a hearing under section 278.94 to determine whether the evidence is admissible under subsection 276(2) or 278.92(2).
+(5) If the judge, provincial court judge or justice is satisfied that the application was made in accordance with subsection (2), that a copy of the application was given to the prosecutor and filed with the clerk of the court at least 60 days previously or within any shorter interval that the judge, provincial court judge or justice may allow in the interests of justice, and that the record or therapeutic record, or the part of it, sought to be adduced is capable of being admissible, the judge, provincial court judge or justice shall grant the application and hold a hearing under section 278.31 to determine whether the evidence is admissible under subsection 278.29(2).
+
+**Copy to complainant**
+
+(6) If the judge, provincial court judge or justice grants the application and agrees to hold the hearing, the accused shall cause a copy of the application to be given to the complainant by a person other than the accused.
 
 <details>
 <summary>Historical Note</summary>
 
-- 2018, c. 29, s. 25
+- 1997, c. 30, s. 1; 2015, c. 13, s. 6; 2018, c. 29, s. 24
+- 2026, c. 19, s. 34
 
 </details>
 
-### 278.94 Hearing — jury and public excluded
+### 278.31 Hearing — jury and public excluded
 
-(1) The jury and the public shall be excluded from a hearing to determine whether evidence is admissible under subsection 276(2) or 278.92(2).
+(1) The jury and the public shall be excluded from a hearing to determine whether the record or therapeutic record, or part of it, is admissible under subsection 278.29(2).
 
 **Complainant not compellable**
 
@@ -12621,42 +13534,52 @@ For the purposes of sections 675 and 676, a determination to make or refuse to m
 
 **Right to counsel**
 
-(3) The judge shall, as soon as feasible, inform the complainant who participates in the hearing of their right to be represented by counsel.
+(3) The judge, provincial court judge or justice shall, as soon as feasible, inform the complainant who participates in the hearing of their right to be represented by counsel.
 
-**Judge’s determination and reasons**
+**Determination and reasons**
 
-(4) At the conclusion of the hearing, the judge, provincial court judge or justice shall determine whether the evidence, or any part of it, is admissible under subsection 276(2) or 278.92(2) and shall provide reasons for that determination, and
+(4) At the conclusion of the hearing, the judge, provincial court judge or justice shall determine whether the record or therapeutic record, or part of it, is admissible under subsection 278.29(2) and shall provide reasons for that determination, and
 
-- (a) if not all of the evidence is to be admitted, the reasons must state the part of the evidence that is to be admitted;
+- (a) if not all of the record or therapeutic record is to be admitted, the reasons must state the part of it that is to be admitted;
 
-- (b) the reasons must state the factors referred to in subsection 276(3) or 278.92(3) that affected the determination; and
+- (b) the reasons must state the factors referred to in subsection 278.29(3) that affected the determination;
 
-- (c) if all or any part of the evidence is to be admitted, the reasons must state the manner in which that evidence is expected to be relevant to an issue at trial.
+- (c) if all or any part of the record is to be admitted, the reasons must state the manner in which that it is expected to be relevant to an issue at trial; and
+
+- (d) if all or any part of the therapeutic record is to be admitted, the reasons must state how it is likely to raise a reasonable doubt as to the accused’s guilt and why the judge is of the opinion that there is no other evidence that is capable of raising a reasonable doubt as to the accused’s guilt.
 
 **Record of reasons**
 
-(5) The reasons provided under subsection (4) shall be entered in the record of the proceedings or, if the proceedings are not recorded, shall be provided in writing.
+(5) The reasons provided under subsection (4) must be entered in the record of the proceedings or, if the proceedings are not recorded, shall be provided in writing.
 
 <details>
 <summary>Historical Note</summary>
 
-- 2018, c. 29, s. 25
+- 2026, c. 19, s. 34
 
 </details>
 
-### 278.95 Publication prohibited
+### 278.32 Publication prohibited
 
 (1) A person shall not publish in any document, or broadcast or transmit in any way, any of the following:
 
-- (a) the contents of an application made under subsection 278.93;
+- (a) the contents of an application made under subsection 278.3(1);
 
-- (b) any evidence taken, the information given and the representations made at an application under section 278.93 or at a hearing under section 278.94;
+- (b) any evidence taken, the information given or the representations made at the consideration of an application made under subsection 278.3(1) or at a hearing under section 278.31;
 
-- (c) the decision of a judge or justice under subsection 278.93(4), unless the judge or justice, after taking into account the complainant’s right of privacy and the interests of justice, orders that the decision may be published, broadcast or transmitted; and
+- (c) the decision of a judge, provincial court judge or justice under subsection 278.3(5), unless the judge, provincial court judge or justice, after taking into account the complainant’s right of privacy and the interests of justice, orders that the decision may be published, broadcast or transmitted;
 
-- (d) the determination made and the reasons provided under subsection 278.94(4), unless
-  - (i) that determination is that evidence is admissible, or
-  - (ii) the judge or justice, after taking into account the complainant’s right of privacy and the interests of justice, orders that the determination and reasons may be published, broadcast or transmitted.
+- (d) the determination made and the reasons provided under subsection 278.31(4), unless that determination is that evidence is admissible or the judge, provincial court judge or justice, after taking into account the complainant’s right of privacy and the interests of justice, orders that the determination and the reasons may be published, broadcast or transmitted.
+
+**Exception**
+
+(1.1) Subsection (1) does not apply if the disclosure of any information referred to in paragraphs (1)(a) to (d) is
+
+- (a) made in the course of the administration of justice when the purpose of the disclosure is not one of making the information known in the community;
+
+- (b) made by the complainant or any witness and about that complainant or witness and their particulars, in any forum and for any purpose, and they did not intentionally or recklessly reveal the identity of or reveal particulars likely to identify any other person whose identity is protected by this section; or
+
+- (c) made by the complainant or any witness when the purpose of the disclosure is not one of making the information known to the public, including when the disclosure is made to a legal professional, a health care professional or a person in a relationship of trust with the complainant or the witness.
 
 **Offence**
 
@@ -12665,31 +13588,193 @@ For the purposes of sections 675 and 676, a determination to make or refuse to m
 <details>
 <summary>Historical Note</summary>
 
-- 2018, c. 29, s. 25
+- 2026, c. 19, s. 34
 
 </details>
 
-### 278.96 Judge to instruct jury — re use of evidence
+### 278.33 Instruction to jury — use of evidence
 
-If evidence is admitted at trial on the basis of a determination made under subsection 278.94(4), the judge shall instruct the jury as to the uses that the jury may and may not make of that evidence.
+If evidence is admitted at trial on the basis of a determination made under subsection 278.31(4), the judge shall instruct the jury as to the uses that the jury may and may not make of that evidence.
 
 <details>
 <summary>Historical Note</summary>
 
-- 2018, c. 29, s. 25
+- 2026, c. 19, s. 34
 
 </details>
 
-### 278.97 Appeal
+### 278.34 Appeal
 
-For the purposes of sections 675 and 676, a determination made under subsection 278.94(4) shall be deemed to be a question of law.
+For the purposes of sections 675 and 676, a determination made under subsection 278.31(4) is deemed to be a question of law.
 
 <details>
 <summary>Historical Note</summary>
 
-- 2018, c. 29, s. 25
+- 2026, c. 19, s. 34
 
 </details>
+
+#### Joint Application
+
+### 278.35 Admissibility of record
+
+(1) The prosecutor and the accused, together with the complainant or any witness to which a record, or part of it, relates, may jointly apply to the judge before whom the accused is to be, or is being, tried for a determination as to whether the record, or any part of it, is admissible under subsection 278.29(2) without holding a hearing under section 278.31.
+
+**Form and content**
+
+(2) The application must be made in writing and signed by the applicants and must set out the detailed particulars of the record or part and
+
+- (a) the relevance of that record or part to an issue at trial;
+
+- (b) if the admissibility of the record or part is subject to section 276, how it meets the conditions set out in subsection 276(2) while taking into account the factors set out in subsection 278.29(3);
+
+- (c) that the record or part has significant probative value that is not substantially outweighed by the danger of prejudice to the proper administration of justice; and
+
+- (d) any information the applicants consider necessary to assist the judge when the judge takes into account the factors referred to in subsection 278.29(3).
+
+**Copy to clerk**
+
+(3) A copy of the application must be filed with the clerk of the court at least 60 days before the trial.
+
+**Determination and reasons**
+
+(4) The judge, provincial court judge or justice shall, in the absence of the applicants, and without holding a hearing, consider the application and make a determination no later than 30 days after the day on which the application is made as to whether the evidence, or part of it, is admissible under subsection 278.29(2) and shall provide reasons for that determination, and
+
+- (a) if not all of the evidence is to be admitted, the reasons must state the part of the evidence that is to be admitted;
+
+- (b) the reasons must state the factors referred to in subsection 276(3) or 278.29(3) that affected the determination; and
+
+- (c) if all or any part of the evidence is to be admitted, the reasons must state the manner in which that evidence is expected to be relevant to an issue at trial.
+
+**Power to grant application or hold hearing**
+
+(5) If the judge, provincial court judge or justice is satisfied that the record, or part of it, is admissible under subsection 278.29(2), the judge, provincial court judge or justice shall grant the application. If the judge, provincial court judge or justice is not so satisfied, they shall hold a hearing under section 278.31 to determine whether the evidence is admissible under subsection 278.29(2).
+
+**Use of evidence**
+
+(6) If the record, or part of it, is determined to be admissible, the judge, provincial court judge or justice shall direct the applicants as to the uses that they may and may not make of that record or part.
+
+**For greater certainty — therapeutic record**
+
+(7) For greater certainty, this section does not apply to a therapeutic record.
+
+**For greater certainty — right to counsel**
+
+(8) For greater certainty, the complainant or any witness has the right to be represented by counsel.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 34
+
+</details>
+
+### 278.36 Publication prohibited
+
+(1) A person shall not publish in any document, or broadcast or transmit in any way, any of the following:
+
+- (a) the contents of an application made under subsection 278.35(1);
+
+- (b) any evidence taken, the information given or the representations made at the consideration of an application made under subsection 278.35(1);
+
+- (c) the determination made and the reasons provided under section 278.35, unless that determination is that the record or part of it is admissible or the judge, provincial court judge or justice, after taking into account the complainant’s right of privacy and the interests of justice, orders that the determination and the reasons may be published, broadcast or transmitted.
+
+**Exception**
+
+(1.1) Subsection (1) does not apply if the disclosure of any information referred to in paragraphs (1)(a) to (c) is
+
+- (a) made in the course of the administration of justice when the purpose of the disclosure is not one of making the information known in the community;
+
+- (b) made by the complainant or any witness and about that complainant or witness and their particulars, in any forum and for any purpose, and they did not intentionally or recklessly reveal the identity of or reveal particulars likely to identify any other person whose identity is protected by this section; or
+
+- (c) made by the complainant or any witness when the purpose of the disclosure is not one of making the information known to the public, including when the disclosure is made to a legal professional, a health care professional or a person in a relationship of trust with the complainant or the witness.
+
+**Offence**
+
+(2) Every person who contravenes subsection (1) is guilty of an offence punishable on summary conviction.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 34
+
+</details>
+
+### 278.37 Instruction to jury — use of evidence
+
+If evidence is admitted at trial on the basis of a determination made under subsection 278.35(4), the judge shall instruct the jury as to the uses that the jury may and may not make of that evidence.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 34
+
+</details>
+
+### 278.38 Appeal
+
+For the purposes of sections 675 and 676, a determination made under subsection 278.35(4) or (5) is deemed to be a question of law.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 34
+
+</details>
+
+### 278.4
+
+[Repealed, 2026, c. 19, s. 34]
+
+### 278.5
+
+[Repealed, 2026, c. 19, s. 34]
+
+### 278.6
+
+[Repealed, 2026, c. 19, s. 34]
+
+### 278.7
+
+[Repealed, 2026, c. 19, s. 34]
+
+### 278.8
+
+[Repealed, 2026, c. 19, s. 34]
+
+### 278.9
+
+[Repealed, 2026, c. 19, s. 34]
+
+### 278.91
+
+[Repealed, 2026, c. 19, s. 34]
+
+### 278.92
+
+[Repealed, 2026, c. 19, s. 34]
+
+### 278.93
+
+[Repealed, 2026, c. 19, s. 34]
+
+### 278.94
+
+[Repealed, 2026, c. 19, s. 34]
+
+### 278.95
+
+[Repealed, 2026, c. 19, s. 34]
+
+### 278.96
+
+[Repealed, 2026, c. 19, s. 34]
+
+### 278.97
+
+[Repealed, 2026, c. 19, s. 34]
+
+#### Reasons — Certain Proceedings
 
 ### 278.98 Reasons
 
@@ -12875,25 +13960,46 @@ However, an earlier offence shall not be taken into account if 10 years have ela
 
 (1) For the purposes of sections 279.01 to 279.03, a person exploits another person if they cause them to provide, or offer to provide, labour or a service by engaging in conduct that, in all the circumstances, could reasonably be expected to cause the other person to believe that their safety or the safety of a person known to them would be threatened if they failed to provide, or offer to provide, the labour or service.
 
-**Factors**
+**Circumstances**
 
-(2) In determining whether an accused exploits another person under subsection (1), the Court may consider, among other factors, whether the accused
+(2) In determining whether an accused exploits a complainant under subsection (1), the Court must consider all the circumstances, including the nature of the relationship between the accused and the complainant and all of the following facts with respect to which there is evidence:
 
-- (a) used or threatened to use force or another form of coercion;
+- (a) the accused used, or threatened or attempted to use, force or another form of coercion;
 
-- (b) used deception; or
+- (b) the accused used deception;
 
-- (c) abused a position of trust, power or authority.
+- (c) the accused abused a position of trust, power or authority;
+
+- (d) the accused engaged in controlling or directive behaviour, including with respect to finances, living conditions, appearance, communications with others, the labour or service provided or offered to be provided or the advertising of the labour or service or documents that establish or purport to establish the person’s identity or immigration status;
+
+- (e) the accused subjected the complainant to degrading or humiliating behaviour;
+
+- (e.1) the accused used, or threatened or attempted to use, violence against any animal known to the complainant;
+
+- (e.2) the accused damaged, or threatened or attempted to damage, the complainant’s property or the property of anyone known to the complainant;
+
+- (f) the accused exposed the complainant to behaviour referred to in paragraphs (a) to (e.2) directed at another person;
+
+- (g) the accused received an undue benefit in relation to the labour or service;
+
+- (h) the complainant is vulnerable, including because of age, mental or physical disability or personal circumstances such as the use of intoxicating substances, isolation, social or economic disadvantage, immigration status or any circumstance that has resulted or may result in victimization;
+
+- (i) the accused manipulated the complainant by targeting their vulnerabilities.
 
 **Organ or tissue removal**
 
 (3) For the purposes of sections 279.01 to 279.03, a person exploits another person if they cause them, by means of deception or the use or threat of force or of any other form of coercion, to have an organ or tissue removed.
+
+**For greater certainty**
+
+(4) For the purposes of this section, and for greater certainty, a person’s safety includes their psychological safety.
 
 <details>
 <summary>Historical Note</summary>
 
 - 2005, c. 43, s. 3; 2012, c. 15, s. 2
 - 2015, c. 16, s. 2(F)
+- 2026, c. 19, s. 35
 
 </details>
 
@@ -13075,7 +14181,7 @@ In proceedings in respect of an offence under sections 280 to 283, it is not a d
 
 **Obtaining sexual services for consideration from person under 18 years**
 
-(2) Everyone who, in any place, obtains for consideration, or communicates with anyone for the purpose of obtaining for consideration, the sexual services of a person under the age of 18 years is guilty of an indictable offence and liable to imprisonment for a term of not more than 10 years and to a minimum punishment of imprisonment for a term of
+(2) Everyone who, in any place, obtains for consideration, or communicates with anyone for the purpose of obtaining for consideration, the sexual services of a person under the age of 18 years is guilty of an indictable offence and liable to imprisonment for a term of not more than 14 years and to a minimum punishment of imprisonment for a term of
 
 - (a) for a first offence, six months; and
 
@@ -13102,6 +14208,7 @@ In proceedings in respect of an offence under sections 280 to 283, it is not a d
 
 - 2014, c. 25, s. 20
 - 2019, c. 25, s. 108
+- 2026, c. 19, s. 36
 
 </details>
 
@@ -13773,7 +14880,7 @@ Where, on the trial of an indictment for publishing a defamatory libel, a plea o
 
 **Consent**
 
-(3) No proceeding for an offence under this section shall be instituted without the consent of the Attorney General.
+(3) No proceeding shall be instituted under this section without the consent of the Attorney General.
 
 **Definition of **identifiable group****
 
@@ -13784,6 +14891,7 @@ Where, on the trial of an indictment for publishing a defamatory libel, a plea o
 
 - R.S., 1985, c. C-46, s. 318; 2004, c. 14, s. 1; 2014, c. 31, s. 12; 2017, c. 13, s. 3
 - 2019, c. 25, s. 120
+- 2026, c. 15, s. 3
 
 </details>
 
@@ -13811,13 +14919,31 @@ Where, on the trial of an indictment for publishing a defamatory libel, a plea o
 
 - (b) is guilty of an offence punishable on summary conviction.
 
+**Wilful promotion of hatred — terrorism and hate symbols**
+
+(2.2) Everyone commits an offence who wilfully promotes hatred against any identifiable group by displaying, in any public place,
+
+- (a) a symbol that is principally used by, or principally associated with, a **listed entity**, as defined in subsection 83.01(1);
+
+- (b) the Nazi Hakenkreuz, the Nazi double Sig-Rune, also known as the SS bolts, or a noose; or
+
+- (c) a symbol that so nearly resembles a symbol described in paragraph (a) or (b) that it is likely to be a symbol described in paragraph (a) or (b).
+
+**Punishment**
+
+(2.3) Everyone who commits an offence under subsection (2.2)
+
+- (a) is guilty of an indictable offence and liable to imprisonment for a term not exceeding two years; or
+
+- (b) is guilty of an offence punishable on summary conviction.
+
 **Defences**
 
 (3) No person shall be convicted of an offence under subsection (2)
 
 - (a) if he establishes that the statements communicated were true;
 
-- (b) if, in good faith, the person expressed or attempted to establish by an argument an opinion on a religious subject or an opinion based on a belief in a religious text;
+- (b) [Repealed, 2026, c. 15, s. 4]
 
 - (c) if the statements were relevant to any subject of public interest, the discussion of which was for the public benefit, and if on reasonable grounds he believed them to be true; or
 
@@ -13829,29 +14955,43 @@ Where, on the trial of an indictment for publishing a defamatory libel, a plea o
 
 - (a) if they establish that the statements communicated were true;
 
-- (b) if, in good faith, they expressed or attempted to establish by an argument an opinion on a religious subject or an opinion based on a belief in a religious text;
+- (b) [Repealed, 2026, c. 15, s. 4]
 
 - (c) if the statements were relevant to any subject of public interest, the discussion of which was for the public benefit, and if on reasonable grounds they believed them to be true; or
 
 - (d) if, in good faith, they intended to point out, for the purpose of removal, matters producing or tending to produce feelings of antisemitism toward Jews.
 
+**Defences — subsection (2.2)**
+
+(3.2) No person shall be convicted of an offence under subsection (2.2)
+
+- (a) if the display of the symbol was for a legitimate purpose, including a legitimate purpose related to journalism, education or art, that is not contrary to the public interest; or
+
+- (b) if, in good faith, the display of the symbol was intended to point out, for the purpose of removal, matters producing or tending to produce feelings of hatred toward an identifiable group in Canada.
+
 **Forfeiture**
 
-(4) If a person is convicted of an offence under subsection (1), (2) or (2.1) or section 318, anything by means of or in relation to which the offence was committed, on such conviction, may, in addition to any other punishment imposed, be ordered by the presiding provincial court judge or judge to be forfeited to Her Majesty in right of the province in which that person is convicted, for disposal as the Attorney General may direct.
+(4) If a person is convicted of an offence under subsection (1), (2), (2.1) or (2.2) or section 318, anything by means of or in relation to which the offence was committed, on such conviction, may, in addition to any other punishment imposed, be ordered by the presiding provincial court judge or judge to be forfeited to His Majesty in right of the province in which that person is convicted, for disposal as the Attorney General may direct.
 
 **Exemption from seizure of communication facilities**
 
-(5) Subsections 199(6) and (7) apply, with any modifications that the circumstances require, to subsection (1), (2) or (2.1) or section 318.
+(5) Subsections 199(6) and (7) apply, with any modifications that the circumstances require, to subsection (1), (2), (2.1) or (2.2) or section 318.
+
+**Clarification**
+
+(6) For greater certainty, the communication of a statement does not incite or promote hatred, for the purposes of this section, solely because it discredits, humiliates, hurts or offends.
 
 **Consent**
 
-(6) No proceeding for an offence under subsection (2) or (2.1) shall be instituted without the consent of the Attorney General.
+(6.1) No proceeding for an offence under subsection (2), (2.1) or (2.2) shall be instituted without the consent of the Attorney General.
 
 **Definitions**
 
 (7) In this section,
 
 **communicating** includes communicating by telephone, broadcasting or other audible or visible means; (**communiquer**)
+
+**hatred** means an emotion of an intense and extreme nature that is clearly associated with vilification and detestation; (**haine**)
 
 **Holocaust** means the planned and deliberate state-sponsored persecution and annihilation of European Jewry by the Nazis and their collaborators from 1933 to 1945; (**Holocauste**)
 
@@ -13866,6 +15006,7 @@ Where, on the trial of an indictment for publishing a defamatory libel, a plea o
 
 - R.S., 1985, c. C-46, s. 319; R.S., 1985, c. 27 (1st Supp.), s. 203; 2004, c. 14, s. 2
 - 2022, c. 10, s. 332
+- 2026, c. 15, s. 4
 
 </details>
 
@@ -13913,9 +15054,9 @@ as if it were an appeal against conviction or against a judgment or verdict of a
   - (a) in the Province of Quebec, the Court of Quebec,
   - (a.1) in the Province of Ontario, the Superior Court of Justice,
   - (b) in the Provinces of New Brunswick, Manitoba, Saskatchewan and Alberta, the Court of Queen’s Bench,
-  - (c) in the Province of Newfoundland and Labrador, the Supreme Court, Trial Division,
+  - (c) [Repealed, 2026, c. 11, s. 7]
   - (c.1) [Repealed, 1992, c. 51, s. 36]
-  - (d) in the Provinces of Nova Scotia, British Columbia and Prince Edward Island, in Yukon and in the Northwest Territories, the Supreme Court, and
+  - (d) in the Provinces of Nova Scotia, British Columbia, Prince Edward Island and Newfoundland and Labrador, in Yukon and in the Northwest Territories, the Supreme Court, and
   - (e) in Nunavut, the Nunavut Court of Justice; (**tribunal**)
 
 **genocide** has the same meaning as in section 318; (**génocide**)
@@ -13928,6 +15069,7 @@ as if it were an appeal against conviction or against a judgment or verdict of a
 <summary>Historical Note</summary>
 
 - R.S., 1985, c. C-46, s. 320; R.S., 1985, c. 27 (2nd Supp.), s. 10, c. 40 (4th Supp.), s. 2; 1990, c. 16, s. 4, c. 17, s. 11; 1992, c. 1, s. 58, c. 51, s. 36; 1998, c. 30, s. 14; 1999, c. 3, s. 29; 2002, c. 7, s. 142; 2015, c. 3, s. 49
+- 2026, c. 11, s. 7
 
 </details>
 
@@ -13977,6 +15119,51 @@ as if it were an appeal against conviction or against a judgment or verdict of a
 <summary>Historical Note</summary>
 
 - 2001, c. 41, s. 10; 2014, c. 31, s. 13
+
+</details>
+
+### Hate Crime
+
+### 320.1001 Offence motivated by hatred
+
+(1) Everyone who commits an offence — referred to in this section as the “included offence” — under this Act or any other Act of Parliament, if the commission of the included offence is motivated by hatred based on race, national or ethnic origin, language, colour, religion, sex, age, mental or physical disability, sexual orientation or gender identity or expression, is
+
+- (a) guilty of an indictable offence and liable to the punishment provided for in subsection (5); or
+
+- (b) guilty of an offence punishable on summary conviction.
+
+**Definition of **hatred****
+
+(2) In this section, **hatred** has the same meaning as in subsection 319(7).
+
+**Clarification**
+
+(3) For greater certainty, the commission of an offence under this Act or any other Act of Parliament is not, for the purposes of this section, motivated by hatred based on any of the factors mentioned in subsection (1) solely because it discredits, humiliates, hurts or offends.
+
+**Limitation**
+
+(4) No proceedings shall be commenced under subsection (1) by way of indictment if the included offence may be prosecuted only by way of summary conviction proceedings.
+
+**Maximum penalty**
+
+(5) Everyone who is found guilty of an indictable offence under subsection (1) is liable to a term of imprisonment of not more than
+
+- (a) five years, if the maximum term of imprisonment for the included offence is two years or more but less than five years;
+
+- (b) 10 years, if the maximum term of imprisonment for the included offence is five years or more but less than 10 years;
+
+- (c) 14 years, if the maximum term of imprisonment for the included offence is 10 years or more but less than 14 years; or
+
+- (d) life, if the maximum term of imprisonment for the included offence is 14 years or more and up to imprisonment for life.
+
+**Applicable provisions**
+
+(6) Subject to paragraphs (1)(a) and (b) and subsections (4) and (5), any provision of this Act or any other Act of Parliament — including one in respect of procedure, orders or consequences — that would have been applicable in relation to the included offence applies in relation to an offence under subsection (1).
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 15, s. 5
 
 </details>
 
@@ -14409,7 +15596,7 @@ A court imposing a sentence for an offence under any of sections 320.13 to 320.1
 
 **Discretionary order of prohibition — other offences**
 
-(4) If an offender is found guilty of an offence under section 320.13, subsection 320.14(2) or (3), 320.15(2) or (3) or under any of sections 320.16 to 320.18, the court that sentences the offender may, in addition to any other punishment that may be imposed for that offence, make an order prohibiting the offender from operating the type of conveyance in question during a period to be determined in accordance with subsection (5).
+(4) If an offender is found guilty of an offence under section 220, 221, 236 or 320.13, subsection 320.14(2) or (3) or 320.15(2) or (3) or any of sections 320.16 to 320.18, the court that sentences the offender may, in addition to any other punishment that may be imposed for that offence, make an order prohibiting the offender from operating the type of conveyance in question during a period to be determined in accordance with subsection (5).
 
 **Prohibition period**
 
@@ -14455,6 +15642,7 @@ A court imposing a sentence for an offence under any of sections 320.13 to 320.1
 <summary>Historical Note</summary>
 
 - 2018, c. 21, s. 15
+- 2026, c. 11, s. 8
 
 </details>
 
@@ -15170,6 +16358,21 @@ No person commits theft by reason only that he takes, for the purpose of explora
 
 </details>
 
+### 333.11 Sentences to be served consecutively — breaking and entering
+
+(1) A sentence imposed on a person for an offence under subsection 333.1(3) or (4) shall be served consecutively to any other sentence imposed on the person for an offence under section 348 arising out of the same event or series of events.
+
+**Sentences to be served consecutively — other offences**
+
+(2) A sentence imposed on a person for a second or subsequent offence under subsection 333.1(3) or (4) shall be served consecutively to any other sentence imposed on the person for an offence arising out of the same event or series of events.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 11, s. 9
+
+</details>
+
 ### 333.2 Possession of device for purpose of committing theft
 
 (1) Everyone commits an offence who possesses an electronic device suitable for committing theft of a motor vehicle for the purpose of committing a motor vehicle theft offence.
@@ -15218,6 +16421,21 @@ Except where otherwise provided by law, every one who commits theft
 
 - R.S., 1985, c. C-46, s. 334; R.S., 1985, c. 27 (1st Supp.), s. 43; 1994, c. 44, s. 20
 - 2019, c. 25, s. 122
+
+</details>
+
+### 334.1 Aggravating circumstance — stolen property
+
+(1) Without limiting the generality of section 718.2, when a court imposes a sentence for an offence referred to in section 322, 343, 348, 351 or 354, it shall consider as an aggravating circumstance the fact that the offence was committed with intent to sell or barter the stolen property or to fraudulently return it to a retail merchant.
+
+**Aggravating circumstance — **essential infrastructure****
+
+(2) Without limiting the generality of section 718.2, when a court imposes a sentence for an offence referred to in section 322, 343 or 430, it shall consider as an aggravating circumstance the fact that the offence interfered with the access to or functioning of an **essential infrastructure**, as defined in subsection 52.1(2), or caused it to be unsafe or unfit for use.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 11, s. 10
 
 </details>
 
@@ -15617,6 +16835,10 @@ However, an earlier offence shall not be taken into account if 10 years have ela
 
 (1.3) For the purposes of subsection (1.2), the only question to be considered is the sequence of convictions and no consideration shall be given to the sequence of commission of offences or whether any offence occurred before or after any conviction.
 
+**Aggravating factor**
+
+(1.4) If a person has been determined by a court to be guilty of an offence under this section, the court that imposes the sentence must consider as an aggravating factor the fact that the offence was of a sexual nature or committed for a sexual purpose.
+
 **Saving**
 
 (2) A threat to institute civil proceedings is not a threat for the purposes of this section.
@@ -15626,6 +16848,18 @@ However, an earlier offence shall not be taken into account if 10 years have ela
 
 - R.S., 1985, c. C-46, s. 346; R.S., 1985, c. 27 (1st Supp.), s. 46; 1995, c. 39, s. 150; 2008, c. 6, s. 33; 2009, c. 22, s. 15
 - 2022, c. 15, s. 13
+- 2026, c. 19, s. 37
+
+</details>
+
+### 346.1 Sentences to be served consecutively
+
+A sentence imposed on a person for an offence under section 346 shall be served consecutively to any other sentence imposed on the person for an offence under any of sections 433 to 436 arising out of the same event or series of events.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 11, s. 11
 
 </details>
 
@@ -17753,6 +18987,42 @@ if, before the stoppage of work occurs, all steps provided by law with respect t
 <summary>Historical Note</summary>
 
 - 2021, c. 27, s. 2
+
+</details>
+
+### 423.3 Intimidation — building used for religious worship, etc.
+
+(1) Every person commits an offence who engages in any conduct with the intent to provoke a state of fear in a person in order to impede their access to
+
+- (a) a building or structure, or part of a building or structure, that is primarily used
+  - (i) for religious worship, or
+  - (ii) by an **identifiable group**, as defined in subsection 318(4),
+    - (A) for administrative, social, cultural or sports activities or events,
+    - (B) as an educational institution, including a daycare centre, or
+    - (C) as a residence for seniors; or
+
+- (b) a cemetery.
+
+**Obstruction or interference with access**
+
+(2) Every person commits an offence who, without lawful authority, intentionally obstructs or interferes with another person’s lawful access to a building or structure, or part of a building or structure, referred to in paragraph (1)(a) or to a cemetery.
+
+**Punishment**
+
+(3) Every person who commits an offence under subsection (1) or (2) is
+
+- (a) guilty of an indictable offence and liable to imprisonment for a term of not more than 10 years; or
+
+- (b) guilty of an offence punishable on summary conviction.
+
+**Exception**
+
+(4) No person is guilty of an offence under subsection (2) by reason only that they attend at or near, or approach, a building or structure referred to in paragraph (1)(a) or a cemetery for the purpose only of obtaining or communicating information.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 15, s. 6
 
 </details>
 
@@ -20817,7 +22087,7 @@ Where an indictment in respect of a transaction is dismissed or deemed by any pr
 
 - (b) set out briefly the offence in respect of which the accused is charged or the offender has been determined to be guilty; and
 
-- (c) set out a summary of subsection 145(3), section 512.1 and subsection 524(4).
+- (c) set out a summary of subsection 145(3), section 512.1 and subsections 524(4) and (6.2).
 
 **Service of summons**
 
@@ -20827,6 +22097,7 @@ Where an indictment in respect of a transaction is dismissed or deemed by any pr
 <summary>Historical Note</summary>
 
 - 2022, c. 17, s. 15
+- 2026, c. 11, s. 11.1
 
 </details>
 
@@ -20874,17 +22145,25 @@ Where an indictment in respect of a transaction is dismissed or deemed by any pr
 
 </details>
 
-### 486.1 Support person — witnesses under 18 or who have a disability
+### 486.1 Support person or animal — witnesses under 18 or who have a disability
 
-(1) In any proceedings against an accused, the judge or justice shall, on application of the prosecutor in respect of a witness who is under the age of 18 years or who has a mental or physical disability, or on application of such a witness, order that a support person of the witness’ choice be permitted to be present and to be close to the witness while the witness testifies, unless the judge or justice is of the opinion that the order would interfere with the proper administration of justice.
+(1) In any proceedings against an accused, the judge or justice shall, on application of the prosecutor in respect of a witness who is under the age of 18 years or who has a mental or physical disability, or on application of such a witness, order that a support person of the witness’s choice or a support animal be permitted to be present and to be close to the witness while the witness testifies, unless the judge or justice is of the opinion that the order would interfere with the proper administration of justice.
+
+**Victims — certain offences**
+
+(1.1) In any proceedings against an accused in respect of an offence that is of a sexual nature or committed for a sexual purpose, an offence related to criminal harassment or trafficking in persons or an offence committed against their intimate partner, the judge or justice shall, on application of the prosecutor in respect of a witness who is a victim, or on application of such a witness, order that a support person of the witness’s choice or a support animal be permitted to be present and to be close to the witness while the witness testifies, unless the judge or justice is of the opinion that the order would interfere with the proper administration of justice.
+
+**Inquiry by court**
+
+(1.2) If an application for an order under subsection (1) or (1.1) is not made, the judge or justice shall inquire of the prosecutor whether reasonable steps have been taken to inform the witness that such an application may be made.
 
 **Other witnesses**
 
-(2) In any proceedings against an accused, the judge or justice may, on application of the prosecutor in respect of a witness, or on application of a witness, order that a support person of the witness’ choice be permitted to be present and to be close to the witness while the witness testifies if the judge or justice is of the opinion that the order would facilitate the giving of a full and candid account by the witness of the acts complained of or would otherwise be in the interest of the proper administration of justice.
+(2) In any proceedings against an accused, the judge or justice may, on application of the prosecutor in respect of a witness, or on application of a witness, order that a support person of the witness’s choice or a support animal be permitted to be present and to be close to the witness while the witness testifies if the judge or justice is of the opinion that the order would facilitate the giving of a full and candid account by the witness of the acts complained of or would otherwise be in the interest of the proper administration of justice.
 
 **Application**
 
-(2.1) An application referred to in subsection (1) or (2) may be made, during the proceedings, to the presiding judge or justice or, before the proceedings begin, to the judge or justice who will preside at the proceedings or, if that judge or justice has not been determined, to any judge or justice having jurisdiction in the judicial district where the proceedings will take place.
+(2.1) An application may be made, during the proceedings, to the presiding judge or justice or, before the proceedings begin, to the judge or justice who will preside at the proceedings or, if that judge or justice has not been determined, to any judge or justice having jurisdiction in the judicial district where the proceedings will take place.
 
 **Factors to be considered**
 
@@ -20916,24 +22195,37 @@ Where an indictment in respect of a transaction is dismissed or deemed by any pr
 
 (6) No adverse inference may be drawn from the fact that an order is, or is not, made under this section.
 
+**Written reasons**
+
+(7) If the judge or justice does not make an order under this section, the judge or justice shall include the reasons for their decision, in writing, in the record.
+
 <details>
 <summary>Historical Note</summary>
 
 - 2005, c. 32, s. 15; 2015, c. 13, s. 14
+- 2026, c. 19, s. 38
 
 </details>
 
 ### 486.2 Testimony outside court room — witnesses under 18 or who have a disability
 
-(1) Despite section 650, in any proceedings against an accused, the judge or justice shall, on application of the prosecutor in respect of a witness who is under the age of 18 years or who is able to communicate evidence but may have difficulty doing so by reason of a mental or physical disability, or on application of such a witness, order that the witness testify outside the court room or behind a screen or other device that would allow the witness not to see the accused, unless the judge or justice is of the opinion that the order would interfere with the proper administration of justice.
+(1) Despite section 650, in any proceedings against an accused, the judge or justice shall, on application of the prosecutor in respect of a witness who is under the age of 18 years or who is able to communicate evidence but may have difficulty doing so by reason of a mental or physical disability, or on application of such a witness, order that the witness testify, at the option of the witness, either outside the court room or behind a screen or other device that would allow the witness not to see the accused, unless the judge or justice is of the opinion that the order would interfere with the proper administration of justice.
+
+**Victims — certain offences**
+
+(1.1) Despite section 650, in any proceedings against an accused in respect of an offence that is of a sexual nature or committed for a sexual purpose, an offence related to criminal harassment or trafficking in persons or an offence committed against their intimate partner, the judge or justice shall, on application of the prosecutor in respect of a witness who is a victim, or on application of such a witness, order that the witness testify, at the option of the witness, either outside the court room or behind a screen or other device that would allow the witness not to see the accused, unless the judge or justice is of the opinion that the order would interfere with the proper administration of justice.
+
+**Inquiry by court**
+
+(1.2) If an application for an order under subsection (1) or (1.1) is not made, the judge or justice shall inquire of the prosecutor whether reasonable steps have been taken to inform the witness that such an application may be made.
 
 **Other witnesses**
 
-(2) Despite section 650, in any proceedings against an accused, the judge or justice may, on application of the prosecutor in respect of a witness, or on application of a witness, order that the witness testify outside the court room or behind a screen or other device that would allow the witness not to see the accused if the judge or justice is of the opinion that the order would facilitate the giving of a full and candid account by the witness of the acts complained of or would otherwise be in the interest of the proper administration of justice.
+(2) Despite section 650, in any proceedings against an accused, the judge or justice may, on application of the prosecutor in respect of a witness, or on application of a witness, order that the witness testify, at the option of the witness, either outside the court room or behind a screen or other device that would allow the witness not to see the accused if the judge or justice is of the opinion that the order would facilitate the giving of a full and candid account by the witness of the acts complained of or would otherwise be in the interest of the proper administration of justice.
 
 **Application**
 
-(2.1) An application referred to in subsection (1) or (2) may be made, during the proceedings, to the presiding judge or justice or, before the proceedings begin, to the judge or justice who will preside at the proceedings or, if that judge or justice has not been determined, to any judge or justice having jurisdiction in the judicial district where the proceedings will take place.
+(2.1) An application may be made, during the proceedings, to the presiding judge or justice or, before the proceedings begin, to the judge or justice who will preside at the proceedings or, if that judge or justice has not been determined, to any judge or justice having jurisdiction in the judicial district where the proceedings will take place.
 
 **Factors to be considered**
 
@@ -20963,16 +22255,21 @@ Where an indictment in respect of a transaction is dismissed or deemed by any pr
 
 **Conditions of exclusion**
 
-(5) A witness shall not testify outside the court room in accordance with an order made under subsection (1) or (2) unless arrangements are made for the accused, the judge or justice and the jury to watch the testimony of the witness by means of closed-circuit television or otherwise and the accused is permitted to communicate with counsel while watching the testimony.
+(5) A witness shall not testify outside the court room in accordance with an order made under subsection (1), (1.1) or (2) unless arrangements are made for the accused, the judge or justice and the jury to watch the testimony of the witness by means of closed-circuit television or videoconference and the accused is permitted to communicate with counsel while watching the testimony.
 
 **No adverse inference**
 
-(6) No adverse inference may be drawn from the fact that an order is, or is not, made under subsection (1) or (2).
+(6) No adverse inference shall be drawn from the fact that an order is, or is not, made under this section.
+
+**Written reasons**
+
+(7) If the judge or justice does not make an order under this section, the judge or justice shall include the reasons for their decision, in writing, in the record.
 
 <details>
 <summary>Historical Note</summary>
 
 - 2005, c. 32, s. 15; 2014, c. 17, s. 12; 2015, c. 13, s. 15, c. 20, s. 38
+- 2026, c. 19, s. 39
 
 </details>
 
@@ -20980,9 +22277,13 @@ Where an indictment in respect of a transaction is dismissed or deemed by any pr
 
 (1) In any proceedings against an accused, the judge or justice shall, on application of the prosecutor in respect of a witness who is under the age of 18 years, or on application of such a witness, order that the accused not personally cross-examine the witness, unless the judge or justice is of the opinion that the proper administration of justice requires the accused to personally conduct the cross-examination. If such an order is made, the judge or justice shall appoint counsel to conduct the cross-examination.
 
-**Accused not to cross-examine complainant  — certain offences**
+**Accused not to cross-examine victim — certain offences**
 
-(2) In any proceedings against an accused in respect of an offence under any of sections 264, 271, 272 and 273, the judge or justice shall, on application of the prosecutor in respect of a witness who is a victim, or on application of such a witness, order that the accused not personally cross-examine the witness, unless the judge or justice is of the opinion that the proper administration of justice requires the accused to personally conduct the cross-examination. If such an order is made, the judge or justice shall appoint counsel to conduct the cross-examination.
+(2) In any proceedings against an accused in respect of an offence that is of a sexual nature or committed for a sexual purpose, an offence related to criminal harassment or trafficking in persons or an offence committed against their intimate partner, the judge or justice shall, on application of the prosecutor in respect of a witness who is a victim, or on application of such a witness, order that the accused not personally cross-examine the witness, unless the judge or justice is of the opinion that the proper administration of justice requires the accused to personally conduct the cross-examination. If such an order is made, the judge or justice shall appoint counsel to conduct the cross-examination.
+
+**Inquiry by court**
+
+(2.1) If an application for an order under subsection (1) or (2) is not made, the judge or justice shall inquire of the prosecutor whether reasonable steps have been taken to inform the witness that such an application may be made.
 
 **Other witnesses**
 
@@ -21014,10 +22315,15 @@ Where an indictment in respect of a transaction is dismissed or deemed by any pr
 
 (5) No adverse inference may be drawn from the fact that counsel is, or is not, appointed under this section.
 
+**Written reasons**
+
+(6) If the judge or justice does not make an order under this section, the judge or justice shall include the reasons for their decision, in writing, in the record.
+
 <details>
 <summary>Historical Note</summary>
 
 - 2005, c. 32, s. 15; 2015, c. 13, s. 16
+- 2026, c. 19, s. 40
 
 </details>
 
@@ -21366,6 +22672,17 @@ Where an indictment in respect of a transaction is dismissed or deemed by any pr
 <summary>Historical Note</summary>
 
 - 2015, c. 20, s. 22
+
+</details>
+
+### 486.71 For greater certainty
+
+For greater certainty, nothing in sections 486 to 486.5 or 486.7 prohibits a judge or justice from making more than one order regarding the same witness under those sections.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 41
 
 </details>
 
@@ -22128,7 +23445,7 @@ In this section and in sections 487.05 to 487.0911,
   - (a) an offence under any of the following provisions, namely,
     - (i) subsection 7(4.1) (offence in relation to sexual offences against children),
     - (i.1) section 151 (sexual interference),
-    - (i.2) section 152 (invitation to sexual touching),
+    - (i.2) section 152 (invitation to sexual touching or exposure),
     - (i.3) section 153 (sexual exploitation),
     - (i.4) section 153.1 (sexual exploitation of person with disability),
     - (i.5) section 155 (incest),
@@ -22346,6 +23663,7 @@ In this section and in sections 487.05 to 487.0911,
     - (x.29) section 405 (acknowledging instrument in false name),
     - (xi) section 423 (intimidation),
     - (xi.01) subsection 423.2(1) (intimidation — health services),
+    - (xi.02) subsection 423.3(1) (intimidation — building used for religious worship, etc.),
     - (xi.1) section 424 (threat against an internationally protected person),
     - (xi.11) section 424.1 (threat against United Nations or associated personnel),
     - (xi.12) section 426 (secret commissions),
@@ -22385,6 +23703,8 @@ In this section and in sections 487.05 to 487.0911,
 - 2024, c. 16, s. 70
 - 2024, c. 17, s. 373
 - 2024, c. 23, s. 7
+- 2026, c. 15, s. 8
+- 2026, c. 19, s. 94
 
 </details>
 
@@ -22523,7 +23843,7 @@ The offender or the prosecutor may appeal from a decision of the court under any
 
 - (a) an offence under any of the following provisions, namely,
   - (i) section 151 (sexual interference),
-  - (ii) section 152 (invitation to sexual touching),
+  - (ii) section 152 (invitation to sexual touching or exposure),
   - (iii) section 153 (sexual exploitation),
   - (iv) section 155 (incest),
   - (v) subsection 212(4) (offence in relation to juvenile prostitution),
@@ -22574,6 +23894,7 @@ The offender or the prosecutor may appeal from a decision of the court under any
 
 - 1998, c. 37, s. 17; 2000, c. 10, s. 15; 2005, c. 25, s. 5; 2007, c. 22, s. 11; 2008, c. 18, s. 13
 - 2019, c. 25, s. 199
+- 2026, c. 19, s. 94
 
 </details>
 
@@ -23425,11 +24746,16 @@ A warrant issued under section 487 shall be executed by day, unless
 
 (3) A report to a justice under this section shall be in Form 5.2, varied to suit the case.
 
+**Exception — computer data**
+
+(4) This section does not apply with respect to **computer data**, as defined in subsection 342.1(2), other than virtual currency or other digital assets.
+
 <details>
 <summary>Historical Note</summary>
 
 - R.S., 1985, c. 27 (1st Supp.), s. 72; 1993, c. 40, s. 17; 1997, c. 18, s. 49
 - 2022, c. 17, s. 26
+- 2026, c. 19, s. 43
 
 </details>
 
@@ -23443,7 +24769,7 @@ A warrant issued under section 487 shall be executed by day, unless
 
 **Further detention**
 
-(2) Nothing shall be detained under the authority of paragraph (1)(b) for a period of more than three months after the day of the seizure, or any longer period that ends when an application made under paragraph (a) is decided, unless
+(2) Nothing shall be detained under the authority of paragraph (1)(b) for a period of more than 180 days after the day of the seizure, or any longer period that ends when an application made under paragraph (a) is decided, unless
 
 - (a) a justice, on the making of a summary application to him after three clear days notice thereof to the person from whom the thing detained was seized, is satisfied that, having regard to the nature of the investigation, its further detention for a specified period is warranted and the justice so orders; or
 
@@ -23577,6 +24903,7 @@ the judge or justice shall order that
 <summary>Historical Note</summary>
 
 - R.S., 1985, c. C-46, s. 490; R.S., 1985, c. 27 (1st Supp.), s. 73; 1994, c. 44, s. 38; 1997, c. 18, s. 50; 2008, c. 18, s. 14; 2017, c. 7, s. 63(F)
+- 2026, c. 12, s. 3
 
 </details>
 
@@ -23619,14 +24946,16 @@ Where any thing seized pursuant to this Act is perishable or likely to depreciat
   - (a) an offence under any of the following provisions:
     - (i) subsection 7(4.1) (offence in relation to sexual offences against children),
     - (ii) section 151 (sexual interference),
-    - (iii) section 152 (invitation to sexual touching),
+    - (iii) section 152 (invitation to sexual touching or exposure),
     - (iv) section 153 (sexual exploitation),
     - (v) section 153.1 (sexual exploitation of person with disability),
     - (vi) section 155 (incest),
     - (vii) subsection 160(1) (bestiality),
     - (viii) subsection 160(2) (compelling the commission of bestiality),
     - (ix) subsection 160(3) (bestiality in presence of or by a child),
-    - (x) section 162.1 (publication, etc., of an intimate image without consent),
+    - (ix.1) subsection 160(3.1) (representation of bestiality),
+    - (x) subsection 162.1(1) (intimate image — publication etc.),
+    - (x.1) subsection 162.1(1.1) (intimate image — threat to publish etc.),
     - (xi) section 163.1 (child sexual abuse and exploitation material),
     - (xii) section 170 (parent or guardian procuring sexual activity),
     - (xiii) section 171.1 (making sexually explicit material available to child),
@@ -23719,6 +25048,9 @@ Where any thing seized pursuant to this Act is perishable or likely to depreciat
 - 2023, c. 28, s. 6
 - 2023, c. 28, s. 48.1
 - 2024, c. 23, s. 8
+- 2026, c. 19, s. 45
+- 2026, c. 19, s. 94
+- 2026, c. 19, s. 95(F)
 
 </details>
 
@@ -25785,6 +27117,211 @@ shall be admissible in evidence and, in the absence of evidence to the contrary,
 
 </details>
 
+## Unreasonable Delay
+
+### Definitions
+
+### 492.21 Definitions
+
+The following definitions apply in this Part.
+
+**court** means a court seized of an application for a determination of unreasonable delay. (**tribunal**)
+
+**unreasonable delay** means a delay that exceeds the reasonable time for a person charged with an offence to be tried in accordance with paragraph 11(b) of the *Canadian Charter of Rights and Freedoms*. (**délai déraisonnable**)
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 46
+
+</details>
+
+### Jurisdiction
+
+### 492.22 Jurisdiction not lost
+
+A finding of unreasonable delay by a court in respect of any proceedings does not deprive a court seized with those proceedings of jurisdiction in respect of the offence, the accused or the offender.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 46
+
+</details>
+
+### Application
+
+### 492.23 Stay of proceedings
+
+A court shall not order a stay of proceedings as a result of a finding of unreasonable delay except in accordance with this Part.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 46
+
+</details>
+
+### 492.24 Common law rules and principles
+
+Rules and principles of the common law in respect of a determination of unreasonable delay continue to apply except insofar as they are altered by or are inconsistent with this Part.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 46
+
+</details>
+
+### Notice to Victims
+
+### 492.25 Reasonable steps to inform
+
+(1) If an application for a finding of unreasonable delay is filed with the court, the prosecutor shall, as soon as feasible, take reasonable steps to inform any victim of the offence referred to in the application of the filing of the application.
+
+**Court to inquire if notice given**
+
+(2) The court shall, at the time the application is heard, inquire of the prosecutor if reasonable steps were taken to inform the victims, if any, of the filing of the application.
+
+**Notice of court’s decision**
+
+(3) The prosecutor shall, as soon as feasible after a decision has been made on the application, take reasonable steps to inform the victims, if any, of the decision.
+
+**Decision not precluded**
+
+(4) The failure of the prosecutor to take reasonable steps to inform the victims, if any, of the application does not preclude the court from making a decision in respect of the application.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 46
+
+</details>
+
+### Case Complexity
+
+### 492.26 Case complexity — factors
+
+(1) In determining whether there has been or will be unreasonable delay, the court shall consider whether there are any relevant factors that contributed or will contribute to making the case complex.
+
+**Applications and motions — factors**
+
+(2) If the case involved or will involve applications or motions, either before, during or after the trial, the court shall also consider the following factors in assessing whether the case is complex:
+
+- (a) the number of applications or motions;
+
+- (b) whether any of the applications or motions required or will require scheduling court dates separately and in advance of trial dates;
+
+- (c) whether any adjournments were or will be required in order to complete the steps required by any of the applications or motions;
+
+- (d) whether more than one judicial decision was or will be needed to complete the steps required by any of the applications or motions
+
+- (e) the amount of cumulative court time that was or will be required to adjudicate the applications or motions;
+
+- (f) the need for trial continuation dates arising from the applications or motions that required more time than anticipated;
+
+- (g) the need for trial continuation dates arising from the applications or motions that were not scheduled in advance of the trial; and
+
+- (h) any factor that the court finds relevant in assessing the complexity of the applications or motions.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 46
+
+</details>
+
+### Days to Be Excluded
+
+### 492.27 Exclusions — sexual offence proceedings
+
+Subject to section 492.3, in determining whether there has been or will be unreasonable delay, the court shall not take into account any day within any of the following periods:
+
+- (a) in respect of any application made under section 276.01, if a copy of the application was not filed with the clerk of the court at least 60 days before the hearing referred to in section 276.02,
+  - (i) the period that consists of the cumulative number of days it took to hear the application, and
+  - (ii) any other period, as determined by the court, that is attributable to the fact that a copy of the application was not filed with the clerk of the court at least 60 days before the hearing, including any delay caused by the adjournment of any proceeding that is attributable to the late filing of the application;
+
+- (b) in respect of any application made under section 278.12 or 278.21, if a copy of the application was not served at least 60 days before the hearing referred to in subsection 278.13(1) or 278.22(1) to the persons referred to in subsection 278.12(5) or 278.21(5),
+  - (i) the period that consists of the cumulative number of days it took to hear the application, and
+  - (ii) any other period, as determined by the court, that is attributable to the fact that a copy of the application was not served at least 60 days before the hearing, including any delay caused by the adjournment of any proceeding that is attributable to the late filing of the application; and
+
+- (c) in respect of any application made under section 278.3, if a copy of the application was not filed with the clerk of the court at least 60 days before the hearing referred to in section 278.31,
+  - (i) the period that consists of the cumulative number of days it took to hear the application, and
+  - (ii) any other period, as determined by the court, that is attributable to the fact that a copy of the application was not filed with the clerk of the court at least 60 days before the hearing, including any delay caused by the adjournment of any proceeding that is attributable to the late filing of the application.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 46
+
+</details>
+
+### 492.28 Exclusions — *Canada Evidence Act*
+
+Subject to section 492.3, in determining whether there has been or will be unreasonable delay, the court shall not take into account any day within any of the following periods:
+
+- (a) in the case of an objection made under subsection 37(1) of the *Canada Evidence Act* before a superior court, the period that begins on the day the objection was made and ends on the day the objection was finally determined;
+
+- (b) in the case where an objection was made under subsection 37(1) of that Act before a court, person or body other than a superior court and an application was made under subsection 37(3) of that Act in respect of the objection, the period that begins on the day the objection was made and ends on the day the application was finally determined;
+
+- (c) in the case of an application made under subsection 38.04(1) or (2) of that Act in respect of a notice arising from the prosecution of the offence given under any of subsections 38.01(1) to (4) of that Act, the period that begins on the day the application was made and ends on the day the application was finally determined.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 46
+
+</details>
+
+### 492.29 Exclusion — *Canadian Security Intelligence Service Act*
+
+Subject to section 492.3, in determining whether there has been or will be unreasonable delay, the court shall not take into account any day within the period that begins on the day any application under subsection 18.1(4) of the *Canadian Security Intelligence Service Act* was made and ends on the day it was finally determined.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 46
+
+</details>
+
+### 492.3 Actions not made in good faith
+
+For greater certainty, in determining the days that are not to be taken into account in relation to applications or objections referred to in sections 492.27 to 492.29, the court shall take into account any frivolous or dilatory action, or any action not made in good faith, taken by the prosecutor, by counsel representing the Attorney General of Canada or by any person acting on behalf of the prosecutor or the Attorney General of Canada.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 46
+
+</details>
+
+### Alternative Remedies to Stay of Proceedings
+
+### 492.31 Alternative remedies to be considered
+
+(1) A court shall not order a stay of proceedings as a result of a finding of unreasonable delay unless it is satisfied that no other remedy would be appropriate and just in the circumstances.
+
+**Factors to be considered**
+
+(2) In determining whether a remedy other than a stay of proceedings is appropriate and just, the court shall take into account the following factors:
+
+- (a) the stage of the proceedings during which the finding of unreasonable delay is made or during which the delay became unreasonable;
+
+- (b) the impact that a stay of proceedings is likely to have on any victim of the offence;
+
+- (c) the prejudice that has been or would be suffered by the accused or offender as a result of unreasonable delay;
+
+- (d) the public’s confidence in the administration of justice; and
+
+- (e) the interest that society has in having a final decision on the merits.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 46
+
+</details>
+
 ## Compelling Appearance of Accused Before a Justice and Interim Release
 
 ### Interpretation
@@ -25827,6 +27364,17 @@ In this Part,
 
 </details>
 
+### 493.01 Clarification — indictable offence
+
+For greater certainty, a reference to an indictable offence includes an offence that may be punishable on summary conviction if it is also an offence that may be prosecuted by indictment, unless the prosecutor has elected to proceed by way of summary conviction.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 11, s. 13
+
+</details>
+
 ### Principle and Considerations
 
 ### 493.1 Principle of restraint
@@ -25837,6 +27385,31 @@ In making a decision under this Part, a peace officer, justice or judge shall gi
 <summary>Historical Note</summary>
 
 - 2019, c. 25, s. 210
+
+</details>
+
+### 493.11 Clarification
+
+(1) For greater certainty, section 493.1 does not require the accused to be released.
+
+**Application**
+
+(2) For the purposes of section 493.1,
+
+- (a) a peace officer shall not release the accused if the peace officer believes on reasonable grounds that it is necessary in the public interest for the accused to be detained in custody under subsection 498(1.1), including for the safety and security of any victim of or witness to the offence;
+
+- (b) a peace officer shall, if they release the accused, impose the least onerous conditions that are appropriate in the circumstances, namely, those that are necessary to address the risks posed by the accused as they relate to the purposes referred to in subsection 501(3), including the safety and security of any victim of or witness to the offence;
+
+- (c) a justice or judge, as the case may be, shall not give primary consideration to the release of the accused at the earliest reasonable opportunity if the accused is one to whom subsection 515(6), 522(2), 523(2.1) or 524(4) applies;
+
+- (d) a justice or judge shall, if they release the accused, impose the least onerous conditions that are appropriate in the circumstances, namely, those that are necessary to address the risks posed by the accused as they relate to the grounds referred to in subsection 515(10), including the protection or safety of the public; and
+
+- (e) a justice or judge shall not order that the accused be released if the detention of the accused is justified under subsection 515(10), including for the protection or safety of the public.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 11, s. 14
 
 </details>
 
@@ -25935,14 +27508,15 @@ in any case where
 
 </details>
 
-### 495.1 Arrest without warrant – application of section 524
+### 495.1 Arrest without warrant — application of section 524
 
-Despite any other provision in this Act, if a peace officer has reasonable grounds to believe that an accused has contravened or is about to contravene a summons, appearance notice, undertaking or release order that was issued or given to the accused or entered into by the accused, or has committed an indictable offence while being subject to a summons, appearance notice, undertaking or release order, the peace officer may arrest the accused without a warrant for the purpose of taking them before a judge or justice to be dealt with under section 524.
+Despite any other provision in this Act, if a peace officer has reasonable grounds to believe that an accused has contravened or is about to contravene a summons, appearance notice, undertaking or release order that was issued or given to the accused or entered into by the accused, or has committed an offence while being subject to a summons, appearance notice, undertaking or release order, the peace officer may arrest the accused without a warrant for the purpose of taking them before a judge or justice to be dealt with under section 524.
 
 <details>
 <summary>Historical Note</summary>
 
 - 2019, c. 25, s. 211
+- 2026, c. 11, s. 15
 
 </details>
 
@@ -26052,7 +27626,7 @@ If a person who has been arrested with a warrant by a peace officer is taken int
 
 **Summary of consequences — failure to appear**
 
-(2) An appearance notice shall set out a summary of subsections 145(3) and (6), section 512.2 and subsection 524(4) and the possible consequences of a failure to appear at a judicial referral hearing under section 523.1.
+(2) An appearance notice shall set out a summary of subsections 145(3) and (6), section 512.2 and subsections 524(4) and (6.2) and the possible consequences of a failure to appear at a judicial referral hearing under section 523.1.
 
 **Attendance for purposes of *Identification of Criminals Act***
 
@@ -26068,6 +27642,7 @@ If a person who has been arrested with a warrant by a peace officer is taken int
 - R.S., 1985, c. C-46, s. 500; 1999, c. 5, s. 20, c. 25, s. 6(Preamble)
 - 2019, c. 25, s. 215
 - 2022, c. 17, s. 28
+- 2026, c. 11, s. 15.1
 
 </details>
 
@@ -26079,7 +27654,7 @@ If a person who has been arrested with a warrant by a peace officer is taken int
 
 - (b) the substance of the offence that the accused is alleged to have committed; and
 
-- (c) a summary of subsections 145(4) and (6), sections 512 and 512.2 and subsection 524(4).
+- (c) a summary of subsections 145(4) and (6), sections 512 and 512.2 and subsections 524(4) and (6.2).
 
 **Mandatory conditions**
 
@@ -26130,6 +27705,7 @@ If a person who has been arrested with a warrant by a peace officer is taken int
 - 2019, c. 25, s. 215
 - 2022, c. 17, s. 29
 - 2023, c. 32, s. 13.2
+- 2026, c. 11, s. 15.2
 
 </details>
 
@@ -26137,15 +27713,22 @@ If a person who has been arrested with a warrant by a peace officer is taken int
 
 (1) The undertaking in respect of which an accused has been released under section 498, 499 or 503 may, with the written consent of the accused and the prosecutor, be varied and the undertaking so varied is deemed to be an undertaking given under section 498, 499 or 503, as the case may be.
 
-**Replacement by justice of undertaking with order**
+**Replacement or variation without consent**
 
-(2) The accused or the prosecutor may, in the absence of consent between them, apply to a justice for a release order under subsection 515(1) or (2) to replace an undertaking given by the accused under paragraph 498(1)(c), 499(b) or 503(1.1)(b) with the order. If the prosecutor applies for the order, the prosecutor must provide three days notice to the accused.
+(2) The accused or the prosecutor may, in the absence of consent between them,
+
+- (a) apply to a justice for a release order referred to in section 515 to replace an undertaking given by the accused under paragraph 498(1)(c), 499(b) or 503(1.1)(b) with the order; or
+
+- (b) apply to a justice to vary the undertaking in respect of which the accused has been released under section 498, 499 or 503, in which case the undertaking so varied is deemed to be an undertaking given under section 498, 499 or 503, as the case may be.
+
+If the prosecutor makes the application, the prosecutor must provide three days’ notice to the accused.
 
 <details>
 <summary>Historical Note</summary>
 
 - R.S., 1985, c. C-46, s. 502; 1992, c. 47, s. 70; 1996, c. 7, s. 38; 1997, c. 18, s. 54
 - 2019, c. 25, s. 215
+- 2026, c. 11, s. 16
 
 </details>
 
@@ -26181,7 +27764,7 @@ If a person who has been arrested with a warrant by a peace officer is taken int
 
 ### 503 Taking before justice
 
-(1) Subject to the other provisions of this section, a peace officer who arrests a person with or without warrant and who has not released the person under any other provision under this Part shall, in accordance with the following paragraphs, cause the person to be taken before a justice to be dealt with according to law:
+(1) Subject to the other provisions of this section, a peace officer who arrests a person with or without warrant and who has not released the person under any other provision under this Part or under section 705.1 shall, in accordance with the following paragraphs, cause the person to be taken before a justice to be dealt with according to law:
 
 - (a) if a justice is available within a period of 24 hours after the person has been arrested by the peace officer, the person shall be taken before a justice without unreasonable delay and in any event within that period; and
 
@@ -26240,6 +27823,7 @@ If a person who has been arrested with a warrant by a peace officer is taken int
 
 - R.S., 1985, c. C-46, s. 503; R.S., 1985, c. 27 (1st Supp.), s. 77; 1994, c. 44, s. 42; 1997, c. 18, s. 55; 1998, c. 7, s. 3; 1999, c. 25, s. 7(Preamble)
 - 2019, c. 25, s. 217
+- 2026, c. 11, s. 17
 
 </details>
 
@@ -26296,7 +27880,9 @@ An information laid under section 504 or 505 may be in Form 2.
 
 - (a) hear and consider, ex parte,
   - (i) the allegations of the informant, and
-  - (ii) the evidence of witnesses, where he considers it desirable or necessary to do so; and
+  - (ii) the evidence of witnesses, where he considers it desirable or necessary to do so;
+
+- (a.1) if a hearing is held, hold it in camera; and
 
 - (b) where he considers that a case for so doing is made out, issue, in accordance with this section, either a summons or a warrant for the arrest of the accused to compel the accused to attend before him or some other justice for the same territorial division to answer to a charge of an offence.
 
@@ -26337,6 +27923,7 @@ An information laid under section 504 or 505 may be in Form 2.
 
 - R.S., 1985, c. C-46, s. 507; R.S., 1985, c. 27 (1st Supp.), s. 78; 1994, c. 44, s. 43; 2002, c. 13, s. 21
 - 2019, c. 25, s. 219
+- 2026, c. 11, s. 18
 
 </details>
 
@@ -26352,7 +27939,7 @@ An information laid under section 504 or 505 may be in Form 2.
 
 (3) The judge or designated justice may issue a summons or warrant only if he or she
 
-- (a) has heard and considered the allegations of the informant and the evidence of witnesses;
+- (a) has heard and considered, ex parte and in camera, the allegations of the informant and the evidence of witnesses;
 
 - (b) is satisfied that the Attorney General has received a copy of the information;
 
@@ -26380,9 +27967,9 @@ An information laid under section 504 or 505 may be in Form 2.
 
 (8) Subsections 507(2) to (8) apply to proceedings under this section.
 
-**Non-application — informations laid under sections 810 and 810.1**
+**Non-application — informations laid under sections 810, 810.03 and 810.1**
 
-(9) Subsections (1) to (8) do not apply in respect of an information laid under section 810 or 810.1.
+(9) Subsections (1) to (8) do not apply in respect of an information laid under section 810, 810.03 or 810.1.
 
 **Definition of **designated justice****
 
@@ -26396,6 +27983,8 @@ An information laid under section 504 or 505 may be in Form 2.
 <summary>Historical Note</summary>
 
 - 2002, c. 13, s. 22; 2008, c. 18, s. 16
+- 2026, c. 11, s. 19
+- 2026, c. 19, s. 47
 
 </details>
 
@@ -26407,9 +27996,12 @@ An information laid under section 504 or 505 may be in Form 2.
   - (i) the allegations of the informant, and
   - (ii) the evidence of witnesses, where he considers it desirable or necessary to do so;
 
+- (a.1) if a hearing is held, hold it in camera;
+
 - (b) if the justice considers that a case for so doing is made out, whether the information relates to the offence alleged in the appearance notice or undertaking or to an included or other offence,
-  - (i) confirm the appearance notice or undertaking and endorse the information accordingly, or
-  - (ii) cancel the appearance notice or undertaking and issue, in accordance with section 507, either a summons or a warrant for the arrest of the accused to compel the accused to attend before the justice or some other justice for the same territorial division to answer to a charge of an offence and endorse on the summons or warrant that the appearance notice or undertaking has been cancelled; and
+  - (i) confirm the appearance notice or undertaking and endorse the information accordingly,
+  - (ii) cancel the appearance notice or undertaking and issue, in accordance with section 507, either a summons or a warrant for the arrest of the accused to compel the accused to attend before the justice or some other justice for the same territorial division to answer to a charge of an offence and endorse on the summons or warrant that the appearance notice or undertaking has been cancelled, or
+  - (iii) in the case of the undertaking, amend it to correct the time and place set out in the condition requiring the accused to attend court; and
 
 - (c) if the justice considers that a case is not made out for the purposes of paragraph (b), cancel the appearance notice or undertaking and cause the accused to be immediately notified of the cancellation.
 
@@ -26426,6 +28018,7 @@ An information laid under section 504 or 505 may be in Form 2.
 
 - R.S., 1985, c. C-46, s. 508; R.S., 1985, c. 27 (1st Supp.), s. 79
 - 2019, c. 25, s. 220
+- 2026, c. 11, s. 20
 
 </details>
 
@@ -26462,7 +28055,7 @@ An information laid under section 504 or 505 may be in Form 2.
 
 **Summary of certain provisions**
 
-(4) The summons must set out a summary of subsection 145(3), section 512.1 and subsection 524(4).
+(4) The summons must set out a summary of subsection 145(3), section 512.1 and subsections 524(4) and (6.2).
 
 **Attendance for purposes of *Identification of Criminals Act***
 
@@ -26474,6 +28067,7 @@ An information laid under section 504 or 505 may be in Form 2.
 - R.S., 1985, c. C-46, s. 509; R.S., 1985, c. 27 (1st Supp.), s. 80; 1992, c. 47, s. 71; 1996, c. 7, s. 38; 2008, c. 18, s. 17
 - 2019, c. 25, s. 221
 - 2022, c. 17, s. 31
+- 2026, c. 11, s. 20.1
 
 </details>
 
@@ -26495,6 +28089,10 @@ An information laid under section 504 or 505 may be in Form 2.
 
 (2) A warrant issued under this Part remains in force until it is executed and need not be made returnable at any particular time.
 
+**Warrant — cancellation**
+
+(2.1) Despite subsection (2), a judge or justice having jurisdiction in the territorial division in which the warrant was issued may cancel the warrant on application by the prosecutor, with or without the appearance of the accused, if the judge or justice is satisfied that it is in the interests of justice to do so.
+
 **Discretion to postpone execution**
 
 (3) Notwithstanding paragraph (1)(c), a judge or justice who issues a warrant may specify in the warrant the period before which the warrant shall not be executed, to allow the accused to appear voluntarily before a judge or justice having jurisdiction in the territorial division in which the warrant was issued.
@@ -26507,6 +28105,7 @@ An information laid under section 504 or 505 may be in Form 2.
 <summary>Historical Note</summary>
 
 - R.S., 1985, c. C-46, s. 511; R.S., 1985, c. 27 (1st Supp.), s. 81; 1997, c. 18, s. 57
+- 2026, c. 11, s. 21
 
 </details>
 
@@ -26564,12 +28163,13 @@ If an accused who is required by an appearance notice or undertaking to appear a
 
 ### 512.3 Warrant to appear under section 524
 
-If a justice is satisfied that there are reasonable grounds to believe that an accused has contravened or is about to contravene any summons, appearance notice, undertaking or release order that was issued or given to the accused or entered into by the accused or has committed an indictable offence while being subject to any summons, appearance notice, undertaking or release order, the justice may issue a warrant for the purpose of taking them before a justice under section 524.
+If a justice is satisfied that there are reasonable grounds to believe that an accused has contravened or is about to contravene any summons, appearance notice, undertaking or release order that was issued or given to the accused or entered into by the accused or has committed an offence while being subject to any summons, appearance notice, undertaking or release order, the justice may issue a warrant for the purpose of taking the accused before a justice under section 524.
 
 <details>
 <summary>Historical Note</summary>
 
 - 2019, c. 25, s. 224
+- 2026, c. 11, s. 22
 
 </details>
 
@@ -26635,9 +28235,21 @@ A warrant in accordance with this Part shall be directed to the peace officers w
 
 (2.03) For greater certainty, before making an order requiring that the accused have a surety, the justice shall be satisfied that this requirement is the least onerous form of release possible for the accused in the circumstances.
 
+**Non-application**
+
+(2.04) Subsection (2.01) does not apply to an accused to whom subsection (6) applies.
+
 **Power of justice — sureties**
 
 (2.1) If, under subsection (2) or any other provision of this Act, a judge, justice or court makes a release order with a requirement for sureties, the judge, justice or court may name particular persons as sureties.
+
+**Prohibition — surety convicted of indictable offence**
+
+(2.11) Despite subsection (2.1), a judge, justice or court shall not name a person as surety if the person was convicted of an indictable offence within ten years before the day on which the release order is made unless the judge, justice or court is satisfied that no other suitable surety is available and that doing so is in the interests of justice.
+
+**Record of reasons for surety**
+
+(2.12) If a judge, justice or court names a person described in subsection (2.11) as a surety, the judge, justice or court shall include in the record a statement of the reasons for doing so.
 
 **Appearance of the accused**
 
@@ -26651,7 +28263,9 @@ A warrant in accordance with this Part shall be directed to the peace officers w
 
 (3) In making an order under this section, the justice shall consider any relevant factors, including,
 
-- (a) whether the accused is charged with an offence in the commission of which violence was used, threatened or attempted against their intimate partner; or
+- (a) whether the accused is charged with an offence in the commission of which violence was used, threatened or attempted against their intimate partner;
+
+- (a.1) whether the accused is charged with an offence in the commission of which random and unprovoked violence was used or attempted; or
 
 - (b) whether the accused has been previously convicted of a criminal offence, including any offence in the commission of which violence was used, threatened or attempted against any person.
 
@@ -26677,27 +28291,31 @@ A warrant in accordance with this Part shall be directed to the peace officers w
 
 **Condition prohibiting possession of firearms, etc.**
 
-(4.1) When making an order under subsection (2), in the case of an accused who is charged with
+(4.1) When the justice makes an order under subsection (2) in respect of an accused who is charged with any of the following offences, the justice shall add to the order a condition prohibiting the accused from possessing a firearm, cross-bow, prohibited weapon, restricted weapon, prohibited device, firearm part, ammunition, prohibited ammunition or explosive substance, or all those things, until the accused is dealt with according to law unless the justice considers that such a condition is not required in the interests of the safety of the accused or the safety and security of a victim of the offence or of any other person:
 
-- (a) an offence in the commission of which violence against a person was used, threatened or attempted,
+- (a) an offence in the commission of which violence against a person was used, threatened or attempted;
 
-- (a.1) a terrorism offence,
+- (b) a terrorism offence;
 
-- (b) an offence under section 264 (criminal harassment),
+- (c) an offence that is alleged to have been committed for the benefit of, at the direction of or in association with a criminal organization;
 
-- (b.1) an offence under section 423.1 (intimidation of a justice system participant),
+- (d) [Repealed, 2026, c. 19, s. 48]
 
-- (b.11) an offence under subsection 423.2(1) (intimidation — health services),
+- (e) an offence under section 346 (extortion);
 
-- (b.2) an offence relating to the contravention of any of sections 9 to 14 of the *Cannabis Act*,
+- (f) an offence under section 423.1 (intimidation of a justice system participant);
 
-- (c) an offence relating to the contravention of any of sections 5 to 7 of the *Controlled Drugs and Substances Act*,
+- (g) an offence under subsection 423.2(1) (intimidation — health services);
 
-- (d) an offence that involves, or the subject-matter of which is, a firearm, a cross-bow, a prohibited weapon, a restricted weapon, a prohibited device, a firearm part, ammunition, prohibited ammunition or an explosive substance, or
+- (g.1) an offence under subsection 423.3(1) (intimidation — building used for religious worship, etc.);
 
-- (e) an offence under subsection 20(1), 20.1(1), 20.2(1), 20.3(1) or 20.4(1) of the *Foreign Interference and Security of Information Act*, or an offence under subsection 21(1) or 22(1) or section 23 of that Act that is committed in relation to an offence under subsection 20(1), 20.1(1), 20.2(1), 20.3(1) or 20.4(1) of that Act,
+- (h) an offence relating to the contravention of any of sections 9 to 14 of the *Cannabis Act*;
 
-the justice shall add to the order a condition prohibiting the accused from possessing a firearm, cross-bow, prohibited weapon, restricted weapon, prohibited device, firearm part, ammunition, prohibited ammunition or explosive substance, or all those things, until the accused is dealt with according to law unless the justice considers that such a condition is not required in the interests of the safety of the accused or the safety and security of a victim of the offence or of any other person.
+- (i) an offence relating to the contravention of any of sections 5 to 7 of the *Controlled Drugs and Substances Act*;
+
+- (j) an offence that involves, or the subject-matter of which is, a firearm, a cross-bow, a prohibited weapon, a restricted weapon, a prohibited device, a firearm part, ammunition, prohibited ammunition or an explosive substance;
+
+- (k) an offence under subsection 20(1), 20.1(1), 20.2(1), 20.3(1) or 20.4(1) of the *Foreign Interference and Security of Information Act*, or an offence under subsection 21(1) or 22(1) or section 23 of that Act that is committed in relation to an offence under subsection 20(1), 20.1(1), 20.2(1), 20.3(1) or 20.4(1) of that Act.
 
 **Surrender, etc.**
 
@@ -26729,11 +28347,23 @@ the justice shall add to the order a condition prohibiting the accused from poss
 
 - (a) a terrorism offence;
 
-- (b) an offence described in section 264 or 423.1 or subsection 423.2(1);
+- (a.1) an offence that is alleged to have been committed for the benefit of, at the direction of or in association with a criminal organization;
+
+- (b) an offence described in section 346 or 423.1 or subsection 423.2(1) or 423.3(1);
 
 - (c) an offence in the commission of which violence against a person was used, threatened or attempted, including against the accused’s intimate partner; and
 
 - (d) an offence under subsection 20(1), 20.1(1), 20.2(1), 20.3(1) or 20.4(1) of the *Foreign Interference and Security of Information Act*, or an offence under subsection 21(1) or 22(1) or section 23 of that Act that is committed in relation to an offence under subsection 20(1), 20.1(1), 20.2(1), 20.3(1) or 20.4(1) of that Act.
+
+**Additional conditions**
+
+(4.4) Before making an order under subsection (2) in respect of an accused who is charged with an offence described in subsection 333.1(1), (3) or (4) or paragraph 348(1)(d), the justice shall consider whether it is desirable, in the interests of the safety and security of any person, particularly a victim of or witness to the offence or a justice system participant, to include as a condition of the order that the accused
+
+- (a) abstain from going to any place or entering any geographic area specified in the order, except in accordance with any specified conditions that the justice considers necessary;
+
+- (b) abstain from having in their possession any instrument specified in the order that is suitable for the purpose of breaking into any place or motor vehicle; or
+
+- (c) return to and remain at their place of residence at the times specified in the order.
 
 **Detention in custody**
 
@@ -26741,23 +28371,32 @@ the justice shall add to the order a condition prohibiting the accused from poss
 
 **Order of detention**
 
-(6) Unless the accused, having been given a reasonable opportunity to do so, shows cause why the accused’s detention in custody is not justified, the justice shall order, despite any provision of this section, that the accused be detained in custody until the accused is dealt with according to law, if the accused is charged
+(6) Unless the accused, having been given a reasonable opportunity to do so, shows cause why the accused’s detention in custody is not justified by clearly demonstrating that their proposed release plan addresses the risks posed by the accused as they relate to the grounds referred to in subsection (10), the justice shall order, despite any provision of this section, that the accused be detained in custody until the accused is dealt with according to law, if the accused is charged
 
 - (a) with an indictable offence, other than an offence listed in section 469,
   - (i) that is alleged to have been committed while at large after being released in respect of another indictable offence pursuant to the provisions of this Part or section 679 or 680,
   - (ii) that is an offence under section 467.11, 467.111, 467.12 or 467.13, or a serious offence alleged to have been committed for the benefit of, at the direction of, or in association with, a criminal organization,
   - (iii) that is an offence under any of sections 83.02 to 83.04 and 83.18 to 83.23 or otherwise is alleged to be a terrorism offence,
-  - (iv) that is an offence under subsection 16(1) or (2), 17(1), 19(1), 20(1), 20.1(1), 20.1(1), 20.3(1), 20.4(1) or 22(1) of the *Foreign Interference and Security of Information Act*,
+  - (iv) that is an offence under subsection 16(1) or (2), 17(1), 19(1), 20(1), 20.1(1), 20.3(1), 20.4(1) or 22(1) of the *Foreign Interference and Security of Information Act*,
   - (v) that is an offence under subsection 21(1) or section 23 of the *Foreign Interference and Security of Information Act* committed in relation to an offence referred to in subparagraph (iv),
   - (vi) that is an offence under section 95, 98, 98.1, 99, 100, 102 or 103,
-  - (vii) that is an offence under section 244 or 244.2, or an offence under section 239, 272 or 273, subsection 279(1) or section 279.1, 344 or 346 that is alleged to have been committed with a firearm, or
-  - (viii) that is alleged to involve, or whose subject-matter is alleged to be, a firearm, a cross-bow, a prohibited weapon, a restricted weapon, a prohibited device, a firearm part, any ammunition or prohibited ammunition or an explosive substance, and that is alleged to have been committed while the accused was under a **prohibition order** within the meaning of subsection 84(1);
+  - (vii) that is an offence under section 244 or 244.2, or an offence under section 239, 272 or 273, subsection 279(1) or section 279.1, 344 or 346 that is alleged to have been committed with a firearm,
+  - (viii) that is alleged to involve, or whose subject-matter is alleged to be, a firearm, a cross-bow, a prohibited weapon, a restricted weapon, a prohibited device, a firearm part, any ammunition or prohibited ammunition or an explosive substance, and that is alleged to have been committed while the accused was under a **prohibition order** within the meaning of subsection 84(1),
+  - (ix) that is an offence under any of sections 266 to 268 and 271 to 273 in the commission of which the accused is alleged to have choked, suffocated or strangled the complainant,
+  - (x) that is an offence under section 279.01 or 279.011,
+  - (xi) that is an offence under subsection 333.1(3) or (4),
+  - (xii) that is an offence under subsection 346 in the commission of which violence was allegedly used, threatened or attempted against any person,
+  - (xii.1) that is an offence in the commission of which violence was allegedly used and that would constitute the accused’s third or subsequent indictable offence in the commission of which violence was used,
+  - (xiii) that is an offence under paragraph 348(1)(d), or
+  - (xiv) that is an offence under section 117 or 118 of the *Immigration and Refugee Protection Act*;
 
 - (b) with an indictable offence, other than an offence listed in section 469 and is not ordinarily resident in Canada,
 
-- (b.1) with an offence in the commission of which violence was allegedly used, threatened or attempted against their intimate partner, and the accused has been previously convicted or discharged under section 730 of an offence in the commission of which violence was used, threatened or attempted against any intimate partner of theirs;
+- (b.1) with an offence in the commission of which violence was allegedly used, threatened or attempted against their intimate partner, and the accused
+  - (i) has been previously convicted or discharged under section 730 of an offence in the commission of which violence was used, threatened or attempted against any intimate partner of the accused, or
+  - (ii) was, at the time the offence is alleged to have been committed, subject to a recognizance entered into under section 810, 810.02, 810.03, 810.1 or 810.2, in the case where the information for the recognizance was laid on behalf of any intimate partner of the accused;
 
-- (b.2) with an offence in the commission of which violence was allegedly used, threatened or attempted against a person with the use of a weapon, and the accused has been previously convicted, within five years of the day on which they were charged for that offence, of another offence in the commission of which violence was also used, threatened or attempted against any person with the use of a weapon, if the maximum term of imprisonment for each of those offences is 10 years or more;
+- (b.2) with an offence in the commission of which violence was allegedly used, threatened or attempted against a person with the use of a weapon, and the accused has been previously convicted, within 10 years of the day on which they were charged for that offence, of another offence in the commission of which violence was also used, threatened or attempted against any person with the use of a weapon, if the maximum term of imprisonment for each of those offences is 10 years or more;
 
 - (c) with an offence under any of subsections 145(2) to (5) that is alleged to have been committed while they were at large after being released in respect of another offence under the provisions of this Part or section 679, 680 or 816; or
 
@@ -26792,8 +28431,9 @@ the justice shall add to the order a condition prohibiting the accused from poss
 - (c) if the detention is necessary to maintain confidence in the administration of justice, having regard to all the circumstances, including
   - (i) the apparent strength of the prosecution’s case,
   - (ii) the gravity of the offence,
-  - (iii) the circumstances surrounding the commission of the offence, including whether a firearm was used, and
-  - (iv) the fact that the accused is liable, on conviction, for a potentially lengthy term of imprisonment or, in the case of an offence that involves, or whose subject-matter is, a firearm, a minimum punishment of imprisonment for a term of three years or more.
+  - (iii) the circumstances surrounding the commission of the offence, including whether a firearm was used,
+  - (iv) the fact that the accused is liable, on conviction, for a potentially lengthy term of imprisonment or, in the case of an offence that involves, or whose subject-matter is, a firearm, a minimum punishment of imprisonment for a term of three years or more, and
+  - (v) the number or gravity of any outstanding charges against the accused that arise out of separate events.
 
 **Detention in custody for offence listed in section 469**
 
@@ -26833,6 +28473,12 @@ the justice shall add to the order a condition prohibiting the accused from poss
 - 2024, c. 16, s. 72(E)
 - 2024, c. 16, s. 73(F)
 - 2024, c. 22, s. 1
+- 2026, c. 11, s. 23
+- 2026, c. 11, s. 83
+- 2026, c. 12, s. 4
+- 2026, c. 15, s. 9
+- 2026, c. 19, s. 48
+- 2026, c. 19, s. 203
 
 </details>
 
@@ -26890,17 +28536,26 @@ When a release order is made under section 515, the judge or justice may also ma
 
 </details>
 
-### 516 Remand in custody
+### 516 Adjournment of proceedings
 
-(1) A justice may, before or at any time during the course of any proceedings under section 515, on application by the prosecutor or the accused, adjourn the proceedings and remand the accused to custody in prison by warrant in Form 19, but no adjournment shall be for more than three clear days except with the consent of the accused.
+A justice may, before or at any time during the course of any proceedings under section 515, on application by the prosecutor or the accused, adjourn the proceedings and remand the accused to custody in prison by warrant in Form 19, but no adjournment shall be for more than three clear days except with the consent of the accused.
 
-**Detention pending bail hearing**
+<details>
+<summary>Historical Note</summary>
 
-(2) A justice who remands an accused to custody under subsection (1) or subsection 515(11) may order that the accused abstain from communicating, directly or indirectly, with any victim, witness or other person identified in the order, except in accordance with any conditions specified in the order that the justice considers necessary.
+- R.S., 1985, c. C-46, s. 516; 1999, c. 5, s. 22, c. 25, s. 31(Preamble)
+- 2019, c. 25, s. 227
+- 2026, c. 11, s. 24
+
+</details>
+
+### 516.1 Remand in custody — non-communication order
+
+(1) A justice who remands an accused to custody under subsection 503(3) or 515(11) or section 516 may order that the accused abstain from communicating, directly or indirectly, with any victim, witness or other person identified in the order, except in accordance with any conditions specified in the order that the justice considers necessary.
 
 **Duration of order**
 
-(3) An order made under subsection (2) remains in force,
+(2) An order made under subsection (1) remains in force,
 
 - (a) until it is varied or revoked;
 
@@ -26913,8 +28568,7 @@ When a release order is made under section 515, the judge or justice may also ma
 <details>
 <summary>Historical Note</summary>
 
-- R.S., 1985, c. C-46, s. 516; 1999, c. 5, s. 22, c. 25, s. 31(Preamble)
-- 2019, c. 25, s. 227
+- 2026, c. 11, s. 24
 
 </details>
 
@@ -27016,7 +28670,7 @@ A release order under which an accused has been released under section 515 may b
 
 ### 520 Review of order
 
-(1) If a justice, or a judge of the Nunavut Court of Justice, makes an order under subsection 515(2), (5), (6), (7), or (12) or makes or vacates any order under paragraph 523(2)(b), the accused may, at any time before the trial of the charge, apply to a judge for a review of the order.
+(1) If a judge or justice makes an order under subsection 515(2), (5), (6), (7) or (12) or vacates, varies or makes any order under paragraph 523(2)(b), the accused may, at any time before the trial of the charge, apply to a judge for a review of the order.
 
 **Notice to prosecutor**
 
@@ -27052,11 +28706,11 @@ and shall either
 
 - (d) dismiss the application, or
 
-- (e) if the accused shows cause, allow the application, vacate the order previously made by the justice and make any other order provided for in section 515 that he considers is warranted.
+- (e) if the accused shows cause, allow the application, vacate or vary the order previously made by the justice and make any other order provided for in section 515 that the judge considers is warranted.
 
 **Limitation of further applications**
 
-(8) Where an application under this section or section 521 has been heard, a further or other application under this section or section 521 shall not be made with respect to that same accused, except with leave of a judge, prior to the expiration of thirty days from the date of the decision of the judge who heard the previous application.
+(8) If an application under this section or section 521 or 525 has been heard, a further or other application under this section or section 521 shall not be made with respect to that same accused, except with leave of a judge, before the expiry of 30 days from the date of the decision of the judge who heard the previous application.
 
 **Application of sections 517, 518 and 519**
 
@@ -27067,12 +28721,13 @@ and shall either
 
 - R.S., 1985, c. C-46, s. 520; R.S., 1985, c. 27 (1st Supp.), s. 86; 1994, c. 44, s. 46; 1999, c. 3, s. 31
 - 2019, c. 25, s. 230
+- 2026, c. 11, s. 25
 
 </details>
 
 ### 521 Review of order
 
-(1) If a justice, or a judge of the Nunavut Court of Justice, makes an order under subsection 515(1), (2), (7) or (12) or makes or vacates any order under paragraph 523(2)(b), the prosecutor may, at any time before the trial of the charge, apply to a judge for a review of the order.
+(1) If a judge or justice makes an order under subsection 515(1), (2), (7) or (12) or vacates, varies or makes any order under paragraph 523(2)(b), the prosecutor may, at any time before the trial of the charge, apply to a judge for a review of the order.
 
 **Notice to accused**
 
@@ -27112,11 +28767,11 @@ and shall either
 
 - (d) dismiss the application, or
 
-- (e) if the prosecutor shows cause, allow the application, vacate the order previously made by the justice and make any other order provided for in section 515 that he considers to be warranted.
+- (e) if the prosecutor shows cause, allow the application, vacate or vary the order previously made by the justice and make any other order provided for in section 515 that the judge considers to be warranted.
 
 **Limitation of further applications**
 
-(9) Where an application under this section or section 520 has been heard, a further or other application under this section or section 520 shall not be made with respect to the same accused, except with leave of a judge, prior to the expiration of thirty days from the date of the decision of the judge who heard the previous application.
+(9) If an application under this section or section 520 or 525 has been heard, a further or other application under this section or section 520 shall not be made with respect to the same accused, except with leave of a judge, before the expiry of 30 days from the date of the decision of the judge who heard the previous application.
 
 **Application of sections 517, 518 and 519**
 
@@ -27127,6 +28782,7 @@ and shall either
 
 - R.S., 1985, c. C-46, s. 521; R.S., 1985, c. 27 (1st Supp.), s. 87; 1994, c. 44, s. 47; 1999, c. 3, s. 32
 - 2019, c. 25, s. 231
+- 2026, c. 11, s. 26
 
 </details>
 
@@ -27136,7 +28792,7 @@ and shall either
 
 **Idem**
 
-(2) Where an accused is charged with an offence listed in section 469, a judge of or a judge presiding in a superior court of criminal jurisdiction for the province in which the accused is charged shall order that the accused be detained in custody unless the accused, having been given a reasonable opportunity to do so, shows cause why his detention in custody is not justified within the meaning of subsection 515(10).
+(2) Where an accused is charged with an offence listed in section 469, a judge of or a judge presiding in a superior court of criminal jurisdiction for the province in which the accused is charged shall order that the accused be detained in custody unless the accused, having been given a reasonable opportunity to do so, shows cause why their detention in custody is not justified within the meaning of subsection 515(10) by clearly demonstrating that their proposed release plan addresses the risks posed by the accused as they relate to the grounds referred to in that subsection.
 
 **Order re no communication**
 
@@ -27145,6 +28801,10 @@ and shall either
 **Release of accused**
 
 (3) If the judge does not order that the accused be detained in custody under subsection (2), the judge may make a release order referred to in section 515.
+
+**Non-application**
+
+(3.1) For the purposes of subsection (3), subsection 515(2.01) does not apply to an accused referred to in subsection (2).
 
 **Order not reviewable except under section 680**
 
@@ -27163,18 +28823,19 @@ and shall either
 
 - R.S., 1985, c. C-46, s. 522; R.S., 1985, c. 27 (1st Supp.), s. 88; 1991, c. 40, s. 32; 1994, c. 44, s. 48; 1999, c. 25, s. 10(Preamble)
 - 2019, c. 25, s. 232
+- 2026, c. 11, s. 27
 
 </details>
 
 ### 523 Period for which appearance notice, etc., continues in force
 
-(1) If an accused, in respect of an offence with which they are charged, has not been taken into custody or has been released from custody under any provision of this Part, the appearance notice, summons, undertaking or release order issued to, given or entered into by the accused continues in force, subject to its terms, and applies in respect of any new information charging the same offence or an included offence that was received after the appearance notice, summons, undertaking or release order was issued, given or entered into,
+(1) Subject to subsection (2), if an accused, in respect of an offence with which they are charged, has not been taken into custody or has been released from custody under any provision of this Part, the appearance notice, summons, undertaking or release order issued to, given or entered into by the accused continues in force, subject to its terms, and applies in respect of any new information charging the same offence or an included offence that was received after the appearance notice, summons, undertaking or release order was issued, given or entered into,
 
-- (a) where the accused was released from custody pursuant to an order of a judge made under subsection 522(3), until his trial is completed; or
+- (a) if the accused is, at their trial, determined to be guilty of an offence listed in section 469, until their trial is completed;
 
-- (b) in any other case,
-  - (i) until his trial is completed, and
-  - (ii) where the accused is, at his trial, determined to be guilty of the offence, until a sentence within the meaning of section 673 is imposed on the accused unless, at the time the accused is determined to be guilty, the court, judge or justice orders that the accused be taken into custody pending such sentence.
+- (b) if the accused is, at their trial, determined to be guilty of an offence other than an offence listed in section 469, until a **sentence** within the meaning of section 673 is imposed on the accused; or
+
+- (c) in any other case, until their trial is completed.
 
 **When new information is received**
 
@@ -27188,15 +28849,29 @@ and shall either
 
 (2) Despite subsections (1) to (1.2),
 
-- (a) the court, judge or justice before which or whom an accused is being tried, at any time,
+- (a) the court, judge or justice before which or whom an accused who is charged with an offence listed in section 469 is being tried, at any time until the accused’s trial is completed,
+
+- (a.1) the court, judge or justice before which or whom an accused who is charged with an offence other than an offence listed in section 469 is being tried, at any time until a **sentence** within the meaning of section 673 is imposed on the accused,
 
 - (b) the justice, on completion of the preliminary inquiry in relation to an offence for which an accused is ordered to stand trial, other than an offence listed in section 469, or
 
-- (c) with the consent of the prosecutor and the accused or, where the accused or the prosecutor applies to vacate an order that would otherwise apply pursuant to subsection (1.1), without such consent, at any time
-  - (i) where the accused is charged with an offence other than an offence listed in section 469, the justice by whom an order was made under this Part or any other justice,
-  - (ii) where the accused is charged with an offence listed in section 469, a judge of or a judge presiding in a superior court of criminal jurisdiction for the province, or
-  - (iii) the court, judge or justice before which or whom an accused is to be tried,
-  may, on cause being shown, vacate any order previously made under this Part for the interim release or detention of the accused and make any other order provided for in this Part for the detention or release of the accused until his trial is completed that the court, judge or justice considers to be warranted.
+- (c) with the consent of the prosecutor and the accused or, if the accused or the prosecutor applies to vacate or vary an order that would otherwise apply under subsection (1.1), without such consent,
+  - (i) the court, judge or justice before which or whom an accused is to be tried, at any time,
+  - (ii) if the accused is charged with an offence listed in section 469, a judge of or a judge presiding in a superior court of criminal jurisdiction for the province, at any time until the accused’s trial is completed, or
+  - (iii) if the accused is charged with an offence other than an offence listed in section 469, the justice by whom an order was made under this Part or any other justice, at any time until a **sentence** within the meaning of section 673 is imposed on the accused,
+  may, on cause being shown, vacate or vary any order previously made under this Part for the interim release or detention of the accused and make any other order provided for in this Part for the detention or release of the accused that the court, judge or justice considers to be warranted.
+
+**Order of detention until sentencing — onus**
+
+(2.1) Despite subsection (2), if the prosecutor brings an application to vacate an order for the interim release of the accused after the accused is, at their trial, determined to be guilty of an offence other than an offence listed in section 469 and before a **sentence** within the meaning of section 673 is imposed on the accused, the court, judge or justice shall order that the accused be detained in custody unless the accused, having been given a reasonable opportunity to do so, shows cause why their detention in custody is not justified under subsection 515(10) by clearly demonstrating that their proposed release plan addresses the risks posed by the accused as they relate to the grounds referred to in that subsection.
+
+**Application — subsection (2)**
+
+(2.2) For the purposes of subsection (2), if an accused is charged with an offence listed in section 469 but is, at their trial, determined to be guilty of an offence other than an offence listed in section 469, the accused is deemed to have been charged with an offence other than an offence listed in section 469.
+
+**Non-application**
+
+(2.3) For the purposes of subsection (2), subsection 515(2.01) does not apply to an accused referred to in subsection (2.1).
 
 **Provisions applicable to proceedings under subsection (2)**
 
@@ -27207,6 +28882,7 @@ and shall either
 
 - R.S., 1985, c. C-46, s. 523; R.S., 1985, c. 27 (1st Supp.), s. 89; 2011, c. 16, s. 2
 - 2019, c. 25, s. 233
+- 2026, c. 11, s. 28
 
 </details>
 
@@ -27269,7 +28945,7 @@ and shall either
 
 - (a) the accused has been arrested for the contravention of or having been about to contravene, a summons, appearance notice, undertaking or release order and the prosecutor seeks to have it cancelled under this section; or
 
-- (b) the accused has been arrested for having committed an indictable offence while being subject to a summons, appearance notice, undertaking or release order and the prosecutor seeks to have it cancelled under this section.
+- (b) the accused has been arrested for having committed an offence while being subject to a summons, appearance notice, undertaking or release order and the prosecutor seeks to have it cancelled under this section.
 
 **Cancellation**
 
@@ -27277,19 +28953,37 @@ and shall either
 
 - (a) the accused has contravened or had been about to contravene the summons, appearance notice, undertaking or release order; or
 
-- (b) there are reasonable grounds to believe that the accused has committed an indictable offence while being subject to the summons, appearance notice, undertaking or release order.
+- (b) there are reasonable grounds to believe that the accused has committed an offence while being subject to the summons, appearance notice, undertaking or release order.
 
-**Detention**
+**Detention — onus on accused**
 
-(4) If the judge or justice cancels the summons, appearance notice, undertaking or release order, the judge or justice shall order that the accused be detained in custody unless the accused, having been given a reasonable opportunity to do so, shows cause why their detention in custody is not justified under subsection 515(10).
+(4) If the judge or justice cancels the summons, appearance notice, undertaking or release order, the judge or justice shall, in the following circumstances, order that the accused be detained in custody unless the accused, having been given a reasonable opportunity to do so, shows cause why their detention in custody is not justified under subsection 515(10) by clearly demonstrating that their proposed release plan addresses the risks posed by the accused as they relate to the grounds referred to in that subsection:
+
+- (a) the judge or justice found under paragraph (3)(a) that the accused has contravened or had been about to contravene the summons, appearance notice, undertaking or release order;
+
+- (b) the judge or justice found under paragraph (3)(b) that there are reasonable grounds to believe that the accused has committed an indictable offence while being subject to the summons, appearance notice, undertaking or release order; or
+
+- (c) any of the outstanding charges against the accused include charges for an offence referred to in subsection 515(6) or 522(2).
 
 **Release order**
 
 (5) If the judge or justice does not order that the accused be detained in custody under subsection (4), the judge or justice shall make a release order referred to in section 515.
 
+**Non-application**
+
+(5.1) For the purposes of subsection (5), subsection 515(2.01) does not apply to an accused referred to in subsection (4).
+
 **Reasons**
 
 (6) If the judge or justice makes a release order under subsection (5), the judge or justice shall include in the record a statement of the reasons for making the order, and subsection 515(9) applies with any modifications that the circumstances require.
+
+**Release order — onus on prosecutor**
+
+(6.1) If the judge or justice cancels the summons, appearance notice, undertaking or release order in respect of an accused to whom subsection (4) does not apply, the judge or justice shall, unless the prosecutor shows cause why the detention of the accused is justified, make a release order referred to in subsection 515.
+
+**Detention order**
+
+(6.2) If the judge or justice does not make a release order under subsection (6.1), they shall make a detention order referred to in section 515.
 
 **Release**
 
@@ -27301,17 +28995,18 @@ and shall either
 
 **Review — order by judge**
 
-(9) An order made under subsection (4) or (5) respecting an accused referred to in paragraph (1)(a) is not subject to review except as provided in section 680.
+(9) An order made under subsection (4), (5), (6.1) or (6.2) respecting an accused referred to in paragraph (1)(a) is not subject to review except as provided in section 680.
 
 **Review — order of justice**
 
-(10) An order made under subsection (4) or (5) respecting an accused other than the accused referred to in paragraph (1)(a), is subject to review under sections 520 and 521 as if the order were made under section 515.
+(10) An order made under subsection (4), (5), (6.1) or (6.2) respecting an accused other than the accused referred to in paragraph (1)(a), is subject to review under sections 520 and 521 as if the order were made under section 515.
 
 <details>
 <summary>Historical Note</summary>
 
 - R.S., 1985, c. C-46, s. 524; 1999, c. 3, s. 33
 - 2019, c. 25, s. 234
+- 2026, c. 11, s. 29
 
 </details>
 
@@ -27353,9 +29048,21 @@ The person shall make the application immediately after the expiry of those 90 d
 
 - (b) require a further hearing under this section within 90 days or any other period that the judge considers appropriate in the circumstances.
 
+**Clarification**
+
+(4.1) For greater certainty, if in conducting the hearing referred to in subsection (1) the judge conducts a proceeding under section 515, they shall order the release or detention of the accused on cause being shown in accordance with that section.
+
 **Release order**
 
 (5) If, following the hearing, the judge is not satisfied that the continued detention of the accused in custody is justified within the meaning of subsection 515(10), the judge shall make a release order referred to in section 515.
+
+**Detention order**
+
+(5.1) If the judge does not make a release order under subsection (5), the judge shall make an order that the accused continue to be detained. The order is deemed to be a detention order made under section 515.
+
+**Clarification — further hearing**
+
+(5.2) For greater certainty, after an order is made under subsection (5.1), no further hearing under this section shall be held unless required by the judge under paragraph (4)(b).
 
 **Provisions applicable to proceedings**
 
@@ -27378,6 +29085,7 @@ The person shall make the application immediately after the expiry of those 90 d
 
 - R.S., 1985, c. C-46, s. 525; R.S., 1985, c. 27 (1st Supp.), s. 90; 1994, c. 44, s. 49; 1997, c. 18, s. 61
 - 2019, c. 25, s. 235
+- 2026, c. 11, s. 30
 
 </details>
 
@@ -27421,7 +29129,7 @@ Subject to subsection 525(4), a court, judge or justice before which or whom an 
 
 **Detention in other cases**
 
-(5) Where the appearance of a prisoner is required for the purposes of paragraph (1)(a) or (b), the judge or provincial court judge shall give appropriate directions in the order with respect to the manner in which the prisoner is
+(5) If the appearance of a prisoner is required for the purposes of subsection (1), the judge or provincial court judge shall give appropriate directions in the order with respect to the manner in which the prisoner is
 
 - (a) to be kept in custody, if he is ordered to stand trial; or
 
@@ -27447,6 +29155,7 @@ Subject to subsection 525(4), a court, judge or justice before which or whom an 
 <summary>Historical Note</summary>
 
 - R.S., 1985, c. C-46, s. 527; R.S., 1985, c. 27 (1st Supp.), ss. 92, 101(E), 203; 1994, c. 44, s. 50; 1995, c. 22, s. 10; 1997, c. 18, s. 62; 2015, c. 3, s. 52(F)
+- 2026, c. 11, s. 31(E)
 
 </details>
 
@@ -27959,6 +29668,10 @@ Whether or not a hearing is held under section 536.4, the prosecutor and the acc
 
 - (k) [Repealed, 2022, c. 17, s. 35]
 
+**Considerations**
+
+(1.001) In deciding whether to adjourn an inquiry under paragraph (1)(a), the justice shall consider the interests of justice, including the interests of any victim of the offence in question if information related to the victim’s interests is readily available.
+
 **Power provided under paragraph (1)(i)**
 
 (1.01) For the purpose of paragraph (1)(i), the justice may, among other things, limit the scope of the preliminary inquiry to specific issues and limit the witnesses to be heard on these issues.
@@ -27983,6 +29696,7 @@ Whether or not a hearing is held under section 536.4, the prosecutor and the acc
 - R.S., 1985, c. C-46, s. 537; 1991, c. 43, s. 9; 1994, c. 44, s. 53; 1997, c. 18, s. 64; 2002, c. 13, s. 28; 2008, c. 18, s. 22
 - 2019, c. 25, s. 242
 - 2022, c. 17, s. 35
+- 2026, c. 19, s. 49
 
 </details>
 
@@ -28588,7 +30302,7 @@ In this Part,
   - (f) in the Province of Prince Edward Island, a judge of the Supreme Court,
   - (g) in the Province of Manitoba, the Chief Justice or a puisne judge of the Court of Queen’s Bench,
   - (h) in the Provinces of Saskatchewan and Alberta, a judge of the superior court of criminal jurisdiction of the province,
-  - (h.1) in the Province of Newfoundland and Labrador, a judge of the Trial Division of the Supreme Court,
+  - (h.1) in the Province of Newfoundland and Labrador, a judge of the Supreme Court,
   - (i) in Yukon and the Northwest Territories, a judge of the Supreme Court, and
   - (j) in Nunavut, a judge of the Nunavut Court of Justice. (**juge**)
 
@@ -28598,6 +30312,7 @@ In this Part,
 <summary>Historical Note</summary>
 
 - R.S., 1985, c. C-46, s. 552; R.S., 1985, c. 11 (1st Supp.), s. 2, c. 27 (1st Supp.), s. 103, c. 27 (2nd Supp.), s. 10, c. 40 (4th Supp.), s. 2; 1990, c. 16, s. 6, c. 17, s. 13; 1992, c. 51, s. 38; 1999, c. 3, s. 36; 2002, c. 7, s. 145; 2015, c. 3, s. 53
+- 2026, c. 11, s. 32
 
 </details>
 
@@ -28888,6 +30603,7 @@ The accused shall be put to their re-election in the following words or in words
 
 - R.S., 1985, c. C-46, s. 561; R.S., 1985, c. 27 (1st Supp.), s. 110; 2002, c. 13, s. 37
 - 2019, c. 25, s. 254
+- 2026, c. 11, s. 33(F)
 
 </details>
 
@@ -29182,12 +30898,17 @@ Even if an accused elects under section 536 or re-elects under section 561 or su
 
 ### 571 Adjournment
 
-A judge or provincial court judge acting under this Part may from time to time adjourn a trial until it is finally terminated.
+(1) A judge or provincial court judge acting under this Part may from time to time adjourn a trial until it is finally terminated.
+
+**Considerations**
+
+(2) In deciding whether to adjourn the trial, the judge or provincial court judge shall consider the interests of justice, including the interests of any victim of the offence in question if information related to the victim’s interests is readily available.
 
 <details>
 <summary>Historical Note</summary>
 
 - R.S., 1985, c. C-46, s. 571; R.S., 1985, c. 27 (1st Supp.), s. 203
+- 2026, c. 19, s. 50
 
 </details>
 
@@ -30758,6 +32479,10 @@ The judge may direct a juror who has been called under subsection 631(3) or (3.1
 
 (3) For the purpose of subsection (2), no formal adjournment of trial or entry thereof is required.
 
+**Considerations**
+
+(3.1) In deciding whether to adjourn the trial, the judge shall consider the interests of justice, including the interests of any victim of the offence in question if information related to the victim’s interests is readily available.
+
 **Questions reserved for decision**
 
 (4) A judge, in any case tried without a jury, may reserve final decision on any question raised at the trial, or any matter raised further to a pre-hearing conference, and the decision, when given, shall be deemed to have been given at the trial.
@@ -30770,6 +32495,7 @@ The judge may direct a juror who has been called under subsection 631(3) or (3.1
 <summary>Historical Note</summary>
 
 - R.S., 1985, c. C-46, s. 645; R.S., 1985, c. 27 (1st Supp.), s. 133; 1997, c. 18, s. 76; 2001, c. 32, s. 43
+- 2026, c. 19, s. 51
 
 </details>
 
@@ -31189,6 +32915,41 @@ A statement made by an accused under subsection 541(3) and purporting to be sign
 
 </details>
 
+### 657.4 Proof of absence of consent — identity information
+
+(1) In any proceedings in relation to an offence under section 402.2 or 403, an affidavit or a solemn declaration of a person whose identity information was used or was obtained or possessed with intent to be used to commit an indictable offence that includes fraud, deceit or falsehood as an element of the offence, containing the statements referred to in subsection (2), is admissible in evidence and, in the absence of evidence to the contrary, is evidence of the statements contained in the affidavit or solemn declaration without proof of the signature of the person appearing to have signed the affidavit or solemn declaration.
+
+**Statements to be made**
+
+(2) For the purposes of subsection (1), a person shall state in an affidavit or a solemn declaration
+
+- (a) that the person is the person whose identity information was used or intended to be used to commit the offence;
+
+- (b) the nature of the identity information that was used or intended to be used to commit the offence;
+
+- (c) that the person did not consent to the use of their identity information by the accused; and
+
+- (d) any facts within the personal knowledge of the person relied on to justify the statements referred to in paragraphs (b) and (c).
+
+**Notice of intention to produce affidavit or solemn declaration**
+
+(3) Unless the court orders otherwise, no affidavit or solemn declaration is to be received in evidence under subsection (1) unless the prosecutor has, before the trial or other proceeding, given to the accused a copy of the affidavit or solemn declaration and reasonable notice of their intention to produce it in evidence.
+
+**Attendance for examination**
+
+(4) Despite subsection (1), the court may require the person who appears to have signed an affidavit or solemn declaration referred to in that subsection to appear before it for examination or cross-examination in respect of the issue of proof of any of the statements contained in the affidavit or solemn declaration.
+
+**Definition of **identity information****
+
+(5) In this section, **identity information** has the same meaning as in section 402.1.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 52
+
+</details>
+
 ### Children and Young Persons
 
 ### 658 Testimony as to date of birth
@@ -31287,14 +33048,24 @@ Where the complete commission of an offence charged is not proved but the eviden
 
 (5) For greater certainty, when a count charges an offence under section 220, 221 or 236 arising out of the operation of a conveyance, and the evidence does not prove that offence but proves an offence under section 320.13, the accused may be convicted of an offence under that section.
 
+**Offence under subsection 263.1(1) charged**
+
+(5.1) For greater certainty, if a count charges an offence under subsection 263.1(1) and the evidence does not prove that offence but proves an included offence, the accused may be found guilty of the offence that is proved.
+
 **Conviction for break and enter with intent**
 
 (6) Where a count charges an offence under paragraph 98(1)(b) or 348(1)(b) and the evidence does not prove that offence but does prove an offence under, respectively, paragraph 98(1)(a) or 348(1)(a), the accused may be convicted of an offence under that latter paragraph.
+
+**Offence under subsection 320.1001(1) charged**
+
+(7) For greater certainty, if a count charges an offence under subsection 320.1001(1) and the evidence does not prove that offence but proves an included offence, the accused may be found guilty of the offence that is proved.
 
 <details>
 <summary>Historical Note</summary>
 
 - R.S., 1985, c. C-46, s. 662; R.S., 1985, c. 27 (1st Supp.), s. 134; 2000, c. 2, s. 3; 2008, c. 6, s. 38; 2018, c. 21, s. 20
+- 2026, c. 12, s. 5
+- 2026, c. 15, s. 10
 
 </details>
 
@@ -32356,9 +34127,41 @@ At a hearing held by a Review Board to make a disposition or review a dispositio
 
 (12) A party may not compel the attendance of witnesses, but may request the court or the chairperson of the Review Board to do so.
 
-**Video links**
+**Remote appearance**
 
-(13) If the accused so agrees, the court or the chairperson of the Review Board may permit the accused to appear by closed-circuit television or videoconference for any part of the hearing.
+(13) If the accused so agrees, the court or the chairperson of the Review Board may permit the accused to appear by videoconference for any part of the hearing.
+
+**Remote appearance — compelling circumstances**
+
+(13.01) Despite subsection (13), the court or Review Board may order their appearance by audioconference or videoconference if the court or Review Board determines that compelling circumstances exist to do so.
+
+**Audioconference only**
+
+(13.02) The court or Review Board may allow the accused to appear by audioconference only if it is satisfied that
+
+- (a) videoconferencing is not readily available; and
+
+- (b) the appearance by audioconference would permit the court or Review Board to conduct the proceedings effectively despite not seeing the accused.
+
+**Factors**
+
+(13.03) When deciding whether to make an order under subsection (13.01), the court or Review Board must take into account the following factors:
+
+- (a) the accused’s right to a review of their disposition;
+
+- (b) the location and personal circumstances of the accused, including any potential adverse effects of an audioconference or videoconference on the accused’s mental condition;
+
+- (c) the suitability of the available technology and the location from where the parties will participate in the hearing;
+
+- (d) the accused’s opportunity to communicate privately with legal counsel, if they are represented, or to have access to legal advice during the hearing;
+
+- (e) the subject matter and the anticipated complexity of the hearing; and
+
+- (f) any other factor that the court or Review Board considers relevant.
+
+**Written reasons**
+
+(13.04) If the court or Review Board decides to make the order, it must provide reasons in writing.
 
 **Adjournment**
 
@@ -32399,6 +34202,7 @@ At a hearing held by a Review Board to make a disposition or review a dispositio
 
 - 1991, c. 43, s. 4; 1997, c. 18, s. 84; 1999, c. 25, s. 11(Preamble); 2005, c. 22, ss. 16, 42(F); 2014, c. 6, s. 7; 2015, c. 13, s. 22
 - 2019, c. 25, s. 277
+- 2026, c. 11, s. 34
 
 </details>
 
@@ -32481,6 +34285,41 @@ At a hearing held by a Review Board to make a disposition or review a dispositio
 
 - 2005, c. 22, ss. 17, 64
 - 2024, c. 23, s. 9
+
+</details>
+
+### 672.5011 Variation or revocation of order
+
+(1) The Review Board shall — on application of the person who is the subject of an order made under section 672.501 or of any other person, including a prosecutor, who is acting on their behalf, and without holding a hearing — vary or revoke the order, unless the Review Board is of the opinion that to do so may affect the privacy interests of any person who is the subject of any order prohibiting the publication in any document or the broadcasting or transmission in any way of information that could identify that person.
+
+**Obligation of prosecutor**
+
+(2) If the person who is the subject of an order requests that a prosecutor have it varied or revoked, the prosecutor shall, as soon as feasible, make an application on their behalf to vary or revoke the order.
+
+**Hearing**
+
+(3) If the Review Board is of the opinion that varying or revoking the order may affect the privacy interests of any person who is the subject of any order prohibiting the publication in any document or the broadcasting or transmission in any way of information that could identify that person, the Review Board shall hold a hearing to determine whether the order should be varied or revoked.
+
+**Factor**
+
+(4) For the purposes of determining whether the order should be varied, the Review Board shall consider whether it is possible to do so in a manner that protects the privacy interests of any other person who is the subject of any order prohibiting the publication in any document or the broadcasting or transmission in any way of information that could identify that person.
+
+**Notice**
+
+(5) The applicant is not required to provide notice of the application to the accused.
+
+**Submissions**
+
+(6) The accused shall not be permitted to make submissions in relation to the application.
+
+**Notice of change**
+
+(7) If the order is varied or revoked, the prosecutor shall notify the accused.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 53
 
 </details>
 
@@ -33143,9 +34982,9 @@ Where the application of a disposition or placement decision appealed from is su
 
 (1.3) For the purposes of subsection (1.2), **serious personal injury offence** means
 
-- (a) an indictable offence involving
-  - (i) the use or attempted use of violence against another person, or
-  - (ii) conduct endangering or likely to endanger the life or safety of another person or inflicting or likely to inflict severe psychological damage upon another person; or
+- (a) an indictable offence involving any of the following in respect of another person, including the accused’s intimate partner, a member of the intimate partner’s family and a member of the accused’s family:
+  - (i) the use or attempted use of violence against the other person, or
+  - (ii) conduct endangering or likely to endanger the life or safety of — or conduct inflicting or likely to inflict severe psychological damage on — the other person; or
 
 - (b) an indictable offence referred to in section 151, 152, 153, 153.1, 155, 160, 170, 171, 172, 271, 272 or 273 or an attempt to commit such an offence.
 
@@ -33181,6 +35020,7 @@ Where the application of a disposition or placement decision appealed from is su
 <summary>Historical Note</summary>
 
 - 1991, c. 43, s. 4; 2005, c. 22, ss. 27, 42(F); 2014, c. 6, s. 15
+- 2026, c. 19, s. 54
 
 </details>
 
@@ -33556,7 +35396,7 @@ In this Part,
 
 **sentence** includes
   - (a) a declaration made under subsection 199(3),
-  - (b) an order made under subsection 109(1) or 110(1), section 161, subsection 164.2(1) or 194(1), section 320.24 or 462.37, subsection 491.1(2), 730(1) or 737(2.1) or (3) or section 738, 739, 742.1, 742.3, 743.6, 745.4 or 745.5,
+  - (b) an order made under subsection 109(1) or 110(1), section 161, subsection 164.2(1) or 194(1), section 320.24 or 462.37, subsection 491.1(2), 730(1) or 737(2.1) or (3) or section 738, 739, 742.1, 742.3, 743.6, 745.4, 745.5 or 745.52,
   - (c) a disposition made under section 731 or 732 or subsection 732.2(3) or (5), 742.4(3) or 742.6(9),
   - (d) an order made under subsection 16(1) of the *Controlled Drugs and Substances Act*, and
   - (e) an order made under subsection 94(1) of the *Cannabis Act*; (**sentence**, **peine** ou **condamnation**)
@@ -33569,6 +35409,7 @@ In this Part,
 - R.S., 1985, c. C-46, s. 673; R.S., 1985, c. 27 (1st Supp.), ss. 138, 203, c. 23 (4th Supp.), s. 4, c. 42 (4th Supp.), s. 4; 1992, c. 1, s. 58; 1993, c. 45, s. 10; 1995, c. 22, s. 5, c. 39, ss. 155, 190; 1996, c. 19, s. 74; 1999, c. 5, ss. 25, 51, c. 25, ss. 13, 31(Preamble); 2002, c. 13, s. 63; 2005, c. 22, ss. 38, 45; 2006, c. 14, s. 6; 2013, c. 11, s. 2; 2018, c. 16, s. 220, c. 21, s. 21
 - 2019, c. 25, s. 278
 - 2022, c. 17, s. 41
+- 2026, c. 12, s. 6
 
 </details>
 
@@ -33608,15 +35449,15 @@ No proceedings other than those authorized by this Part and Part XXVI shall be t
 
 **Appeal against absolute term in excess of 10 years**
 
-(2) A person who has been convicted of second degree murder and sentenced to imprisonment for life without eligibility for parole for a specified number of years in excess of ten may appeal to the court of appeal against the number of years in excess of ten of his imprisonment without eligibility for parole.
+(2) A person who has been convicted of second degree murder, or of manslaughter in the circumstances set out in any of paragraphs 236(2)(a) to (d), and sentenced to imprisonment for life without eligibility for parole for a specified number of years in excess of 10 may appeal to the court of appeal against the number of years in excess of 10 of their imprisonment without eligibility for parole.
 
 **Appeal against section 743.6 order**
 
 (2.1) A person against whom an order under section 743.6 has been made may appeal to the court of appeal against the order.
 
-**Persons under eighteen**
+**Persons under 18**
 
-(2.2) A person who was under the age of eighteen at the time of the commission of the offence for which the person was convicted of first degree murder or second degree murder and sentenced to imprisonment for life without eligibility for parole until the person has served the period specified by the judge presiding at the trial may appeal to the court of appeal against the number of years in excess of the minimum number of years of imprisonment without eligibility for parole that are required to be served in respect of that person’s case.
+(2.2) A person who was under the age of 18 at the time of the commission of the offence for which the person was convicted of first degree murder, second degree murder or manslaughter in the circumstances set out in any of paragraphs 236(2)(a) to (d) and was sentenced to imprisonment for life without eligibility for parole until the person has served the period specified by the judge presiding at the trial may appeal to the court of appeal against the number of years in excess of the minimum number of years of imprisonment without eligibility for parole that are required to be served in respect of that person’s case.
 
 **Appeal against s. 745.51(1) order**
 
@@ -33634,6 +35475,8 @@ No proceedings other than those authorized by this Part and Part XXVI shall be t
 <summary>Historical Note</summary>
 
 - R.S., 1985, c. C-46, s. 675; 1991, c. 43, s. 9; 1995, c. 42, s. 73; 1997, c. 18, s. 92; 1999, c. 31, s. 68; 2002, c. 13, s. 64; 2011, c. 5, s. 2
+- 2026, c. 12, s. 7
+- 2026, c. 19, s. 56
 
 </details>
 
@@ -33669,7 +35512,7 @@ No proceedings other than those authorized by this Part and Part XXVI shall be t
 
 **Appeal against ineligible parole period**
 
-(4) The Attorney General or counsel instructed by him for the purpose may appeal to the court of appeal in respect of a conviction for second degree murder, against the number of years of imprisonment without eligibility for parole, being less than twenty-five, that has been imposed as a result of that conviction.
+(4) The Attorney General or counsel instructed by the Attorney General for the purpose may appeal to the court of appeal in respect of a conviction for second degree murder or manslaughter in the circumstances set out in any of paragraphs 236(2)(a) to (d), against the number of years of imprisonment without eligibility for parole, being less than 25, that has been imposed as a result of that conviction.
 
 **Appeal against decision not to make section 743.6 order**
 
@@ -33683,6 +35526,8 @@ No proceedings other than those authorized by this Part and Part XXVI shall be t
 <summary>Historical Note</summary>
 
 - R.S., 1985, c. C-46, s. 676; R.S., 1985, c. 27 (1st Supp.), s. 139, c. 1 (4th Supp.), s. 18(F); 1991, c. 43, s. 9; 1995, c. 22, s. 10, c. 42, s. 74; 1997, c. 18, s. 93; 2002, c. 13, s. 65; 2008, c. 18, s. 28; 2011, c. 5, s. 3
+- 2026, c. 12, s. 8
+- 2026, c. 19, s. 57
 
 </details>
 
@@ -33810,7 +35655,7 @@ Where a respondent cannot be found after reasonable efforts have been made to se
 
 ### 680 Review by court of appeal
 
-(1) A decision made by a judge under section 522, a decision made under subsections 524(3) to (5) with respect to an accused referred to in paragraph 524(1)(a) or a decision made by a judge of the court of appeal under section 320.25 or 679 may, on the direction of the chief justice or acting chief justice of the court of appeal, be reviewed by that court and that court may, if it does not confirm the decision,
+(1) A decision made by a judge under section 522, a decision made under subsections 524(3) to (5), (6.1) or (6.2) with respect to an accused referred to in paragraph 524(1)(a) or a decision made by a judge of the court of appeal under section 320.25 or 679 may, on the direction of the chief justice or acting chief justice of the court of appeal, be reviewed by that court and that court may, if it does not confirm the decision,
 
 - (a) vary the decision; or
 
@@ -33831,6 +35676,7 @@ Where a respondent cannot be found after reasonable efforts have been made to se
 - 2019, c. 25, s. 280
 - 2019, c. 25, s. 402
 - 2022, c. 17, s. 42
+- 2026, c. 11, s. 34.1
 
 </details>
 
@@ -34868,7 +36714,7 @@ a court, justice or provincial court judge having power to issue a subpoena to r
 
 **Sexual offences**
 
-(5.1) Despite anything in subsections (1) to (5), in the case of an offence referred to in subsection 278.2(1), a subpoena requiring a witness to bring to the court a record, the production of which is governed by sections 278.1 to 278.91, must be issued by a judge and signed by the judge or the clerk of the court.
+(5.1) Despite anything in subsections (1) to (5), in the case of an offence referred to in section 278.11, a subpoena requiring a witness to bring to the court a record or a therapeutic record the production of which is governed by sections 278.1 to 278.19 must be issued by a judge and signed by the judge or the clerk of the court.
 
 **Form of subpoena**
 
@@ -34876,13 +36722,14 @@ a court, justice or provincial court judge having power to issue a subpoena to r
 
 **Form of subpoena in sexual offences**
 
-(7) In the case of an offence referred to in subsection 278.2(1), a subpoena requiring a witness to bring anything to the court shall be in Form 16.1.
+(7) In the case of an offence referred to in section 278.11, a subpoena requiring a witness to bring anything to the court shall be in Form 16.1.
 
 <details>
 <summary>Historical Note</summary>
 
 - R.S., 1985, c. C-46, s. 699; R.S., 1985, c. 27 (1st Supp.), s. 203; 1994, c. 44, s. 69; 1997, c. 30, s. 2; 1999, c. 5, s. 28
 - 2019, c. 25, s. 284
+- 2026, c. 19, s. 58
 
 </details>
 
@@ -35041,11 +36888,67 @@ Where any summons, notice or other process is required to be or may be served on
 
 (3) A warrant that is issued by a justice or provincial court judge pursuant to subsection (1) or (2) may be executed anywhere in Canada.
 
+**Witness — warrant endorsement**
+
+(4) A court, judge, justice or provincial court judge that issues a warrant under this section may, by making an endorsement on the warrant in Form 29.1, authorize the release of the person referred to in the warrant, on an undertaking with conditions.
+
+**Conditions — undertaking**
+
+(5) The court, judge, justice or provincial court judge that endorses the warrant must include any conditions of the undertaking that the court, judge, justice or provincial court judge considers necessary to ensure that the person will appear and give evidence in the proceeding.
+
+**Apply to vary undertaking**
+
+(6) The person referred to in subsections (1) or (2) may apply to the court, judge, justice or provincial court judge to vary the undertaking in respect of which they have been released.
+
+**Deeming**
+
+(7) An undertaking that is varied under subsection (6) is deemed to be an undertaking given under section 705.1.
+
 <details>
 <summary>Historical Note</summary>
 
 - R.S., 1985, c. C-46, s. 705; R.S., 1985, c. 27 (1st Supp.), s. 203
 - 2019, c. 25, s. 286
+- 2026, c. 11, s. 35
+
+</details>
+
+### 705.1 Release — undertaking
+
+(1) If a person has been arrested by a peace officer under a warrant issued under subsection 705(1) or (2) and the warrant has been endorsed under subsection 705(4), a peace officer may release the person if they give an undertaking in Form 10.1.
+
+**Information required**
+
+(2) The undertaking must set out
+
+- (a) the name, date of birth and contact information of the person; and
+
+- (b) information about the proceeding in which the person was served a subpoena or bound by a recognizance, to attend to give evidence.
+
+**Mandatory conditions**
+
+(3) The undertaking must include a condition that the person attend court at the time and place stated in the undertaking and to attend afterwards as required by the court.
+
+**Other conditions**
+
+(4) The undertaking must include any condition that is imposed by the court, judge, justice or provincial court judge under subsection 705(5) and set out in the endorsement made in Form 29.1.
+
+**Signature — witness**
+
+(5) The person referred to in subsection 705(1) or (2) shall be requested to sign in duplicate their undertaking and, whether or not they comply with that request, one of the duplicates shall be given to them.
+
+**Lack of signature — refusal or failure**
+
+(6) If the person fails or refuses to sign, the lack of the person’s signature does not invalidate the undertaking.
+
+**Conditions in effect**
+
+(7) The conditions with respect to the undertaking remain in effect until they are cancelled or changed or until the person appears and remains in attendance at the proceeding as required by the mandatory condition.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 11, s. 36
 
 </details>
 
@@ -35087,7 +36990,7 @@ If a person is brought before a court, judge, provincial court judge or justice 
 
 **Punishment**
 
-(2) A court, judge, justice or provincial court judge may deal summarily with a person who is guilty of contempt of court under this section and that person is liable to a fine not exceeding one hundred dollars or to imprisonment for a term not exceeding ninety days or to both, and may be ordered to pay the costs that are incident to the service of any process under this Part and to his detention, if any.
+(2) A court, judge, justice or provincial court judge may deal summarily with a person who is guilty of contempt of court under this section and that person is liable to a fine not exceeding $5,000 or to imprisonment for a term not exceeding two years less a day, or to both, and may be ordered to pay the costs that are incident to the service of any process under this Part and to that person’s detention, if any.
 
 **Form**
 
@@ -35098,6 +37001,7 @@ If a person is brought before a court, judge, provincial court judge or justice 
 
 - R.S., 1985, c. C-46, s. 708; R.S., 1985, c. 27 (1st Supp.), s. 203
 - 2019, c. 25, s. 289(F)
+- 2026, c. 11, s. 37
 
 </details>
 
@@ -36183,6 +38087,369 @@ On application by the prosecutor, the court must, by order, approve any modifica
 
 </details>
 
+## Alternative Measures and Restorative Justice Processes
+
+### Definitions
+
+### 715.44 Definitions
+
+The following definitions apply in this Part.
+
+**alternative measures** means measures other than judicial proceedings under this Act that are applicable in respect of a person who is 18 years of age or older and is alleged to have committed an offence. (**mesures de rechange**)
+
+**restorative justice**, in respect of the criminal justice system, means an approach to justice that seeks to repair the harm caused by an offence to individuals and their relationships. (**justice réparatrice**)
+
+**restorative justice process** means a process that provides an opportunity for a person alleged to have committed an offence, an offender, a victim or members of a community, as the case may be, to communicate, directly or indirectly, about the causes, circumstances and impacts of an offence or alleged offence in order to seek a resolution to repair the harm caused. (**processus de justice réparatrice**)
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 59
+
+</details>
+
+### Purpose and Principles
+
+### 715.45 Purpose
+
+The purpose of this Part is to contribute to the respect for the law and the maintenance of a just, peaceful and safe society, including by
+
+- (a) holding a person alleged to have committed an offence or an offender accountable in respect of the offence or alleged offence;
+
+- (b) promoting a sense of responsibility for the offence or alleged offence and acknowledging the harm caused to the victim and the community;
+
+- (c) repairing the harm caused to the victim and the community;
+
+- (d) promoting the rehabilitation and reintegration of the person alleged to have committed an offence or the offender; and
+
+- (e) preventing further harm and involvement in the criminal justice system.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 59
+
+</details>
+
+### 715.46 Principles
+
+The following principles apply to this Part:
+
+- (a) judicial resources are more appropriately used in relation to offences that pose a risk to the safety of the public;
+
+- (b) measures that are taken under this Part allow for effective and timely intervention focused on addressing the circumstances underlying the offence or alleged offence;
+
+- (c) crime has a harmful impact on victims and on society and measures that are taken under this Part should take into consideration their interests; and
+
+- (d) measures that are taken under this Part take into account the personal circumstances and characteristics of the person alleged to have committed the offence or of the offender and of the victim, as the case may be, with particular attention to the needs of Aboriginal persons and Black persons.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 59
+
+</details>
+
+### Warnings and Referrals
+
+### 715.47 Warnings and referrals — police
+
+(1) A police officer must, if it is appropriate in the circumstances and does not pose a risk to the safety of the public, while taking into account the interests of the victim, of society and of the person alleged to have committed an offence and having regard to the purpose and principles set out in sections 715.45 and 715.46, consider, instead of proceeding with the laying of an information against the person alleged to have committed the offence,
+
+- (a) taking no further action;
+
+- (b) issuing a warning to the person; or
+
+- (c) with the consent of the person, referring them to a program or to an agency or another service provider in the community that may assist them or, if authorized to do so, to an alternative measure.
+
+**Validity of charges**
+
+(2) The failure of a police officer to consider the options set out in subsection (1) does not invalidate any subsequent charges against the person for the offence.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 59
+
+</details>
+
+### 715.48 Warnings and referrals — prosecutor
+
+(1) A prosecutor must, if it is appropriate in the circumstances and does not pose a risk to the safety of the public, while taking into account the interests of the victim, of society and of the person alleged to have committed an offence and having regard to the purpose and principles set out in sections 715.45 and 715.46, consider, before commencing or continuing judicial proceedings against the person alleged to have committed the offence,
+
+- (a) issuing a warning to the person; or
+
+- (b) with the consent of the person, referring them to a program or to an agency or another service provider in the community that may assist them or to an alternative measure.
+
+**Validity of proceedings**
+
+(2) The failure of a prosecutor to consider the options set out in subsection (1) does not invalidate any proceedings against the person for the offence.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 59
+
+</details>
+
+### Alternative Measures
+
+#### Conditions for Use
+
+### 715.49 Conditions
+
+Alternative measures may be used in respect of a person alleged to have committed an offence if the following conditions are met:
+
+- (a) the alternative measures are part of a program of alternative measures authorized by the Attorney General or the Attorney General’s delegate or authorized by a person, or a person within a class of persons, designated by the lieutenant governor in council of a province;
+
+- (b) the person who is considering whether to use the alternative measure is satisfied that it would be appropriate, having regard to the needs of the person alleged to have committed the offence and the interests of the victim and of society;
+
+- (c) the person alleged to have committed the offence, having been informed of the alternative measure, fully and freely consents to participate in it;
+
+- (d) the person alleged to have committed the offence has, before consenting to participate in the alternative measure, been advised of the right to be represented by counsel;
+
+- (e) the person alleged to have committed the offence accepts responsibility for the act or omission that forms the basis of the offence;
+
+- (f) in the opinion of the Attorney General or the Attorney General’s agent, there is sufficient evidence to proceed with the prosecution of the offence; and
+
+- (g) the prosecution of the offence is not in any way barred at law.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 59
+
+</details>
+
+#### Restrictions on Use
+
+### 715.5 Restrictions
+
+Alternative measures must not be used in respect of a person who
+
+- (a) denies participation or involvement in the commission of the offence; or
+
+- (b) expresses the wish to have any charge against them dealt with by the court.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 59
+
+</details>
+
+### 715.51 Admissions not admissible in evidence
+
+No admission, confession or statement accepting responsibility for a given act or omission made by a person alleged to have committed an offence as a condition of the person being dealt with by an alternative measure is admissible in evidence against that person in any civil or criminal proceedings.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 59
+
+</details>
+
+### 715.52 No bar to proceedings
+
+(1) The use of alternative measures in respect of a person alleged to have committed an offence is not a bar to proceedings against the person under this Act, but, in the case where a charge is laid against that person in respect of that offence,
+
+- (a) if the court is satisfied on a balance of probabilities that the person has totally complied with the terms and conditions of the alternative measures, the court must dismiss the charge; and
+
+- (b) if the court is satisfied on a balance of probabilities that the person has partially complied with the terms and conditions of the alternative measures, the court may dismiss the charge if, in the opinion of the court, the prosecution of the charge would be unfair, having regard to the circumstances and that person’s compliance with respect to the alternative measures.
+
+**Laying of information or other process**
+
+(2) Subject to subsection (1), nothing in this Part is to be construed as preventing any person from laying an information, obtaining the issue or confirmation of any process or proceeding with the prosecution of any offence, in accordance with the law.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 59
+
+</details>
+
+### Restorative Justice Processes
+
+#### Principles
+
+### 715.53 Principles
+
+The following additional principles apply to the use of restorative justice processes:
+
+- (a) restorative justice processes prioritize the acknowledgement and acceptance of responsibility for the harm caused to victims and communities and the repair of that harm by the person alleged to have committed an offence or the offender;
+
+- (b) they are voluntary and participants must fully and freely consent to participate and may freely withdraw from the restorative justice process at any time;
+
+- (c) they take into consideration the safety and security of all participants and seek to prevent further harm;
+
+- (d) they are based on courtesy, compassion and respect, including respect for the dignity of all participants;
+
+- (e) they foster and support the meaningful participation of those affected, including victims, persons alleged to have committed an offence and offenders and their communities;
+
+- (f) they enable participants to communicate openly and honestly and to have an active role in determining how to address their needs, as they perceive them; and
+
+- (g) they provide opportunities for understanding, healing and change and contribute to the restoration and recovery of victims and the rehabilitation and reintegration of persons alleged to have committed an offence or offenders.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 59
+
+</details>
+
+### 715.54 Application
+
+(1) A restorative justice process may be used at any stage of a criminal justice process, including as an alternative measure.
+
+**Restorative justice process — forms**
+
+(2) A restorative justice process may take various forms, including in the form of a mediation or dialogue between the victim and the person alleged to have committed an offence or the offender, a restorative conference or a sentencing circle.
+
+**For greater certainty**
+
+(3) For greater certainty, sections 715.49 to 715.52 apply when a restorative justice process is used as an alternative measure under this Part.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 59
+
+</details>
+
+#### Conferences
+
+### 715.55 Conference may be convened
+
+(1) A judge, justice or any person authorized under the rules and practices referred to in subsection (3) may, on request or on their own initiative, convene or cause to be convened a conference, in which a prosecutor, a person alleged to have committed an offence or an offender, and any other person who could assist with the objectives set out in subsection (2), participate.
+
+**Objective**
+
+(2) The objective of a conference is, among other things, to facilitate the use of alternative measures or restorative justice processes in respect of the person alleged to have committed the offence or the offender and to make recommendations, if appropriate, in respect of resolution options, treatment plans, counselling and health and social services.
+
+**Rules — establishment**
+
+(3) The Attorney General or any other minister designated by the lieutenant governor in council of a province may establish rules and practices for the convening and conducting of conferences, other than for conferences convened or caused to be convened by a judge or justice.
+
+**Rules to apply**
+
+(4) In provinces and territories where rules and practices are established under subsection (3), the conferences to which those rules and practices apply must be convened and conducted in accordance with those rules and practices.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 59
+
+</details>
+
+### Records
+
+### 715.56 Records — warnings or referrals
+
+Sections 715.57 to 715.6 apply only in respect of persons who have been issued a warning or a referral under section 715.47 or 715.48, regardless of the degree of their compliance with the terms and conditions of the alternative measures.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 59
+
+</details>
+
+### 715.57 Record keeping
+
+The police officer who issues a warning or makes a referral is to keep a record of the warning issued or referral made under section 715.47, including the identity of the person warned or referred.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 59
+
+</details>
+
+### 715.58 Police records
+
+(1) A record relating to any offence alleged to have been committed by a person, including the original or a copy of any fingerprints or photographs of the person, may be kept by any police force responsible for, or participating in, the investigation of the offence.
+
+**Disclosure by peace officer**
+
+(2) A peace officer may disclose to any person any information in a record kept under this section that is necessary to disclose in the conduct of the investigation of an offence.
+
+**Other disclosure**
+
+(3) A peace officer may disclose to an insurance company any information in a record kept under this section for the purpose of investigating any claim arising out of an offence committed or alleged to have been committed by the person to whom the record relates.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 59
+
+</details>
+
+### 715.59 Government records
+
+(1) A department or agency of any government in Canada may keep records containing information obtained by the department or agency
+
+- (a) for the purposes of an investigation of an offence alleged to have been committed by a person;
+
+- (b) for use in proceedings against a person under this Act; or
+
+- (c) as a result of the use of alternative measures to deal with a person.
+
+**Records kept — alternative measures**
+
+(2) Any person or organization may keep records containing information obtained by the person or organization as a result of the use of alternative measures to deal with a person alleged to have committed an offence.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 59
+
+</details>
+
+### 715.6 Disclosure of records
+
+(1) Any information contained in a record that is kept under any of sections 715.57 to 715.59 may be made available to
+
+- (a) any judge or court for any purpose relating to proceedings relating to offences committed or alleged to have been committed by the person to whom the record relates;
+
+- (b) any peace officer
+  - (i) for the purpose of investigating any offence that the person is suspected on reasonable grounds of having committed, or in respect of which the person has been arrested or charged, or
+  - (ii) for any purpose related to the administration of the case to which the record relates;
+
+- (c) any member of a department or agency of a government in Canada, or any agent of the department or agency, that is
+  - (i) engaged in the administration of alternative measures in respect of the person, or
+  - (ii) preparing a report in respect of the person as required under this Act; or
+
+- (d) any other person who is deemed, or any person within a class of persons that is deemed, by a judge of a court to have a valid interest in the record, to the extent directed by the judge, if the judge is satisfied that the disclosure is
+  - (i) desirable in the public interest for research or statistical purposes, or
+  - (ii) desirable in the interest of the proper administration of justice.
+
+**Access to information — alternative measures**
+
+(2) Information contained in the record, other than the identity of the person to whom the record relates, may be made available to any member of a department or agency of a government in Canada, or any agent of the department or agency, that is engaged in assessing and monitoring the use of alternative measures and assessing their effectiveness, including for research or statistical purposes.
+
+**Subsequent disclosure**
+
+(3) If a record is made available for inspection to any person under subparagraph (1)(d)(i), that person may subsequently disclose information contained in the record but may not disclose the information in any form that would reasonably be expected to identify the person to whom it relates.
+
+**Information and copies**
+
+(4) Any person to whom a record is authorized to be made available under this section may be given any information contained in the record and may be given a copy of any part of the record.
+
+**Evidence of warning or referral not admissible**
+
+(5) Evidence that an individual has received a warning or referral, evidence that a police officer has taken no further action in respect of an offence and evidence of the offence are inadmissible for the purpose of proving prior offending behaviour in any proceedings before a court in respect of the individual.
+
+**Record keeping — period**
+
+(6) A record kept under any of sections 715.57 to 715.59 may not be introduced into evidence, except for the purposes set out in paragraph 721(3)(c), more than two years after the end of the period during which the alternative measure was applied.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 59
+
+</details>
+
 ## Sentencing
 
 ### Interpretation
@@ -36193,7 +38460,7 @@ In this Part,
 
 **accused** includes a defendant; (**accusé**)
 
-**alternative measures** means measures other than judicial proceedings under this Act used to deal with a person who is eighteen years of age or over and alleged to have committed an offence; (**mesures de rechange**)
+**alternative measures**[Repealed, 2026, c. 19, s. 60]
 
 **court** means
   - (a) a superior court of criminal jurisdiction,
@@ -36207,151 +38474,29 @@ In this Part,
 <summary>Historical Note</summary>
 
 - R.S., 1985, c. C-46, s. 716; R.S., 1985, c. 27 (1st Supp.), s. 154; 1995, c. 22, s. 6; 1999, c. 5, s. 29(E)
+- 2026, c. 19, s. 60
 
 </details>
 
-### Alternative Measures
+### 717
 
-### 717 When alternative measures may be used
+[Repealed, 2026, c. 19, s. 61]
 
-(1) Alternative measures may be used to deal with a person alleged to have committed an offence only if it is not inconsistent with the protection of society and the following conditions are met:
+### 717.1
 
-- (a) the measures are part of a program of alternative measures authorized by the Attorney General or the Attorney General’s delegate or authorized by a person, or a person within a class of persons, designated by the lieutenant governor in council of a province;
+[Repealed, 2026, c. 19, s. 61]
 
-- (b) the person who is considering whether to use the measures is satisfied that they would be appropriate, having regard to the needs of the person alleged to have committed the offence and the interests of society and of the victim;
+### 717.2
 
-- (c) the person, having been informed of the alternative measures, fully and freely consents to participate therein;
+[Repealed, 2026, c. 19, s. 61]
 
-- (d) the person has, before consenting to participate in the alternative measures, been advised of the right to be represented by counsel;
+### 717.3
 
-- (e) the person accepts responsibility for the act or omission that forms the basis of the offence that the person is alleged to have committed;
+[Repealed, 2026, c. 19, s. 61]
 
-- (f) there is, in the opinion of the Attorney General or the Attorney General’s agent, sufficient evidence to proceed with the prosecution of the offence; and
+### 717.4
 
-- (g) the prosecution of the offence is not in any way barred at law.
-
-**Restriction on use**
-
-(2) Alternative measures shall not be used to deal with a person alleged to have committed an offence if the person
-
-- (a) denies participation or involvement in the commission of the offence; or
-
-- (b) expresses the wish to have any charge against the person dealt with by the court.
-
-**Admissions not admissible in evidence**
-
-(3) No admission, confession or statement accepting responsibility for a given act or omission made by a person alleged to have committed an offence as a condition of the person being dealt with by alternative measures is admissible in evidence against that person in any civil or criminal proceedings.
-
-**No bar to proceedings**
-
-(4) The use of alternative measures in respect of a person alleged to have committed an offence is not a bar to proceedings against the person under this Act, but, if a charge is laid against that person in respect of that offence,
-
-- (a) where the court is satisfied on a balance of probabilities that the person has totally complied with the terms and conditions of the alternative measures, the court shall dismiss the charge; and
-
-- (b) where the court is satisfied on a balance of probabilities that the person has partially complied with the terms and conditions of the alternative measures, the court may dismiss the charge if, in the opinion of the court, the prosecution of the charge would be unfair, having regard to the circumstances and that person’s performance with respect to the alternative measures.
-
-**Laying of information, etc.**
-
-(5) Subject to subsection (4), nothing in this section shall be construed as preventing any person from laying an information, obtaining the issue or confirmation of any process, or proceeding with the prosecution of any offence, in accordance with law.
-
-<details>
-<summary>Historical Note</summary>
-
-- R.S., 1985, c. C-46, s. 717; 1995, c. 22, s. 6
-
-</details>
-
-### 717.1 Records of persons dealt with
-
-Sections 717.2 to 717.4 apply only in respect of persons who have been dealt with by alternative measures, regardless of the degree of their compliance with the terms and conditions of the alternative measures.
-
-<details>
-<summary>Historical Note</summary>
-
-- 1995, c. 22, s. 6
-
-</details>
-
-### 717.2 Police records
-
-(1) A record relating to any offence alleged to have been committed by a person, including the original or a copy of any fingerprints or photographs of the person, may be kept by any police force responsible for, or participating in, the investigation of the offence.
-
-**Disclosure by peace officer**
-
-(2) A peace officer may disclose to any person any information in a record kept pursuant to this section that it is necessary to disclose in the conduct of the investigation of an offence.
-
-**Idem**
-
-(3) A peace officer may disclose to an insurance company any information in a record kept pursuant to this section for the purpose of investigating any claim arising out of an offence committed or alleged to have been committed by the person to whom the record relates.
-
-<details>
-<summary>Historical Note</summary>
-
-- 1995, c. 22, s. 6
-
-</details>
-
-### 717.3 Government records
-
-(1) A department or agency of any government in Canada may keep records containing information obtained by the department or agency
-
-- (a) for the purposes of an investigation of an offence alleged to have been committed by a person;
-
-- (b) for use in proceedings against a person under this Act; or
-
-- (c) as a result of the use of alternative measures to deal with a person.
-
-**Private records**
-
-(2) Any person or organization may keep records containing information obtained by the person or organization as a result of the use of alternative measures to deal with a person alleged to have committed an offence.
-
-<details>
-<summary>Historical Note</summary>
-
-- 1995, c. 22, s. 6
-
-</details>
-
-### 717.4 Disclosure of records
-
-(1) Any record that is kept pursuant to section 717.2 or 717.3 may be made available to
-
-- (a) any judge or court for any purpose relating to proceedings relating to offences committed or alleged to have been committed by the person to whom the record relates;
-
-- (b) any peace officer
-  - (i) for the purpose of investigating any offence that the person is suspected on reasonable grounds of having committed, or in respect of which the person has been arrested or charged, or
-  - (ii) for any purpose related to the administration of the case to which the record relates;
-
-- (c) any member of a department or agency of a government in Canada, or any agent thereof, that is
-  - (i) engaged in the administration of alternative measures in respect of the person, or
-  - (ii) preparing a report in respect of the person pursuant to this Act; or
-
-- (d) any other person who is deemed, or any person within a class of persons that is deemed, by a judge of a court to have a valid interest in the record, to the extent directed by the judge, if the judge is satisfied that the disclosure is
-  - (i) desirable in the public interest for research or statistical purposes, or
-  - (ii) desirable in the interest of the proper administration of justice.
-
-**Subsequent disclosure**
-
-(2) Where a record is made available for inspection to any person under subparagraph (1)(d)(i), that person may subsequently disclose information contained in the record, but may not disclose the information in any form that would reasonably be expected to identify the person to whom it relates.
-
-**Information, copies**
-
-(3) Any person to whom a record is authorized to be made available under this section may be given any information contained in the record and may be given a copy of any part of the record.
-
-**Evidence**
-
-(4) Nothing in this section authorizes the introduction into evidence of any part of a record that would not otherwise be admissible in evidence.
-
-**Idem**
-
-(5) A record kept pursuant to section 717.2 or 717.3 may not be introduced into evidence, except for the purposes set out in paragraph 721(3)(c), more than two years after the end of the period for which the person agreed to participate in the alternative measures.
-
-<details>
-<summary>Historical Note</summary>
-
-- 1995, c. 22, s. 6
-
-</details>
+[Repealed, 2026, c. 19, s. 61]
 
 ### Purpose and Principles of Sentencing
 
@@ -36422,6 +38567,39 @@ When a court imposes a sentence for an offence that involved the abuse of a pers
 
 </details>
 
+### 718.05 Objectives — offence of motor vehicle theft when violence used
+
+If a court imposes a sentence for a second or subsequent offence under subsection 333.1(3), it shall give primary consideration to the objectives of denunciation and deterrence of the conduct that forms the basis of the offence.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 11, s. 38
+
+</details>
+
+### 718.06 Objectives — offence of breaking and entering
+
+If a court imposes a sentence for a second or subsequent offence under section 348, it shall give primary consideration to the objectives of denunciation and deterrence of the conduct that forms the basis of the offence.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 11, s. 38
+
+</details>
+
+### 718.07 Objectives — offence for the benefit of a criminal organization
+
+If a court imposes a sentence for an offence that is committed for the benefit of, at the direction of or in association with a criminal organization, it shall give primary consideration to the objectives of denunciation and deterrence of the conduct that forms the basis of the offence.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 11, s. 38
+
+</details>
+
 ### 718.1 Fundamental principle
 
 A sentence must be proportionate to the gravity of the offence and the degree of responsibility of the offender.
@@ -36441,14 +38619,15 @@ A court that imposes a sentence shall also take into consideration the following
   - (i) evidence that the offence was motivated by bias, prejudice or hate based on race, national or ethnic origin, language, colour, religion, sex, age, mental or physical disability, sexual orientation, or gender identity or expression, or on any other similar factor,
   - (ii) evidence that the offender, in committing the offence, abused the offender’s intimate partner or a member of the victim or the offender’s family,
   - (ii.1) evidence that the offender, in committing the offence, abused a person under the age of eighteen years,
-  - (ii.2) evidence that the offender involved a person under the age of 18 years in the commission of the offence,
+  - (ii.2) evidence that the offender counselled or otherwise involved a person under the age of 18 years in the commission of the offence,
   - (iii) evidence that the offender, in committing the offence, abused a position of trust or authority in relation to the victim,
   - (iii.1) evidence that the offence had a significant impact on the victim, considering their age and other personal circumstances, including their health and financial situation,
-  - (iii.2) evidence that the offence was committed against a person who, in the performance of their duties and functions, was providing health services, including personal care services,
+  - (iii.2) evidence that the offence was committed against a person who, in the performance of their duties and functions, was providing health services, including personal care services, or was providing services as a first responder,
   - (iv) evidence that the offence was committed for the benefit of, at the direction of or in association with a criminal organization,
   - (v) evidence that the offence was a terrorism offence,
-  - (vi) evidence that the offence was committed while the offender was subject to a conditional sentence order made under section 742.1 or released on parole, statutory release or unescorted temporary absence under the *Corrections and Conditional Release Act*, and
-  - (vii) evidence that the commission of the offence had the effect of impeding another person from obtaining health services, including personal care services,
+  - (vi) evidence that the offence was committed while the offender was subject to a conditional sentence order made under section 742.1 or released on parole, statutory release or unescorted temporary absence under the *Corrections and Conditional Release Act*,
+  - (vii) evidence that the commission of the offence had the effect of impeding another person from obtaining health services, including personal care services, and
+  - (viii) evidence that the offence was committed with the use of violence, threats or attempts of violence against another person and that the offender has been convicted, within the previous five years, of one or more such offences,
   shall be deemed to be aggravating circumstances;
 
 - (b) a sentence should be similar to sentences imposed on similar offenders for similar offences committed in similar circumstances;
@@ -36466,6 +38645,8 @@ A court that imposes a sentence shall also take into consideration the following
 - 2019, c. 25, s. 293
 - 2021, c. 27, s. 5
 - 2024, c. 17, s. 374
+- 2026, c. 11, s. 39
+- 2026, c. 19, s. 62
 
 </details>
 
@@ -36535,8 +38716,9 @@ A court that imposes a sentence on an organization shall also take into consider
 
 - (b) that the terms of imprisonment that it imposes at the same time for more than one offence be served consecutively, including when
   - (i) the offences do not arise out of the same event or series of events,
-  - (ii) one of the offences was committed while the accused was on judicial interim release, including pending the determination of an appeal, or
-  - (iii) one of the offences was committed while the accused was fleeing from a peace officer.
+  - (ii) one of the offences was committed while the accused was on judicial interim release, including pending the determination of an appeal,
+  - (iii) one of the offences was committed while the accused was fleeing from a peace officer, or
+  - (iv) one of the offences was committed with the use of violence, threats or attempts of violence against another person and the accused has been convicted, within the previous five years, of one or more such offences.
 
 **Cumulative punishments — fines**
 
@@ -36560,23 +38742,42 @@ A court that imposes a sentence on an organization shall also take into consider
 
 - (b) that a sentence of imprisonment it imposes for a sexual offence committed against a child, other than an offence under section 163.1, be served consecutively to a sentence of imprisonment it imposes for a sexual offence committed against another child other than an offence under section 163.1.
 
-**Maximum penalty — intimate partner**
-
-(8) If an accused is convicted of an indictable offence in the commission of which violence was used, threatened or attempted against an intimate partner and the accused has been previously convicted of an offence in the commission of which violence was used, threatened or attempted against an intimate partner, the court may impose a term of imprisonment that is more than the maximum term of imprisonment provided for that offence but not more than
-
-- (a) five years, if the maximum term of imprisonment for the offence is two years or more but less than five years;
-
-- (b) 10 years, if the maximum term of imprisonment for the offence is five years or more but less than 10 years;
-
-- (c) 14 years, if the maximum term of imprisonment for the offence is 10 years or more but less than 14 years; or
-
-- (d) life, if the maximum term of imprisonment for the offence is 14 years or more and up to imprisonment for life.
+(8) [Repealed, 2026, c. 12, s. 9]
 
 <details>
 <summary>Historical Note</summary>
 
 - 1995, c. 22, s. 6; 1997, c. 18, s. 141; 2002, c. 1, s. 182; 2015, c. 23, s. 17
 - 2019, c. 25, s. 294
+- 2026, c. 11, s. 40
+- 2026, c. 12, s. 9
+
+</details>
+
+### 718.4 Shorter term of imprisonment than minimum punishment
+
+(1) When imposing a sentence for an offence that has a minimum punishment of a specified term of imprisonment, a court shall impose a shorter term of imprisonment than the specified term if, in the circumstances, the minimum punishment would amount to cruel and unusual punishment for that offender.
+
+**Exception — imprisonment for life**
+
+(2) Subsection (1) does not apply with respect to an offence for which the minimum punishment is imprisonment for life.
+
+**For greater certainty**
+
+(3) For greater certainty, subsection (1) does not affect the operation of section 320.23.
+
+**Reasons**
+
+(4) A court that imposes a shorter term of imprisonment under subsection (1) shall include in the record a statement of its reasons for doing so.
+
+**Minimum punishment**
+
+(5) For the purposes of this Part, the shorter term of imprisonment imposed under subsection (1) is a minimum term of imprisonment.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 63
 
 </details>
 
@@ -36635,12 +38836,17 @@ A court that imposes a sentence on an organization shall also take into consider
 
 **Court-supervised programs**
 
-(2) The court may, with the consent of the Attorney General and the offender and after considering the interests of justice and of any victim of the offence, delay sentencing to enable the offender to attend a treatment program approved by the province under the supervision of the court, such as an addiction treatment program or a domestic violence counselling program.
+(2) The court may, with the consent of the Attorney General and the offender and after considering the interests of justice and of any victim of the offence, delay sentencing to enable the offender to participate in, under the supervision of the court,
+
+- (a) a treatment program approved by the province, such as an addiction treatment program or a domestic violence counselling program; or
+
+- (b) a **restorative justice process**, as defined in section 715.44, approved by the province.
 
 <details>
 <summary>Historical Note</summary>
 
 - R.S., 1985, c. C-46, s. 720; 1995, c. 22, s. 6; 2008, c. 18, s. 35
+- 2026, c. 19, s. 64
 
 </details>
 
@@ -36660,7 +38866,7 @@ A court that imposes a sentence on an organization shall also take into consider
 
 - (b) subject to subsection 119(2) of the *Youth Criminal Justice Act*, the history of previous dispositions under the *Young Offenders Act*, chapter Y-1 of the Revised Statutes of Canada, 1985, the history of previous sentences under the *Youth Criminal Justice Act*, and of previous findings of guilt under this Act and any other Act of Parliament;
 
-- (c) the history of any alternative measures used to deal with the offender, and the offender’s response to those measures; and
+- (c) the history of any **alternative measure** or **restorative justice process**, as those terms are defined in section 715.44, that is used to deal with the offender, and the offender’s response to those measures; and
 
 - (d) any matter required, by any regulation made under subsection (2), to be included in the report.
 
@@ -36676,6 +38882,7 @@ A court that imposes a sentence on an organization shall also take into consider
 <summary>Historical Note</summary>
 
 - R.S., 1985, c. C-46, s. 721; R.S., 1985, c. 27 (1st Supp.), s. 203; 1995, c. 22, s. 6; 1999, c. 25, s. 16(Preamble); 2002, c. 1, s. 183; 2003, c. 21, s. 15
+- 2026, c. 19, s. 65
 
 </details>
 
@@ -36701,7 +38908,7 @@ A court that imposes a sentence on an organization shall also take into consider
 
 - (a) reading it;
 
-- (b) reading it in the presence and close proximity of any support person of the victim’s choice;
+- (b) reading it in the presence and close proximity of any support person of the victim’s choice or a support animal;
 
 - (c) reading it outside the court room or behind a screen or other device that would allow the victim not to see the offender; or
 
@@ -36717,7 +38924,7 @@ A court that imposes a sentence on an organization shall also take into consider
 
 **Conditions of exclusion**
 
-(7) The victim shall not present the statement outside the court room unless arrangements are made for the offender and the judge or justice to watch the presentation by means of closed-circuit television or otherwise and the offender is permitted to communicate with counsel while watching the presentation.
+(7) The victim shall not present the statement outside the court room unless arrangements are made for the offender and the judge or justice to watch the presentation by means of closed-circuit television or videoconference and the offender is permitted to communicate with counsel while watching the presentation.
 
 **Consideration of statement**
 
@@ -36731,6 +38938,7 @@ A court that imposes a sentence on an organization shall also take into consider
 <summary>Historical Note</summary>
 
 - R.S., 1985, c. C-46, s. 722; 1995, c. 22, s. 6; 1999, c. 25, s. 17(Preamble); 2000, c. 12, s. 95; 2015, c. 13, s. 25
+- 2026, c. 19, s. 66
 
 </details>
 
@@ -36749,6 +38957,14 @@ The clerk of the court shall provide a copy of a statement referred to in subsec
 
 (1) When determining the sentence to be imposed on an offender or determining whether the offender should be discharged under section 730 in respect of any offence, the court shall consider any statement made by an individual on a community’s behalf that was prepared in accordance with this section and filed with the court describing the harm or loss suffered by the community as the result of the commission of the offence and the impact of the offence on the community.
 
+**Inquiry by court**
+
+(1.1) As soon as feasible after a finding of guilt and in any event before imposing a sentence, the court shall inquire of the prosecutor whether reasonable steps have been taken to provide an opportunity for the preparation of a statement referred to in subsection (1).
+
+**Adjournment**
+
+(1.2) On application of the prosecutor or the community or on its own motion, the court may adjourn the proceedings to provide an opportunity for the preparation of a statement referred to in subsection (1) or to present evidence in accordance with subsection (6) if the court is satisfied that the adjournment would not interfere with the proper administration of justice.
+
 **Form**
 
 (2) The statement must be prepared in writing, using Form 34.3 in Part XXVIII, in accordance with the procedures established by a program designated for that purpose by the lieutenant governor in council of the province in which the court is exercising its jurisdiction.
@@ -36759,7 +38975,7 @@ The clerk of the court shall provide a copy of a statement referred to in subsec
 
 - (a) reading it;
 
-- (b) reading it in the presence and close proximity of any support person of the individual’s choice;
+- (b) reading it in the presence and close proximity of any support person of the individual’s choice or a support animal;
 
 - (c) reading it outside the court room or behind a screen or other device that would allow the individual not to see the offender; or
 
@@ -36767,16 +38983,21 @@ The clerk of the court shall provide a copy of a statement referred to in subsec
 
 **Conditions of exclusion**
 
-(4) The individual making the statement shall not present it outside the court room unless arrangements are made for the offender and the judge or justice to watch the presentation by means of closed-circuit television or otherwise and the offender is permitted to communicate with counsel while watching the presentation.
+(4) The individual making the statement shall not present it outside the court room unless arrangements are made for the offender and the judge or justice to watch the presentation by means of closed-circuit television or videoconference and the offender is permitted to communicate with counsel while watching the presentation.
 
 **Copy of statement**
 
 (5) The clerk of the court shall, as soon as feasible after a finding of guilt, provide a copy of the statement to the offender or counsel for the offender, and to the prosecutor.
 
+**Evidence concerning community admissible**
+
+(6) Whether or not a statement has been prepared and filed in accordance with this section, the court may consider any other evidence concerning the community for the purpose of determining the sentence to be imposed on the offender or whether the offender should be discharged under section 730.
+
 <details>
 <summary>Historical Note</summary>
 
 - 1999, c. 25, s. 18(Preamble); 2015, c. 13, s. 26
+- 2026, c. 19, s. 67
 
 </details>
 
@@ -36906,6 +39127,17 @@ In determining the sentence, a court shall consider any relevant information pla
 
 </details>
 
+### 726.11 Endorsement — offence under subsection 263.1(1)
+
+When an offender is found guilty of an offence under subsection 263.1(1), the court shall endorse, on the information or indictment, the included offence that has been proved by the evidence and, in the absence of evidence to the contrary, the endorsement is proof of that fact.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 12, s. 10
+
+</details>
+
 ### 726.2 Reasons for sentence
 
 When imposing a sentence, a court shall state the terms of the sentence imposed, and the reasons for it, and enter those terms and reasons into the record of the proceedings.
@@ -36914,6 +39146,29 @@ When imposing a sentence, a court shall state the terms of the sentence imposed,
 <summary>Historical Note</summary>
 
 - 1995, c. 22, s. 6
+
+</details>
+
+### 726.21 Endorsement — intimate partner violence
+
+If a court determines that an offender is guilty of an offence in the commission of which violence is used, threatened or attempted against the offender’s intimate partner, the court shall endorse that fact on the information or indictment and, in the absence of evidence to the contrary, the endorsement is proof of that fact.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 68
+
+</details>
+
+### 726.22 Endorsement — offence under subsection 320.1001(1)
+
+When an offender is found guilty of an offence under subsection 320.1001(1), the court shall endorse, on the information or indictment, as the case may be, the included offence that has been proved by the evidence and, in the absence of evidence to the contrary, the endorsement is proof of that fact.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 15, s. 11
+- 2026, c. 19, s. 201
 
 </details>
 
@@ -37017,6 +39272,43 @@ a certificate purporting to be signed by an analyst stating that the analyst has
 <summary>Historical Note</summary>
 
 - 2011, c. 7, s. 2; 2018, c. 21, s. 23
+
+</details>
+
+### Order Prohibiting Contact
+
+### 729.2 Order prohibiting contact
+
+(1) When an offender is convicted, or is discharged under section 730 on the conditions prescribed in a probation order, of an offence that is of a sexual nature or committed for a sexual purpose, an offence related to criminal harassment or trafficking in persons or an offence committed against their intimate partner, the court that imposes a sentence on the offender or directs the discharge may make an order prohibiting the offender from having any contact — including by communicating by any means — with any victim, witness or other person identified in the order except in accordance with any conditions specified in the order that the court considers necessary.
+
+**Duration of prohibition**
+
+(2) The prohibition may be for life or for any shorter duration that the court considers desirable.
+
+**Variation of order**
+
+(3) A court of competent jurisdiction may, on application of the person identified in the order or the prosecutor, require the offender to appear before it at any time and, after hearing the parties, the court may vary the order if, in its opinion, the variation is desirable because of changed circumstances after the conditions were prescribed.
+
+**Court of competent jurisdiction**
+
+(4) The application shall be made to
+
+- (a) if an order was made under subsection (1), the court that made the order or, if that court is for any reason unable to act, another court of equivalent jurisdiction in the same province; or
+
+- (b) if an order was made under subsection 203.73(1) of the *National Defence Act* and the Chief Military Judge does not have jurisdiction to receive the application under subsection 203.73(4) of that Act, a superior court of criminal jurisdiction.
+
+**Failure to comply with order**
+
+(5) Every person who fails, without lawful excuse, to comply with an order made under subsection (1) is
+
+- (a) guilty of an indictable offence and liable to imprisonment for a term not exceeding two years; or
+
+- (b) guilty of an offence punishable on summary conviction.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 69
 
 </details>
 
@@ -37543,14 +39835,36 @@ A court that makes an order under section 734.1, or a person designated either b
 
 If an offender is in default of payment of a fine,
 
-- (a) where the proceeds of the fine belong to Her Majesty in right of a province by virtue of subsection 734.4(1), the person responsible, by or under an Act of the legislature of the province, for issuing, renewing or suspending a licence, permit or other similar instrument in relation to the offender may refuse to issue or renew or may suspend the licence, permit or other instrument until the fine is paid in full, proof of which lies on the offender; or
+- (a) where the proceeds of the fine belong to Her Majesty in right of a province by virtue of subsection 734.4(1), the person responsible, by or under an Act of the legislature of the province, for issuing, renewing or suspending a licence, permit or other similar instrument in relation to the offender may refuse to issue or renew or may suspend the licence, permit or other instrument until the fine is paid in full, proof of which lies on the offender;
 
-- (b) where the proceeds of the fine belong to Her Majesty in right of Canada by virtue of subsection 734.4(2), the person responsible, by or under an Act of Parliament, for issuing or renewing a licence, permit or other similar instrument in relation to the offender may refuse to issue or renew or may suspend the licence, permit or other instrument until the fine is paid in full, proof of which lies on the offender.
+- (b) where the proceeds of the fine belong to Her Majesty in right of Canada by virtue of subsection 734.4(2), the person responsible, by or under an Act of Parliament, for issuing or renewing a licence, permit or other similar instrument in relation to the offender may refuse to issue or renew or may suspend the licence, permit or other instrument until the fine is paid in full, proof of which lies on the offender; or
+
+- (c) where the proceeds of the fine belong to His Majesty in right of Canada by virtue of subsection 734.4(2), the person responsible, by or under an Act of the legislature of a province, for issuing, renewing or suspending a licence, permit or other similar instrument in relation to the offender may refuse to issue or renew or may suspend the licence, permit or other instrument until the fine is paid in full, proof of which lies on the offender.
 
 <details>
 <summary>Historical Note</summary>
 
 - 1995, c. 22, s. 6; 1999, c. 5, s. 34
+- 2026, c. 11, s. 41
+
+</details>
+
+### 734.51 Compensation agreements
+
+(1) The Attorney General of Canada may enter into an agreement with the government of a province or with any provincial, municipal or local authority
+
+- (a) respecting the sharing with that province or authority of the amounts in respect of fines that are collected in respect of the prosecution of offences commenced under this Act or any other Act of Parliament, for the purpose of providing for compensation by Canada to that province or authority, in whole or in part, for the administration and enforcement of this Act or any other Act of Parliament; and
+
+- (b) despite subsections 17(1) and (4) of the *Financial Administration Act*, authorizing the government of the province or the authority to withhold amounts, in accordance with the terms and conditions of the agreement, from the fines referred to in paragraph (a) to be remitted to the Receiver General and deposited in the Consolidated Revenue Fund.
+
+**Appropriation by Parliament**
+
+(2) All or a portion of the amount of fines referred to in paragraph (1)(a) that are to be shared under an agreement are deemed to be appropriated by Parliament for that purpose.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 11, s. 42
 
 </details>
 
@@ -37820,7 +40134,7 @@ if the offender is admissible to such a program.
 
 - (b) in the case of bodily or psychological harm to any person as a result of the commission of the offence or the arrest or attempted arrest of the offender, by paying to the person an amount not exceeding all pecuniary damages incurred as a result of the harm, including loss of income or support, if the amount is readily ascertainable;
 
-- (c) in the case of bodily harm or threat of bodily harm to the offender’s intimate partner or child, or any other person, as a result of the commission of the offence or the arrest or attempted arrest of the offender, where the intimate partner, child or other person was a member of the offender’s household at the relevant time, by paying to the person in question, independently of any amount ordered to be paid under paragraphs (a) and (b), an amount not exceeding actual and reasonable expenses incurred by that person, as a result of moving out of the offender’s household, for temporary housing, food, child care and transportation, where the amount is readily ascertainable;
+- (c) in the case of bodily or psychological harm or threat of such harm to the offender’s intimate partner or child, or any other person, as a result of the commission of the offence or the arrest or attempted arrest of the offender, where the intimate partner, child or other person was a member of the offender’s household at the relevant time, by paying to the person in question, independently of any amount ordered to be paid under paragraphs (a) and (b), an amount of not more than the actual and reasonable expenses incurred by that person, as a result of moving out of the offender’s household, for temporary housing, food, child care and transportation, where the amount is readily ascertainable;
 
 - (d) in the case of an offence under section 402.2 or 403, by paying to a person who, as a result of the offence, incurs expenses to re-establish their identity, including expenses to replace their identity documents and to correct their credit history and credit rating, an amount that is not more than the amount of those expenses, to the extent that they are reasonable, if the amount is readily ascertainable; and
 
@@ -37835,6 +40149,7 @@ if the offender is admissible to such a program.
 
 - R.S., 1985, c. C-46, s. 738; 1995, c. 22, s. 6; 2000, c. 12, s. 95; 2005, c. 43, s. 7; 2009, c. 28, s. 11; 2014, c. 31, s. 24
 - 2019, c. 25, s. 302
+- 2026, c. 19, s. 70
 
 </details>
 
@@ -37920,6 +40235,17 @@ the court shall first make the order of restitution and shall then consider whet
 
 </details>
 
+### 740.1 Deemed restitution order
+
+If an order referred to in section 732.1 or 742.3 contains a requirement for payment and the order terminates before all required payments are made, the portion of the order that relates to that requirement is deemed to continue as a restitution order made under section 738 or 739, as the case may be. The restitution order remains in force until all the required payments are made.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 19, s. 71
+
+</details>
+
 ### 741 Enforcing restitution order
 
 (1) An offender who fails to pay all of the amount that is ordered to be paid under section 732.1, 738, 739 or 742.3 by the day specified in the order or who fails to make a periodic payment required under the order is in default of the order and the person to whom the amount, or the periodic payment, as the case may be, was to be made may, by filing the order, enter as a judgment any amount ordered to be paid that remains unpaid under the order in any civil court in Canada that has jurisdiction to enter a judgment for that amount, and that judgment is enforceable against the offender in the same manner as if it were a judgment rendered against the offender in that court in civil proceedings.
@@ -37986,8 +40312,16 @@ If a person is convicted of an offence and the court imposes a sentence of impri
 
 - (c) the offence is not an offence under any of the following provisions:
   - (i) section 239, for which a sentence is imposed under paragraph 239(1)(b) (attempt to commit murder),
-  - (ii) section 269.1 (torture), or
-  - (iii) section 318 (advocating genocide); and
+  - (ii) section 269.1 (torture),
+  - (ii.1) section 272 (sexual assault with a weapon, threats to a third party or causing bodily harm),
+  - (ii.2) section 273 (aggravated sexual assault), or
+  - (iii) section 318 (advocating genocide);
+
+- (c.1) the offence is not an offence, prosecuted by way of indictment, under any of the following provisions:
+  - (i) section 153.1 (sexual exploitation of person with disability), or
+  - (ii) section 271 (sexual assault);
+
+- (c.2) the offence is not an offence, prosecuted by way of indictment, of a sexual nature, or committed for a sexual purpose, that involves a victim under 18 years of age; and
 
 - (d) the offence is not a terrorism offence, or a criminal organization offence, prosecuted by way of indictment, for which the maximum term of imprisonment is 10 years or more.
 
@@ -38000,6 +40334,7 @@ If a person is convicted of an offence and the court imposes a sentence of impri
 
 - 1992, c. 11, s. 16; 1995, c. 19, s. 38, c. 22, s. 6; 1997, c. 18, s. 107.1; 2007, c. 12, s. 1; 2012, c. 1, s. 34
 - 2022, c. 15, s. 14
+- 2026, c. 11, s. 43
 
 </details>
 
@@ -38555,7 +40890,9 @@ Subject to section 745.1, the sentence to be pronounced against a person who is 
 
 - (b.1) in respect of a person who has been convicted of second degree murder where that person has previously been convicted of an offence under section 4 or 6 of the *Crimes Against Humanity and War Crimes Act* that had as its basis an intentional killing, whether or not it was planned and deliberate, that that person be sentenced to imprisonment for life without eligibility for parole until the person has served twenty-five years of the sentence;
 
-- (c) in respect of a person who has been convicted of second degree murder, that the person be sentenced to imprisonment for life without eligibility for parole until the person has served at least ten years of the sentence or such greater number of years, not being more than twenty-five years, as has been substituted therefor pursuant to section 745.4; and
+- (c) in respect of a person who has been convicted of second degree murder, that the person be sentenced to imprisonment for life without eligibility for parole until the person has served at least ten years of the sentence or such greater number of years, not being more than twenty-five years, as has been substituted therefor pursuant to section 745.4;
+
+- (c.1) in respect of a person who has been convicted of manslaughter in the circumstances set out in any of paragraphs 236(2)(a) to (d), that the person be sentenced to imprisonment for life without eligibility for parole until the person has served at least 10 years of the sentence or the greater number of years, not being more than 25 years, that has been substituted for that 10 years under paragraph 745.52(1)(a); and
 
 - (d) in respect of a person who has been convicted of any other offence, that the person be sentenced to imprisonment for life with normal eligibility for parole.
 
@@ -38563,6 +40900,9 @@ Subject to section 745.1, the sentence to be pronounced against a person who is 
 <summary>Historical Note</summary>
 
 - R.S., 1985, c. C-46, s. 745; R.S., 1985, c. 27 (2nd Supp.), s. 10; 1990, c. 17, s. 14; 1992, c. 51, s. 39; 1995, c. 22, s. 6; 2000, c. 24, s. 46
+- 2026, c. 12, s. 11
+- 2026, c. 12, s. 18
+- 2026, c. 19, s. 72
 
 </details>
 
@@ -38581,20 +40921,22 @@ Subject to section 745.1, the sentence to be pronounced against a person who is 
 
 </details>
 
-### 745.1 Persons under eighteen
+### 745.1 Persons under 18
 
-The sentence to be pronounced against a person who was under the age of eighteen at the time of the commission of the offence for which the person was convicted of first degree murder or second degree murder and who is to be sentenced to imprisonment for life shall be that the person be sentenced to imprisonment for life without eligibility for parole until the person has served
+The sentence to be pronounced against a person who was under the age of 18 at the time of the commission of the offence for which the person was convicted of first degree murder, second degree murder or manslaughter in the circumstances set out in any of paragraphs 236(2)(a) to (d) and who is to be sentenced to imprisonment for life shall be that the person be sentenced to imprisonment for life without eligibility for parole until the person has served
 
 - (a) such period between five and seven years of the sentence as is specified by the judge presiding at the trial, or if no period is specified by the judge presiding at the trial, five years, in the case of a person who was under the age of sixteen at the time of the commission of the offence;
 
 - (b) ten years, in the case of a person convicted of first degree murder who was sixteen or seventeen years of age at the time of the commission of the offence; and
 
-- (c) seven years, in the case of a person convicted of second degree murder who was sixteen or seventeen years of age at the time of the commission of the offence.
+- (c) seven years, in the case of a person who was convicted of second degree murder or of manslaughter in the circumstances set out in any of paragraphs 236(2)(a) to (d) and who was 16 or 17 years of age at the time of the commission of the offence.
 
 <details>
 <summary>Historical Note</summary>
 
 - 1995, c. 22, ss. 6, 21
+- 2026, c. 12, s. 12
+- 2026, c. 19, s. 73
 
 </details>
 
@@ -38676,6 +41018,27 @@ At the time of the sentencing under section 745.1 of an offender who is convicte
 
 </details>
 
+### 745.52 Manslaughter in certain circumstances
+
+(1) At the time of sentencing under paragraph 745(c.1) or 745.1(a) of an offender who is convicted of manslaughter in the circumstances set out in any of paragraphs 236(2)(a) to (d), the judge who presided at the trial of the offender — or, if that judge is unable to do so, any judge of the same court — may, by order and as the judge considers fit in the circumstances,
+
+- (a) substitute for 10 years a greater number of years, of up to 25, of imprisonment without eligibility for parole, in the case of a sentencing under paragraph 745(c.1); or
+
+- (b) decide the period of imprisonment the offender is to serve that is between five and seven years without eligibility for parole, in the case of a sentencing under paragraph 745.1(a).
+
+**Considerations**
+
+(2) For the purposes of subsection (1), the judge shall have regard to the character of the offender, the nature of the offence and the circumstances surrounding its commission and, in respect of a decision under paragraph (1)(b), the age of the offender.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 12, s. 13
+- 2026, c. 12, s. 18
+- 2026, c. 19, s. 74
+
+</details>
+
 ### 745.6 Application for judicial review
 
 (1) Subject to subsections (2) to (2.6), a person may apply, in writing, to the appropriate Chief Justice in the province in which their conviction took place for a reduction in the number of years of imprisonment without eligibility for parole if the person
@@ -38736,11 +41099,11 @@ At the time of the sentencing under section 745.1 of an offender who is convicte
 
 - (b) in relation to the Province of Quebec, the Chief Justice of the Superior Court;
 
-- (c) in relation to the Province of Newfoundland and Labrador, the Chief Justice of the Supreme Court, Trial Division;
+- (c) [Repealed, 2026, c. 11, s. 44]
 
 - (d) in relation to the Provinces of New Brunswick, Manitoba, Saskatchewan and Alberta, the Chief Justice of the Court of Queen’s Bench;
 
-- (e) in relation to the Provinces of Nova Scotia, British Columbia and Prince Edward Island, the Chief Justice of the Supreme Court; and
+- (e) in relation to the Provinces of Nova Scotia, British Columbia, Prince Edward Island and Newfoundland and Labrador, the Chief Justice of the Supreme Court; and
 
 - (f) in relation to Yukon, the Northwest Territories and Nunavut, the Chief Justice of the Court of Appeal.
 
@@ -38748,6 +41111,7 @@ At the time of the sentencing under section 745.1 of an offender who is convicte
 <summary>Historical Note</summary>
 
 - 1993, c. 28, s. 78; 1995, c. 22, s. 6; 1996, c. 34, s. 2; 1998, c. 15, s. 20; 2002, c. 7, s. 146; 2011, c. 2, s. 3; 2015, c. 3, s. 55
+- 2026, c. 11, s. 44
 
 </details>
 
@@ -38894,7 +41258,7 @@ At the time of the sentencing under section 745.1 of an offender who is convicte
 
 ### 746 Time spent in custody
 
-In calculating the period of imprisonment served for the purposes of section 745, 745.1, 745.4, 745.5 or 745.6, there shall be included any time spent in custody between
+In calculating the period of imprisonment served for the purposes of section 745, 745.1, 745.4, 745.5, 745.52 or 745.6, there shall be included any time spent in custody between
 
 - (a) in the case of a sentence of imprisonment for life after July 25, 1976, the day on which the person was arrested and taken into custody in respect of the offence for which that person was sentenced to imprisonment for life and the day the sentence was imposed; or
 
@@ -38904,6 +41268,7 @@ In calculating the period of imprisonment served for the purposes of section 745
 <summary>Historical Note</summary>
 
 - R.S., 1985, c. C-46, s. 746; 1995, c. 19, s. 41, c. 22, ss. 6, 24
+- 2026, c. 12, s. 14
 
 </details>
 
@@ -39125,7 +41490,7 @@ In this Part,
 **primary designated offence** means
   - (a) an offence under any of the following provisions:
     - (i) section 151 (sexual interference),
-    - (ii) section 152 (invitation to sexual touching),
+    - (ii) section 152 (invitation to sexual touching or exposure),
     - (iii) section 153 (sexual exploitation),
     - (iv) section 155 (incest),
     - (v) section 239 (attempt to commit murder),
@@ -39153,16 +41518,19 @@ In this Part,
   - (e) an attempt or conspiracy to commit an offence referred to in any of paragraphs (a) to (d); (**infraction primaire**)
 
 **serious personal injury offence** means
-  - (a) an indictable offence, other than high treason, treason, first degree murder or second degree murder, involving
-    - (i) the use or attempted use of violence against another person, or
-    - (ii) conduct endangering or likely to endanger the life or safety of another person or inflicting or likely to inflict severe psychological damage on another person,
-  - (b) an offence or attempt to commit an offence mentioned in section 271 (sexual assault), 272 (sexual assault with a weapon, threats to a third party or causing bodily harm) or 273 (aggravated sexual assault). (**sévices graves à la personne**)
+  - (a) an indictable offence, other than high treason, treason, first degree or second degree murder, for which the offender may be sentenced to imprisonment for 10 years or more and involving any of the following in respect of another person, including the offender’s intimate partner, a member of the intimate partner’s family and a member of the offender’s family:
+    - (i) the use or attempted use of violence against the other person, or
+    - (ii) conduct endangering or likely to endanger the life or safety of — or conduct inflicting or likely to inflict severe psychological damage on — the other person, or
+  - (b) an offence or attempt to commit an offence mentioned in section 151 (sexual interference), 152 (invitation to sexual touching or exposure), 153 (sexual exploitation), 153.1 (sexual exploitation of person with disability), 171.1 (making sexually explicit material available to child), 172.1 (luring a child), 172.2 (agreement or arrangement — sexual offence against child), 271 (sexual assault), 272 (sexual assault with a weapon, threats to a third party or causing bodily harm) or 273 (aggravated sexual assault). (**sévices graves à la personne**)
 
 <details>
 <summary>Historical Note</summary>
 
 - R.S., 1985, c. C-46, s. 752; 2008, c. 6, ss. 40, 61; 2010, c. 3, s. 8; 2012, c. 1, s. 35; 2014, c. 25, s. 29; 2018, c. 21, s. 25
 - 2024, c. 23, s. 10
+- 2026, c. 19, s. 76
+- 2026, c. 19, s. 94
+- 2026, c. 19, s. 95(F)
 
 </details>
 
@@ -39170,12 +41538,17 @@ In this Part,
 
 ### 752.01 Prosecutor’s duty to advise court
 
-If the prosecutor is of the opinion that an offence for which an offender is convicted is a serious personal injury offence that is a designated offence and that the offender was convicted previously at least twice of a designated offence and was sentenced to at least two years of imprisonment for each of those convictions, the prosecutor shall advise the court, as soon as feasible after the finding of guilt and in any event before sentence is imposed, whether the prosecutor intends to make an application under subsection 752.1(1).
+The prosecutor shall advise the court, as soon as feasible after the finding of guilt and in any event before sentence is imposed, whether the prosecutor intends to make an application under subsection 752.1(1), if the prosecutor is of the opinion that an offence for which an offender is found guilty is a serious personal injury offence and that
+
+- (a) the offence is a designated offence and the offender was convicted previously at least twice of a designated offence and was sentenced to at least two years of imprisonment for each of those previous convictions; or
+
+- (b) the offender committed the offence against their intimate partner, a member of their family or a member of their intimate partner’s family, and the offender was convicted previously at least twice of an offence that was committed against any such person and that was a designated offence or serious personal injury offence.
 
 <details>
 <summary>Historical Note</summary>
 
 - 2008, c. 6, s. 41
+- 2026, c. 19, s. 77
 
 </details>
 
@@ -39316,7 +41689,7 @@ Any evidence given during the hearing of an application made under subsection 75
 
 (2) The court shall be satisfied that there is a substantial risk that the offender will reoffend if
 
-- (a) the offender has been convicted of an offence under section 151 (sexual interference), 152 (invitation to sexual touching) or 153 (sexual exploitation), subsection 163.1(2) (making child sexual abuse and exploitation material), 163.1(3) (distribution, etc., of child sexual abuse and exploitation material), 163.1(4) (possession of child sexual abuse and exploitation material) or 163.1(4.1) (accessing child sexual abuse and exploitation material), section 170 (parent or guardian procuring sexual activity), 171 (householder permitting sexual activity), 171.1 (making sexually explicit material available to child), 172.1 (luring a child) or 172.2 (agreement or arrangement — sexual offence against child), subsection 173(2) (exposure) or section 271 (sexual assault), 272 (sexual assault with a weapon), 273 (aggravated sexual assault) or 279.011 (trafficking — person under 18 years) or subsection 279.02(2) (material benefit — trafficking of person under 18 years), 279.03(2) (withholding or destroying documents — trafficking of person under 18 years), 286.1(2) (obtaining sexual services for consideration from person under 18 years), 286.2(2) (material benefit from sexual services provided by person under 18 years) or 286.3(2) (procuring — person under 18 years), or has engaged in serious conduct of a sexual nature in the commission of another offence of which the offender has been convicted; and
+- (a) the offender has been convicted of an offence under section 151 (sexual interference),152 (invitation to sexual touching or exposure), 153 (sexual exploitation), 153.1 (sexual exploitation of person with disability), 163.1 (child sexual abuse and exploitation material), 170 (parent or guardian procuring sexual activity), 171 (householder permitting sexual activity), 171.1 (making sexually explicit material available to child), 172.1 (luring a child) or 172.2 (agreement or arrangement — sexual offence against child), subsection 173(2) (exposure) or section 271 (sexual assault), 272 (sexual assault with a weapon), 273 (aggravated sexual assault) or 279.011 (trafficking — person under 18 years) or subsection 279.02(2) (material benefit — trafficking of person under 18 years), 279.03(2) (withholding or destroying documents — trafficking of person under 18 years), 286.1(2) (obtaining sexual services for consideration from person under 18 years), 286.2(2) (material benefit from sexual services provided by person under 18 years) or 286.3(2) (procuring — person under 18 years), or has engaged in serious conduct of a sexual nature in the commission of another offence of which the offender has been convicted; and
 
 - (b) the offender
   - (i) has shown a pattern of repetitive behaviour, of which the offence for which he or she has been convicted forms a part, that shows a likelihood of the offender’s causing death or injury to other persons or inflicting severe psychological damage on other persons, or
@@ -39349,6 +41722,7 @@ Any evidence given during the hearing of an application made under subsection 75
 
 - 1997, c. 17, s. 4; 2002, c. 13, s. 76; 2008, c. 6, s. 44; 2012, c. 1, s. 36; 2014, c. 25, s. 30
 - 2024, c. 23, s. 11
+- 2026, c. 19, s. 78
 
 </details>
 
@@ -40337,6 +42711,10 @@ Despite subsections 800(2) and 802(2), a defendant may not appear or examine or 
 
 (1) The summary conviction court may, in its discretion, before or during the trial, adjourn the trial to a time and place to be appointed and stated in the presence of the parties or their counsel or agents.
 
+**Considerations**
+
+(1.1) In deciding whether to adjourn the trial under subsection (1), the summary conviction court shall consider the interests of justice, including the interests of any victim of the offence in question if information related to the victim’s interests is readily available.
+
 **Non-appearance of defendant**
 
 (2) If a defendant who is tried alone or together with others does not appear at the time and place appointed for the trial after having been notified of that time and place, or does not appear for the resumption of a trial that has been adjourned in accordance with subsection (1), the summary conviction court
@@ -40359,6 +42737,7 @@ Despite subsections 800(2) and 802(2), a defendant may not appear or examine or 
 <summary>Historical Note</summary>
 
 - R.S., 1985, c. C-46, s. 803; 1991, c. 43, s. 9; 1994, c. 44, s. 79; 1997, c. 18, s. 112; 2008, c. 18, s. 45
+- 2026, c. 19, s. 79
 
 </details>
 
@@ -40530,6 +42909,7 @@ Where several persons join in committing the same offence and on conviction each
 - R.S., 1985, c. C-46, s. 810; 1991, c. 40, s. 33; 1994, c. 44, s. 81; 1995, c. 22, s. 8, c. 39, s. 157; 2000, c. 12, s. 95; 2011, c. 7, s. 7; 2014, c. 31, s. 25
 - 2019, c. 25, s. 319
 - 2023, c. 32, s. 13.4
+- 2026, c. 19, s. 80(F)
 
 </details>
 
@@ -40744,41 +43124,41 @@ Where several persons join in committing the same offence and on conviction each
 
 ### 810.03 Fear of domestic violence
 
-(1) Any person who fears on reasonable grounds that another person will commit an offence that will cause personal injury to the intimate partner or a child of the other person, or to a child of the other person’s intimate partner, may lay an information before a provincial court judge.
+(1) Any person who fears on reasonable grounds that another person will commit an offence that will cause personal injury to the intimate partner or a child of the other person, or to a child of the other person’s intimate partner, may lay an information before a justice.
 
 **Appearances**
 
-(2) The provincial judge who receives an information under subsection (1) may cause the parties to appear before a provincial court judge.
+(2) The justice who receives an information under subsection (1) may cause the parties to appear before a justice.
 
 **Recognizance order**
 
-(3) If the provincial court judge before whom the parties appear is satisfied by the evidence adduced that the informant has reasonable grounds for the fear, the judge may order the defendant to enter into a recognizance to keep the peace and be of good behaviour for a period of not more than 12 months.
+(3) If the justice before whom the parties appear is satisfied by the evidence adduced that the informant has reasonable grounds for the fear, the justice may order the defendant to enter into a recognizance to keep the peace and be of good behaviour for a period of not more than 12 months.
 
 **Duration extended**
 
-(4) If the provincial court judge is satisfied that the defendant was previously convicted of an offence in the commission of which violence was used against any former or current intimate partner of the defendant or any child of any former or current intimate partner or of the defendant, the judge may order the defendant to enter into the recognizance for a period of not more than two years.
+(4) However, if the justice is also satisfied that the defendant was previously convicted of an offence in the commission of which violence was used, threatened or attempted against any intimate partner of the defendant or any child of any intimate partner or of the defendant, the justice may order the defendant to enter into the recognizance for a period of not more than two years.
 
-**Indigenous informant or defendant**
+**Indigenous support services**
 
-(4.1) If the informant or the defendant is Indigenous, the provincial court judge shall consider whether, instead of making an order under subsection (3) or (4), it would be more appropriate to recommend that Indigenous support services, if any are available, be provided.
+(4.1) If the defendant or the person on whose behalf the information is laid is Indigenous, the justice shall consider whether, instead of making an order under subsection (3) or (4), it would be more appropriate to recommend that Indigenous support services, if any are available, be provided.
 
 **Refusal to enter into recognizance**
 
-(5) The provincial court judge may commit the defendant to prison for a term not exceeding 12 months if the defendant fails or refuses to enter into the recognizance.
+(5) The justice may commit the defendant to prison for a term not exceeding 12 months if the defendant fails or refuses to enter into the recognizance.
 
 **Conditions in recognizance**
 
-(6) The provincial court judge may add any reasonable conditions to the recognizance that that the judge considers desirable to ensure the good conduct of the defendant or to secure the safety and security of the intimate partner or a child of the defendant, or a child of the defendant’s intimate partner, including conditions requiring the defendant
+(6) The justice may add any reasonable conditions to the recognizance that the justice considers desirable to ensure the good conduct of the defendant or to secure the safety and security of the intimate partner or a child of the defendant, or a child of the defendant’s intimate partner, including conditions requiring the defendant
 
-- (a) to attend, under the supervision of the court, a treatment program approved by the province where the accused resides, such as an addiction treatment program or a domestic violence counselling program;
+- (a) to attend a treatment program, such as an addiction treatment program or a domestic violence counselling program;
 
-- (b) to remain within a specified geographic area unless written permission to leave that area is obtained from the judge;
+- (b) to remain within a specified geographic area unless written permission to leave that area is obtained from the justice;
 
-- (c) to refrain from going to any specified place or being within a specified distance of any specified place, except in accordance with any specified conditions that the judge considers necessary;
+- (c) to refrain from going to any specified place or being within a specified distance of any specified place, except in accordance with any specified conditions that the justice considers necessary;
 
 - (d) to wear an electronic monitoring device, with the consent of the Attorney General;
 
-- (e) to abstain from communicating, directly or indirectly, with the intimate partner, a child of the intimate partner or of the defendant or any relative or close friend of the intimate partner, except in accordance with any specified conditions that the judge considers necessary;
+- (e) to abstain from communicating, directly or indirectly, with the intimate partner, a child of the intimate partner or of the defendant or any relative or close friend of the intimate partner, except in accordance with any specified conditions that the justice considers necessary;
 
 - (f) to abstain from the consumption of drugs — except in accordance with a medical prescription — of alcohol or of any other intoxicating substance;
 
@@ -40788,39 +43168,44 @@ Where several persons join in committing the same offence and on conviction each
 
 **Conditions — firearms**
 
-(7) The provincial court judge shall consider whether it is desirable, in the interests of the intimate partner’s safety or that of any other person, to prohibit the defendant from possessing any firearm, crossbow, prohibited weapon, restricted weapon, prohibited device, firearm part, ammunition, prohibited ammunition or explosive substance, or all of those things. If the judge decides that it is desirable to do so, the judge shall add that condition to the recognizance and specify the period during which the condition applies.
+(7) The justice shall consider whether it is desirable, in the interests of the intimate partner’s safety or that of any other person, to prohibit the defendant from possessing any firearm, crossbow, prohibited weapon, restricted weapon, prohibited device, firearm part, ammunition, prohibited ammunition or explosive substance, or all of those things. If the justice decides that it is desirable to do so, the justice shall add that condition to the recognizance and specify the period during which the condition applies.
 
 **Surrender, etc.**
 
-(8) If the provincial court judge adds a condition described in subsection (7) to a recognizance, the judge shall specify in the recognizance how the things referred to in that subsection that are in the defendant’s possession shall be surrendered, disposed of, detained, stored or dealt with and how the authorizations, licences and registration certificates held by the defendant shall be surrendered.
+(8) If the justice adds a condition described in subsection (7) to a recognizance, the justice shall specify in the recognizance how the things referred to in that subsection that are in the defendant’s possession shall be surrendered, disposed of, detained, stored or dealt with and how the authorizations, licences and registration certificates held by the defendant shall be surrendered.
 
 **Reasons**
 
-(9) If the provincial court judge does not add a condition described in subsection (7) to a recognizance, the judge shall include in the record a statement of the reasons for not adding the condition.
+(9) If the justice does not add a condition described in subsection (7) to a recognizance, the justice shall include in the record a statement of the reasons for not adding the condition.
 
 **Variance of conditions**
 
-(10) A provincial court judge may, on application of the Attorney General, the informant, the person on whose behalf the information is laid or the defendant, vary the conditions fixed in the recognizance.
+(10) A justice may, on application of the Attorney General, the informant, the person on whose behalf the information is laid or the defendant, vary the conditions fixed in the recognizance.
 
-**Safety and security of informant**
+**Consideration of safety and security needs**
 
-(11) When the defendant makes an application under subsection (10), the provincial court judge must, before varying any conditions, consult the informant and the person on whose behalf the information is laid about their safety and security needs.
+(11) If the defendant makes an application under subsection (10), the justice shall, before varying any conditions, consider the safety and security needs of the person on whose behalf the information is laid.
 
 **Form — warrant of committal**
 
 (12) A warrant of committal to prison for failure or refusal to enter into the recognizance under subsection (3) may be in Form 23.
+
+**Provisions of this Part to apply**
+
+(13) The provisions of this Part apply, with any modifications that the circumstances require, to proceedings under this section.
 
 <details>
 <summary>Historical Note</summary>
 
 - 2024, c. 22, s. 2
 - 2024, c. 22, s. 11
+- 2026, c. 19, s. 81
 
 </details>
 
-### 810.1 Where fear of sexual offence
+### 810.1 Fear of sexual offence
 
-(1) Any person who fears on reasonable grounds that another person will commit an offence under section 151 or 152, subsection 153(1), section 155, subsection 160(2) or (3), section 163.1, 170, 171, 171.1, 172.1 or 172.2, subsection 173(2), section 271, 272, 273 or 279.011, subsection 279.02(2) or 279.03(2), section 280 or 281 or subsection 286.1(2), 286.2(2) or 286.3(2), in respect of one or more persons who are under the age of 16 years, may lay an information before a provincial court judge, whether or not the person or persons in respect of whom it is feared that the offence will be committed are named.
+(1) Any person who fears on reasonable grounds that another person will commit an offence under section 151 or 152, subsection 153(1), section 155, subsection 160(2) or (3), section 163.1, 170, 171, 171.1, 172.1 or 172.2, subsection 173(2), section 271, 272, 273 or 279.011, subsection 279.02(2) or 279.03(2), section 280 or 281 or subsection 286.1(2), 286.2(2) or 286.3(2), in respect of one or more persons who are under the age of 18 years, may lay an information before a provincial court judge, whether or not the person or persons in respect of whom it is feared that the offence will be committed are named.
 
 **Appearances**
 
@@ -40832,17 +43217,17 @@ Where several persons join in committing the same offence and on conviction each
 
 **Duration extended**
 
-(3.01) However, if the provincial court judge is also satisfied that the defendant was convicted previously of a sexual offence in respect of a person who is under the age of 16 years, the judge may order that the defendant enter into the recognizance for a period that does not exceed two years.
+(3.01) However, if the provincial court judge is also satisfied that the defendant was convicted previously of a sexual offence in respect of a person who is under the age of 18 years, the judge may order that the defendant enter into the recognizance for a period of not more than two years.
 
 **Conditions in recognizance**
 
 (3.02) The provincial court judge may add any reasonable conditions to the recognizance that the judge considers desirable to secure the good conduct of the defendant, including conditions that
 
-- (a) prohibit the defendant from having any contact — including communicating by any means — with a person under the age of 16 years, unless the defendant does so under the supervision of a person whom the judge considers appropriate;
+- (a) prohibit the defendant from having any contact — including communicating by any means — with a person under the age of 18 years, unless the defendant does so under the supervision of a person whom the judge considers appropriate;
 
 - (a.1) prohibit the defendant from using the Internet or other digital network, unless the defendant does so in accordance with conditions set by the judge;
 
-- (b) prohibit the defendant from attending a public park or public swimming area where persons under the age of 16 years are present or can reasonably be expected to be present, or a daycare centre, schoolground or playground;
+- (b) prohibit the defendant from attending a public park or public swimming area where persons under the age of 18 years are present or can reasonably be expected to be present, or a daycare centre, schoolground or playground;
 
 - (b.1) prohibit the defendant from communicating, directly or indirectly, with any person identified in the recognizance, or refrain from going to any place specified in the recognizance, except in accordance with the conditions specified in the recognizance that the judge considers necessary;
 
@@ -40890,6 +43275,7 @@ Where several persons join in committing the same offence and on conviction each
 - 1993, c. 45, s. 11; 1997, c. 18, s. 113; 2002, c. 13, s. 81; 2008, c. 6, ss. 52, 54, 62; 2011, c. 7, s. 9; 2012, c. 1, s. 37; 2014, c. 21, s. 4, c. 25, s. 31
 - 2019, c. 25, s. 320
 - 2023, c. 32, s. 13.8
+- 2026, c. 19, s. 82
 
 </details>
 
@@ -41151,7 +43537,7 @@ A person bound by a recognizance under any of sections 83.3 and 810 to 810.2 who
 
 - (b) in the Province of Quebec, the Superior Court;
 
-- (c) in the Provinces of Nova Scotia, British Columbia and Prince Edward Island, the Supreme Court;
+- (c) in the Provinces of Nova Scotia, British Columbia, Prince Edward Island and Newfoundland and Labrador, the Supreme Court;
 
 - (d) in the Provinces of New Brunswick, Manitoba, Saskatchewan and Alberta, the Court of Queen’s Bench;
 
@@ -41159,7 +43545,7 @@ A person bound by a recognizance under any of sections 83.3 and 810 to 810.2 who
 
 - (f) [Repealed, 2015, c. 3, s. 56]
 
-- (g) in the Province of Newfoundland and Labrador, the Trial Division of the Supreme Court;
+- (g) [Repealed, 2026, c. 11, s. 45]
 
 - (h) in Yukon and the Northwest Territories, a judge of the Supreme Court; and
 
@@ -41173,6 +43559,7 @@ A person bound by a recognizance under any of sections 83.3 and 810 to 810.2 who
 <summary>Historical Note</summary>
 
 - R.S., 1985, c. C-46, s. 812; R.S., 1985, c. 11 (1st Supp.), s. 2, c. 27 (2nd Supp.), s. 10; 1990, c. 16, s. 7, c. 17, s. 15; 1992, c. 51, s. 43; 1998, c. 30, s. 14; 1999, c. 3, s. 55; 2002, c. 7, s. 149; 2015, c. 3, s. 56
+- 2026, c. 11, s. 45
 
 </details>
 
@@ -41419,12 +43806,17 @@ and in making any order under paragraph (b), the appeal court may take into acco
 
 ### 824 Adjournment
 
-The appeal court may adjourn the hearing of an appeal from time to time as may be necessary.
+(1) The appeal court may adjourn the hearing of an appeal from time to time as may be necessary.
+
+**Considerations**
+
+(2) In deciding whether to adjourn the hearing, the appeal court shall consider the interests of justice, including the interests of any victim of the offence in question if information related to the victim’s interests is readily available.
 
 <details>
 <summary>Historical Note</summary>
 
-- R.S., c. C-34, s. 756
+- R.S., 1985, c. C-46, s. 824
+- 2026, c. 19, s. 83
 
 </details>
 
@@ -41939,7 +44331,7 @@ A conspiracy or an attempt to commit, being an accessory after the fact in relat
 | Manitoba | The Court of Queen’s Bench | The registrar or a deputy registrar of the Court of Queen’s Bench |
 | Saskatchewan | The Court of Queen’s Bench | The Local Registrar of the Court of Queen’s Bench |
 | Alberta | The Court of Queen’s Bench | The Clerk of the Court of Queen’s Bench |
-| Newfoundland and Labrador | The Trial Division of the Supreme Court | The Registrar of the Supreme Court |
+| Newfoundland and Labrador | The Supreme Court | The Registrar of the Supreme Court |
 | Yukon | The Supreme Court | The Clerk of the Supreme Court |
 | Northwest Territories | The Supreme Court | The Clerk of the Supreme Court |
 | Nunavut | The Nunavut Court of Justice | The Clerk of the Nunavut Court of Justice |
@@ -41949,6 +44341,7 @@ A conspiracy or an attempt to commit, being an accessory after the fact in relat
 
 - R.S., 1985, c. C-46, Sch. to Part XXV; R.S., 1985, c. 11 (1st Supp.), s. 2, c. 27 (2nd Supp.), s. 10; 1992, c. 1, s. 58, c. 51, ss. 40 to 42; 1998, c. 30, s. 14; 1999, c. 3, s. 54, c. 5, s. 44; 2002, c. 7, s. 148; 2015, c. 3, ss. 57 to 59
 - 2019, c. 25, s. 312
+- 2026, c. 11, s. 46
 
 </details>
 
@@ -42446,13 +44839,14 @@ Canada,Province of  ... ,(*territorial division*).To a judge of the court from w
 
 (Section 2)
 
-Canada,Province of  ...(*territorial division*).To (*name of person*), of  ... , born on (*date of birth*):Because you have this day been charged with (*set out briefly the offence in respect of which the accused is charged*);Therefore, you are ordered, in Her Majesty’s name:(a)to appear on (*date*) at (*hour*) at (*place*) for the purposes of the *Identification of Criminals Act* (*Ignore, if not filled in*); and(b)to attend court on (*date*), at (hour), at (*place*), or before any justice for the (*territorial division*) who is there, and to attend court at any time after as required by the court, in order to be dealt with according to law.You are warned that, unless you have a lawful excuse, it is an offence under subsection 145(3) of the *Criminal Code* to fail to appear for the purposes of the *Identification of Criminals Act* or to attend court, as required in this summons.If you commit an offence under subsection 145(3) of the *Criminal Code*, a warrant for your arrest may be issued (Section 512 or 512.1 of the *Criminal Code*) and you may be liable to a fine or to imprisonment, or to both.If you do not comply with this summons or are charged with committing an indictable offence after it has been issued to you, this summons may be cancelled and, as a result, you may be detained in custody (Subsection 524(4) of the *Criminal Code*).Signed on (*date*), at (*place*)....(*Signature of judge, justice, clerk of the court or chairperson of the Review Board)*...(*Name of the judge, justice or chairperson)*
+Canada,Province of  ...(*territorial division*).To (*name of person*), of  ... , born on (*date of birth*):Because you have this day been charged with (*set out briefly the offence in respect of which the accused is charged*);Therefore, you are ordered, in Her Majesty’s name:(a)to appear on (*date*) at (*hour*) at (*place*) for the purposes of the *Identification of Criminals Act* (*Ignore, if not filled in*); and(b)to attend court on (*date*), at (hour), at (*place*), or before any justice for the (*territorial division*) who is there, and to attend court at any time after as required by the court, in order to be dealt with according to law.You are warned that, unless you have a lawful excuse, it is an offence under subsection 145(3) of the *Criminal Code* to fail to appear for the purposes of the *Identification of Criminals Act* or to attend court, as required in this summons.If you commit an offence under subsection 145(3) of the *Criminal Code*, a warrant for your arrest may be issued (Section 512 or 512.1 of the *Criminal Code*) and you may be liable to a fine or to imprisonment, or to both.If you do not comply with this summons or are charged with committing an offence after it has been issued to you, this summons may be cancelled and, as a result, you may be detained in custody (subsections 524(4) and (6.2) of the *Criminal Code*).Signed on (*date*), at (*place*)....(*Signature of judge, justice, clerk of the court or chairperson of the Review Board)*...(*Name of the judge, justice or chairperson)*
 
 <details>
 <summary>Historical Note</summary>
 
 - R.S., 1985, c. C-46, Form 6; R.S., 1985, c. 27 (1st Supp.), s.184; 2018, c. 29, s. 69
 - 2019, c. 25, s. 334
+- 2026, c. 11, s. 47
 
 </details>
 
@@ -42475,12 +44869,13 @@ Canada,Province of  ...(*territorial division*)I (*name*), (*occupation*), of  .
 
 (Subsection 485.2(1))
 
-Canada,Province of  ...(*territorial division*)To (*name of person*), of  ... , born on (*date of birth*):Because you were previously required to appear on (*date*) at (*hour*) at (*place*) for the purposes of the *Identification of Criminals Act* under (*a summons or an appearance notice or an undertaking or an order*) issued on (*date*) and the measurements, processes and operations referred to in that Act were not completed for exceptional reasons;You are ordered, in Her Majesty’s name, to appear on (*date*) at (*hour*) at (*place*) for the purposes of the *Identification of Criminals Act* in relation to (*set out briefly the offence in respect of which the accused was charged or the offender has been determined to be guilty*).You are warned that, unless you have a lawful excuse, it is an offence under subsection 145(3) of the *Criminal Code* to fail to appear for the purposes of the *Identification of Criminals Act*, as required in this summons.If you commit an offence under subsection 145(3) of the *Criminal Code*, a warrant for your arrest may be issued (section 512 or 512.1 of the *Criminal Code*) and you may be liable to a fine or to imprisonment, or to both.If you are on interim release and do not comply with this summons or are charged with committing an indictable offence after it has been issued to you, any summons, appearance notice, undertaking or release order to which you are subject may be cancelled and, as a result, you may be detained in custody (section 524 of the *Criminal Code*).Signed on (*date*), at (*place*).________________________
+Canada,Province of  ...(*territorial division*)To (*name of person*), of  ... , born on (*date of birth*):Because you were previously required to appear on (*date*) at (*hour*) at (*place*) for the purposes of the *Identification of Criminals Act* under (*a summons or an appearance notice or an undertaking or an order*) issued on (*date*) and the measurements, processes and operations referred to in that Act were not completed for exceptional reasons;You are ordered, in Her Majesty’s name, to appear on (*date*) at (*hour*) at (*place*) for the purposes of the *Identification of Criminals Act* in relation to (*set out briefly the offence in respect of which the accused was charged or the offender has been determined to be guilty*).You are warned that, unless you have a lawful excuse, it is an offence under subsection 145(3) of the *Criminal Code* to fail to appear for the purposes of the *Identification of Criminals Act*, as required in this summons.If you commit an offence under subsection 145(3) of the *Criminal Code*, a warrant for your arrest may be issued (section 512 or 512.1 of the *Criminal Code*) and you may be liable to a fine or to imprisonment, or to both.If you are on interim release and do not comply with this summons or are charged with committing an offence after it has been issued to you, any summons, appearance notice, undertaking or release order to which you are subject may be cancelled and, as a result, you may be detained in custody (section 524 of the *Criminal Code*).Signed on (*date*), at (*place*).________________________
 
 <details>
 <summary>Historical Note</summary>
 
 - 2022, c. 17, s. 58
+- 2026, c. 11, s. 48
 
 </details>
 
@@ -42546,13 +44941,14 @@ Canada,Province of  ... ,(*territorial division*).To the peace officers in the s
 
 (Sections 493 and 515)
 
-Canada,Province of  ... ,(*territorial division*).To the peace officers in the (*territorial division*) and to the keeper of the (*prison*) at  ... :This warrant is issued for the committal of (*name of person*), of  ... , born on (*date of birth*), referred to in this warrant as the accused.Because the accused has been charged with (*set out briefly the offence in respect of which the accused is charged*);And because (*check those that are applicable*):□(a) the prosecutor has shown cause why the detention of the accused in custody is justified [515(5)];□(b) a release order has been issued but the accused has not yet complied with the conditions of the order [519(1), 520(9), 521(10), 524(8), 525(6)];[^]□(c) the application by the prosecutor for a review of the release order has been allowed and that release order has been vacated, and the prosecutor has shown cause why the detention of the accused in custody is justified [521];□(d) the accused has contravened or was about to contravene a (summons *or* appearance notice *or* undertaking *or* release order) and it was cancelled, and the detention of the accused in custody is justified [515(10), 523.1(3), 524(3) and (4)];□(e) there are reasonable grounds to believe that the accused has committed an indictable offence after having become subject to the (summons *or* appearance notice *or* undertaking *or* release order) and the detention of the accused in custody is justified [515(10), 524(3) and (4)];□(f) (*if none of the above applies, reproduce the provisions of the statute that authorize this warrant*).Therefore, you are ordered, in Her Majesty’s name, to arrest the accused and convey them safely to the (*prison*) at  ... , and there deliver them to its keeper, with the following order:You are ordered to receive the accused in your custody in this prison and keep them safely there until they are delivered by due course of law.Signed on (*date*), at (*place*)....(*Signature of judge, justice or clerk of the court*)...(*Name of the judge or justice who has issued this warrant*)[^fn_2019-c25_E_hq_25510]: **If the person having custody of the accused is authorized under paragraph 519(1)(b) of the *Criminal Code* to release the accused if they comply with a release order, endorse the authorization on this warrant and attach a copy of the order.*
+Canada,Province of  ... ,(*territorial division*).To the peace officers in the (*territorial division*) and to the keeper of the (*prison*) at  ... :This warrant is issued for the committal of (*name of person*), of  ... , born on (*date of birth*), referred to in this warrant as the accused.Because the accused has been charged with (*set out briefly the offence in respect of which the accused is charged*);And because (*check those that are applicable*):□(a) the prosecutor has shown cause why the detention of the accused in custody is justified [515(5)];□(b) a release order has been issued but the accused has not yet complied with the conditions of the order [519(1), 520(9), 521(10), 524(8), 525(6)];[^]□(c) the application by the prosecutor for a review of the release order has been allowed and that release order has been vacated, and the prosecutor has shown cause why the detention of the accused in custody is justified [521];□(d) the accused has contravened or was about to contravene a (summons *or* appearance notice *or* undertaking *or* release order) and it was cancelled, and the detention of the accused in custody is justified [515(10), 523.1(3), 524(3), (4) and (6.2)];□(e) there are reasonable grounds to believe that the accused has committed an offence after having become subject to the (summons *or* appearance notice *or* undertaking *or* release order) and the detention of the accused in custody is justified [515(10), 524(3), (4) and (6.2)];□(f) (*if none of the above applies, reproduce the provisions of the statute that authorize this warrant*).Therefore, you are ordered, in Her Majesty’s name, to arrest the accused and convey them safely to the (*prison*) at  ... , and there deliver them to its keeper, with the following order:You are ordered to receive the accused in your custody in this prison and keep them safely there until they are delivered by due course of law.Signed on (*date*), at (*place*)....(*Signature of judge, justice or clerk of the court*)...(*Name of the judge or justice who has issued this warrant*)[^fn_2019-c25_E_hq_25510]: **If the person having custody of the accused is authorized under paragraph 519(1)(b) of the *Criminal Code* to release the accused if they comply with a release order, endorse the authorization on this warrant and attach a copy of the order.*
 
 <details>
 <summary>Historical Note</summary>
 
 - R.S., 1985, c. C-46, Form 8; R.S., 1985, c. 27 (1st Supp.), ss. 184, 203
 - 2019, c. 25, s. 336
+- 2026, c. 11, s. 49
 
 </details>
 
@@ -42561,13 +44957,14 @@ Canada,Province of  ... ,(*territorial division*).To the peace officers in the (
 
 (Section 2)
 
-Canada,Province of  ...(*territorial division*)1*Identification*Surname:  ...  Given name(s):  ...Date of Birth:  ...2*Contact Information*...3*Alleged Offence*You are alleged to have committed (*set out briefly the substance of the offence, including any failure referred to in section 496, that the accused is alleged to have committed*).□(*Check if applicable*) No new charges are being laid against you at this time but you are required to appear at a judicial referral hearing under section 523.1 for a failure under section 496.4*Conditions*You must attend court as indicated below, and afterwards as required by the court:Date:  ...Time:  ...Court number:  ...Court address:  ...5*Appearance for the purposes of the *Identification of Criminals Act* (*if applicable*)*□You are required to appear on (*date*) at (*hour*) at (*place*) for the purposes of the *Identification of Criminals Act*.6*Consequence for non-compliance*You are warned that,(a) in the case where charges have been laid against you, unless you have a lawful excuse, you commit an offence under subsection 145(3) of the *Criminal Code* if you fail to appear for the purposes of the *Identification of Criminals Act* or to attend court, as required in this appearance notice;(b) in the case where no charges have been laid against you and you fail to appear at a judicial referral hearing under section 523.1, as required in this appearance notice, charges may be laid against you for the alleged offence described in item 3 of this notice.If you commit an offence under subsection 145(3) of the *Criminal Code*, a warrant for your arrest may be issued (section 512 or 512.2 of the *Criminal Code*) and you may be liable to a fine or to imprisonment, or to both.It is not a lawful excuse to an offence under subsection 145(3) of the *Criminal Code* that this appearance notice does not accurately describe the offence that you are alleged to have committed (subsection 145(6) of the *Criminal Code*).If you do not comply with this appearance notice or are charged with committing an indictable offence after you have been released, this appearance notice may be cancelled and, as a result, you may be detained in custody (subsection 524(4) of the *Criminal Code*).7*Signatures*ACCUSED:I understand the contents of this appearance notice and agree to comply with it.Signed on (*date*), at (*place*)....(*Signature of accused*)PEACE OFFICER:Signed on (*date*), at (*place*)....(*Signature of peace officer*)...(*Name of the peace officer*)
+Canada,Province of  ...(*territorial division*)1*Identification*Surname:  ...  Given name(s):  ...Date of Birth:  ...2*Contact Information*...3*Alleged Offence*You are alleged to have committed (*set out briefly the substance of the offence, including any failure referred to in section 496, that the accused is alleged to have committed*).□(*Check if applicable*) No new charges are being laid against you at this time but you are required to appear at a judicial referral hearing under section 523.1 for a failure under section 496.4*Conditions*You must attend court as indicated below, and afterwards as required by the court:Date:  ...Time:  ...Court number:  ...Court address:  ...5*Appearance for the purposes of the *Identification of Criminals Act* (*if applicable*)*□You are required to appear on (*date*) at (*hour*) at (*place*) for the purposes of the *Identification of Criminals Act*.6*Consequence for non-compliance*You are warned that,(a) in the case where charges have been laid against you, unless you have a lawful excuse, you commit an offence under subsection 145(3) of the *Criminal Code* if you fail to appear for the purposes of the *Identification of Criminals Act* or to attend court, as required in this appearance notice;(b) in the case where no charges have been laid against you and you fail to appear at a judicial referral hearing under section 523.1, as required in this appearance notice, charges may be laid against you for the alleged offence described in item 3 of this notice.If you commit an offence under subsection 145(3) of the *Criminal Code*, a warrant for your arrest may be issued (section 512 or 512.2 of the *Criminal Code*) and you may be liable to a fine or to imprisonment, or to both.It is not a lawful excuse to an offence under subsection 145(3) of the *Criminal Code* that this appearance notice does not accurately describe the offence that you are alleged to have committed (subsection 145(6) of the *Criminal Code*).If you do not comply with this appearance notice or are charged with committing an offence after you have been released, this appearance notice may be cancelled and, as a result, you may be detained in custody (subsections 524(4) and (6.2) of the *Criminal Code*).7*Signatures*ACCUSED:I understand the contents of this appearance notice and agree to comply with it.Signed on (*date*), at (*place*)....(*Signature of accused*)PEACE OFFICER:Signed on (*date*), at (*place*)....(*Signature of peace officer*)...(*Name of the peace officer*)
 
 <details>
 <summary>Historical Note</summary>
 
 - R.S., 1985, c. C-46, Form 9; R.S., 1985, c. 27 (1st Supp.), s. 184; 1994, c. 44, s. 84; 1997, c. 18, s. 115; 2018, c. 29, s. 70
 - 2019, c. 25, s. 337
+- 2026, c. 11, s. 50
 
 </details>
 
@@ -42576,7 +44973,7 @@ Canada,Province of  ...(*territorial division*)1*Identification*Surname:  ...  G
 
 (Section 2)
 
-Canada,Province of  ...(*territorial division*).1*Identification*Surname:  ...  Given name(s):  ...Date of Birth:  ...2*Contact Information*...3*Alleged offence(s)*(*set out briefly the offence(s) which the accused is alleged to have committed*)4*Mandatory Condition*You must attend court as indicated below, and afterwards as required by the court:Date:  ...Time:  ...Court number:  ...Court address:  ...5*Additional Conditions*You must also comply with any conditions that are indicated below by a check mark (*check only those that are reasonable in the circumstances of the offence and necessary, to ensure the accused’s attendance in court or the safety and security of any victim of or witness to the offence, or to prevent the continuation or repetition of the offence or the commission of another offence*):□(a) You must report to (*name or title*) at (*place*) on (*date or dates*).□(b) You must remain within the following territorial jurisdiction:  ...□(c) You must notify (*name, title and phone number*) of any change of your (*address, employment or occupation*).□(d) You must not communicate, directly or indirectly, with  ... , except in accordance with the following conditions:  ...□(e) You must not go to (*places which are related to the person(s) mentioned in the condition set out in paragraph (d)*), except in accordance with the following conditions:  ...□(f) You must not enter the areas (*describe in detail the boundaries of the areas related to the person(s) mentioned in the condition set out in paragraph (d)*), except in accordance with the following conditions:  ...□(g) You must deposit all your passports with (*name or title*) at (*place*) before (*date*).□(h) You must reside at (*place*), be at that residence between (*hour*) and (*hour*), and present yourself at the entrance of that residence when a peace officer or (*name and title of another person*) requests you to do so within those hours.□(i) You must not possess a firearm, cross-bow, prohibited weapon, restricted weapon, prohibited device, firearm part, ammunition, prohibited ammunition or explosive substance and you must surrender those that are in your possession and also any authorization, licence or registration certificate or other document enabling you to acquire or possess them to (*name or title*) at (*place*).□(j) You promise to pay the amount of  ...  (*not more than $500*), if you fail to comply with a condition of this undertaking.□(k) You must deposit money or other valuable security whose value is equal to the amount of  ...  (*not more than $500*) with (*name or title*), because you are not ordinarily resident in the province or do not reside within 200 km of the place in which you are in custody.□(l) You must comply with the following conditions (*conditions for ensuring the safety and security of any victim of or witness to the alleged offence*):  ...6*Appearance for the purposes of the *Identification of Criminals Act**□You are required to appear on (*date*) at (*hour*) at (*place*) for the purposes of the *Identification of Criminals Act*.7*Variation and Replacement*The conditions of this undertaking may be varied with the written consent of the prosecutor and yourself. In addition, you or the prosecutor may apply to a justice of the peace to replace this undertaking with a release order under section 515 of the *Criminal Code*.8*Conditions in effect*The mandatory condition and the conditions indicated by a check mark on this undertaking remain in effect until they are cancelled or changed or until you have been discharged, sentenced or otherwise detained by the court (sections 763 and 764 of the *Criminal Code*).9*Consequence for non-compliance*You are warned that, unless you have a lawful excuse, you commit an offence under section 145 of the *Criminal Code* if you fail to follow any of the conditions set out in this undertaking, including(a)to fail to attend court as required;(b)to fail to appear as required for the purposes of the *Identification of Criminals Act*;(c)to fail to remain in the territorial jurisdiction specified in section 5 of this undertaking (*if applicable*).If you commit an offence under section 145 of the *Criminal Code*, a warrant for your arrest may be issued (section 512 or 512.2 of the *Criminal Code*) and you may be liable to a fine or to imprisonment, or to both.It is not a lawful excuse to an offence under subsection 145(4) of the *Criminal Code* that this undertaking does not accurately describe the offence that you are alleged to have committed (subsection 145(6) of the *Criminal Code*).If you do not comply with this undertaking or are charged with committing an indictable offence after you have been released, this undertaking may be cancelled and, as a result, you may be detained in custody (subsection 524(4) of the *Criminal Code*).If you do not comply with this undertaking, the funds or valuable security promised or deposited by you or your surety could be forfeited (subsection 771(2) of the *Criminal Code*).10*Signatures*ACCUSED:I understand the contents of this undertaking and agree to comply with the mandatory condition and the conditions that are indicated by a check mark.I understand that I do not have to accept the conditions and that, if I do not accept the conditions, I will be brought to a justice for a bail hearing.Signed on (*date*), at (*place*)....(*Signature of accused*)PEACE OFFICER:Signed on (*date*), at (*place*)....(*Signature of peace officer*)...(*Name of the peace officer*)
+Canada,Province of  ...(*territorial division*).1*Identification*Surname:  ...  Given name(s):  ...Date of Birth:  ...2*Contact Information*...3*Alleged offence(s)*(*set out briefly the offence(s) which the accused is alleged to have committed*)4*Mandatory Condition*You must attend court as indicated below, and afterwards as required by the court:Date:  ...Time:  ...Court number:  ...Court address:  ...5*Additional Conditions*You must also comply with any conditions that are indicated below by a check mark (*check only those that are reasonable in the circumstances of the offence and necessary, to ensure the accused’s attendance in court or the safety and security of any victim of or witness to the offence, or to prevent the continuation or repetition of the offence or the commission of another offence*):□(a) You must report to (*name or title*) at (*place*) on (*date or dates*).□(b) You must remain within the following territorial jurisdiction:  ...□(c) You must notify (*name, title and phone number*) of any change of your (*address, employment or occupation*).□(d) You must not communicate, directly or indirectly, with  ... , except in accordance with the following conditions:  ...□(e) You must not go to (*places which are related to the person(s) mentioned in the condition set out in paragraph (d)*), except in accordance with the following conditions:  ...□(f) You must not enter the areas (*describe in detail the boundaries of the areas related to the person(s) mentioned in the condition set out in paragraph (d)*), except in accordance with the following conditions:  ...□(g) You must deposit all your passports with (*name or title*) at (*place*) before (*date*).□(h) You must reside at (*place*), be at that residence between (*hour*) and (*hour*), and present yourself at the entrance of that residence when a peace officer or (*name and title of another person*) requests you to do so within those hours.□(i) You must not possess a firearm, cross-bow, prohibited weapon, restricted weapon, prohibited device, firearm part, ammunition, prohibited ammunition or explosive substance and you must surrender those that are in your possession and also any authorization, licence or registration certificate or other document enabling you to acquire or possess them to (*name or title*) at (*place*).□(j) You promise to pay the amount of  ...  (*not more than $500*), if you fail to comply with a condition of this undertaking.□(k) You must deposit money or other valuable security whose value is equal to the amount of  ...  (*not more than $500*) with (*name or title*), because you are not ordinarily resident in the province or do not reside within 200 km of the place in which you are in custody.□(l) You must comply with the following conditions (*conditions for ensuring the safety and security of any victim of or witness to the alleged offence*):  ...6*Appearance for the purposes of the *Identification of Criminals Act**□You are required to appear on (*date*) at (*hour*) at (*place*) for the purposes of the *Identification of Criminals Act*.7*Variation and Replacement*The conditions of this undertaking may be varied with the written consent of the prosecutor and yourself. In addition, you or the prosecutor may apply to a justice of the peace to replace this undertaking with a release order under section 515 of the *Criminal Code*. Finally, you or the prosecutor may apply to a justice of the peace to vary this undertaking.8*Conditions in effect*The mandatory condition and the conditions indicated by a check mark on this undertaking remain in effect until they are cancelled or changed or until you have been discharged, sentenced or otherwise detained by the court (sections 763 and 764 of the *Criminal Code*).9*Consequence for non-compliance*You are warned that, unless you have a lawful excuse, you commit an offence under section 145 of the *Criminal Code* if you fail to follow any of the conditions set out in this undertaking, including(a)to fail to attend court as required;(b)to fail to appear as required for the purposes of the *Identification of Criminals Act*;(c)to fail to remain in the territorial jurisdiction specified in section 5 of this undertaking (*if applicable*).If you commit an offence under section 145 of the *Criminal Code*, a warrant for your arrest may be issued (section 512 or 512.2 of the *Criminal Code*) and you may be liable to a fine or to imprisonment, or to both.It is not a lawful excuse to an offence under subsection 145(4) of the *Criminal Code* that this undertaking does not accurately describe the offence that you are alleged to have committed (subsection 145(6) of the *Criminal Code*).If you do not comply with this undertaking or are charged with committing an offence after you have been released, this undertaking may be cancelled and, as a result, you may be detained in custody (subsections 524(4) and (6.2) of the *Criminal Code*).If you do not comply with this undertaking, the funds or valuable security promised or deposited by you or your surety could be forfeited (subsection 771(2) of the *Criminal Code*).10*Signatures*ACCUSED:I understand the contents of this undertaking and agree to comply with the mandatory condition and the conditions that are indicated by a check mark.I understand that I do not have to accept the conditions and that, if I do not accept the conditions, I will be brought to a justice for a bail hearing.Signed on (*date*), at (*place*)....(*Signature of accused*)PEACE OFFICER:Signed on (*date*), at (*place*)....(*Signature of peace officer*)...(*Name of the peace officer*)
 
 <details>
 <summary>Historical Note</summary>
@@ -42585,6 +44982,21 @@ Canada,Province of  ...(*territorial division*).1*Identification*Surname:  ...  
 - 2019, c. 25, s. 337
 - 2022, c. 17, s. 59
 - 2023, c. 32, s. 13.10
+- 2026, c. 11, s. 51
+
+</details>
+
+
+## FORM 10.1  Undertaking — Witness
+
+(Subsection 705(4))
+
+Canada,Province of  ... ,(*territorial division*).1*Identification*Surname:  ...  Given name(s):  ...Date of Birth:  ...2*Contact Information*...3*Proceeding in which you were served a subpoena or bound by a recognizance, to attend to give evidence*Whereas A.B. has been charged that (*state offence as in the information*), and it has been made to appear that you are likely to give material evidence and/or bring with you anything in your possession or under your control that relates to the said charge.4*Mandatory Condition*You must attend court as indicated below, and afterwards as required by the court:Date:  ...Time:  ...Court number:  ...Court address:  ...5*Conditions determined by the court, judge, justice or provincial court judge*You must also comply with the following conditions (*reproduce the conditions determined by the court, justice or provincial court judge as set out in Form 29.1*):6*Conditions in effect*The mandatory condition and the conditions determined by the court, judge, justice or provincial court judge on this undertaking remain in effect until they are cancelled or changed or until you appear and remain in attendance at the proceeding as required by the mandatory condition (section 763 of the *Criminal Code*).7*Variation*The conditions of this undertaking may be varied by application to the court, judge, justice or provincial court judge.8*Consequence for non-compliance*You are warned that, unless you have a lawful excuse, you commit an offence under section 145 of the *Criminal Code* if you fail to follow any of the conditions set out in this undertaking, including(a)if you fail to attend court as required; or(b)if you fail to comply with the conditions determined by the court, judge, justice or provincial court judge.If you commit an offence under section 145 of the *Criminal Code*, a warrant for your arrest may be issued (section 512 or 512.2 of the *Criminal Code*) and you may be liable to a fine or to imprisonment, or to both.9*Signatures*WITNESS:I understand the contents of this undertaking and agree to comply with the mandatory condition and the conditions determined by the court, judge, justice or provincial court judge.I understand that I do not have to accept the conditions and that, if I do not accept the conditions, I will be brought before a court, judge, provincial court judge or justice under sections 705 and 706 of the *Criminal Code*.Signed on (*date*) ... , at (*place*) ... ....(*Signature of witness*)PEACE OFFICER:Signed on (*date*) ... , at (*place*)  ... ....(*Signature of peace officer*) ......(*Name of the peace officer*)
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 11, s. 52
 
 </details>
 
@@ -42593,7 +45005,7 @@ Canada,Province of  ...(*territorial division*).1*Identification*Surname:  ...  
 
 (Section 2)
 
-Canada,Province of  ...(*territorial division*).1*Identification*Surname:  ...  Given name(s):  ...Date of Birth:  ...2*Contact Information*...3*Charge(s)*(*set out briefly the offence in respect of which the accused was charged*)4*Financial Obligations*□You do not have any financial obligations under this release order.orIn order for you to be released, the obligations that are indicated below by a check mark must be complied with.□You promise to pay the amount of  ...  if you fail to comply with a condition of this release order.□You must deposit money in the amount of  ...  or other valuable security whose value does not exceed  ...  with the clerk of the court.□The surety (*name*), born on (*date of birth*), (*promises to pay or deposits*) to the court the amount of  ...5*Conditions*You must comply with the conditions that are indicated below by a check mark.□You must report to (*name or title*) at (*place*) on (*date or dates*).□You must remain within the territorial jurisdiction of (*province or territory*).□You must notify (*name, title and phone number*) of any change of your (*address, employment or occupation*).□You must not communicate, directly or indirectly, with (*victims, witnesses or other persons*), except in accordance with the following conditions:  ...□You must not go to (*place*) or enter (*geographic area*), except in accordance with the following conditions:  ...□You must deposit all your passports with (*name or title*) at (*place*) before (*date*).□You must not possess a firearm, crossbow, prohibited weapon, restricted weapon, prohibited device, firearm part, ammunition, prohibited ammunition or explosive substance and you must surrender any of them in your possession and any authorization, licence or registration certificate or other document enabling the acquisition or possession of a firearm to (*name or title*) at (*place*).□You must comply with the following conditions (*conditions for ensuring the safety and security of any victim of or witness to the alleged offence*):  ...□You must comply with the following conditions:  ...6*Variation*The conditions of this release order may be varied with the written consent of the prosecutor, yourself and your sureties, if any. In addition, you or the prosecutor may apply to a judge to have any condition in this release order cancelled or changed.7*Conditions in effect*The conditions indicated by a check mark on this release order (including any obligations imposed on your sureties) remain in effect until they are cancelled or changed or until you have been discharged, sentenced or otherwise detained by the court (sections 763 and 764 of the *Criminal Code*).8*Consequence for non-compliance*You are warned that, unless you have a lawful excuse, you commit an offence under section 145 of the *Criminal Code* if you fail to follow any of the conditions set out in this release order, including if you fail to attend court as required.If you commit an offence under section 145 of the *Criminal Code*, a warrant for your arrest may be issued (sections 512 and 512.3 of the *Criminal Code*) and you may be liable to a fine or to imprisonment, or to both.If you do not comply with this release order or are charged with committing an indictable offence after you have been released, this release order may be cancelled and, as a result, you may be detained in custody (subsection 524(4) of the *Criminal Code*).If you do not comply with this release order, the money or other valuable security promised or deposited by you or your surety could be forfeited (subsection 771(2) of the *Criminal Code*).9*Signatures*SURETY: (*if applicable*)I understand my role and my responsibilities under this release order and I agree to act as a surety.I agree to (*promise or deposit*) to the court the amount of money described in section 4 of this release order.□Surety Declaration is attached (section 515.1 of the *Criminal Code*).□Surety is excepted from providing Surety Declaration (subsection 515.1(2) of the *Criminal Code*).Signed on (*date*), at (*place*)....(*Signature of the surety*)ACCUSED:I understand the contents of this form and agree to comply with the conditions that are indicated by a check mark.I understand that I do not have to accept the conditions and that, if I do not accept the conditions, I will be detained.Signed on (*date*), at (*place*)....(*Signature of accused*)JUDGE, JUSTICE OR CLERK OF THE COURT:Signed on (*date*), at (*place*)....(*Signature of judge, justice or clerk of the court*)...(*Name of judge or justice who has issued this order*)
+Canada,Province of  ...(*territorial division*).1*Identification*Surname:  ...  Given name(s):  ...Date of Birth:  ...2*Contact Information*...3*Charge(s)*(*set out briefly the offence in respect of which the accused was charged*)4*Financial Obligations*□You do not have any financial obligations under this release order.orIn order for you to be released, the obligations that are indicated below by a check mark must be complied with.□You promise to pay the amount of  ...  if you fail to comply with a condition of this release order.□You must deposit money in the amount of  ...  or other valuable security whose value does not exceed  ...  with the clerk of the court.□The surety (*name*), born on (*date of birth*), (*promises to pay or deposits*) to the court the amount of  ...5*Conditions*You must comply with the conditions that are indicated below by a check mark.□You must report to (*name or title*) at (*place*) on (*date or dates*).□You must remain within the territorial jurisdiction of (*province or territory*).□You must notify (*name, title and phone number*) of any change of your (*address, employment or occupation*).□You must not communicate, directly or indirectly, with (*victims, witnesses or other persons*), except in accordance with the following conditions:  ...□You must not go to (*place*) or enter (*geographic area*), except in accordance with the following conditions:  ...□You must deposit all your passports with (*name or title*) at (*place*) before (*date*).□You must not possess a firearm, crossbow, prohibited weapon, restricted weapon, prohibited device, firearm part, ammunition, prohibited ammunition or explosive substance and you must surrender any of them in your possession and any authorization, licence or registration certificate or other document enabling the acquisition or possession of a firearm to (*name or title*) at (*place*).□You must comply with the following conditions (*conditions for ensuring the safety and security of any victim of or witness to the alleged offence*):  ...□You must comply with the following conditions:  ...6*Variation*The conditions of this release order may be varied with the written consent of the prosecutor, yourself and your sureties, if any. In addition, you or the prosecutor may apply to a judge to have any condition in this release order cancelled or changed.7*Conditions in effect*The conditions indicated by a check mark on this release order (including any obligations imposed on your sureties) remain in effect until they are cancelled or changed or until you have been discharged, sentenced or otherwise detained by the court (sections 763 and 764 of the *Criminal Code*).8*Consequence for non-compliance*You are warned that, unless you have a lawful excuse, you commit an offence under section 145 of the *Criminal Code* if you fail to follow any of the conditions set out in this release order, including if you fail to attend court as required.If you commit an offence under section 145 of the *Criminal Code*, a warrant for your arrest may be issued (sections 512 and 512.3 of the *Criminal Code*) and you may be liable to a fine or to imprisonment, or to both.If you do not comply with this release order or are charged with committing an offence after you have been released, this release order may be cancelled and, as a result, you may be detained in custody (subsections 524(4) and (6.2) of the *Criminal Code*).If you do not comply with this release order, the money or other valuable security promised or deposited by you or your surety could be forfeited (subsection 771(2) of the *Criminal Code*).9*Signatures*SURETY: (*if applicable*)I understand my role and my responsibilities under this release order and I agree to act as a surety.I agree to (*promise or deposit*) to the court the amount of money described in section 4 of this release order.□Surety Declaration is attached (section 515.1 of the *Criminal Code*).□Surety is excepted from providing Surety Declaration (subsection 515.1(2) of the *Criminal Code*).Signed on (*date*), at (*place*)....(*Signature of the surety*)ACCUSED:I understand the contents of this form and agree to comply with the conditions that are indicated by a check mark.I understand that I do not have to accept the conditions and that, if I do not accept the conditions, I will be detained.Signed on (*date*), at (*place*)....(*Signature of accused*)JUDGE, JUSTICE OR CLERK OF THE COURT:Signed on (*date*), at (*place*)....(*Signature of judge, justice or clerk of the court*)...(*Name of judge or justice who has issued this order*)
 
 <details>
 <summary>Historical Note</summary>
@@ -42601,6 +45013,7 @@ Canada,Province of  ...(*territorial division*).1*Identification*Surname:  ...  
 - R.S., 1985, c. C-46, Form 11; 1992, c. 1, s. 58; 1994, c. 44, s. 84; 1997, c. 18, s. 115; 2018, c. 29, s. 70
 - 2019, c. 25, s. 337
 - 2023, c. 32, s. 13.11
+- 2026, c. 11, s. 53
 
 </details>
 
@@ -42625,13 +45038,14 @@ Canada,Province of  ...(*territorial division*)1*Identification*Surname:  ...  G
 
 (Section 515.1)
 
-Canada,Province of  ... ,(*territorial division*).1*Identification*Surname:  ...  Given name(s):  ...Date of Birth:  ...Home address:  ...Phone number(s):  ...  (*primary*)  ...  (*other*)Other contact information (*if any*):  ...Employment or occupation (*if any*):  ...Name and contact information for employer (*if any*):  ...2*Information about the Accused*Surname:  ...  Given name(s):  ...Date of Birth:  ...Court file number:  ...3*Other information required*Relationship to the accused:  ...I am acting as a surety in respect of another accused.□ Yes □ NoIf yes, name and date of birth of any other accused:  ...I have a criminal record or there are outstanding criminal charges against me.□ Yes □ NoIf yes, description of criminal record, if any, and all outstanding criminal charges, specifying offence and year of conviction:  ...4*Charges against the Accused*I understand that the accused has been charged with (*set out briefly the offence in respect of which the accused was charged*).5*Other Outstanding Charges against the Accused*□ I understand that the accused does not have any other outstanding criminal charges.□ I understand that the accused has also been charged with (*set out briefly the offence in respect of which the accused was charged*), but this declaration does not apply to those charges.6**Criminal Record* of the Accused*□ I understand that the accused does not have a criminal record.□ I understand that the accused has a criminal record, which is described below or a copy of which I have attached and initialled....7*Financial Promise or Deposit*As a surety for the accused, I am willing to (*promise or deposit*) to the court the amount of  ...8*Acknowledgment*I understand that failure on the part of the accused to follow any of the conditions in their release order or recognizance could lead to the forfeiture of the amount of money that has been promised or deposited.I understand that I may, at any time, ask to no longer be a surety by making an application, by bringing the accused to the court in order to be discharged from my obligation (section 767 of the *Criminal Code*) or by taking and giving the accused into custody (section 768 of the *Criminal Code*).I voluntarily make this declaration and it is my free choice to take on the responsibilities of a surety.9*Signature*Signed on (*date*), at (*place*)....(*Signature of the surety*)Sworn before me on (*date*), at (*place*)....(*Signature of the person who is authorized to take or receive statements made under oath, solemn declaration or solemn affirmation*)
+Canada,Province of  ... ,(*territorial division*).1*Identification*Surname:  ...  Given name(s):  ...Date of Birth:  ...Home address:  ...Phone number(s):  ...  (*primary*)  ...  (*other*)Other contact information (*if any*):  ...Employment or occupation (*if any*):  ...Name and contact information for employer (*if any*):  ...2*Information about the Accused*Surname:  ...  Given name(s):  ...Date of Birth:  ...Court file number:  ...3*Other information required*Relationship to the accused:  ...I am acting as a surety in respect of another accused.□ Yes □ NoIf yes, name and date of birth of any other accused:  ...I have a criminal record or there are outstanding criminal charges against me.□ Yes □ NoIf yes, description of criminal record, if any, and all outstanding criminal charges, specifying offence and year of conviction:  ...4*Charges against the Accused*I understand that the accused has been charged with (*set out briefly the offence in respect of which the accused was charged*).5*Other Outstanding Charges against the Accused*□ I understand that the accused does not have any other outstanding criminal charges.□ I understand that the accused has also been charged with (*set out briefly the offence in respect of which the accused was charged*), but this declaration does not apply to those charges.6**Criminal Record* of the Accused*□ I understand that the accused does not have a criminal record.□ I understand that the accused has a criminal record, which is described below or a copy of which I have attached and initialled....7*Financial Promise or Deposit*As a surety for the accused, I am willing to (*promise or deposit*) to the court the amount of  ...7.1*Financial Information*Annual Income ...................Assets (nature and value) ...................Other ...................8*Acknowledgment*I understand that failure on the part of the accused to follow any of the conditions in their release order or recognizance could lead to the forfeiture of the amount of money that has been promised or deposited.I understand that I may, at any time, ask to no longer be a surety by making an application, by bringing the accused to the court in order to be discharged from my obligation (section 767 of the *Criminal Code*) or by taking and giving the accused into custody (section 768 of the *Criminal Code*).I voluntarily make this declaration and it is my free choice to take on the responsibilities of a surety.9*Signature*Signed on (*date*), at (*place*)....(*Signature of the surety*)Sworn before me on (*date*), at (*place*)....(*Signature of the person who is authorized to take or receive statements made under oath, solemn declaration or solemn affirmation*)
 
 <details>
 <summary>Historical Note</summary>
 
 - R.S., 1985, c. C-46, Form 12; R.S., 1985, c. 27 (1st Supp.), s. 184; 1994, c. 44, s. 84; 1999, c. 25, s. 25; 2008, c. 18, s. 45.1; 2018, c. 29, s. 72
 - 2019, c. 25, s. 337
+- 2026, c. 11, s. 54
 
 </details>
 
@@ -42671,16 +45085,17 @@ Canada,Province of  ... ,(*territorial division*).To E.F., of  ... , (*occupatio
 </details>
 
 
-## FORM 16.1  Subpoena to a Witness in the Case of Proceedings in Respect of an Offence Referred to in Subsection 278.2(1) of the Criminal Code
+## FORM 16.1  Subpoena to a Witness in the Case of Proceedings in Respect of an Offence Referred to in Subsection 278.11(1) of the *Criminal Code*
 
-(Subsections 278.3(5) and 699(7))
+(Subsections 278.12(5) and 699(7))
 
-Canada,Province of  ... ,(*territorial division*).To E.F., of  ... , (*occupation*);Whereas A.B. has been charged that (*state offence as in the information*), and it has been made to appear that you are likely to give material evidence for (the prosecution or the defence);This is therefore to command you to attend before (*set out court or justice*), on  ...  the  ...  day of  ...  A.D.  ... , at  ...  o’clock in the  ...  noon at  ...  to give evidence concerning the said charge, and to bring with you anything in your possession or under your control that relates to the said charge, and more particularly the following: (*specify any documents, objects or other things required*).TAKE NOTEYou are only required to bring the things specified above to the court on the date and at the time indicated, and you are not required to provide the things specified to any person or to discuss their contents with any person unless and until ordered by the court to do so.If anything specified above is a **record** as defined in section 278.1 of the *Criminal Code*, it may be subject to a determination by the court in accordance with sections 278.1 to 278.91 of the *Criminal Code* as to whether and to what extent it should be produced.If anything specified above is a **record** as defined in section 278.1 of the *Criminal Code*, the production of which is governed by sections 278.1 to 278.91 of the *Criminal Code*, this subpoena must be accompanied by a copy of an application for the production of the record made pursuant to section 278.3 of the *Criminal Code*, and you will have an opportunity to make submissions to the court concerning the production of the record.If anything specified above is a **record** as defined in section 278.1 of the *Criminal Code*, the production of which is governed by sections 278.1 to 278.91 of the *Criminal Code*, you are not required to bring it with you until a determination is made in accordance with those sections as to whether and to what extent it should be produced.As defined in section 278.1 of the *Criminal Code*, **record** means any form of record that contains personal information for which there is a reasonable expectation of privacy and includes, without limiting the generality of the foregoing, medical, psychiatric, therapeutic, counselling, education, employment, child welfare, adoption and social services records, personal journals and diaries, and records containing personal information the production or disclosure of which is protected by any other Act of Parliament or a provincial legislature, but does not include records made by persons responsible for the investigation or prosecution of the offence.Dated this  ...  day of  ...  A.D.  ... , at  ...  .____________(*Seal, if required*)
+Canada,Province of  ... ,(*territorial division*).To E.F., of  ... , (*occupation*);Whereas A.B. has been charged that (*state offence as in the information*), and it has been made to appear that you are likely to give material evidence for (the prosecution or the defence);This is therefore to command you to attend before (*set out court or justice*), on  ...  the  ...  day of  ...  A.D.  ... , at  ...  o’clock in the  ...  noon at  ...  to give evidence concerning the said charge, and to bring with you anything in your possession or under your control that relates to the said charge, and more particularly the following: (*specify any documents, objects or other things required*).TAKE NOTEYou are only required to bring the things specified above to the court on the date and at the time indicated, and you are not required to provide the things specified to any person or to discuss their contents with any person unless and until ordered by the court to do so.If anything specified above is a **record** or **therapeutic record**, as those terms are defined in section 278.1 of the *Criminal Code*, it may be subject to a determination by the court in accordance with sections 278.1 to 278.19 of the *Criminal Code* as to whether and to what extent it should be produced.If anything specified above is a **record** or **therapeutic record**, as those terms are defined in section 278.1 of the *Criminal Code*, the production of which is governed by sections 278.1 to 278.19 of the *Criminal Code*, this subpoena must be accompanied by a copy of an application for the production of the record or therapeutic record made under section 278.12 of the *Criminal Code*, and you will have an opportunity to make submissions to the court concerning the production of the record or therapeutic record.If anything specified above is a **record** or **therapeutic record**, as those terms are defined in section 278.1 of the *Criminal Code*, the production of which is governed by sections 278.1 to 278.19 of the *Criminal Code*, you are not required to bring it with you until a determination is made in accordance with those sections as to whether and to what extent it should be produced.As defined in section 278.1 of the *Criminal Code*, **record** means any form of record that contains personal information for which there is a reasonable expectation of privacy and includes medical, education, employment, child welfare, adoption and social services records, personal journals and diaries, and any record containing personal information the production or disclosure of which is protected by any other Act of Parliament or a provincial legislature, but does not include records made by persons responsible for the investigation or prosecution of the offence.As defined in section 278.1 of the *Criminal Code*, **therapeutic record** means any form of record, regardless of its contents, that was produced in the course of psychiatric treatment or any therapy or counselling provided by a health care professional who is entitled under the laws of a province or of a foreign state to provide the treatment, therapy or counselling.Dated this  ...  day of  ...  A.D.  ... , at  ...  .Judge, Clerk of the Court, Provincial Court Judge or Justice(*Seal, if required*)
 
 <details>
 <summary>Historical Note</summary>
 
 - 1997, c. 30, s. 3
+- 2026, c. 19, s. 84
 
 </details>
 
@@ -42775,7 +45190,7 @@ Canada,Province of  ... ,(*territorial division*).To the peace officers in the (
 
 ## FORM 23  Warrant of Committal for Failure To Furnish Recognizance To Keep the Peace
 
-(Sections 810 and 810.1)
+(Sections 83.3, 810, 810.01, 810.011, 810.03, 810.1 and 810.2)
 
 Canada,Province of  ... ,(*territorial division*).To the peace officers in the (*territorial division*) and to the keeper of the (*prison*) at  ... :Whereas A.B., hereinafter called the accused, has been ordered to enter into a recognizance to keep the peace and be of good behaviour, and has (refused or failed) to enter into a recognizance accordingly;You are hereby commanded, in Her Majesty’s name, to arrest, if necessary, and take the accused and convey him safely to the (*prison*) at  ...  and deliver him to the keeper thereof, together with the following precept:You, the said keeper, are hereby commanded to receive the accused into your custody in the said prison and imprison him there until he enters into a recognizance as aforesaid or until he is discharged in due course of law.Dated this  ...  day of  ...  A.D.  ... , at  ...  .____________(*Seal, if required*)
 
@@ -42783,6 +45198,7 @@ Canada,Province of  ... ,(*territorial division*).To the peace officers in the (
 <summary>Historical Note</summary>
 
 - R.S., 1985, c. C-46, Form 23; R.S., 1985, c. 27 (1st Supp.), ss. 184, 203; 1993, c. 45, s. 12
+- 2026, c. 19, s. 85
 
 </details>
 
@@ -42871,6 +45287,20 @@ Canada,Province of  ... ,(*territorial division*).Whereas this warrant is issued
 </details>
 
 
+## FORM 29.1  Endorsement of Witness — Warrant
+
+(Subsection 705(4))
+
+Canada,Province of  ... ,(*territorial division*).Whereas this warrant is issued under subsection 705(1) or (2) of the *Criminal Code* in respect of a witness who has been served with a subpoena to give evidence in a proceeding or who has been bound by a recognizance to attend and give evidence in a proceeding, I authorize the release of that person under subsections 705(4) and (5) of that Act.This endorsement is subject to the following conditions: (*specify conditions*).Dated (*date*) ... , at (*place*)  ...(*Signature of judge, justice or provincial court judge*) ...
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 11, s. 55
+
+</details>
+
+
 ## FORM 30  Order for Accused to Be Brought Before Justice Prior to Expiration of Period of Remand
 
 (Section 537)
@@ -42897,7 +45327,7 @@ Canada,Province of  ... ,(*territorial division*).These are the depositions of X
 
 (Sections 2, 462.34, 490.9, 550, 683, 706, 707, 779, 810, 810.01, 810.03, 810.1, 810.2, 817 and 832)
 
-Canada,Province of  ...(*territorial division*)1*Identification*Surname:  ...  Given name(s):  ...Date of birth:  ...Home address:  ...Phone number(s):  ...  (*primary*)  ...  (*other*)Other contact information (*if any*):  ...Employment or Occupation (*if any*):  ...Name and contact information of employer (*if any*):  ...2*Financial Promise or Deposit*Pursuant to  ...  (*provision*) of the *Criminal Code*, I agree to (*promise or deposit*) the amount of $  ... , or the other valuable security described here:  ...I understand that if I fail to comply with any of the conditions listed below, this amount or security may be forfeited.3*Conditions*(*List the conditions that have been ordered by the court and indicate the duration for which each condition remains in effect.*)...4*Variation*I understand that I may apply to a judge or a justice of the peace to have any condition in this form cancelled or varied.5*Conditions in effect*I understand that the conditions in this recognizance remain in effect until they are cancelled or changed or until I have been discharged, sentenced or otherwise detained by the court (sections 763 and 764 of the *Criminal Code*).6*Signatures*PERSON WHO IS GIVING RECOGNIZANCE:I understand the contents of this form and agree to comply with the conditions that are listed above.Signed on  ...  (*date*), at  ...  (*place*)....(*Signature of the person*)...(*Print name*)SURETY (*if applicable*):I understand my role and my responsibilities under this recognizance and I agree to act as a surety.I agree to (*promise or deposit*) as security to the court the amount of $  ...I understand that if the person who is giving this recognizance fails to comply with any of the conditions in this recognizance, the money that I have promised or deposited may be forfeited.Surety Declaration (*if applicable*)□Surety Declaration attached. (Section 515.1 of the *Criminal Code*.)□Surety excepted from providing Surety Declaration. (Subsection 515.1(2) of the *Criminal Code*.)Signed on  ...  (*date*), at  ...  (*place*)....(*Signature of the Surety*)...(*Print name*)JUDGE, PROVINCIAL COURT JUDGE, JUSTICE OR CLERK OF THE COURT:Signed on  ...  (*date*), at  ...  (*place*)....(*Signature of the judge, provincial court judge, justice or clerk of the court*)...(*Print name*)*List of Conditions*(a)has a surety (sections 462.34, 490.9, 550, 779, 810, 817 and 832 of the *Criminal Code*);(b)agrees to keep the peace and be of good behaviour (sections 83.3, 810, 810.01, 810.03, 810.1 and 810.2 of the *Criminal Code*);(c)abstains from possessing a firearm, crossbow, prohibited weapon, restricted weapon, prohibited device, firearm part, ammunition, prohibited ammunition or explosive substance and surrenders those in their possession and surrenders any authorization, licence or registration certificate or other document enabling the acquisition or possession of a firearm (sections 83.3, 810, 810.01, 810.03, 810.1 and 810.2 of the *Criminal Code*);(d)participates in a treatment program (sections 810.01, 810.03, 810.1 and 810.2 of the *Criminal Code*);(e)wears an electronic monitoring device (*if the Attorney General makes the request*) (sections 810.01, 810.1 and 810.2 of the *Criminal Code*);(e.1)wears an electronic monitoring device (*if the Attorney General has consented to this condition*) (section 810.03 of the *Criminal Code*);(e.2)abstains from communicating, directly or indirectly, with the intimate partner, a child of the intimate partner or of the defendant or any relative or close friend of the intimate partner, except in accordance with any specified conditions that the judge considers necessary (section 810.03 of the *Criminal Code*);(f)remains within a specified geographic area unless written permission to leave that area is obtained from the judge (sections 810.01, 810.03 and 810.2 of the *Criminal Code*);(f.1)refrain from going to any specified place or being within a specified distance of any specified place, except in accordance with any specified conditions that the judge considers necessary (section 810.03 of the *Criminal Code*);(g)returns to and remains at their place of residence at specified times (sections 810.01, 810.1 and 810.2 of the *Criminal Code*);(h)abstains from the consumption of drugs, except in accordance with a medical prescription (sections 810.01, 810.03, 810.1 and 810.2 of the *Criminal Code*);(i)abstains from the consumption of alcohol or of any other intoxicating substance, except in accordance with a medical prescription (sections 810.01, 810.03, 810.1 and 810.2 of the *Criminal Code*);(j)abstains from any contact — including communicating by any means — with a person under the age of 16 years, unless doing so under the supervision of a person whom the judge considers appropriate (section 810.1 of the *Criminal Code*);(k)abstains from using the Internet or other digital network, unless doing so in accordance with conditions set by the judge (section 810.1 of the *Criminal Code*);(l)abstains from attending a public park or public swimming area where persons under the age of 16 years are present or can reasonably be expected to be present, or a daycare centre, schoolground or playground (section 810.1 of the *Criminal Code*);(m)appears personally or by counsel at the sittings of the appeal court at which the appeal is to be heard (sections 817 and 832 of the *Criminal Code*);(n)appears in court as required (sections 550, 706 and 707 of the *Criminal Code*);(o)in the case where a warrant was issued under section 462.32 of the *Criminal Code* or a restraint order was made under subsection 462.33(3) of that Act in relation to any property (*set out a description of the property and its location*), refrains from doing or causing anything to be done that would result, directly or indirectly, in the disappearance, dissipation or reduction in value of the property or otherwise affect the property so that all or a part thereof could not be subject to an order of forfeiture under section 462.37 or 462.38 of that Act or any other provision of that Act or any other Act of Parliament (section 462.34 of the *Criminal Code*);(p)agrees to prosecute the writ of certiorari at their own expense, without wilful delay, and, if ordered, to pay to the person in whose favour the conviction, order or other proceeding is affirmed their full costs and charges to be taxed according to the practice of the court where the conviction, order or proceeding is affirmed (section 779 of the *Criminal Code*);(q)any other reasonable conditions, including:–reports at specified times to peace officer or other person designated;–remains within designated territorial jurisdiction;–notifies peace officer or other person designated of any change in their address, employment or occupation;–abstains from communicating, directly or indirectly, with victim, witness or other specified person except in accordance with conditions specified by judge, provincial court judge or justice; and–deposits all their passports as the judge, provincial court judge or justice directs.
+Canada,Province of  ...(*territorial division*)1*Identification*Surname:  ...  Given name(s):  ...Date of birth:  ...Home address:  ...Phone number(s):  ...  (*primary*)  ...  (*other*)Other contact information (*if any*):  ...Employment or Occupation (*if any*):  ...Name and contact information of employer (*if any*):  ...2*Financial Promise or Deposit*Pursuant to  ...  (*provision*) of the *Criminal Code*, I agree to (*promise or deposit*) the amount of $  ... , or the other valuable security described here:  ...I understand that if I fail to comply with any of the conditions listed below, this amount or security may be forfeited.3*Conditions*(*List the conditions that have been ordered by the court and indicate the duration for which each condition remains in effect.*)...4*Variation*I understand that I may apply to a judge or a justice of the peace to have any condition in this form cancelled or varied.5*Conditions in effect*I understand that the conditions in this recognizance remain in effect until they are cancelled or changed or until I have been discharged, sentenced or otherwise detained by the court (sections 763 and 764 of the *Criminal Code*).6*Signatures*PERSON WHO IS GIVING RECOGNIZANCE:I understand the contents of this form and agree to comply with the conditions that are listed above.Signed on  ...  (*date*), at  ...  (*place*)....(*Signature of the person*)...(*Print name*)SURETY (*if applicable*):I understand my role and my responsibilities under this recognizance and I agree to act as a surety.I agree to (*promise or deposit*) as security to the court the amount of $  ...I understand that if the person who is giving this recognizance fails to comply with any of the conditions in this recognizance, the money that I have promised or deposited may be forfeited.Surety Declaration (*if applicable*)□Surety Declaration attached. (Section 515.1 of the *Criminal Code*.)□Surety excepted from providing Surety Declaration. (Subsection 515.1(2) of the *Criminal Code*.)Signed on  ...  (*date*), at  ...  (*place*)....(*Signature of the Surety*)...(*Print name*)JUDGE, PROVINCIAL COURT JUDGE, JUSTICE OR CLERK OF THE COURT:Signed on  ...  (*date*), at  ...  (*place*)....(*Signature of the judge, provincial court judge, justice or clerk of the court*)...(*Print name*)*List of Conditions*(a)has a surety (sections 462.34, 490.9, 550, 779, 810, 817 and 832 of the *Criminal Code*);(b)agrees to keep the peace and be of good behaviour (sections 83.3, 810, 810.01, 810.03, 810.1 and 810.2 of the *Criminal Code*);(c)abstains from possessing a firearm, crossbow, prohibited weapon, restricted weapon, prohibited device, firearm part, ammunition, prohibited ammunition or explosive substance and surrenders those in their possession and surrenders any authorization, licence or registration certificate or other document enabling the acquisition or possession of a firearm (sections 83.3, 810, 810.01, 810.03, 810.1 and 810.2 of the *Criminal Code*);(d)participates in a treatment program (sections 810.01, 810.03, 810.1 and 810.2 of the *Criminal Code*);(e)wears an electronic monitoring device (*if the Attorney General makes the request*) (sections 810.01, 810.1 and 810.2 of the *Criminal Code*);(e.1)wears an electronic monitoring device (*if the Attorney General has consented to this condition*) (section 810.03 of the *Criminal Code*);(e.2)abstains from communicating, directly or indirectly, with the intimate partner, a child of the intimate partner or of the defendant or any relative or close friend of the intimate partner, except in accordance with any specified conditions that the justice considers necessary (section 810.03 of the *Criminal Code*);(f)remains within a specified geographic area unless written permission to leave that area is obtained from the judge or justice (sections 810.01, 810.03 and 810.2 of the *Criminal Code*);(f.1)refrain from going to any specified place or being within a specified distance of any specified place, except in accordance with any specified conditions that the justice considers necessary (section 810.03 of the *Criminal Code*);(g)returns to and remains at their place of residence at specified times (sections 810.01, 810.1 and 810.2 of the *Criminal Code*);(h)abstains from the consumption of drugs, except in accordance with a medical prescription (sections 810.01, 810.03, 810.1 and 810.2 of the *Criminal Code*);(i)abstains from the consumption of alcohol or of any other intoxicating substance, except in accordance with a medical prescription (sections 810.01, 810.03, 810.1 and 810.2 of the *Criminal Code*);(j)abstains from any contact — including communicating by any means — with a person under the age of 18 years, unless doing so under the supervision of a person whom the judge considers appropriate (section 810.1 of the *Criminal Code*);(k)abstains from using the Internet or other digital network, unless doing so in accordance with conditions set by the judge (section 810.1 of the *Criminal Code*);(l)abstains from attending a public park or public swimming area where persons under the age of 18 years are present or can reasonably be expected to be present, or a daycare centre, schoolground or playground (section 810.1 of the *Criminal Code*);(m)appears personally or by counsel at the sittings of the appeal court at which the appeal is to be heard (sections 817 and 832 of the *Criminal Code*);(n)appears in court as required (sections 550, 706 and 707 of the *Criminal Code*);(o)in the case where a warrant was issued under section 462.32 of the *Criminal Code* or a restraint order was made under subsection 462.33(3) of that Act in relation to any property (*set out a description of the property and its location*), refrains from doing or causing anything to be done that would result, directly or indirectly, in the disappearance, dissipation or reduction in value of the property or otherwise affect the property so that all or a part thereof could not be subject to an order of forfeiture under section 462.37 or 462.38 of that Act or any other provision of that Act or any other Act of Parliament (section 462.34 of the *Criminal Code*);(p)agrees to prosecute the writ of certiorari at their own expense, without wilful delay, and, if ordered, to pay to the person in whose favour the conviction, order or other proceeding is affirmed their full costs and charges to be taxed according to the practice of the court where the conviction, order or proceeding is affirmed (section 779 of the *Criminal Code*);(q)any other reasonable conditions, including:–reports at specified times to peace officer or other person designated;–remains within designated territorial jurisdiction;–notifies peace officer or other person designated of any change in their address, employment or occupation;–abstains from communicating, directly or indirectly, with victim, witness or other specified person except in accordance with conditions specified by judge, provincial court judge or justice; and–deposits all their passports as the judge, provincial court judge or justice directs.
 
 <details>
 <summary>Historical Note</summary>
@@ -42908,6 +45338,7 @@ Canada,Province of  ...(*territorial division*)1*Identification*Surname:  ...  G
 - 2023, c. 32, s. 13.12
 - 2024, c. 22, s. 6
 - 2024, c. 22, s. 11
+- 2026, c. 19, s. 86
 
 </details>
 
@@ -43828,6 +46259,186 @@ The provisions of the *Criminal Code*, as enacted by sections 41 and 42, apply t
 
 (3) For greater certainty, the provisions of the *Criminal Code*, as enacted by sections 10, 34 to 36, 38 and 39, also apply with respect to any matter or proceeding that is ongoing on the day on which those sections come into force.
 
+### — 2026, c. 12, s. 15
+
+### 15 Sentencing for manslaughter
+
+Subsection 236(2) of the *Criminal Code* does not apply with respect to an offence that is committed before the 30th day after the day on which this Act receives royal assent.
+
+### — 2026, c. 12, s. 16
+
+### 16 Period for further detention — subsection 490(2)
+
+Subsection 490(2) of the *Criminal Code*, as amended by section 3, applies with respect to any matter or proceeding that is ongoing on the 30th day after the day on which this Act receives royal assent.
+
+### — 2026, c. 15, s. 11.1
+
+### 11.1 Clarification — subsections 319(2) and (2.2)
+
+(1) For greater certainty, nothing in subsection 319(2) or (2.2) of the *Criminal Code* shall be construed as prohibiting a person from communicating a statement on a matter of public interest, including an educational, religious, political or scientific statement made in the course of a discussion, publication or debate, if they do not wilfully promote hatred against an identifiable group by communicating the statement.
+
+**Clarification — subsection 319(2.1)**
+
+(2) For greater certainty, nothing in subsection 319(2.1) of the *Criminal Code* shall be construed as prohibiting a person from communicating a statement on a matter of public interest, including an educational, religious, political or scientific statement made in the course of a discussion, publication or debate, if they do not wilfully promote antisemitism by condoning, denying or downplaying the Holocaust.
+
+### — 2026, c. 19, s. 87
+
+### 87 Existing minimum punishments
+
+For greater certainty, following the enactment of section 718.4 of the *Criminal Code*, the operation of the minimum punishments that are set out in that Act or in any other Act of Parliament is affirmed.
+
+### — 2026, c. 19, s. 96
+
+### 96 Definitions
+
+The following definitions apply in sections 97 to 118.
+
+**Act** means the *Criminal Code*. (**Loi**)
+
+**commencement day** means the 30th day after the day on which this Act receives royal assent. (**date de référence**)
+
+### — 2026, c. 19, s. 97
+
+### 97 Offence in relation to sexual offences against children
+
+For greater certainty, subsection 7(4.1) of the Act, as enacted by section 3, applies only with respect to an act or omission that is committed on or after the commencement day.
+
+### — 2026, c. 19, s. 98, as amended by 2026, c. 12, s. 18
+
+### 98 Sentencing for manslaughter
+
+Paragraphs 236(2)(b) to (d) of the Act do not apply with respect to an offence that is committed before the commencement day.
+
+### — 2026, c. 19, s. 99
+
+### 99 Factors to be considered — criminal harassment
+
+For greater certainty, paragraph 264(4)(a) of the Act, as enacted by subsection 27(6), applies with respect to any matter or proceeding that is ongoing on the commencement day.
+
+### — 2026, c. 19, s. 100
+
+### 100 Production and admissibility
+
+Subsections 276(1) and (2) of the Act, as amended by section 31, sections 276.01 to 276.13 of the Act, as enacted by section 32, and sections 278.1 to 278.38 of the Act, as enacted by section 34, apply only to an offence in respect of which a charge is laid on or after the commencement day.
+
+### — 2026, c. 19, s. 101
+
+### 101 Aggravating factor — extortion
+
+For greater certainty, subsection 346(1.4) of the Act applies with respect to any matter or proceeding that is ongoing on the commencement day.
+
+### — 2026, c. 19, s. 102
+
+### 102 Testimonial aids
+
+For greater certainty, sections 486.1, 486.2 and 486.3 of the Act, as amended by sections 38, 39 and 40, respectively, apply with respect to any matter or proceeding that is ongoing on commencement day.
+
+### — 2026, c. 19, s. 103
+
+### 103 Exception to section 489.1
+
+Subsection 489.1(4) of the Act applies with respect to any matter or proceeding that is ongoing on the commencement day.
+
+### — 2026, c. 19, s. 105
+
+### 105 Part XV.1
+
+For greater certainty, Part XV.1 of the Act applies only with respect to an offence that is committed on or after the commencement day.
+
+### — 2026, c. 19, s. 106
+
+### 106 Non-application of section 507.1
+
+Subsection 507.1(9) of the Act, as enacted by section 47, applies with respect to any matter or proceeding that is ongoing on the commencement day.
+
+### — 2026, c. 19, s. 107
+
+### 107 Judicial interim release
+
+For greater certainty, paragraphs 515(3)(a) and (b), (4.1)(a), (4.3)(c) and (6)(b.1) and (b.2) of the Act, as construed in application of section 3.01 of the Act, apply with respect to any matter or proceeding that is ongoing on the commencement day.
+
+### — 2026, c. 19, s. 108
+
+### 108 Adjournment
+
+For greater certainty, subsections 537(1.001), 571(2), 645(3.1), 803(1.1) and 824(2) of the Act apply with respect to any matter or proceeding that is ongoing on commencement day.
+
+### — 2026, c. 19, s. 109
+
+### 109 Section 657.4
+
+For greater certainty, section 657.4 of the Act applies with respect to any matter or proceeding that is ongoing on the commencement day.
+
+### — 2026, c. 19, s. 110
+
+### 110 Revocation or variation of order — non-publication
+
+Section 672.5011 of the Act applies with respect to orders that are made under section 672.501 of the Act before commencement day.
+
+### — 2026, c. 19, s. 111
+
+### 111 Alternative measure
+
+(1) An alternative measure used in respect of a person alleged to have committed an offence under any of sections 717 to 717.4 of the Act, as those sections read before the commencement day, is deemed, on or after the commencement day, to be an **alternative measure**, as defined in section 715.44 of the Act.
+
+**Application**
+
+(2) The provisions enacted by sections 59, 64 and 65 apply with respect to any matter or proceeding that is ongoing on the commencement day.
+
+### — 2026, c. 19, s. 112
+
+### 112 Victim and community impact statements
+
+For greater certainty, sections 722 and 722.2 of the Act, as amended by section 66 and 67, respectively, apply with respect to any matter or proceeding that is ongoing on commencement day.
+
+### — 2026, c. 19, s. 113
+
+### 113 Endorsement — intimate partner violence
+
+For greater certainty, section 726.21 of the Act applies with respect to any matter or proceeding that is ongoing on the commencement day.
+
+### — 2026, c. 19, s. 114
+
+### 114 Order prohibiting contact
+
+For greater certainty, section 729.2 of the Act applies only with respect to an offence that is committed on or after commencement day.
+
+### — 2026, c. 19, s. 115
+
+### 115 Restitution order
+
+For greater certainty, section 740.1 of the Act applies only with respect to an order referred to in section 732.1 or 742.3 of the Act, as that section read on commencement day, in respect of an offence that is committed on or after that day.
+
+### — 2026, c. 19, s. 116
+
+### 116 Prosecutor’s duty to advise court
+
+Section 752.01 of the Act, as enacted by section 77, applies only with respect to an offence that is committed on or after the commencement day.
+
+### — 2026, c. 19, s. 117
+
+### 117 Recognizances — section 810.03
+
+Section 810.03 of the Act, as amended by section 81, applies with respect to any matter or proceeding that is ongoing on the commencement day.
+
+### — 2026, c. 19, s. 118
+
+### 118 Recognizance — section 810.1
+
+Section 810.1 of the Act, as amended by section 82, applies with respect to any matter or proceeding that is ongoing on the commencement day.
+
+### — 2026, c. 19, s. 118.1
+
+### 118.1 Review by Senate and House of Commons
+
+Five years after the day on which this Act receives royal assent, or as soon as feasible after that day, a comprehensive review of section 264.01 of the *Criminal Code* and its operation is to be commenced by a committee of the Senate, of the House of Commons or of both Houses of Parliament that may be designated or established by the Senate, the House of Commons or both Houses of Parliament, as the case may be, for that purpose. The review is to consider, among other things, the criminalization of coercive or controlling conduct in relationships other than intimate partner relationships.
+
+### — 2026, c. 19, s. 119
+
+### 119 Review by Senate and House of Commons
+
+Five years after the day on which Part XV.1 of the *Criminal Code* comes into force, or as soon as feasible after that day, a comprehensive review of the provisions and operation of that Part is to be commenced by a committee of the Senate, of the House of Commons or of both Houses of Parliament that may be designated or established by the Senate, the House of Commons or both Houses of Parliament, as the case may be, for that purpose.
+
 
 ## AMENDMENTS NOT IN FORCE
 
@@ -43965,626 +46576,6 @@ Consent that is given in accordance with section 9 or 11 is irrevocable.
 
 For greater certainty, the fact that the Minister dismissed an application under the old scheme does not prevent the applicant from applying under the new scheme.
 
-### — 2026, c. 11, s. 2
-
-### 2
-
-(1) Paragraph (c) of the definition **superior court of criminal jurisdiction** in section 2 of the *Criminal Code* is replaced by the following:
-
-(2) Paragraph (e) of the definition **superior court of criminal jurisdiction** in section 2 of the Act is replaced by the following:
-
-### — 2026, c. 11, s. 3
-
-### 3
-
-The definition **superior court** in subsection 84(1) of the Act is amended by adding “and” at the end of paragraph (c) and by replacing paragraphs (d) and (e) with the following:
-
-### — 2026, c. 11, s. 4
-
-### 4
-
-Paragraph 145(5)(b) of the Act is replaced by the following:
-
-### — 2026, c. 11, s. 5
-
-### 5
-
-Paragraphs (c) and (d) of the definition **court** in subsection 164(8) of the Act are replaced by the following:
-
-### — 2026, c. 11, s. 6
-
-### 6
-
-(1) Paragraph 188(4)(c) of the Act is replaced by the following:
-
-(2) Paragraph 188(4)(e) of the Act is repealed.
-
-### — 2026, c. 11, s. 6.1
-
-### 6.1
-
-(1) Subsection 269.01(1) of the Act is replaced by the following:
-
-(2) The definition **public transit operator** in subsection 269.01(2) of the Act is replaced by the following:
-
-### — 2026, c. 11, s. 7
-
-### 7
-
-Paragraphs (c) and (d) of the definition **court** in subsection 320(8) of the Act are replaced by the following:
-
-### — 2026, c. 11, s. 8
-
-### 8
-
-Subsection 320.24(4) of the Act is replaced by the following:
-
-### — 2026, c. 11, s. 9
-
-### 9
-
-The Act is amended by adding the following after section 333.1:
-
-### — 2026, c. 11, s. 10
-
-### 10
-
-The Act is amended by adding the following after section 334:
-
-### — 2026, c. 11, s. 11
-
-### 11
-
-The Act is amended by adding the following after section 346:
-
-### — 2026, c. 11, s. 11.1
-
-### 11.1
-
-Paragraph 485.2(7)(c) of the Act is replaced by the following:
-
-### — 2026, c. 11, s. 12
-
-### 12
-
-The heading before section 493 of the French version of the Act is replaced by the following:
-
-### — 2026, c. 11, s. 13
-
-### 13
-
-The Act is amended by adding the following after section 493:
-
-### — 2026, c. 11, s. 14
-
-### 14
-
-The Act is amended by adding the following after section 493.1:
-
-### — 2026, c. 11, s. 15
-
-### 15
-
-Section 495.1 of the Act is replaced by the following:
-
-### — 2026, c. 11, s. 15.1
-
-### 15.1
-
-Subsection 500(2) of the Act is replaced by the following:
-
-### — 2026, c. 11, s. 15.2
-
-### 15.2
-
-Paragraph 501(1)(c) of the Act is replaced by the following:
-
-### — 2026, c. 11, s. 16
-
-### 16
-
-Subsection 502(2) of the Act is replaced by the following:
-
-### — 2026, c. 11, s. 17
-
-### 17
-
-The portion of subsection 503(1) of the Act before paragraph (a) is replaced by the following:
-
-### — 2026, c. 11, s. 18
-
-### 18
-
-Subsection 507(1) of the Act is amended by striking out “and” at the end of paragraph (a) and by adding the following after paragraph (a):
-
-### — 2026, c. 11, s. 19
-
-### 19
-
-Paragraph 507.1(3)(a) of the Act is replaced by the following:
-
-### — 2026, c. 11, s. 20
-
-### 20
-
-(1) Subsection 508(1) of the Act is amended by adding the following after paragraph (a):
-
-(2) Paragraph 508(1)(b) of the Act is amended by striking out “or” at the end of subparagraph (i), by striking out “and” at the end of subparagraph (ii), by adding “or” at the end of subparagraph (ii) and by adding the following after subparagraph (ii):
-
-### — 2026, c. 11, s. 20.1
-
-### 20.1
-
-Subsection 509(4) of the Act is replaced by the following:
-
-### — 2026, c. 11, s. 21
-
-### 21
-
-Section 511 of the Act is amended by adding the following after subsection (2):
-
-### — 2026, c. 11, s. 22
-
-### 22
-
-Section 512.3 of the Act is replaced by the following:
-
-### — 2026, c. 11, s. 23
-
-### 23
-
-(1) Section 515 of the Act is amended by adding the following after subsection (2.03):
-
-(1.1) Section 515 of the Act is amended by adding the following after subsection (2.1):
-
-(2) Subsection 515(3) of the Act is amended by striking out “or” at the end of paragraph (a) and by adding the following after that paragraph (a):
-
-(3) Subsection 515(4.1) of the Act is replaced by the following:
-
-(4) Subsection 515(4.3) of the Act is amended by adding the following after paragraph (a):
-
-(5) Paragraph 515(4.3)(b) of the Act is amended by replacing “264” with “264, 346”.
-
-(6) Section 515 of the Act is amended by adding the following after subsection (4.3):
-
-(7) The portion of subsection 515(6) of the Act before paragraph (a) is replaced by the following:
-
-(8) Subparagraph 515(6)(a)(iv) of the English version of the Act is replaced by the following:
-
-(9) Paragraph 515(6)(a) of the Act is amended by striking out “or” at the end of subparagraph (vii) and by adding the following after subparagraph (viii):
-
-(10) Paragraph 515(6)(b.2) of the Act is replaced by the following:
-
-(11) Paragraph 515(10)(c) of the Act is amended by striking out “and” at the end of subparagraph (iii), by adding “and” at the end of subparagraph (iv) and by adding the following after subparagraph (iv):
-
-### — 2026, c. 11, s. 24
-
-### 24
-
-Section 516 of the Act is replaced by the following:
-
-### — 2026, c. 11, s. 25
-
-### 25
-
-(1) Subsection 520(1) of the Act is replaced by the following:
-
-(2) Paragraph 520(7)(e) of the Act is replaced by the following:
-
-(3) Subsection 520(8) of the Act is replaced by the following:
-
-### — 2026, c. 11, s. 26
-
-### 26
-
-(1) Subsection 521(1) of the Act is replaced by the following:
-
-(2) Paragraph 521(8)(e) of the Act is replaced by the following:
-
-(3) Subsection 521(9) of the Act is replaced by the following:
-
-### — 2026, c. 11, s. 27
-
-### 27
-
-(1) Subsection 522(2) of the Act is replaced by the following:
-
-(2) Section 522 of the Act is amended by adding the following after subsection (3):
-
-### — 2026, c. 11, s. 28
-
-### 28
-
-(1) Subsection 523(1) of the Act replaced by the following:
-
-(2) Paragraph 523(2)(a) of the Act is replaced by the following:
-
-(3) Paragraph 523(2)(c) of the Act is replaced by the following:
-
-(4) Section 523 of the Act is amended by adding the following after subsection (2):
-
-### — 2026, c. 11, s. 29
-
-### 29
-
-(1) Paragraph 524(2)(b) of the Act is replaced by the following:
-
-(2) Paragraph 524(3)(b) of the Act is replaced by the following:
-
-(3) Subsection 524(4) of the Act is replaced by the following:
-
-(4) Section 524 of the Act is amended by adding the following after subsection (5):
-
-(5) Section 524 of the Act is amended by adding the following after subsection (6):
-
-(6) Subsections 524(9) and (10) of the Act are replaced by the following:
-
-### — 2026, c. 11, s. 30
-
-### 30
-
-(1) Section 525 of the Act is amended by adding the following after subsection (4):
-
-(2) Section 525 of the Act is amended by adding the following after subsection (5):
-
-### — 2026, c. 11, s. 31
-
-### 31
-
-The portion of subsection 527(5) of the English version of the Act before paragraph (a) is replaced by the following:
-
-### — 2026, c. 11, s. 32
-
-### 32
-
-Paragraph (h.1) of the definition **judge** in section 552 of the Act is replaced by the following:
-
-### — 2026, c. 11, s. 33
-
-### 33
-
-Subparagraph 561(1)(b)(ii) of the French version of the Act is replaced by the following:
-
-### — 2026, c. 11, s. 34
-
-### 34
-
-Subsection 672.5(13) of the Act is replaced by the following:
-
-### — 2026, c. 11, s. 34.1
-
-### 34.1
-
-The portion of subsection 680(1) of the Act before paragraph (a) is replaced by the following:
-
-### — 2026, c. 11, s. 35
-
-### 35
-
-Section 705 of the Act is amended by adding the following after subsection (3):
-
-### — 2026, c. 11, s. 36
-
-### 36
-
-The Act is amended by adding the following after section 705:
-
-### — 2026, c. 11, s. 37
-
-### 37
-
-Subsection 708(2) of the Act is replaced by the following:
-
-### — 2026, c. 11, s. 38
-
-### 38
-
-The Act is amended by adding the following after section 718.04:
-
-### — 2026, c. 11, s. 39
-
-### 39
-
-(1) Subparagraph 718.2(a)(iii.2) of the Act is replaced by the following:
-
-(2) Paragraph 718.2(a) of the Act is amended by striking out “and” at the end of subparagraph (vi), by adding “and” at the end of subparagraph (vii) and by adding the following after subparagraph (vii):
-
-### — 2026, c. 11, s. 40
-
-### 40
-
-Paragraph 718.3(4)(b) of the Act is amended by striking out “or” at the end of subparagraph (ii), by adding “or” at the end of subparagraph (iii) and by adding the following after subparagraph (iii):
-
-### — 2026, c. 11, s. 41
-
-### 41
-
-Section 734.5 of the Act is amended by striking out “or” at the end of paragraph (a), by adding “or” at the end of paragraph (b) and by adding the following after paragraph (b):
-
-### — 2026, c. 11, s. 42
-
-### 42
-
-The Act is amended by adding the following after section 734.5:
-
-### — 2026, c. 11, s. 43
-
-### 43
-
-(1) Paragraph 742.1(c) of the Act is amended by striking out “or” at the end of subparagraph (ii) and by adding the following after subparagraph (ii):
-
-(2) Section 742.1 of the Act is amended by striking out “and” at the end of subparagraph (c)(iii) and by adding the following after paragraph (c):
-
-### — 2026, c. 11, s. 44
-
-### 44
-
-(1) Paragraph 745.6(3)(c) of the Act is repealed.
-
-(2) Paragraph 745.6(3)(e) of the Act is replaced by the following:
-
-### — 2026, c. 11, s. 45
-
-### 45
-
-(1) Paragraph 812(1)(c) of the Act is replaced by the following:
-
-(2) Paragraph 812(1)(g) of the Act is repealed.
-
-### — 2026, c. 11, s. 46
-
-### 46
-
-The reference to “The Trial Division of the Supreme Court” in column II of the schedule to Part XXV of the Act, opposite “Newfoundland and Labrador” in column I, is replaced by a reference to “The Supreme Court”.
-
-### — 2026, c. 11, s. 47
-
-### 47
-
-The paragraph of Form 6 of Part XXVIII of the Act that begins with “If you do not comply” and ends with “(Subsection 524(4) of the *Criminal Code*).” is replaced by the following:
-
-### — 2026, c. 11, s. 48
-
-### 48
-
-The paragraph of Form 6.2 of Part XXVIII of the Act that begins with “If you are on interim release” and ends with “(section 524 of the *Criminal Code*).” is replaced by the following:
-
-### — 2026, c. 11, s. 49
-
-### 49
-
-Paragraphs (d) and (e) of Form 8 of Part XXVIII of the Act are replaced by the following:
-
-### — 2026, c. 11, s. 50
-
-### 50
-
-The paragraph of section 6 of Form 9 of Part XXVIII of the Act that begins with “If you do not comply” and ends with “(subsection 524(4) of the *Criminal Code*).” is replaced by the following:
-
-### — 2026, c. 11, s. 51
-
-### 51
-
-(1) Section 7 of Form 10 of Part XXVIII of the Act is replaced by the following:
-
-(2) The paragraph of section 9 of Form 10 of Part XXVIII of the Act that begins with “If you do not comply” and ends with “(subsection 524(4) of the *Criminal Code*).” is replaced by the following:
-
-### — 2026, c. 11, s. 52
-
-### 52
-
-Part XXVIII of the Act is amended by adding the following after Form 10:
-
-### — 2026, c. 11, s. 53
-
-### 53
-
-The paragraph of item 8 of Form 11 of Part XXVIII of the Act that begins with “If you do not comply” and ends with “(subsection 524(4) of the *Criminal Code*).” is replaced by the following:
-
-### — 2026, c. 11, s. 54
-
-### 54
-
-Form 12 of Part XXVIII of the Act is amended by adding the following after section 7:
-
-### — 2026, c. 11, s. 55
-
-### 55
-
-Part XXVIII of the Act is amended by adding the following after Form 29:
-
-### — 2026, c. 12, s. 1
-
-### 1
-
-Section 231 of the *Criminal Code* is amended by adding the following after subsection (3):
-
-### — 2026, c. 12, s. 1.1
-
-### 1.1
-
-Section 236 of the Act is renumbered as subsection 236(1) and is amended by adding the following:
-
-### — 2026, c. 12, s. 2
-
-### 2
-
-The Act is amended by adding the following after section 263:
-
-### — 2026, c. 12, s. 3
-
-### 3
-
-The portion of subsection 490(2) of the Act before paragraph (a) is replaced by the following:
-
-### — 2026, c. 12, s. 4
-
-### 4
-
-Paragraph 515(6)(b.1) of the Act is replaced by the following:
-
-### — 2026, c. 12, s. 5
-
-### 5
-
-Section 662 of the Act is amended by adding the following after subsection (5):
-
-### — 2026, c. 12, s. 6
-
-### 6
-
-Paragraph (b) of the definition **sentence** in section 673 of the Act is replaced by the following:
-
-### — 2026, c. 12, s. 7
-
-### 7
-
-(1) Subsection 675(2) of the Act is replaced by the following:
-
-(2) Subsection 675(2.2) of the Act is replaced by the following:
-
-### — 2026, c. 12, s. 8
-
-### 8
-
-Subsection 676(4) of the Act is replaced by the following:
-
-### — 2026, c. 12, s. 9
-
-### 9
-
-Subsection 718.3(8) of the Act is repealed.
-
-### — 2026, c. 12, s. 10
-
-### 10
-
-The Act is amended by adding the following after section 726.1:
-
-### — 2026, c. 12, s. 11
-
-### 11
-
-Section 745 of the Act is amended by striking out “and” at the end of paragraph (c) and by adding the following after that paragraph:
-
-### — 2026, c. 12, s. 12
-
-### 12
-
-(1) The portion of section 745.1 of the Act before paragraph (a) is replaced by the following:
-
-(2) Paragraph 745.1(c) of the Act is replaced by the following:
-
-### — 2026, c. 12, s. 13
-
-### 13
-
-The Act is amended by adding the following after section 745.51:
-
-### — 2026, c. 12, s. 14
-
-### 14
-
-The portion of section 746 of the Act before paragraph (a) is replaced by the following:
-
-### — 2026, c. 12, s. 15
-
-### 15 Sentencing for manslaughter
-
-Subsection 236(2) of the *Criminal Code* does not apply with respect to an offence that is committed before the 30th day after the day on which this Act receives royal assent.
-
-### — 2026, c. 12, s. 16
-
-### 16 Period for further detention — subsection 490(2)
-
-Subsection 490(2) of the *Criminal Code*, as amended by section 3, applies with respect to any matter or proceeding that is ongoing on the 30th day after the day on which this Act receives royal assent.
-
-### — 2026, c. 12, s. 17
-
-### 17 Coordinating amendments with Bill C-16 — first degree murder
-
-(1) This section applies if Bill C-16, introduced in the 1st session of the 45th Parliament and entitled the *Protecting Victims Act* (in this section referred to as the “other Act”), receives royal assent.
-
-(2) If section 25 of the other Act comes into force before section 1 of this Act, then that section 1 is repealed.
-
-(3) If section 1 of this Act comes into force before section 25 of the other Act, then, on the day on which that section 25 comes into force, subsection 231(3.1) of the *Criminal Code* is repealed.
-
-(4) If section 25 of the other Act and section 1 of this Act come into force on the same day, then that section 1 is deemed never to have come into force and is repealed.
-
-### — 2026, c. 15, s. 2
-
-### 2
-
-Paragraph (a) of the definition **offence** in section 183 of the *Criminal Code* is amended by adding the following after subparagraph (lxxi.1):
-
-### — 2026, c. 15, s. 3
-
-### 3
-
-Subsection 318(3) of the Act is replaced by the following:
-
-### — 2026, c. 15, s. 4
-
-### 4
-
-(1) Section 319 of the Act is amended by adding the following after subsection (2.1):
-
-(1.1) Paragraph 319(3)(b) of the Act is repealed.
-
-(1.2) Paragraph 319(3.1)(b) of the Act is repealed.
-
-(2) Subsections 319(4) to (6) of the Act are replaced by the following:
-
-(3) Subsection 319(7) of the Act is amended by adding the following in alphabetical order:
-
-### — 2026, c. 15, s. 5
-
-### 5
-
-The Act is amended by adding the following after section 320.1:
-
-### — 2026, c. 15, s. 6
-
-### 6
-
-The Act is amended by adding the following after section 423.2:
-
-### — 2026, c. 15, s. 8
-
-### 8
-
-Paragraph (c) of the definition **secondary designated offence** in section 487.04 of the Act is amended by adding the following after subparagraph (xi.01):
-
-### — 2026, c. 15, s. 9, as amended by 2026, c. 11, ss. 83(3), (5)
-
-### 9
-
-(1) Subsection 515(4.1) of the Act is amended by adding the following after paragraph (g):
-
-(2) Paragraph 515(4.3)(b) of the Act is replaced by the following:
-
-### — 2026, c. 15, s. 10
-
-### 10
-
-Section 662 of the Act is amended by adding the following after subsection (6):
-
-### — 2026, c. 15, s. 11
-
-### 11
-
-The Act is amended by adding the following after section 726.2:
-
-### — 2026, c. 15, s. 11.1
-
-### 11.1 Clarification — subsections 319(2) and (2.2)
-
-(1) For greater certainty, nothing in subsection 319(2) or (2.2) of the *Criminal Code* shall be construed as prohibiting a person from communicating a statement on a matter of public interest, including an educational, religious, political or scientific statement made in the course of a discussion, publication or debate, if they do not wilfully promote hatred against an identifiable group by communicating the statement.
-
-**Clarification — subsection 319(2.1)**
-
-(2) For greater certainty, nothing in subsection 319(2.1) of the *Criminal Code* shall be construed as prohibiting a person from communicating a statement on a matter of public interest, including an educational, religious, political or scientific statement made in the course of a discussion, publication or debate, if they do not wilfully promote antisemitism by condoning, denying or downplaying the Holocaust.
-
 ### — 2026, c. 16, s. 48
 
 ### 48
@@ -44637,25 +46628,11 @@ Subsection 490.06(2) of the Act is replaced by the following:
 
 The Act is amended by replacing “Canadian Forces Provost Marshal” with “Provost Marshal General” in section 5 of Form 52 of Part XXVIII.
 
-### — 2026, c. 19, s. 2
+### — 2026, c. 19, s. 2(2)
 
 ### 2
 
-(1) The *Criminal Code* is amended by adding the following after section 3:
-
 (2) Subsection 3.01(1) of the Act is amended by adding the following after paragraph (b):
-
-### — 2026, c. 19, s. 3
-
-### 3
-
-Subsection 7(4.1) of the Act is replaced by the following:
-
-### — 2026, c. 19, s. 3.1
-
-### 3.1
-
-The Act is amended by adding the following after section 11:
 
 ### — 2026, c. 19, s. 4
 
@@ -44663,197 +46640,11 @@ The Act is amended by adding the following after section 11:
 
 Paragraph 109(1)(b) of the Act is replaced by the following:
 
-### — 2026, c. 19, s. 5
-
-### 5
-
-Subsection 113(4) of the Act is amended by replacing “subsection 810(3)” with “section 810 or 810.03”.
-
-### — 2026, c. 19, s. 6
-
-### 6
-
-Section 150 of the Act is amended by adding the following in alphabetical order:
-
-### — 2026, c. 19, s. 7
-
-### 7
-
-Subsection 150.1(5) of the Act is replaced by the following:
-
-### — 2026, c. 19, s. 8
-
-### 8
-
-The portion of section 151 of the French version of the Act before paragraph (a) is amended by replacing “à des fins d’ordre sexuel” by “dans un but sexuel”.
-
-### — 2026, c. 19, s. 9
-
-### 9
-
-The portion of section 152 of the Act before paragraph (a) is replaced by the following:
-
-### — 2026, c. 19, s. 10
-
-### 10
-
-(1) Paragraph 153(1)(a) of the French version of the Act is replaced by the following:
-
-(2) Subsection 153(1) of the Act is amended by striking out “or” at the end of paragraph (a) and by replacing paragraph (b) by the following:
-
-### — 2026, c. 19, s. 11
-
-### 11
-
-The portion of subsection 153.1(1) of the Act before paragraph (a) is replaced by the following:
-
-### — 2026, c. 19, s. 12
-
-### 12
-
-(1) Section 160 of the Act is amended by adding the following after subsection (3):
-
-(2) The portion of subsection 160(4) of the Act before paragraph (a) is replaced by the following:
-
-### — 2026, c. 19, s. 13
-
-### 13
-
-(1) The portion of subsection 161(1) of the Act before paragraph (a.1) is replaced by the following:
-
-(2) Paragraphs 161(1)(b) and (c) of the Act are replaced by the following:
-
-(3) Paragraph 161(1.1)(a) of the Act is replaced by the following:
-
-### — 2026, c. 19, s. 14
-
-### 14
-
-(1) Paragraphs 162(1)(a) and (b) of the Act are replaced by the following:
-
-(2) Paragraph 162(5)(a) of the Act is replaced by the following:
-
-### — 2026, c. 19, s. 15
-
-### 15
-
-(1) Paragraph 162.1(1)(a) of the Act is replaced by the following:
-
-(2) Subsection 162.1(2) of the Act is replaced by the following:
-
-### — 2026, c. 19, s. 16
-
-### 16
-
-Subsection 162.2(1) of the Act is replaced by the following:
-
-### — 2026, c. 19, s. 17
-
-### 17
-
-(1) Subparagraph 163.1(1)(a)(ii) of the Act is replaced by the following:
-
-(2) Section 163.1 of the Act is amended by adding the following after subsection (4.2):
-
-### — 2026, c. 19, s. 18
-
-### 18
-
-(1) Subsections 164(1) to (5) of the Act are replaced by the following:
-
-(2) Subsection 164(7) of the Act is replaced by the following:
-
-(3) The definitions **advertisement for conversion therapy**, **advertisement of sexual services**, **intimate image** and **voyeuristic recording** in subsection 164(8) of the Act are repealed.
-
-(4) Subsection 164(8) of the Act is amended by adding the following in alphabetical order:
-
-### — 2026, c. 19, s. 19
-
-### 19
-
-(1) The portion of subsection 164.1(1) of the Act before paragraph (a) is replaced by the following:
-
-(2) Subsection 164.1(5) of the Act is replaced by the following:
-
-(3) Subsections 164.1(7) and (8) of the Act are replaced by the following:
-
-(4) Section 164.1 of the Act is amended by adding the following after subsection (9):
-
-### — 2026, c. 19, s. 20
-
-### 20
-
-The Act is amended by adding the following after section 169:
-
-### — 2026, c. 19, s. 21
-
-### 21
-
-(1) Subparagraph 171.1(5)(a)(ii) of the Act is replaced by the following:
-
-(2) Paragraphs 171.1(5)(b) and (c) of the Act are replaced by the following:
-
-(3) Section 171.1 of the Act is amended by adding the following after subsection (5):
-
-### — 2026, c. 19, s. 22
-
-### 22
-
-Paragraph 172.1(1)(a) of the Act is replaced by the following:
-
-### — 2026, c. 19, s. 23
-
-### 23
-
-(1) The portion of subsection 173(2) of the Act before paragraph (a) is replaced by the following:
-
-(2) Paragraph 173(2)(a) of the Act is amended by replacing “a term of not more than two years” with “a term of not more than 10 years”.
-
-(3) Paragraph 173(2)(b) of the Act is amended by replacing “a term of not more than six months” with “a term of not more than two years less a day”.
-
-### — 2026, c. 19, s. 24
+### — 2026, c. 19, s. 24(5)
 
 ### 24
 
-(1) Paragraph (a) of the definition **offence** in section 183 of the Act is amended by adding the following after subparagraph (xxvii):
-
-(2) Subparagraph (a)(xxvii.2) of the definition **offence** in section 183 of the Act is replaced by the following:
-
-(3) Paragraph (a) of the definition **offence** in section 183 of the Act is amended by adding the following after subparagraph (xxix):
-
-(4) Paragraph (a) of the definition **offence** in section 183 of the Act is amended by adding the following after subparagraph (xxxix.2):
-
 (5) Paragraph (a) of the definition **offence** in section 183 of the Act is amended by adding the following after subparagraph (xxxix.3):
-
-### — 2026, c. 19, s. 25
-
-### 25
-
-Subsection 231(6) of the Act is replaced by the following:
-
-### — 2026, c. 19, s. 26
-
-### 26
-
-Section 236 of the Act is renumbered as subsection 236(1) and is amended by adding the following:
-
-### — 2026, c. 19, s. 27
-
-### 27
-
-(1) Subsection 264(1) of the Act is replaced by the following:
-
-(2) The portion of subsection 264(2) of the Act before paragraph (a) is replaced by the following:
-
-(3) Subsection 264(2) of the Act is amended by adding the following after paragraph (a):
-
-(4) Paragraph 264(2)(d) of the Act is replaced by the following:
-
-(5) Subsection 264(3) of the English version of the Act is replaced by the following:
-
-(6) Paragraph 264(4)(a) of the Act is replaced by the following:
-
-(7) Section 264 of the Act is amended by adding the following after subsection (5):
 
 ### — 2026, c. 19, s. 28
 
@@ -44861,642 +46652,14 @@ Section 236 of the Act is renumbered as subsection 236(1) and is amended by addi
 
 The Act is amended by adding the following after section 264:
 
-### — 2026, c. 19, s. 29
-
-### 29
-
-Paragraph 271(b) of the Act is amended by replacing “18 months” by “two years less a day”.
-
-### — 2026, c. 19, s. 30
-
-### 30
-
-The Act is amended by adding the following after section 275:
-
-### — 2026, c. 19, s. 31
-
-### 31
-
-(1) The portion of subsection 276(1) of the Act before paragraph (a) is replaced by the following:
-
-(2) Subsection 276(2) of the Act is replaced by the following:
-
-(3) Subsection 276(4) of the French version of the Act is replaced by the following:
-
-(4) Section 276 of the Act is amended by adding the following after subsection (4):
-
-### — 2026, c. 19, s. 32
-
-### 32
-
-The Act is amended by adding the following after section 276:
-
-### — 2026, c. 19, s. 33
-
-### 33
-
-The Act is amended by adding the following after section 277:
-
-### — 2026, c. 19, s. 34
-
-### 34
-
-Sections 278.1 to 278.97 of the Act are replaced by the following:
-
-### — 2026, c. 19, s. 35
-
-### 35
-
-(1) Subsection 279.04(2) of the Act is replaced by the following:
-
-(2) Section 279.04 of the Act is amended by adding the following after subsection (3):
-
-### — 2026, c. 19, s. 36
-
-### 36
-
-Subsection 286.1(2) of the Act is amended by replacing “a term of not more than 10 years” with “a term of not more than 14 years”.
-
-### — 2026, c. 19, s. 37
-
-### 37
-
-Section 346 of the Act is amended by adding the following after subsection (1.3):
-
-### — 2026, c. 19, s. 38
-
-### 38
-
-(1) Subsections 486.1(1) and (2) of the Act are replaced by the following:
-
-(2) Subsection 486.1(2.1) of the English version of the Act is replaced by the following:
-
-(3) Section 486.1 of the Act is amended by adding the following after subsection (6):
-
-### — 2026, c. 19, s. 39
-
-### 39
-
-(1) Subsections 486.2(1) and (2) of the Act are replaced by the following:
-
-(2) Subsections 486.2(2.1) of the English version of the Act is replaced by the following:
-
-(3) Subsections 486.2(5) and (6) of the Act are replaced by the following:
-
-### — 2026, c. 19, s. 40
-
-### 40
-
-(1) Subsection 486.3(2) of the Act is replaced by the following:
-
-(2) Section 486.3 of the Act is amended by adding the following after subsection (5):
-
-### — 2026, c. 19, s. 41
-
-### 41
-
-The Act is amended by adding the following after section 486.7:
-
 ### — 2026, c. 19, s. 42
 
 ### 42
 
 Paragraph (c) of the definition **secondary designated offence** in section 487.04 of the Act is amended by adding the following after subparagraph (v):
 
-### — 2026, c. 19, s. 43
-
-### 43
-
-Section 489.1 of the Act is amended by adding the following after subsection (3):
-
-### — 2026, c. 19, s. 44
-
-### 44
-
-The portion of subsection 490(2) of the Act before paragraph (a) is replaced by the following:
-
-### — 2026, c. 19, s. 45
+### — 2026, c. 19, s. 45(2)
 
 ### 45
 
-(1) Subparagraph (a)(x) of the definition **primary offence** in subsection 490.011(1) of the Act is replaced by the following:
-
 (2) Paragraph (a) of the definition **secondary offence** in subsection 490.011(1) of the Act is amended by adding the following after subparagraph (ix):
-
-### — 2026, c. 19, s. 46
-
-### 46
-
-The Act is amended by adding the following after section 492.2:
-
-### — 2026, c. 19, s. 47
-
-### 47
-
-Subsection 507.1(9) of the Act is replaced by the following:
-
-### — 2026, c. 19, s. 48
-
-### 48
-
-(1) Paragraph 515(4.1)(b) of the Act is repealed.
-
-(2) Paragraph 515(4.3)(b) of the Act is amended by deleting “264” and by making any necessary modifications as a consequence.
-
-(3) Paragraph 515(4.3)(c) of the French version of the Act is replaced by the following:
-
-### — 2026, c. 19, s. 49
-
-### 49
-
-Section 537 of the Act is amended by adding the following after subsection (1):
-
-### — 2026, c. 19, s. 50
-
-### 50
-
-Section 571 of the Act is renumbered as subsection 571(1) and is amended by adding the following:
-
-### — 2026, c. 19, s. 51
-
-### 51
-
-Section 645 of the Act is amended by adding the following after subsection (3):
-
-### — 2026, c. 19, s. 52
-
-### 52
-
-The Act is amended by adding the following after section 657.3:
-
-### — 2026, c. 19, s. 53
-
-### 53
-
-The Act is amended by adding the following after section 672.501:
-
-### — 2026, c. 19, s. 54
-
-### 54
-
-Paragraph 672.81(1.3)(a) of the Act is replaced by the following:
-
-### — 2026, c. 19, s. 55
-
-### 55
-
-Paragraph (b) of the definition **sentence** in section 673 of the Act is replaced by the following:
-
-### — 2026, c. 19, s. 56
-
-### 56
-
-(1) Subsection 675(2) of the Act is replaced by the following:
-
-(2) Subsection 675(2.2) of the Act is replaced by the following:
-
-### — 2026, c. 19, s. 57
-
-### 57
-
-Subsection 676(4) of the Act is replaced by the following:
-
-### — 2026, c. 19, s. 58
-
-### 58
-
-(1) Subsection 699(5.1) of the Act is replaced by the following:
-
-(2) Subsection 699(7) of the Act is replaced by the following:
-
-### — 2026, c. 19, s. 59
-
-### 59
-
-The Act is amended by adding the following after section 715.43:
-
-### — 2026, c. 19, s. 60
-
-### 60
-
-The definition **alternative measures** in section 716 of the Act is repealed.
-
-### — 2026, c. 19, s. 61
-
-### 61
-
-The heading before section 717 and sections 717 to 717.4 of the Act are repealed.
-
-### — 2026, c. 19, s. 62
-
-### 62
-
-Subparagraph 718.2(a)(ii.2) of the Act is replaced by the following:
-
-### — 2026, c. 19, s. 63
-
-### 63
-
-The Act is amended by adding the following after section 718.3:
-
-### — 2026, c. 19, s. 64
-
-### 64
-
-Subsection 720(2) of the Act is replaced by the following:
-
-### — 2026, c. 19, s. 65
-
-### 65
-
-Paragraph 721(3)(c) of the Act is replaced by the following:
-
-### — 2026, c. 19, s. 66
-
-### 66
-
-(1) Paragraph 722(5)(b) of the Act is replaced by the following:
-
-(2) Subsection 722(7) of the Act is replaced by the following:
-
-### — 2026, c. 19, s. 67
-
-### 67
-
-(1) Section 722.2 of the Act is amended by adding the following after subsection (1):
-
-(2) Paragraph 722.2(3)(b) of the Act is replaced by the following:
-
-(3) Subsection 722.2(4) of the Act is replaced by the following:
-
-(4) Section 722.2 of the Act is amended by adding the following after subsection (5):
-
-### — 2026, c. 19, s. 68
-
-### 68
-
-The Act is amended by adding the following after section 726.2:
-
-### — 2026, c. 19, s. 69
-
-### 69
-
-The Act is amended by adding the following after section 729.1:
-
-### — 2026, c. 19, s. 70
-
-### 70
-
-Paragraph 738(1)(c) of the Act is replaced by the following:
-
-### — 2026, c. 19, s. 71
-
-### 71
-
-The Act is amended by adding the following after section 740:
-
-### — 2026, c. 19, s. 72
-
-### 72
-
-Section 745 of the Act is amended by striking out “and” at the end of paragraph (c) and by adding the following after that paragraph:
-
-### — 2026, c. 19, s. 73
-
-### 73
-
-(1) The portion of section 745.1 of the Act before paragraph (a) is replaced by the following:
-
-(2) Paragraph 745.1(c) of the Act is replaced by the following:
-
-### — 2026, c. 19, s. 74
-
-### 74
-
-The Act is amended by adding the following after section 745.51:
-
-### — 2026, c. 19, s. 75
-
-### 75
-
-The portion of section 746 of the Act before paragraph (a) is replaced by the following:
-
-### — 2026, c. 19, s. 76
-
-### 76
-
-Paragraphs (a) and (b) of the definition **serious personal injury offence** in section 752 of the Act are replaced by the following:
-
-### — 2026, c. 19, s. 77
-
-### 77
-
-Section 752.01 of the Act is replaced by the following:
-
-### — 2026, c. 19, s. 78
-
-### 78
-
-Paragraph 753.1(2)(a) of the Act is amended by replacing “152 (invitation to sexual touching) or 153 (sexual exploitation), subsection 163.1(2) (making child sexual abuse and exploitation material), 163.1(3) (distribution, etc., of child sexual abuse and exploitation material), 163.1(4) (possession of child sexual abuse and exploitation material) or 163.1(4.1) (accessing child sexual abuse and exploitation material), section 170” with “152 (invitation to sexual touching or exposure), 153 (sexual exploitation), 153.1 (sexual exploitation of person with disability), 163.1 (child sexual abuse and exploitation material), 170”.
-
-### — 2026, c. 19, s. 79
-
-### 79
-
-Section 803 of the Act is amended by adding the following after subsection (1):
-
-### — 2026, c. 19, s. 80
-
-### 80
-
-Paragraph 810(1)(b) of the French version of the Act is replaced by the following:
-
-### — 2026, c. 19, s. 81
-
-### 81
-
-(1) Subsections 810.03(1) to (5) of the Act are replaced by the following:
-
-(2) The portion of subsection 810.03(6) of the Act before paragraph (d) is replaced by the following:
-
-(3) Paragraph 810.03(6)(e) of the Act is replaced by the following:
-
-(4) Subsection 810.03(7) of the Act is replaced by the following:
-
-(5) Subsection 810.03(8) of the English version of the Act is replaced by the following:
-
-(6) Subsections 810.03(9) to (11) of the Act are replaced by the following:
-
-(7) Section 810.03 is amended by adding the following after subsection (12):
-
-### — 2026, c. 19, s. 82
-
-### 82
-
-(1) Subsection 810.1(1) of the Act is replaced by the following:
-
-(2) Subsection 810.1(3.01) of the Act is replaced by the following:
-
-(3) Paragraph 810.1(3.02)(a) of the Act is replaced by the following:
-
-(4) Paragraph 810.1(3.02)(b) of the Act is replaced by the following:
-
-### — 2026, c. 19, s. 83
-
-### 83
-
-Section 824 of the Act is renumbered as subsection 824(1) and is amended by adding the following:
-
-### — 2026, c. 19, s. 84
-
-### 84
-
-Form 16.1 of Part XXVIII of the Act is replaced by the following:
-
-### — 2026, c. 19, s. 85
-
-### 85
-
-Form 23 of Part XXVIII of the Act is amended by replacing the references after the heading “FORM 23” with the following:
-
-### — 2026, c. 19, s. 86
-
-### 86
-
-(1) Paragraphs (e.2) to (f.1) of Form 32 of Part XXVIII of the Act after the heading “List of Conditions” are replaced by the following:
-
-(2) Paragraph (j) of Form 32 of Part XXVIII of the Act after the heading “List of Conditions” is replaced by the following:
-
-(3) Paragraph (l) of Form 32 of Part XXVIII of the Act after the heading “List of Conditions” is replaced by the following:
-
-### — 2026, c. 19, s. 87
-
-### 87 Existing minimum punishments
-
-For greater certainty, following the enactment of section 718.4 of the *Criminal Code*, the operation of the minimum punishments that are set out in that Act or in any other Act of Parliament is affirmed.
-
-### — 2026, c. 19, s. 94
-
-### 94 Replacement — references to section 152 of *Criminal Code*
-
-Every reference to “sexual touching” is replaced by a reference to “sexual touching or exposure” in the following provisions:
-
-- (a) in the *Criminal Code*,
-  - (i) subparagraph (a)(i.2) of the definition **primary designated offence** in section 487.04,
-  - (ii) subparagraph 487.055(3)(a)(ii),
-  - (iii) subparagraph (a)(iii) of the definition **primary offence** in subsection 490.011(1), and
-  - (iv) subparagraph (a)(ii) of the definition **primary designated offence** in section 752;
-
-- (b) in subparagraph 1(a)(ii) in Schedule 1 to the *Criminal Records Act*;
-
-- (c) in the *Corrections and Conditional Release Act*,
-  - (i) subparagraph (a)(ii) of the definition **sexual offence involving a child** in subsection 129(9), and
-  - (ii) paragraph 1(f) in Schedule I; and
-
-- (d) in paragraph 1(d) in the schedule to the *Youth Criminal Justice Act*.
-
-### — 2026, c. 19, s. 95
-
-### 95 Replacement — references to section 153.1 of *Criminal Code*
-
-In the following provisions, the references to “exploitation d’une personne handicapée à des fins sexuelles”, “personne en situation d’autorité par rapport à une personne ayant une déficience” and “personnes en situation d’autorité” are replaced by “exploitation sexuelle d’une personne handicapée”:
-
-- (a) in the French version of the *Criminal Code*:
-  - (i) subparagraph (a)(v) of the definition **infraction primaire** in subsection 490.011(1), and
-  - (ii) subparagraph (b)(v) of the definition **infraction désignée** in section 752;
-
-- (b) in the French version of the *Criminal Records Act*:
-  - (i) subparagraph 2(a)(i) of Schedule 1, and
-  - (ii) subparagraph 1(a)(i) of Schedule 2; and
-
-- (c) paragraph 1(g.1) of Schedule I to the French version of the *Corrections and Conditional Release Act*.
-
-### — 2026, c. 19, s. 96
-
-### 96 Definitions
-
-The following definitions apply in sections 97 to 118.
-
-**Act** means the *Criminal Code*. (**Loi**)
-
-**commencement day** means the 30th day after the day on which this Act receives royal assent. (**date de référence**)
-
-### — 2026, c. 19, s. 97
-
-### 97 Offence in relation to sexual offences against children
-
-For greater certainty, subsection 7(4.1) of the Act, as enacted by section 3, applies only with respect to an act or omission that is committed on or after the commencement day.
-
-### — 2026, c. 19, s. 98
-
-### 98 Sentencing for manslaughter
-
-Subsection 236(2) of the Act applies only with respect to an offence that is committed on or after the commencement day.
-
-### — 2026, c. 19, s. 99
-
-### 99 Factors to be considered — criminal harassment
-
-For greater certainty, paragraph 264(4)(a) of the Act, as enacted by subsection 27(6), applies with respect to any matter or proceeding that is ongoing on the commencement day.
-
-### — 2026, c. 19, s. 100
-
-### 100 Production and admissibility
-
-Subsections 276(1) and (2) of the Act, as amended by section 31, sections 276.01 to 276.13 of the Act, as enacted by section 32, and sections 278.1 to 278.38 of the Act, as enacted by section 34, apply only to an offence in respect of which a charge is laid on or after the commencement day.
-
-### — 2026, c. 19, s. 101
-
-### 101 Aggravating factor — extortion
-
-For greater certainty, subsection 346(1.4) of the Act applies with respect to any matter or proceeding that is ongoing on the commencement day.
-
-### — 2026, c. 19, s. 102
-
-### 102 Testimonial aids
-
-For greater certainty, sections 486.1, 486.2 and 486.3 of the Act, as amended by sections 38, 39 and 40, respectively, apply with respect to any matter or proceeding that is ongoing on commencement day.
-
-### — 2026, c. 19, s. 103
-
-### 103 Exception to section 489.1
-
-Subsection 489.1(4) of the Act applies with respect to any matter or proceeding that is ongoing on the commencement day.
-
-### — 2026, c. 19, s. 104
-
-### 104 Period for further detention — subsection 490(2)
-
-Subsection 490(2) of the Act, as amended by section 44, applies with respect to any matter or proceeding that is ongoing on the commencement day.
-
-### — 2026, c. 19, s. 105
-
-### 105 Part XV.1
-
-For greater certainty, Part XV.1 of the Act applies only with respect to an offence that is committed on or after the commencement day.
-
-### — 2026, c. 19, s. 106
-
-### 106 Non-application of section 507.1
-
-Subsection 507.1(9) of the Act, as enacted by section 47, applies with respect to any matter or proceeding that is ongoing on the commencement day.
-
-### — 2026, c. 19, s. 107
-
-### 107 Judicial interim release
-
-For greater certainty, paragraphs 515(3)(a) and (b), (4.1)(a), (4.3)(c) and (6)(b.1) and (b.2) of the Act, as construed in application of section 3.01 of the Act, apply with respect to any matter or proceeding that is ongoing on the commencement day.
-
-### — 2026, c. 19, s. 108
-
-### 108 Adjournment
-
-For greater certainty, subsections 537(1.001), 571(2), 645(3.1), 803(1.1) and 824(2) of the Act apply with respect to any matter or proceeding that is ongoing on commencement day.
-
-### — 2026, c. 19, s. 109
-
-### 109 Section 657.4
-
-For greater certainty, section 657.4 of the Act applies with respect to any matter or proceeding that is ongoing on the commencement day.
-
-### — 2026, c. 19, s. 110
-
-### 110 Revocation or variation of order — non-publication
-
-Section 672.5011 of the Act applies with respect to orders that are made under section 672.501 of the Act before commencement day.
-
-### — 2026, c. 19, s. 111
-
-### 111 Alternative measure
-
-(1) An alternative measure used in respect of a person alleged to have committed an offence under any of sections 717 to 717.4 of the Act, as those sections read before the commencement day, is deemed, on or after the commencement day, to be an **alternative measure**, as defined in section 715.44 of the Act.
-
-**Application**
-
-(2) The provisions enacted by sections 59, 64 and 65 apply with respect to any matter or proceeding that is ongoing on the commencement day.
-
-### — 2026, c. 19, s. 112
-
-### 112 Victim and community impact statements
-
-For greater certainty, sections 722 and 722.2 of the Act, as amended by section 66 and 67, respectively, apply with respect to any matter or proceeding that is ongoing on commencement day.
-
-### — 2026, c. 19, s. 113
-
-### 113 Endorsement — intimate partner violence
-
-For greater certainty, section 726.21 of the Act applies with respect to any matter or proceeding that is ongoing on the commencement day.
-
-### — 2026, c. 19, s. 114
-
-### 114 Order prohibiting contact
-
-For greater certainty, section 729.2 of the Act applies only with respect to an offence that is committed on or after commencement day.
-
-### — 2026, c. 19, s. 115
-
-### 115 Restitution order
-
-For greater certainty, section 740.1 of the Act applies only with respect to an order referred to in section 732.1 or 742.3 of the Act, as that section read on commencement day, in respect of an offence that is committed on or after that day.
-
-### — 2026, c. 19, s. 116
-
-### 116 Prosecutor’s duty to advise court
-
-Section 752.01 of the Act, as enacted by section 77, applies only with respect to an offence that is committed on or after the commencement day.
-
-### — 2026, c. 19, s. 117
-
-### 117 Recognizances — section 810.03
-
-Section 810.03 of the Act, as amended by section 81, applies with respect to any matter or proceeding that is ongoing on the commencement day.
-
-### — 2026, c. 19, s. 118
-
-### 118 Recognizance — section 810.1
-
-Section 810.1 of the Act, as amended by section 82, applies with respect to any matter or proceeding that is ongoing on the commencement day.
-
-### — 2026, c. 19, s. 118.1
-
-### 118.1 Review by Senate and House of Commons
-
-Five years after the day on which this Act receives royal assent, or as soon as feasible after that day, a comprehensive review of section 264.01 of the *Criminal Code* and its operation is to be commenced by a committee of the Senate, of the House of Commons or of both Houses of Parliament that may be designated or established by the Senate, the House of Commons or both Houses of Parliament, as the case may be, for that purpose. The review is to consider, among other things, the criminalization of coercive or controlling conduct in relationships other than intimate partner relationships.
-
-### — 2026, c. 19, s. 119
-
-### 119 Review by Senate and House of Commons
-
-Five years after the day on which Part XV.1 of the *Criminal Code* comes into force, or as soon as feasible after that day, a comprehensive review of the provisions and operation of that Part is to be commenced by a committee of the Senate, of the House of Commons or of both Houses of Parliament that may be designated or established by the Senate, the House of Commons or both Houses of Parliament, as the case may be, for that purpose.
-
-### — 2026, c. 19, s. 201
-
-### 201 Bill C-9
-
-(1) Subsections (2) and (3) apply if Bill C-9, introduced in the 1st session of the 45th Parliament and entitled the *Combatting Hate Act* (in this section referred to as the “other Act”), receives royal assent.
-
-(2) If subsection 48(2) of this Act comes into force before subsection 9(2) of the other Act, then, on the day on which that subsection 9(2) comes into force, paragraph 515(4.3)(b) of the *Criminal Code* is amended by deleting “264” and by making any necessary modifications as a consequence.
-
-(3) If subsection 9(2) of the other Act comes into force on the same day as subsection 48(2) of this Act, then that subsection 9(2) is deemed to come into force before that subsection 48(2).
-
-(4) On the first day on which both section 11 of the other Act and section 68 of this Act are in force, section 726.21 of the *Criminal Code*, as enacted by section 11 of the other Act, is renumbered as section 726.22 and is repositioned accordingly if required.
-
-### — 2026, c. 19, s. 203
-
-### 203 Bill C-14
-
-(1) Subsections (2) to (8) apply if Bill C-14, introduced in the 1st session of the 45th Parliament and entitled the *Bail and Sentencing Reform Act* (in this section referred to as the “other Act”), receives royal assent.
-
-(2) If subsection 23(3) of the other Act comes into force before subsection 48(1) of this Act, then that subsection 48(1) is replaced by the following:
-
-(3) If subsection 48(1) of this Act comes into force before subsection 23(3) of the other Act, then, on the day on which that subsection 23(3) comes into force, paragraph 515(4.1)(d) of the *Criminal Code* is repealed.
-
-(4) If subsection 23(3) of the other Act comes into force on the same day as subsection 48(1) of this Act, then that subsection 23(3) is deemed to have come into force before that subsection 48(1) and subsection (2) applies as a consequence.
-
-(5) If subsection 48(2) of this Act comes into force before subsection 23(5) of the other Act, then that subsection 23(5) is replaced by the following:
-
-(6) If subsection 23(5) of the other Act comes into force on the same day as subsection 48(2) of this Act, then that subsection 23(5) is deemed to have come into force before that subsection 48(2).
-
-(7) If section 124 of this Act comes into force before section 60 of the other Act, then that section 60 is repealed.
-
-(8) If section 60 of the other Act and section 124 of this Act come into force on the same day, then that section 60 is deemed to have come into force before that section 124.

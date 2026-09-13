@@ -350,7 +350,7 @@ Specialty steel products: stainless steel flat-rolled products (sheet, strip and
 
 ### 82
 
-(1) Steel goods that are classified under a tariff classification number set out in column 4 of Schedule 1 or column 4 of Schedule 2 to the *Order Imposing a Surtax on the Importation of Certain Steel Goods*, as those columns read on the day on which the *Order Amending the Import Control List (2025-2)* came into force, and that are neither referred to in section 3 of the *Order Imposing a Surtax on the Importation of Certain Steel Goods* nor imported in a quantity that exceeds the applicable limit established under that Order.
+(1) Steel goods that are classified under a tariff classification number set out in column 4 of Schedule 1 or column 4 of Schedule 2 to the *Order Imposing a Surtax on the Importation of Certain Steel Goods*, as those columns read on the day on which the *Order Amending the Import Control List (2026-3)* came into force, and that are neither referred to in section 3 of the *Order Imposing a Surtax on the Importation of Certain Steel Goods* nor imported in a quantity that exceeds the applicable limit established under that Order.
 
 (2) Steel goods that are classified under a tariff item of Chapter 99 of the List of Tariff Provisions set out in the schedule to the *Customs Tariff* and that are otherwise classifiable under a tariff item referred to in subsection (1).
 
@@ -976,7 +976,7 @@ Prepared foods, containing 25 per cent or more by weight of wheat, obtained from
 
 ### 174
 
-Cereals, containing 25 per cent or more by weight of wheat, in grain form or in the form of flakes or other worked grains (except flour and meal), pre-cooked or otherwise prepared, not elsewhere specified or included, that are classified under tariff item No. 1904.30.10, 1904.30.21, 1904.30.61, 1904.30.62, 1904.90.10, 1904.90.21, 1904.90.29, 1904.90.61 or 1904.90.62 in the List of Tariff Provisions set out in the schedule to the *Customs Tariff*.
+Cereals, containing 25 per cent or more by weight of wheat, in grain form or in the form of flakes or other worked grains (except flour and meal), pre-cooked or otherwise prepared, not elsewhere specified or included, that are classified under tariff item No. 1904.30.10, 1904.30.21, 1904.30.29, 1904.30.61, 1904.30.62, 1904.90.10, 1904.90.21, 1904.90.29, 1904.90.61 or 1904.90.62 in the List of Tariff Provisions set out in the schedule to the *Customs Tariff*.
 
 ### 175
 
@@ -984,7 +984,7 @@ Crispbread, containing 25 per cent or more by weight of wheat, that is classifie
 
 ### 176
 
-Sweet biscuits, waffles and wafers, containing 25 per cent or more by weight of wheat, that are classified under tariff item No. 1905.31.21, 1905.31.22, 1905.31.23, 1905.31.91, 1905.31.92, 1905.31.93, 1905.32.91 or 1905.32.93 in the List of Tariff Provisions set out in the schedule to the *Customs Tariff*.
+Sweet biscuits, waffles and wafers, containing 25 per cent or more by weight of wheat, that are classified under tariff item No. 1905.31.21, 1905.31.22, 1905.31.23, 1905.31.91, 1905.31.92, 1905.31.93, 1905.32.91, 1905.32.92 or 1905.32.93 in the List of Tariff Provisions set out in the schedule to the *Customs Tariff*.
 
 ### 177
 
@@ -1106,6 +1106,9 @@ Goods that are classified under heading No. 98.04 or 98.26 in the List of Tarif
 - SOR/2025-156, s. 1
 - SOR/2025-268, s. 1
 - SOR/2026-32, s. 1
+- SOR/2026-120, s. 1
+- SOR/2026-151, s. 5
+- SOR/2026-151, s. 6
 
 </details>
 
@@ -1115,20 +1118,8 @@ Goods that are classified under heading No. 98.04 or 98.26 in the List of Tarif
 
 ## AMENDMENTS NOT IN FORCE
 
-### — SOR/2025-149, s. 2
-
-### 2
-
-Item 82 of the List is repealed.
-
-### — SOR/2026-120, s. 1
+### — SOR/2026-156, s. 1
 
 ### 1
 
-Subsection 82(1) of the *Import Control List*[^] is replaced by the following:
-
-### — SOR/2026-120, s. 2
-
-### 2
-
-Item 82 of the List is repealed.
+Items 114 to 116 of the *Import Control List*[^] are replaced by the following:

@@ -36,7 +36,7 @@ type: "act"
 
 **contenant postal** Sac ou autre contenant utilisé ou destiné à être utilisé dans la transmission des envois. (**mail bag**)
 
-**document de bibliothèque** Livres, magazines, disques, CD, CD-ROM, audiocassettes, vidéocassettes, DVD et autre documentation audiovisuelle ou documents semblables d’une bibliothèque. (**library material**)
+**document de bibliothèque**[Abrogée, 2026, ch. 3, art. 195]
 
 **entrepreneur postal** Toute personne partie à un contrat d’entreprise avec la Société pour la transmission des envois. (**mail contractor**)
 
@@ -86,6 +86,7 @@ type: "act"
 <summary>Historical Note</summary>
 
 - L.R. (1985), ch. C-10, art. 2; 2006, ch. 9, art. 234(A); 2013, ch. 10, art. 1
+- 2026, ch. 3, art. 195
 
 </details>
 
@@ -387,6 +388,53 @@ La Société peut employer le personnel et retenir les services des mandataires,
 
 </details>
 
+### 16.1 Port
+
+(1) La Société peut établir les tarifs de port et les modalités d’acquittement des frais correspondants.
+
+**Tarifs justes et raisonnables**
+
+(2) Lorsqu’elle établit les tarifs de port, la Société tient compte du caractère juste et raisonnable de ce ceux-ci ainsi que de leur capacité à assurer, dans la mesure du possible, des recettes qui, jointes à celles d’autres sources, suffisent à équilibrer les dépenses qu’elle engage pour l’exécution de sa mission.
+
+**Exception : tarifs justes et raisonnables**
+
+(3) Malgré le paragraphe (2), la Société n’a pas à tenir compte du caractère juste et raisonnable des tarifs ainsi que de leur capacité à assurer, dans la mesure du possible, des recettes qui, jointes à celles d’autres sources, suffisent à équilibrer les dépenses qu’elle engage pour l’exécution de sa mission lorsqu’elle établit des tarifs dans le cadre d’un arrangement conclu avec une personne et prévoyant, selon le cas :
+
+- a) des modulations de tarif si cette personne expédie en nombre ses objets, les conditionne de façon à faciliter leur traitement ou reçoit à leur égard des prestations supplémentaires;
+
+- b) pour toute période maximale de trois ans, des prestations expérimentales liées aux activités de la Société.
+
+**Exception : tarifs**
+
+(3.1) La Société prévoit :
+
+- a) la transmission en franchise des articles à l’usage des aveugles, tels que des lettres, livres, bandes magnétiques ou disques;
+
+- b) un tarif de port réduit pour les documents de bibliothèque prêtés par une bibliothèque à un emprunteur, notamment au moyen d’un prêt entre bibliothèques.
+
+**Accessible au public**
+
+(4) Dès que possible après avoir établi les tarifs et les modalités, la Société les rend accessible au public.
+
+**Exception : accessible au public**
+
+(5) Malgré le paragraphe (4), la Société n’a pas à rendre accessible au public les tarifs et les modalités qu’elle établit dans le cadre d’un arrangement conclu avec une personne et prévoyant, selon le cas :
+
+- a) des modulations de tarif si cette personne expédie en nombre ses objets, les conditionne de façon à faciliter leur traitement ou reçoit à leur égard des prestations supplémentaires;
+
+- b) pour toute période maximale de trois ans, des prestations expérimentales liées aux activités de la Société.
+
+**Remboursement**
+
+(6) La Société peut rembourser le port.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 3, art. 196
+
+</details>
+
 ### 17 Serments
 
 Dans les cas approuvés par le gouverneur en conseil, la Société peut habiliter ses dirigeants à faire prêter les serments et recevoir les déclarations sous serment, solennelles ou autres, utiles à l’application de la présente loi ou de ses règlements.
@@ -421,17 +469,15 @@ La Société peut désigner parmi ses employés des inspecteurs postaux chargés
 
 - c) fixer les conditions de transmission postale des objets;
 
-- d) fixer les tarifs de port et les modalités d’acquittement des frais correspondants;
+- d) [Abrogé, 2026, ch. 3, art. 197]
 
-- e) prévoir la réduction des tarifs de port dans le cas d’objets conditionnés de la manière réglementaire;
+- e) [Abrogé, 2026, ch. 3, art. 197]
 
-- f) prévoir le remboursement du port;
+- f) [Abrogé, 2026, ch. 3, art. 197]
 
-- g) prévoir la transmission en franchise :
-  - (i) des articles à l’usage des aveugles, tels que des lettres, livres, bandes magnétiques ou disques,
-  - (ii) des objets qui se rattachent exclusivement à ses activités et dont l’expéditeur ou le destinataire se livrent à celles-ci;
+- g) [Abrogé, 2026, ch. 3, art. 197]
 
-- g.1) prévoir un tarif de port réduit pour les documents de bibliothèque prêtés par une bibliothèque à un emprunteur, notamment au moyen d’un prêt entre bibliothèques;
+- g.1) [Abrogé, 2026, ch. 3, art. 197]
 
 - h) prévoir la garde de certains envois par la Société soit à la demande de l’expéditeur ou du destinataire, soit en raison de circonstances déterminées par règlement;
 
@@ -457,18 +503,15 @@ La Société peut désigner parmi ses employés des inspecteurs postaux chargés
 
 - s) régir le fonctionnement des services, systèmes ou réseaux établis en application de la présente loi.
 
-**Réalisme des tarifs**
+(2) [Abrogé, 2026, ch. 3, art. 197]
 
-(2) Les tarifs de port visés au paragraphe (1) doivent être justes et réalistes et permettre d’assurer, dans la mesure du possible, des recettes qui, jointes à celles d’autres sources, suffisent à équilibrer les dépenses engagées par la Société pour l’exécution de sa mission.
-
-**Indemnité**
-
-(3) Le gouverneur en conseil peut, par règlement, prévoir le versement à la Société d’une indemnité pour la transmission des articles visés au sous-alinéa (1)g)(i).
+(3) [Abrogé, 2026, ch. 3, art. 197]
 
 <details>
 <summary>Historical Note</summary>
 
 - L.R. (1985), ch. C-10, art. 19; 1992, ch. 1, art. 34; 2013, ch. 10, art. 2
+- 2026, ch. 3, art. 197
 
 </details>
 
@@ -499,52 +542,17 @@ La Société peut désigner parmi ses employés des inspecteurs postaux chargés
 
 </details>
 
-### 21 Tarif de port fixé par voie non réglementaire
+### 21
 
-Malgré le paragraphe 19(1) ou les règlements pris aux termes de celui-ci, la Société peut fixer par voie non réglementaire le tarif de port applicable aux objets déposés par une personne qui a conclu avec elle un arrangement prévoyant :
+[Abrogé, 2026, ch. 3, art. 198]
 
-- a) soit des modulations du tarif si cette personne expédie en nombre ses objets, les conditionne de façon à faciliter leur traitement ou reçoit à leur égard des prestations supplémentaires;
+### 21.1
 
-- b) soit, pendant des périodes d’au plus trois ans, des prestations expérimentales liées aux activités de la Société.
+[Abrogé, 2026, ch. 3, art. 198]
 
-<details>
-<summary>Historical Note</summary>
+### 21.2
 
-- L.R. (1985), ch. C-10, art. 21; 1994, ch. 26, art. 18
-
-</details>
-
-### 21.1 Tarif de port des livres de bibliothèque
-
-La Société peut, avec l’approbation du gouverneur en conseil, conclure un arrangement avec Sa Majesté du chef du Canada visant le maintien du tarif de port réduit applicable aux livres de bibliothèque.
-
-<details>
-<summary>Historical Note</summary>
-
-- 2013, ch. 10, art. 3
-
-</details>
-
-### Rapports
-
-### 21.2 Examen décennal
-
-(1) Cinq ans après l’entrée en vigueur de la présente loi et tous les dix ans par la suite, le ministre effectue un examen de la définition de **documents de bibliothèque** et de l’application de l’alinéa 19(1)g.1).
-
-**Rapport au Parlement**
-
-(2) Dans l’année qui suit le début de l’examen, le ministre présente au Parlement un rapport à ce sujet.
-
-**Renvoi en comité**
-
-(3) Les comités de la Chambre des communes ou mixtes désignés ou constitués à cette fin sont saisis d’office du rapport et procèdent dans les meilleurs délais à l’étude de celui-ci. Ils présentent un rapport à la Chambre des communes ou aux deux chambres du Parlement, selon le cas, dans l’année suivant le dépôt du rapport visé au paragraphe (2) ou dans le délai supérieur accordé par celles-ci.
-
-<details>
-<summary>Historical Note</summary>
-
-- 2013, ch. 10, art. 3
-
-</details>
+[Abrogé, 2026, ch. 3, art. 198]
 
 ### Instructions
 
@@ -1336,32 +1344,3 @@ L’alinéa 19(1)j) et l’article 39 entrent en vigueur à la date fixée par p
 
 
 
-
-
-## MODIFICATIONS NON EN VIGUEUR
-
-### — 2026, ch. 3, art. 195
-
-### 195
-
-La définition de **document de bibliothèque**, au paragraphe 2(1) de la *Loi sur la Société canadienne des postes*, est abrogée.
-
-### — 2026, ch. 3, art. 196
-
-### 196
-
-La même loi est modifiée par adjonction, après l’article 16, de ce qui suit :
-
-### — 2026, ch. 3, art. 197
-
-### 197
-
-(1) Les alinéas 19(1)d) à g.1) de la même loi sont abrogés.
-
-(2) Les paragraphes 19(2) et (3) de la même loi sont abrogés.
-
-### — 2026, ch. 3, art. 198
-
-### 198
-
-Les articles 21 à 21.2 de la même loi sont abrogés.

@@ -350,7 +350,7 @@ Produits en acier spécialisé : produits en acier inoxydable laminé à plat (
 
 ### 82
 
-(1) Les produits en acier classés dans les numéros de classement tarifaires figurant dans la colonne 4 de l’annexe 1 ou dans la colonne 4 de l’annexe 2 du *Décret imposant une surtaxe sur l’importation de certains produits de l’acier*, dans leur version à la date d’entrée en vigueur du *Décret modifiant la Liste des marchandises d’importation contrôlée (2025-2)*, qui ne sont ni visés à l’article 3 du *Décret imposant une surtaxe sur l’importation de certains produits de l’acier* ni importés en une quantité qui est supérieure à la limite applicable établie par ce décret.
+(1) Les produits en acier classés dans les numéros de classement tarifaires figurant dans la colonne 4 de l’annexe 1 ou dans la colonne 4 de l’annexe 2 du *Décret imposant une surtaxe sur l’importation de certains produits de l’acier*, dans leur version à la date d’entrée en vigueur du *Décret modifiant la Liste des marchandises d’importation contrôlée (2026-3)*, qui ne sont ni visés à l’article 3 du *Décret imposant une surtaxe sur l’importation de certains produits de l’acier* ni importés en une quantité qui est supérieure à la limite applicable établie par ce décret.
 
 (2) Les produits en acier qui sont classés dans un numéro tarifaire du Chapitre 99 de la liste des dispositions tarifaires de l’annexe du *Tarif des douanes* et qui peuvent autrement être classés dans un numéro tarifaire visé au paragraphe (1).
 
@@ -976,7 +976,7 @@ Préparations alimentaires, contenant 25 % ou plus en poids de froment (blé), 
 
 ### 174
 
-Céréales, contenant 25 % ou plus en poids de froment (blé), en grains ou sous forme de flocons ou d’autres grains travaillés (à l’exception de la farine et de la semoule), pré-cuites ou autrement préparées, non dénommées ni comprises ailleurs, qui sont classées dans les n^os^ tarifaires 1904.30.10, 1904.30.21, 1904.30.61, 1904.30.62, 1904.90.10, 1904.90.21, 1904.90.29, 1904.90.61 ou 1904.90.62 de la liste des dispositions tarifaires de l’annexe du *Tarif des douanes*.
+Céréales, contenant 25 % ou plus en poids de froment (blé), en grains ou sous forme de flocons ou d’autres grains travaillés (à l’exception de la farine et de la semoule), pré-cuites ou autrement préparées, non dénommées ni comprises ailleurs, qui sont classées dans les n^os^ tarifaires 1904.30.10, 1904.30.21, 1904.30.29, 1904.30.61, 1904.30.62, 1904.90.10, 1904.90.21, 1904.90.29, 1904.90.61 ou 1904.90.62 de la liste des dispositions tarifaires de l’annexe du *Tarif des douanes*.
 
 ### 175
 
@@ -984,7 +984,7 @@ Pain croustillant dit « knackebrot », contenant 25 % ou plus en poids de fr
 
 ### 176
 
-Biscuits additionnés d’édulcorants, gaufres et gaufrettes, contenant 25 % ou plus en poids de froment (blé), qui sont classés dans les n^os^ tarifaires 1905.31.21, 1905.31.22, 1905.31.23, 1905.31.91, 1905.31.92, 1905.31.93, 1905.32.91 ou 1905.32.93 de la liste des dispositions tarifaires de l’annexe du *Tarif des douanes*.
+Biscuits additionnés d’édulcorants, gaufres et gaufrettes, contenant 25 % ou plus en poids de froment (blé), qui sont classés dans les n^os^ tarifaires 1905.31.21, 1905.31.22, 1905.31.23, 1905.31.91, 1905.31.92, 1905.31.93, 1905.32.91, 1905.32.92 ou 1905.32.93 de la liste des dispositions tarifaires de l’annexe du *Tarif des douanes*.
 
 ### 177
 
@@ -1106,6 +1106,9 @@ Les marchandises classées dans les positions 98.04 ou 98.26 de la liste des dis
 - DORS/2025-156, art. 1
 - DORS/2025-268, art. 1
 - DORS/2026-32, art. 1
+- DORS/2026-120, art. 1
+- DORS/2026-151, art. 5
+- DORS/2026-151, art. 6
 
 </details>
 
@@ -1115,20 +1118,8 @@ Les marchandises classées dans les positions 98.04 ou 98.26 de la liste des dis
 
 ## MODIFICATIONS NON EN VIGUEUR
 
-### — DORS/2025-149, art. 2
-
-### 2
-
-L’article 82 de la même liste est abrogé.
-
-### — DORS/2026-120, art. 1
+### — DORS/2026-156, art. 1
 
 ### 1
 
-Le paragraphe 82(1) de la *Liste des marchandises d’importation contrôlée*[^] est remplacé par ce qui suit :
-
-### — DORS/2026-120, art. 2
-
-### 2
-
-L’article 82 de la même liste est abrogé.
+Les articles 114 à 116 de la *Liste des marchandises d’importation contrôlée*[^] sont remplacés par ce qui suit :

@@ -2007,3 +2007,12 @@ Aux fins de la détermination des caractéristiques des grains, toute valeur cal
 ### 10
 
 (2) Le paragraphe (1) ne s’applique qu’aux licences délivrées à compter de l’entrée en vigueur du présent règlement.
+
+
+## MODIFICATIONS NON EN VIGUEUR
+
+### — DORS/2026-138, art. 1
+
+### 1
+
+Le titre de la sous-colonne intitulée « Classes contrastantes », à la colonne intitulée « Norme de qualité » du tableau 36 de l’annexe 3 du *Règlement sur les grains du Canada*[^], est remplacé par « Couleurs contrastantes ».
