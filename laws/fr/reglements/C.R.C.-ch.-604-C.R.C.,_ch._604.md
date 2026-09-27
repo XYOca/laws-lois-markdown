@@ -704,15 +704,15 @@ Préparations ou conserves de viande ou d’abats de dindons et dindes (autres q
 
 ### 114
 
-Carcasses et demi-carcasses des animaux de l’espèce bovine, fraîches, réfrigérées ou congelées, qui ne proviennent ni du Chili, ni d’un pays ACEUM, ni d’un pays de l’Union européenne ou autre bénéficiaire de l’AÉCG, ni d’un bénéficiaire de l’ACCCRU et qui sont classées dans les numéros tarifaires 0201.10.10, 0201.10.20, 0202.10.10 ou 0202.10.20 de la liste des dispositions tarifaires de l’annexe du *Tarif des douanes*.
+Carcasses et demi-carcasses des animaux de l’espèce bovine, fraîches, réfrigérées ou congelées, qui ne proviennent ni du Chili, ni d’un pays ACEUM, ni d’un pays de l’Union européenne ou autre bénéficiaire de l’AÉCG et qui sont classées dans les numéros tarifaires 0201.10.10, 0201.10.20, 0202.10.10 ou 0202.10.20 de la liste des dispositions tarifaires de l’annexe du *Tarif des douanes*.
 
 ### 115
 
-Morceaux de viande non désossée des animaux de l’espèce bovine, frais, réfrigérés ou congelés, qui ne proviennent ni du Chili, ni d’un pays ACEUM, ni d’un pays de l’Union européenne ou autre bénéficiaire de l’AÉCG, ni d’un bénéficiaire de l’ACCCRU et qui sont classés dans les numéros tarifaires 0201.20.10, 0201.20.20, 0202.20.10 ou 0202.20.20 de la liste des dispositions tarifaires de l’annexe du *Tarif des douanes*.
+Morceaux de viande non désossée des animaux de l’espèce bovine, frais, réfrigérés ou congelés, qui ne proviennent ni du Chili, ni d’un pays ACEUM, ni d’un pays de l’Union européenne ou autre bénéficiaire de l’AÉCG et qui sont classés dans les numéros tarifaires 0201.20.10, 0201.20.20, 0202.20.10 ou 0202.20.20 de la liste des dispositions tarifaires de l’annexe du *Tarif des douanes*.
 
 ### 116
 
-Viande désossée des animaux de l’espèce bovine, fraîche, réfrigérée ou congelée, qui ne provient ni du Chili, ni d’un pays ACEUM, ni d’un pays de l’Union européenne ou autre bénéficiaire de l’AÉCG, ni d’un bénéficiaire de l’ACCCRU et qui est classée dans les numéros tarifaires 0201.30.10, 0201.30.20, 0202.30.10 ou 0202.30.20 de la liste des dispositions tarifaires de l’annexe du *Tarif des douanes*.
+Viande désossée des animaux de l’espèce bovine, fraîche, réfrigérée ou congelée, qui ne provient ni du Chili, ni d’un pays ACEUM, ni d’un pays de l’Union européenne ou autre bénéficiaire de l’AÉCG et qui est classée dans les numéros tarifaires 0201.30.10, 0201.30.20, 0202.30.10 ou 0202.30.20 de la liste des dispositions tarifaires de l’annexe du *Tarif des douanes*.
 
 ### 117
 
@@ -1109,17 +1109,9 @@ Les marchandises classées dans les positions 98.04 ou 98.26 de la liste des dis
 - DORS/2026-120, art. 1
 - DORS/2026-151, art. 5
 - DORS/2026-151, art. 6
+- DOR/2026-156, art. 1
 
 </details>
 
 
 ## ANNEXES I, II ET III
-
-
-## MODIFICATIONS NON EN VIGUEUR
-
-### — DORS/2026-156, art. 1
-
-### 1
-
-Les articles 114 à 116 de la *Liste des marchandises d’importation contrôlée*[^] sont remplacés par ce qui suit :

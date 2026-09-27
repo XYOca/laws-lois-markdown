@@ -343,3 +343,12 @@ Sous réserve des autres dispositions du présent règlement, le nombre d’oeuf
 - DORS/2025-286, art. 1
 
 </details>
+
+
+## MODIFICATIONS NON EN VIGUEUR
+
+### — DORS/2026-165, art. 1
+
+### 1
+
+L’annexe 2 du *Règlement de 1986 de l’Office canadien de commercialisation des oeufs sur le contingentement*[^] est remplacée par l’annexe 2 figurant à l’annexe du présent règlement.

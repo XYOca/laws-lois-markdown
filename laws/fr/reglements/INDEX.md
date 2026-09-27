@@ -1,6 +1,6 @@
 # Règlements fédéraux
 
-_4889 documents_
+_4893 documents_
 
 | # | Title | Description |
 | --- | --- | --- |
@@ -2226,6 +2226,9 @@ _4889 documents_
 | DORS/2026-146 | [DORS-2026-146-DORS-2026-146](DORS-2026-146-DORS-2026-146.md) | Décret de remise visant Honda Canada inc. |
 | DORS/2026-152 | [DORS-2026-152-DORS-2026-152](DORS-2026-152-DORS-2026-152.md) | Règlement sur la transparence et la responsabilité en matière d’influence étrangère |
 | DORS/2026-162 | [DORS-2026-162-DORS-2026-162](DORS-2026-162-DORS-2026-162.md) | Arrêté prévoyant le recours à des décisions d’autorités réglementaires étrangères, ou à des documents émanant de celles-ci, à l’égard de certaines drogues |
+| DORS/2026-169 | [DORS-2026-169-DORS-2026-169](DORS-2026-169-DORS-2026-169.md) | Décret imposant une surtaxe sur certaines armoires et certains meubles-lavabos en bois |
+| DORS/2026-171 | [DORS-2026-171-DORS-2026-171](DORS-2026-171-DORS-2026-171.md) | Ordonnance sur les redevances à payer pour la promotion et la recherche liées au chanvre industriel au Canada |
+| DORS/2026-183 | [DORS-2026-183-DORS-2026-183](DORS-2026-183-DORS-2026-183.md) | Arrêté visant l’habitat essentiel du pluvier siffleur de la sous-espèce melodus (Charadrius melodus melodus) |
 | DORS/2026-34 | [DORS-2026-34-DORS-2026-34](DORS-2026-34-DORS-2026-34.md) | Décret de remise de la surtaxe sur les marchandises dérivées de l’acier |
 | DORS/2026-4 | [DORS-2026-4-DORS-2026-4](DORS-2026-4-DORS-2026-4.md) | Arrêté visant l’habitat essentiel du méné à grandes écailles (Macrhybopsis storeriana) populations des Grands Lacs et du haut Saint-Laurent |
 | DORS/2026-48 | [DORS-2026-48-DORS-2026-48](DORS-2026-48-DORS-2026-48.md) | Décret prolongeant la période de validité du Règlement sur le blocage des biens de dirigeants étrangers corrompus (Tunisie) |
@@ -4471,6 +4474,7 @@ _4889 documents_
 | TR/2026-40 | [TR-2026-40-TR-2026-40](TR-2026-40-TR-2026-40.md) | Décret désignant le ministre de l’Infrastructure et des Collectivités à titre de ministre chargé de l’application de la Loi sur Maisons Canada |
 | TR/2026-41 | [TR-2026-41-TR-2026-41](TR-2026-41-TR-2026-41.md) | Décret transférant du ministère de la Sécurité publique et de la Protection civile au ministère de l’Emploi et du Développement social la responsabilité à l’égard de l’équipe spéciale sur la Loi sur les chaînes d’approvisionnement |
 | TR/2026-42 | [TR-2026-42-TR-2026-42](TR-2026-42-TR-2026-42.md) | Décret transférant du ministère de l’Industrie au ministère des Travaux publics et des Services gouvernementaux la responsabilité à l’égard de la Direction générale des retombées industrielles et technologiques à l’exception de la Direction de la recherche et de l’analyse |
+| TR/2026-43 | [TR-2026-43-TR-2026-43](TR-2026-43-TR-2026-43.md) | Décret transférant du ministère des Ressources naturelles au ministère de l’Environnement la responsabilité à l’égard de l’Office de l’efficacité énergétique |
 | TR/2026-5 | [TR-2026-5-TR-2026-5](TR-2026-5-TR-2026-5.md) | Décret transférant du ministère des Transports au ministère de la Défense nationale la responsabilité à l’égard de la Direction générale des services des aéronefs |
 | TR/2026-7 | [TR-2026-7-TR-2026-7](TR-2026-7-TR-2026-7.md) | Décret de remise des frais payés ou à payer pour l’acquisition du statut de résident permanent (Afghanistan) |
 | TR/2026-8 | [TR-2026-8-TR-2026-8](TR-2026-8-TR-2026-8.md) | Décret de remise des frais payés ou à payer pour l’acquisition du statut de résident permanent et pour l’examen d’une demande de parrainage relative aux regroupements familiaux (Soudan) |

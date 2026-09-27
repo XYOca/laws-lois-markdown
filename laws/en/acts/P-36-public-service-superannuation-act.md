@@ -2648,6 +2648,27 @@ The Minister shall cause to be laid before each House of Parliament each year a 
 
 </details>
 
+### Transitional Provisions
+
+### 46.01 Definition of **transitional period**
+
+(1) In this section, **transitional period** means the period that begins on the day on which clauses 13(1)(c)(ii)(C.1) and 13.001(1)(c)(ii)(C.1) come into force and ends on the 120th day after that day.
+
+**Application**
+
+(2) This section applies to a contributor who, during the transitional period, exercised an option under clause 13(1)(c)(ii)(C.1) or 13.001(1)(c)(ii)(C.1) but remained employed in the public service.
+
+**Continuation — power to approve**
+
+(3) Despite subsections 13(1.2) and 13.001(1.2), during the period that begins on the first day after the day on which the transitional period ends and ends on the 179th day after that first day, the Treasury Board is authorized, in respect of contributors to whom this section applies, to approve, based on the criteria established by the Treasury Board, their entitlement to an annual allowance referred to in clause 13(1)(c)(ii)(C.1) or 13.001(1)(c)(ii)(C.1).
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 3, s. 220
+
+</details>
+
 ## Provisions That Apply to Canada Post Corporation
 
 ### 46.1 Definitions
@@ -3435,6 +3456,7 @@ The Minister may use electronic means to create, communicate, make available, co
 - SOR/2019-301, s. 1
 - SOR/2019-301, s. 2
 - 2024, c. 15, s. 215
+- 2024, c. 16, s. 114
 - 2024, c. 33, s. 18
 - 2026, c. 3, s. 526
 
@@ -3548,12 +3570,6 @@ Regulations made under paragraph 42.1(1)(v.2) of the *Public Service Superannuat
 
 Part I of Schedule I to the *Public Service Superannuation Act* is amended by adding the following in alphabetical order:
 
-### — 2024, c. 16, s. 114
-
-### 114
-
-Part II of Schedule I to the *Public Service Superannuation Act* is amended by adding the following in alphabetical order:
-
 ### — 2024, c. 25, s. 112
 
 ### 112 Terminology change — English version
@@ -3599,12 +3615,6 @@ Section 24.6 of the Act is replaced by the following:
 ### 215
 
 Subsection 69(4) of the Act is replaced by the following:
-
-### — 2026, c. 3, s. 220
-
-### 220
-
-The Act is amended by adding the following after section 46:
 
 ### — 2026, c. 3, s. 568
 

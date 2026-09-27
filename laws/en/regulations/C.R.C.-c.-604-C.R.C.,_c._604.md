@@ -704,15 +704,15 @@ Prepared or preserved meat or meat offal of turkeys (other than prepared meals a
 
 ### 114
 
-Carcasses and half-carcasses of bovine animals, fresh, chilled or frozen, that do not originate in Chile, a CUSMA country, an EU country or other CETA beneficiary or a CUKTCA beneficiary and are classified under tariff item No. 0201.10.10, 0201.10.20, 0202.10.10 or 0202.10.20 in the List of Tariff Provisions set out in the schedule to the *Customs Tariff*.
+Carcasses and half-carcasses of bovine animals, fresh, chilled or frozen, that do not originate in Chile, a CUSMA country or an EU country or other CETA beneficiary and are classified under tariff item No. 0201.10.10, 0201.10.20, 0202.10.10 or 0202.10.20 in the List of Tariff Provisions set out in the schedule to the *Customs Tariff*.
 
 ### 115
 
-Cuts of meat of bovine animals, fresh, chilled or frozen, with bone in, that do not originate in Chile, a CUSMA country, an EU country or other CETA beneficiary or a CUKTCA beneficiary and are classified under tariff item No. 0201.20.10, 0201.20.20, 0202.20.10 or 0202.20.20 in the List of Tariff Provisions set out in the schedule to the *Customs Tariff*.
+Cuts of meat of bovine animals, fresh, chilled or frozen, with bone in, that do not originate in Chile, a CUSMA country or an EU country or other CETA beneficiary and are classified under tariff item No. 0201.20.10, 0201.20.20, 0202.20.10 or 0202.20.20 in the List of Tariff Provisions set out in the schedule to the *Customs Tariff*.
 
 ### 116
 
-Boneless meat of bovine animals, fresh, chilled or frozen, that does not originate in Chile, a CUSMA country, an EU country or other CETA beneficiary or a CUKTCA beneficiary and is classified under tariff item No. 0201.30.10, 0201.30.20, 0202.30.10 or 0202.30.20 in the List of Tariff Provisions set out in the schedule to the *Customs Tariff*.
+Boneless meat of bovine animals, fresh, chilled or frozen, that does not originate in Chile, a CUSMA country or an EU country or other CETA beneficiary and is classified under tariff item No. 0201.30.10, 0201.30.20, 0202.30.10 or 0202.30.20 in the List of Tariff Provisions set out in the schedule to the *Customs Tariff*.
 
 ### 117
 
@@ -1109,17 +1109,9 @@ Goods that are classified under heading No. 98.04 or 98.26 in the List of Tarif
 - SOR/2026-120, s. 1
 - SOR/2026-151, s. 5
 - SOR/2026-151, s. 6
+- SOR/2026-156, s. 1
 
 </details>
 
 
 ## APPENDICES I, II AND III
-
-
-## AMENDMENTS NOT IN FORCE
-
-### — SOR/2026-156, s. 1
-
-### 1
-
-Items 114 to 116 of the *Import Control List*[^] are replaced by the following:

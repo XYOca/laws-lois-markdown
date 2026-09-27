@@ -2617,6 +2617,27 @@ Le ministre doit, chaque année, faire déposer devant chaque chambre du Parleme
 
 </details>
 
+### Dispositions transitoires
+
+### 46.01 Définition de **période transitoire**
+
+(1) Au présent article, **période transitoire** s’entend de la période commençant à la date d’entrée en vigueur des divisions 13(1)c)(ii)(C.1) et 13.001(1)c)(ii)(C.1) et se terminant le cent vingtième jour suivant cette date.
+
+**Application**
+
+(2) Le présent article s’applique au contributeur qui, durant la période transitoire, a exercé l’option prévue aux divisions 13(1)c)(ii)(C.1) ou 13.001(1)c)(ii)(C.1), mais est demeuré employé dans la fonction publique.
+
+**Continuation — pouvoir d’approbation**
+
+(3) Malgré les paragraphes 13(1.2) et 13.001(1.2), pendant la période commençant le jour après la date d’expiration de la période transitoire et se terminant cent soixante-dix-neuf jours après ce jour, le Conseil du Trésor peut, à l’égard du contributeur à qui le présent article s’applique, approuver, selon les critères qu’il établit, le droit de celui-ci de recevoir l’allocation prévue aux divisions 13(1)c)(ii)(C.1) ou 13.001(1)c)(ii)(C.1).
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 3, art. 220
+
+</details>
+
 ## Dispositions applicables à la société canadienne des postes
 
 ### 46.1 Définitions
@@ -3398,6 +3419,7 @@ Le ministre peut utiliser des moyens électroniques pour créer, communiquer, re
 - DORS/2019-301, art. 1
 - DORS/2019-301, art. 2
 - 2024, ch. 15, art. 215
+- 2024, ch. 16, art. 114
 - 2024, ch. 33, art. 18
 - 2026, ch. 3, art. 526
 
@@ -3511,12 +3533,6 @@ Les règlements pris en vertu de l’alinéa 42.1(1)v.2) de la *Loi sur la pensi
 
 La partie I de l’annexe I de la *Loi sur la pension de la fonction publique* est modifiée par adjonction, selon l’ordre alphabétique, de ce qui suit :
 
-### — 2024, ch. 16, art. 114
-
-### 114
-
-La partie II de l’annexe I de la *Loi sur la pension de la fonction publique* est modifiée par adjonction, selon l’ordre alphabétique, de ce qui suit :
-
 ### — 2024, ch. 25, art. 112
 
 ### 112 Mention — version anglaise
@@ -3562,12 +3578,6 @@ L’article 24.6 de la même loi est remplacé par ce qui suit :
 ### 215
 
 Le paragraphe 69(4) de la même loi est remplacé par ce qui suit :
-
-### — 2026, ch. 3, art. 220
-
-### 220
-
-La même loi est modifiée par adjonction, après l’article 46, de ce qui suit :
 
 ### — 2026, ch. 3, art. 568
 

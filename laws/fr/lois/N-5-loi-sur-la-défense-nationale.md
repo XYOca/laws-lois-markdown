@@ -1910,15 +1910,104 @@ Les cours martiales n’ont pas compétence pour juger les personnes accusées d
 
 - b) homicide involontaire coupable;
 
-- c) infractions visées aux articles 280 à 283 du *Code criminel*.
+- c) infractions visées aux articles 280 à 283 du *Code criminel*;
 
-- d) à f) [Abrogés, 1998, ch. 35, art. 22]
+- d) infractions visées à l’une ou l’autre des dispositions suivantes du *Code criminel* :
+  - (i) article 151 (contacts sexuels),
+  - (ii) article 152 (incitation à des contacts sexuels),
+  - (iii) article 153 (exploitation sexuelle),
+  - (iv) article 153.1 (exploitation d’une personne handicapée à des fins sexuelles),
+  - (v) article 155 (inceste),
+  - (vi) paragraphe 160(1) (bestialité),
+  - (vii) paragraphe 160(2) (personne qui en force une autre à commettre un acte de bestialité),
+  - (viii) paragraphe 160(3) (bestialité en présence d’un enfant ou incitation de celui-ci),
+  - (viii.1) paragraphe 160(3.1) (représentation d’un acte de bestialité),
+  - (ix) article 162 (voyeurisme),
+  - (x) article 162.1 (publication, etc., non consensuelle d’une image intime),
+  - (xi) article 163.1 (matériel d’abus et d’exploitation pédosexuels),
+  - (xii) article 170 (père, mère ou tuteur qui sert d’entremetteur),
+  - (xiii) article 171 (maître de maison qui permet des actes sexuels interdits),
+  - (xiv) article 171.1 (rendre accessible à un enfant du matériel sexuellement explicite),
+  - (xv) article 172.1 (leurre),
+  - (xvi) article 172.2 (entente ou arrangement — infraction d’ordre sexuel à l’égard d’un enfant),
+  - (xvii) paragraphe 173(2) (exhibitionnisme),
+  - (xviii) article 271 (agression sexuelle),
+  - (xix) article 272 (agression sexuelle armée, menaces à une tierce personne ou infliction de lésions corporelles),
+  - (xx) article 273 (agression sexuelle grave),
+  - (xxi) article 273.3 (passage d’enfants à l’étranger),
+  - (xxii) article 279.011 (traite de personnes âgées de moins de dix-huit ans),
+  - (xxiii) paragraphe 279.02(2) (avantage matériel — traite de personnes âgées de moins de dix-huit ans),
+  - (xxiv) paragraphe 279.03(2) (rétention ou destruction de documents — traite de personnes âgées de moins de dix-huit ans),
+  - (xxv) article 286.1 (obtention de services sexuels moyennant rétribution),
+  - (xxvi) article 286.2 (avantage matériel provenant de la prestation de services sexuels),
+  - (xxvii) article 286.3 (proxénétisme),
+  - (xxviii) article 286.4 (publicité de services sexuels);
+
+- e) infraction au *Code criminel*, autre qu’une infraction visée à l’alinéa d), qui est de nature sexuelle ou qui est commise dans un but sexuel;
+
+- f) infraction au *Code criminel*, dans toute version antérieure à la date d’entrée en vigueur du présent alinéa, dans le cas où l’acte reproché constituerait une infraction visée à l’un ou l’autre des alinéas d) ou e) s’il était commis à cette date ou par la suite;
+
+- g) tentative de commettre toute infraction visée à l’un ou l’autre des alinéas d) à f) ou complot ou complicité après le fait à l’égard d’une telle infraction;
+
+- h) fait de conseiller à une personne de commettre toute infraction visée à l’un ou l’autre des alinéas d) à f) si celle-ci n’est pas commise.
 
 <details>
 <summary>Historical Note</summary>
 
 - L.R. (1985), ch. N-5, art. 70; 1998, ch. 35, art. 22
 - 2019, ch. 15, art. 6
+- 2026, ch. 16, art. 7
+- 2026, ch. 16, art. 68
+- 2026, ch. 19, art. 202
+
+</details>
+
+### 70.1 Absence d’autorité pour enquêter — certaines infractions
+
+Malgré les autres dispositions de la présente loi et toute autre règle de droit, les officiers et militaires du rang n’ont pas autorité pour enquêter, en vue du dépôt d’une accusation sur le fondement de l’alinéa 130(1)a) ou d’une dénonciation sous le régime du *Code criminel*, relativement à une infraction visée à l’un ou l’autre des alinéas 70d) à h) qui a été ou qui est présumée avoir été commise au Canada.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 16, art. 8
+
+</details>
+
+### 70.2 Précision — mesures d’enquête
+
+(1) L’article 70.1 n’a pas pour effet d’empêcher les officiers ou militaires du rang d’exercer leurs attributions, avant l’arrivée des autorités civiles compétentes, dans la mesure nécessaire pour prévenir la perpétration, la continuation ou la répétition d’une infraction visée à l’un ou l’autre des alinéas 70d) à h) qui, selon le cas, est en cours au Canada ou a été ou est présumée avoir été commise au Canada, y compris les attributions suivantes :
+
+- a) procéder à une arrestation en lien avec l’infraction en vertu de la section 3 de la partie III de la présente loi ou des articles 494 ou 495 du *Code criminel*;
+
+- b) en cas d’arrestation, procéder à une fouille accessoire à l’arrestation.
+
+**Éléments de preuve afférents à l’infraction**
+
+(2) L’article 70.1 n’a pas pour effet d’empêcher les officiers ou militaires du rang de recueillir ou de conserver des éléments de preuve afférents à l’infraction visée au paragraphe (1) avant l’arrivée des autorités civiles compétentes.
+
+**Preuve autrement recueillie**
+
+(3) L’article 70.1 n’a pas pour effet d’empêcher les officiers ou militaires du rang de recueillir ou de conserver, dans la mesure où leurs attributions au titre de la présente loi ou de toute autre règle de droit les y autorisent, mais autrement qu’au titre des paragraphes (1) ou (2), des éléments de preuve afférents à une infraction visée à l’un ou l’autre des alinéas 70d) à h) qui a été ou qui est présumée avoir été commise au Canada.
+
+**Transfert de la personne arrêtée et de la preuve**
+
+(4) Dès que possible, les officiers ou militaires du rang remettent à la garde des autorités civiles compétentes la personne arrêtée en vertu de l’alinéa (1)a) et leur transfèrent les éléments de preuve qu’ils ont recueillis ou conservés au titre de l’un ou l’autre des paragraphes (1) à (3).
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 16, art. 8
+
+</details>
+
+### 70.3 Précision — poursuites privées
+
+L’article 70.1 n’a pas pour effet d’empêcher les officiers ou militaires du rang d’engager ou de mener une poursuite privée à l’égard d’une infraction visée à l’un ou l’autre des alinéas 70d) à h).
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, ch. 16, art. 8
 
 </details>
 
@@ -14384,18 +14473,6 @@ L’alinéa 18.4a) de la même loi est remplacé par ce qui suit :
 
 Les articles 18.5 et 18.6 de la même loi sont remplacés par ce qui suit :
 
-### — 2026, ch. 16, art. 7
-
-### 7
-
-L’article 70 de la même loi est modifié par adjonction, après l’alinéa c), de ce qui suit :
-
-### — 2026, ch. 16, art. 8
-
-### 8
-
-La même loi est modifiée par adjonction, après l’article 70, de ce qui suit :
-
 ### — 2026, ch. 16, art. 9
 
 ### 9
@@ -14772,18 +14849,10 @@ Dès le premier jour où les articles 35 et 47 de la présente loi sont tous deu
 
 - c) les paragraphes 240.5(6) et (7) de la *Loi sur la défense nationale* sont remplacés par ce qui suit :
 
-### — 2026, ch. 16, art. 68
-
-### 68 2024, ch. 23
-
-Dès le premier jour où le paragraphe 1(1) de la *Loi modifiant le Code criminel et d’autres lois en conséquence (matériel d’abus et d’exploitation pédosexuels)*, chapitre 23 des Lois du Canada (2024), et l’article 7 de la présente loi sont tous deux en vigueur, le sous-alinéa 70d)(xi) de la *Loi sur la défense nationale* est remplacé par ce qui suit :
-
-### — 2026, ch. 19, art. 202
+### — 2026, ch. 19, par. 202(1) et (2)
 
 ### 202 Projet de loi C-11
 
 (1) Les paragraphes (2) et (3) s’appliquent en cas de sanction du projet de loi C-11, déposé au cours de la 1^re^ session de la 45^e^ législature et intitulé *Loi sur la modernisation du système de justice militaire* (appelé « autre loi » au présent article).
 
 (2) Dès le premier jour où l’article 4 de l’autre loi et l’article 150 de la présente loi sont tous deux en vigueur, l’alinéa 71.041b) de la *Loi sur la défense nationale* est remplacé par ce qui suit :
-
-(3) Dès le premier jour où l’article 7 de l’autre loi et le paragraphe 12(1) de la présente loi sont tous deux en vigueur, l’alinéa 70d) de la *Loi sur la défense nationale* est modifié par adjonction, après le sous-alinéa (viii), de ce qui suit :

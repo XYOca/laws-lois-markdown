@@ -1046,3 +1046,9 @@ Despite sections 27 and 27.1 of the *Bank of Canada Act*, any ascertained surplu
 (10) Section 2 of the Act is amended by adding the following in alphabetical order:
 
 (11) The definition **entity subject to assessment fees** in section 2 of the Act is amended by adding, in alphabetical order, a reference to “participating entity” in the list of entities.
+
+### — 2026, c. 22, s. 21
+
+### 21
+
+The Act is amended by adding the following after section 30.1:

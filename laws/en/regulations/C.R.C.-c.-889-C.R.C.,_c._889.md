@@ -1709,7 +1709,7 @@ For the purpose of determining the characteristics of a grain, any value that is
 | No. 3 Canada | Poor colour | 3.0 | No limit | 1.0 | 10.0 | 10.0 | 10.0 | 0.2 | 1.0 |
 
 | Grade Name | Standard of Quality | Maximum Limits of |  |  |  |  |  |  |  |  |  |  |
-| Degree of Soundness | Contrasting Classes | Damage | Foreign Material |  |  |  |  |  |  |  |  |  |
+| Degree of Soundness | Contrasting Colours | Damage | Foreign Material |  |  |  |  |  |  |  |  |  |
 |  | Copper | Total copper including bleach | Heated | Peeled, Split and Broken | Other Damage | Total | Wrinkled | Total Damage Including Wrinkled | Stones | Total |  |  |
 |  | % | % | % | % | % | % | % | % | % | % | % |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1974,6 +1974,7 @@ For the purpose of determining the characteristics of a grain, any value that is
 - SOR/2024-160, s. 1
 - SOR/2024-160, s. 2
 - SOR/2024-160, s. 3
+- SOR/2026-138, s. 1
 
 </details>
 
@@ -2006,12 +2007,3 @@ For the purpose of determining the characteristics of a grain, any value that is
 ### 10
 
 (2) Subsection (1) applies only in respect of licences issued on or after the day on which these Regulations come into force.
-
-
-## AMENDMENTS NOT IN FORCE
-
-### — SOR/2026-138, s. 1
-
-### 1
-
-The heading of the subcolumn entitled “Contrasting Classes” in the column under the heading “Standard of Quality” in Table 36 of Schedule 3 to the *Canada Grain Regulations*[^] is replaced by “Contrasting Colours”.

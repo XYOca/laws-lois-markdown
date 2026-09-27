@@ -84,3 +84,12 @@ The charge referred to in section 3 must be paid
 - SOR/88-646, ss. 1 to 6; SOR/89-562, s. 1; SOR/91-54, s. 1; SOR/91-314, s. 1; SOR/91-566, s. 1; SOR/92-381, s. 1; SOR/94-192, s. 3; SOR/94-622, s. 1; SOR/96-79, s. 2; SOR/97-216, s. 1; SOR/98-562, s. 1; SOR/2009-338, s. 1; SOR/2012-102, s. 5
 
 </details>
+
+
+## AMENDMENTS NOT IN FORCE
+
+### — SOR/2026-182, s. 1
+
+### 1
+
+The *Airport Vehicle Parking Charges Regulations*[^] are repealed.

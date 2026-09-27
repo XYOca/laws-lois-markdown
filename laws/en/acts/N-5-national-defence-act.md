@@ -1930,17 +1930,106 @@ A court martial does not have jurisdiction to try any person charged with any of
 
 - (a) murder;
 
-- (b) manslaughter; or
+- (b) manslaughter;
 
-- (c) an offence under any of sections 280 to 283 of the *Criminal Code*.
+- (c) an offence under any of sections 280 to 283 of the *Criminal Code*;
 
-- (d) to (f) [Repealed, 1998, c. 35, s. 22]
+- (d) an offence under any of the following provisions of the *Criminal Code*:
+  - (i) section 151 (sexual interference),
+  - (ii) section 152 (invitation to sexual touching),
+  - (iii) section 153 (sexual exploitation),
+  - (iv) section 153.1 (sexual exploitation of person with disability),
+  - (v) section 155 (incest),
+  - (vi) subsection 160(1) (bestiality),
+  - (vii) subsection 160(2) (compelling the commission of bestiality),
+  - (viii) subsection 160(3) (bestiality in presence of or by a child),
+  - (viii.1) subsection 160(3.1) (representation of bestiality),
+  - (ix) section 162 (voyeurism),
+  - (x) section 162.1 (publication, etc., of an intimate image without consent),
+  - (xi) section 163.1 (child sexual abuse and exploitation material),
+  - (xii) section 170 (parent or guardian procuring sexual activity),
+  - (xiii) section 171 (householder permitting prohibited sexual activity),
+  - (xiv) section 171.1 (making sexually explicit material available to child),
+  - (xv) section 172.1 (luring a child),
+  - (xvi) section 172.2 (agreement or arrangement — sexual offence against child),
+  - (xvii) subsection 173(2) (exposure),
+  - (xviii) section 271 (sexual assault),
+  - (xix) section 272 (sexual assault with a weapon, threats to a third party or causing bodily harm),
+  - (xx) section 273 (aggravated sexual assault),
+  - (xxi) section 273.3 (removal of a child from Canada),
+  - (xxii) section 279.011 (trafficking — person under 18 years),
+  - (xxiii) subsection 279.02(2) (material benefit — trafficking of person under 18 years),
+  - (xxiv) subsection 279.03(2) (withholding or destroying documents — trafficking of person under 18 years),
+  - (xxv) section 286.1 (obtaining sexual services for consideration),
+  - (xxvi) section 286.2 (material benefit from sexual services),
+  - (xxvii) section 286.3 (procuring), and
+  - (xxviii) section 286.4 (advertising sexual services);
+
+- (e) an offence under the *Criminal Code* — other than an offence referred to in paragraph (d) — that is of a sexual nature or that is committed for a sexual purpose;
+
+- (f) an offence under the *Criminal Code*, as it read from time to time before the day on which this paragraph comes into force, if the conduct alleged would be an offence referred to in paragraph (d) or (e) if it occurred on or after that day;
+
+- (g) conspiring or attempting to commit an offence referred to in any of paragraphs (d) to (f) or being an accessory after the fact to such an offence; or
+
+- (h) counselling a person to commit an offence referred to in any of paragraphs (d) to (f) if the offence is not committed.
 
 <details>
 <summary>Historical Note</summary>
 
 - R.S., 1985, c. N-5, s. 70; 1998, c. 35, s. 22
 - 2019, c. 15, s. 6
+- 2026, c. 16, s. 7
+- 2026, c. 16, s. 68
+- 2026, c. 19, s. 202
+
+</details>
+
+### 70.1 No authority to investigate — certain offences
+
+Despite any other provision of this Act and any other law, an officer or non-commissioned member does not have authority to investigate, for the purposes of the laying of a charge under paragraph 130(1)(a) or an information under the *Criminal Code*, in relation to an offence referred to in any of paragraphs 70(d) to (h) that was, or is alleged to have been, committed in Canada.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 16, s. 8
+
+</details>
+
+### 70.2 Clarification — investigative measures
+
+(1) Nothing in section 70.1 prevents an officer or non-commissioned member from exercising their powers or performing their duties and functions, before the arrival of the civilian authority having jurisdiction in the matter, to the extent necessary to prevent the commission, continuation or repetition of an offence referred to in any of paragraphs 70(d) to (h) that, as the case may be, is being, was, or is alleged to have been committed in Canada, including
+
+- (a) making an arrest in relation to the offence in accordance with Division 3 of Part III of this Act or section 494 or 495 of the *Criminal Code*; or
+
+- (b) if an arrest is made under paragraph (a), conducting a search incident to the arrest.
+
+**Evidence relating to the offence**
+
+(2) Nothing in section 70.1 prevents an officer or non-commissioned member from securing or preserving any evidence of or relating to the offence referred to in subsection (1) before the arrival of the civilian authority having jurisdiction in the matter.
+
+**Evidence otherwise secured**
+
+(3) Nothing in section 70.1 prevents an officer or non-commissioned member from securing or preserving — to the extent that their powers, duties and functions under this Act, other than under subsection (1) or (2), or any other law authorize them to do so — evidence of or relating to an offence referred to in any of paragraphs 70(d) to (h) that was, or is alleged to have been, committed in Canada.
+
+**Transfer of arrested persons and evidence**
+
+(4) An officer or non-commissioned member shall, as soon as feasible, transfer a person arrested under paragraph (1)(a) to the custody of the civilian authority having jurisdiction in the matter and transfer to them any evidence secured or preserved under any of subsections (1) to (3).
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 16, s. 8
+
+</details>
+
+### 70.3 Clarification — private prosecutions
+
+Nothing in section 70.1 prevents an officer or non-commissioned member from initiating or conducting a private prosecution in relation to an offence referred to in any of paragraphs 70(d) to (h).
+
+<details>
+<summary>Historical Note</summary>
+
+- 2026, c. 16, s. 8
 
 </details>
 
@@ -14569,18 +14658,6 @@ Paragraph 18.4(a) of the Act is replaced by the following:
 
 Sections 18.5 and 18.6 of the Act are replaced by the following:
 
-### — 2026, c. 16, s. 7
-
-### 7
-
-Section 70 of the Act is amended by striking out “or” at the end of paragraph (b) and by adding the following after paragraph (c):
-
-### — 2026, c. 16, s. 8
-
-### 8
-
-The Act is amended by adding the following after section 70:
-
 ### — 2026, c. 16, s. 9
 
 ### 9
@@ -14957,18 +15034,10 @@ On the first day on which both sections 35 and 47 of this Act are in force,
 
 - (c) subsections 240.5(6) and (7) of the *National Defence Act* are replaced by the following:
 
-### — 2026, c. 16, s. 68
-
-### 68 2024, c. 23
-
-On the first day on which both subsection 1(1) of *An Act to amend the Criminal Code and to make consequential amendments to other Acts (child sexual abuse and exploitation material)*, chapter 23 of the Statutes of Canada, 2024, and section 7 of this Act are in force, subparagraph 70(d)(xi) of the *National Defence Act* is replaced by the following:
-
-### — 2026, c. 19, s. 202
+### — 2026, c. 19, ss. 202(1), (2)
 
 ### 202 Bill C-11
 
 (1) Subsections (2) and (3) apply if Bill C-11, introduced in the 1st session of the 45th Parliament and entitled the *Military Justice System Modernization Act* (in this section referred to as the “other Act”), receives royal assent.
 
 (2) On the first day on which both section 4 of the other Act and section 150 of this Act are in force, paragraph 71.041(b) of the *National Defence Act* is replaced by the following:
-
-(3) On the first day on which both section 7 of the other Act and subsection 12(1) of this Act are in force, paragraph 70(d) of the *National Defence Act* is amended by adding the following after subparagraph (viii):

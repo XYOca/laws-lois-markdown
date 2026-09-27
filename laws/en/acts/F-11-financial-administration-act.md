@@ -5695,12 +5695,6 @@ A document purporting to be a copy of an entry in the records of the Treasury Bo
 
 - R.S., 1985, c. F-11, Sch. III; R.S., 1985, c. 17 (1st Supp.), s. 24, c. 39 (1st Supp.), s. 1, c. 44 (1st Supp.), s. 3, c. 46 (1st Supp.), s. 8; SOR/85-162, 208, 1138; R.S., 1985, c. 15 (2nd Supp.), s. 1, c. 28 (2nd Supp.), s. 2; SOR/86-483, 953; R.S., 1985, c. 9 (3rd Supp.), ss. 1, 2, c. 31 (3rd Supp.), s. 1; SOR/87-128; R.S., 1985, c. 7 (4th Supp.), s. 5, c. 35 (4th Supp.), s. 13, c. 41 (4th Supp.), s. 51; SOR/88-36; SOR/89-295; 1990, c. 3, s. 32; 1991, c. 10, ss. 18, 20, c. 38, ss. 6, 9, 27, 36, 46; SOR/91-460; 1993, c. 1, s. 28; SOR/93-347; 1995, c. 24, s. 18, c. 28, ss. 50, 51, c. 29, s. 82; 1998, c. 10, ss. 174 to 178, 180; SOR/98-565; 2000, c. 23, s. 19, c. 28, s. 49; 2001, c. 22, ss. 14, 15, c. 33, ss. 21, 22; 2002, c. 9, s. 3; SOR/2002-173; 2005, c. 9, s. 149; 2006, c. 4, s. 211; 2008, c. 9, s. 7, c. 28, s. 134; SOR/2008-110; 2010, c. 7, s. 8; 2012, c. 19, s. 676, c. 31, s. 461; SOR/2012-223; 2013, c. 38, ss. 12, 13, c. 40, ss. 261, 284; 2014, c. 20, s. 189; SOR/2016-210; 2017, c. 20, s. 405; SOR/2018-187, 230
 - SOR/2020-128, s. 1
-
-</details>
-
-<details>
-<summary>Historical Note</summary>
-
 - 2026, c. 18, s. 49
 
 </details>
@@ -5967,6 +5961,7 @@ A document purporting to be a copy of an entry in the records of the Treasury Bo
 - 2020, c. 1, s. 56
 - 2021, c. 1, s. 20
 - 2024, c. 3, s. 17
+- 2026, c. 7, s. 1
 
 </details>
 
@@ -6182,12 +6177,6 @@ and a corresponding reference in column II to ‘‘Chairperson’’.
 ### 566
 
 Part I of Schedule III to the *Financial Administration Act* is amended by deleting the following:
-
-### — 2026, c. 7, s. 1
-
-### 1 2018, c. 23, s. 16
-
-Schedule VII to the *Financial Administration Act* is amended by replacing “Comprehensive and Progressive Agreement for Trans-Pacific Partnership between Canada, Australia, Brunei, Chile, Japan, Malaysia, Mexico, New Zealand, Peru, Singapore and Vietnam, done at Santiago on March 8, 2018.” with the following:
 
 ### — 2026, c. 8, s. 16
 

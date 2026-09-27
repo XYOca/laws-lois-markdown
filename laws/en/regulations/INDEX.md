@@ -1,6 +1,6 @@
 # Federal Regulations
 
-_4889 documents_
+_4893 documents_
 
 | # | Title | Description |
 | --- | --- | --- |
@@ -1410,6 +1410,7 @@ _4889 documents_
 | SI/2026-40 | [SI-2026-40-SI-2026-40](SI-2026-40-SI-2026-40.md) | Order Designating the Minister of Infrastructure and Communities to Be the Minister for the Purposes of the Build Canada Homes Act |
 | SI/2026-41 | [SI-2026-41-SI-2026-41](SI-2026-41-SI-2026-41.md) | Order Transferring from the Department of Public Safety and Emergency Preparedness to the Department of Employment and Social Development the Control and Supervision of the Supply Chains Act Taskforce |
 | SI/2026-42 | [SI-2026-42-SI-2026-42](SI-2026-42-SI-2026-42.md) | Order Transferring from the Department of Industry to the Department of Public Works and Government Services the Control and Supervision of the Industrial Technological Benefits Branch, Except for the Research and Analysis Directorate |
+| SI/2026-43 | [SI-2026-43-SI-2026-43](SI-2026-43-SI-2026-43.md) | Order Transferring from the Department of Natural Resources to the Department of the Environment the Control and Supervision of the Office of Energy Efficiency |
 | SI/2026-5 | [SI-2026-5-SI-2026-5](SI-2026-5-SI-2026-5.md) | Order Transferring from the Department of Transport to the Department of National Defence the Control and Supervision of the Aircraft Services Directorate |
 | SI/2026-7 | [SI-2026-7-SI-2026-7](SI-2026-7-SI-2026-7.md) | Fee Paid or Payable for the Acquisition of Permanent Resident Status (Afghanistan) Remission Order |
 | SI/2026-8 | [SI-2026-8-SI-2026-8](SI-2026-8-SI-2026-8.md) | Fees Paid or Payable for the Acquisition of Permanent Resident Status and for the Processing of a Sponsorship Application for Family Classes (Sudan) Remission Order |
@@ -3477,6 +3478,9 @@ _4889 documents_
 | SOR/2026-146 | [SOR-2026-146-SOR-2026-146](SOR-2026-146-SOR-2026-146.md) | Honda Canada Inc. Remission Order |
 | SOR/2026-152 | [SOR-2026-152-SOR-2026-152](SOR-2026-152-SOR-2026-152.md) | Foreign Influence Transparency and Accountability Regulations |
 | SOR/2026-162 | [SOR-2026-162-SOR-2026-162](SOR-2026-162-SOR-2026-162.md) | Order Providing for Reliance on Decisions of, or Documents Produced by, Foreign Regulatory Authorities in Respect of Certain Drugs |
+| SOR/2026-169 | [SOR-2026-169-SOR-2026-169](SOR-2026-169-SOR-2026-169.md) | Certain Wood Cabinet and Vanity Goods Surtax Order |
+| SOR/2026-171 | [SOR-2026-171-SOR-2026-171](SOR-2026-171-SOR-2026-171.md) | Canadian Industrial Hemp Promotion-Research Levies Order |
+| SOR/2026-183 | [SOR-2026-183-SOR-2026-183](SOR-2026-183-SOR-2026-183.md) | Critical Habitat of the Piping Plover melodus subspecies (Charadrius melodus melodus) Order |
 | SOR/2026-34 | [SOR-2026-34-SOR-2026-34](SOR-2026-34-SOR-2026-34.md) | Steel Derivative Goods Surtax Remission Order |
 | SOR/2026-4 | [SOR-2026-4-SOR-2026-4](SOR-2026-4-SOR-2026-4.md) | Critical Habitat of the Silver Chub (Macrhybopsis storeriana) Great Lakes – Upper St. Lawrence Populations Order |
 | SOR/2026-48 | [SOR-2026-48-SOR-2026-48](SOR-2026-48-SOR-2026-48.md) | Order Extending the Application of the Freezing Assets of Corrupt Foreign Officials (Tunisia) Regulations |

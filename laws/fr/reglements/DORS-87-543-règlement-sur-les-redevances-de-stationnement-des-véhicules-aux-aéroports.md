@@ -84,3 +84,12 @@ La redevance visée à l’article 3 doit être versée :
 - DORS/88-646, art. 1 à 6; DORS/89-562, art. 1; DORS/91-54, art. 1; DORS/91-314, art. 1; DORS/91-566, art. 1; DORS/92-381, art. 1; DORS/94-192, art. 3; DORS/94-622, art. 1; DORS/96-79, art. 2; DORS/97-216, art. 1; DORS/98-562, art. 1; DORS/2009-338, art. 1; DORS/2012-102, art. 5
 
 </details>
+
+
+## MODIFICATIONS NON EN VIGUEUR
+
+### — DORS/2026-182, art. 1
+
+### 1
+
+Le *Règlement sur les redevances de stationnement des véhicules aux aéroports*[^] est abrogé.

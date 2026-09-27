@@ -1710,7 +1710,7 @@ Aux fins de la détermination des caractéristiques des grains, toute valeur cal
 | Canada n^o^ 3 | Couleur médiocre | 3,0 | Aucune limite | 1,0 | 10,0 | 10,0 | 10,0 | 0,2 | 1,0 |
 
 |  | Norme de qualité | Limites maximales |  |  |  |  |  |  |  |  |  |  |
-| Condition | Classes contrastantes | Dommages | Matières étrangères |  |  |  |  |  |  |  |  |  |
+| Condition | Couleurs contrastantes | Dommages | Matières étrangères |  |  |  |  |  |  |  |  |  |
 |  | Cuivrées | Total cuivrées, y compris lentilles délavées | Échauffées | Pelées, fendues et cassées | Autres dommages | Total | Ridées | Total, dommages, y compris lentilles ridées | Pierres | Total |  |  |
 | Nom de grade |  | % | % | % | % | % | % | % | % | % | % | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1975,6 +1975,7 @@ Aux fins de la détermination des caractéristiques des grains, toute valeur cal
 - DORS/2024-160, art. 1
 - DORS/2024-160, art. 2
 - DORS/2024-160, art. 3
+- DORS/2026-138, art. 1
 
 </details>
 
@@ -2007,12 +2008,3 @@ Aux fins de la détermination des caractéristiques des grains, toute valeur cal
 ### 10
 
 (2) Le paragraphe (1) ne s’applique qu’aux licences délivrées à compter de l’entrée en vigueur du présent règlement.
-
-
-## MODIFICATIONS NON EN VIGUEUR
-
-### — DORS/2026-138, art. 1
-
-### 1
-
-Le titre de la sous-colonne intitulée « Classes contrastantes », à la colonne intitulée « Norme de qualité » du tableau 36 de l’annexe 3 du *Règlement sur les grains du Canada*[^], est remplacé par « Couleurs contrastantes ».
