@@ -1,6 +1,6 @@
 # Règlements fédéraux
 
-_4893 documents_
+_4895 documents_
 
 | # | Title | Description |
 | --- | --- | --- |
@@ -2229,6 +2229,8 @@ _4893 documents_
 | DORS/2026-169 | [DORS-2026-169-DORS-2026-169](DORS-2026-169-DORS-2026-169.md) | Décret imposant une surtaxe sur certaines armoires et certains meubles-lavabos en bois |
 | DORS/2026-171 | [DORS-2026-171-DORS-2026-171](DORS-2026-171-DORS-2026-171.md) | Ordonnance sur les redevances à payer pour la promotion et la recherche liées au chanvre industriel au Canada |
 | DORS/2026-183 | [DORS-2026-183-DORS-2026-183](DORS-2026-183-DORS-2026-183.md) | Arrêté visant l’habitat essentiel du pluvier siffleur de la sous-espèce melodus (Charadrius melodus melodus) |
+| DORS/2026-186 | [DORS-2026-186-DORS-2026-186](DORS-2026-186-DORS-2026-186.md) | Décret imposant une surtaxe aux États-Unis (2026) |
+| DORS/2026-189 | [DORS-2026-189-DORS-2026-189](DORS-2026-189-DORS-2026-189.md) | Décret sur les privilèges et immunités accordés relativement à la 2^e^ Conférence internationale sur le retour des enfants ukrainiens, des civils détenus et des prisonniers de guerre |
 | DORS/2026-34 | [DORS-2026-34-DORS-2026-34](DORS-2026-34-DORS-2026-34.md) | Décret de remise de la surtaxe sur les marchandises dérivées de l’acier |
 | DORS/2026-4 | [DORS-2026-4-DORS-2026-4](DORS-2026-4-DORS-2026-4.md) | Arrêté visant l’habitat essentiel du méné à grandes écailles (Macrhybopsis storeriana) populations des Grands Lacs et du haut Saint-Laurent |
 | DORS/2026-48 | [DORS-2026-48-DORS-2026-48](DORS-2026-48-DORS-2026-48.md) | Décret prolongeant la période de validité du Règlement sur le blocage des biens de dirigeants étrangers corrompus (Tunisie) |

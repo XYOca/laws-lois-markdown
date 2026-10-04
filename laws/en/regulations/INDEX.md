@@ -1,6 +1,6 @@
 # Federal Regulations
 
-_4893 documents_
+_4895 documents_
 
 | # | Title | Description |
 | --- | --- | --- |
@@ -3481,6 +3481,8 @@ _4893 documents_
 | SOR/2026-169 | [SOR-2026-169-SOR-2026-169](SOR-2026-169-SOR-2026-169.md) | Certain Wood Cabinet and Vanity Goods Surtax Order |
 | SOR/2026-171 | [SOR-2026-171-SOR-2026-171](SOR-2026-171-SOR-2026-171.md) | Canadian Industrial Hemp Promotion-Research Levies Order |
 | SOR/2026-183 | [SOR-2026-183-SOR-2026-183](SOR-2026-183-SOR-2026-183.md) | Critical Habitat of the Piping Plover melodus subspecies (Charadrius melodus melodus) Order |
+| SOR/2026-186 | [SOR-2026-186-SOR-2026-186](SOR-2026-186-SOR-2026-186.md) | United States Surtax Order (2026) |
+| SOR/2026-189 | [SOR-2026-189-SOR-2026-189](SOR-2026-189-SOR-2026-189.md) | Second International Conference on Returning Ukrainian Children, Detained Civilians, and Prisoners of War Privileges and Immunities Order |
 | SOR/2026-34 | [SOR-2026-34-SOR-2026-34](SOR-2026-34-SOR-2026-34.md) | Steel Derivative Goods Surtax Remission Order |
 | SOR/2026-4 | [SOR-2026-4-SOR-2026-4](SOR-2026-4-SOR-2026-4.md) | Critical Habitat of the Silver Chub (Macrhybopsis storeriana) Great Lakes – Upper St. Lawrence Populations Order |
 | SOR/2026-48 | [SOR-2026-48-SOR-2026-48](SOR-2026-48-SOR-2026-48.md) | Order Extending the Application of the Freezing Assets of Corrupt Foreign Officials (Tunisia) Regulations |
