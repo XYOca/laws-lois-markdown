@@ -777,3 +777,38 @@ No person shall hunt migratory game birds in the Cap Tourmente National Wildlife
 - SOR/2020-256, s. 51
 
 </details>
+
+
+## AMENDMENTS NOT IN FORCE
+
+### — SOR/2026-200, s. 1
+
+### 1
+
+The definitions **adult**, **interpretation services**, **senior** and **student** in section 2 of the *Wildlife Area Regulations*[^] are repealed.
+
+### — SOR/2026-200, s. 2
+
+### 2
+
+(1) The portion of subsection 3(1) of the Regulations before paragraph (a) is replaced by the following:
+
+(2) Subsection 3(2) of the Regulations is replaced by the following:
+
+### — SOR/2026-200, s. 3
+
+### 3
+
+Subsection 3.1(4) of the Regulations is replaced by the following:
+
+### — SOR/2026-200, s. 4
+
+### 4
+
+Sections 8.1 to 8.3 of the Regulations are repealed.
+
+### — SOR/2026-200, s. 5
+
+### 5
+
+Schedules II and III to the Regulations are repealed.

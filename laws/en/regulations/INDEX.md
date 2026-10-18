@@ -1,6 +1,6 @@
 # Federal Regulations
 
-_4895 documents_
+_4900 documents_
 
 | # | Title | Description |
 | --- | --- | --- |
@@ -1412,6 +1412,10 @@ _4895 documents_
 | SI/2026-42 | [SI-2026-42-SI-2026-42](SI-2026-42-SI-2026-42.md) | Order Transferring from the Department of Industry to the Department of Public Works and Government Services the Control and Supervision of the Industrial Technological Benefits Branch, Except for the Research and Analysis Directorate |
 | SI/2026-43 | [SI-2026-43-SI-2026-43](SI-2026-43-SI-2026-43.md) | Order Transferring from the Department of Natural Resources to the Department of the Environment the Control and Supervision of the Office of Energy Efficiency |
 | SI/2026-5 | [SI-2026-5-SI-2026-5](SI-2026-5-SI-2026-5.md) | Order Transferring from the Department of Transport to the Department of National Defence the Control and Supervision of the Aircraft Services Directorate |
+| SI/2026-50 | [SI-2026-50-SI-2026-50](SI-2026-50-SI-2026-50.md) | Order Acknowledging Receipt of the Assessments Done Under Subsection 23(1) of the Species at Risk Act (Canada Warbler and Six Other Wildlife Species) |
+| SI/2026-52 | [SI-2026-52-SI-2026-52](SI-2026-52-SI-2026-52.md) | Order Acknowledging Receipt of the Assessments Done Under Subsection 23(1) of the Species at Risk Act (Basking Shark Atlantic Population and 14 Other Wildlife Species) |
+| SI/2026-55 | [SI-2026-55-SI-2026-55](SI-2026-55-SI-2026-55.md) | Order in Council Directing that the Annual Report of the Canadian Nuclear Safety Commission and the Annual Report of the Canada Energy Regulator Board of Directors Be Discontinued |
+| SI/2026-57 | [SI-2026-57-SI-2026-57](SI-2026-57-SI-2026-57.md) | Order Transferring from the Treasury Board Secretariat to Shared Services Canada the Control and Supervision of the Financial Management Transformation Sector and the Enterprise Resource Planning Solutions Division |
 | SI/2026-7 | [SI-2026-7-SI-2026-7](SI-2026-7-SI-2026-7.md) | Fee Paid or Payable for the Acquisition of Permanent Resident Status (Afghanistan) Remission Order |
 | SI/2026-8 | [SI-2026-8-SI-2026-8](SI-2026-8-SI-2026-8.md) | Fees Paid or Payable for the Acquisition of Permanent Resident Status and for the Processing of a Sponsorship Application for Family Classes (Sudan) Remission Order |
 | SI/2026-9 | [SI-2026-9-SI-2026-9](SI-2026-9-SI-2026-9.md) | Fee Paid or Payable for the Acquisition of Permanent Resident Status (Certain Foreign Nationals) Remission Order |
@@ -3483,6 +3487,7 @@ _4895 documents_
 | SOR/2026-183 | [SOR-2026-183-SOR-2026-183](SOR-2026-183-SOR-2026-183.md) | Critical Habitat of the Piping Plover melodus subspecies (Charadrius melodus melodus) Order |
 | SOR/2026-186 | [SOR-2026-186-SOR-2026-186](SOR-2026-186-SOR-2026-186.md) | United States Surtax Order (2026) |
 | SOR/2026-189 | [SOR-2026-189-SOR-2026-189](SOR-2026-189-SOR-2026-189.md) | Second International Conference on Returning Ukrainian Children, Detained Civilians, and Prisoners of War Privileges and Immunities Order |
+| SOR/2026-202 | [SOR-2026-202-SOR-2026-202](SOR-2026-202-SOR-2026-202.md) | High Risk Child Sex Offender Database Regulations |
 | SOR/2026-34 | [SOR-2026-34-SOR-2026-34](SOR-2026-34-SOR-2026-34.md) | Steel Derivative Goods Surtax Remission Order |
 | SOR/2026-4 | [SOR-2026-4-SOR-2026-4](SOR-2026-4-SOR-2026-4.md) | Critical Habitat of the Silver Chub (Macrhybopsis storeriana) Great Lakes – Upper St. Lawrence Populations Order |
 | SOR/2026-48 | [SOR-2026-48-SOR-2026-48](SOR-2026-48-SOR-2026-48.md) | Order Extending the Application of the Freezing Assets of Corrupt Foreign Officials (Tunisia) Regulations |

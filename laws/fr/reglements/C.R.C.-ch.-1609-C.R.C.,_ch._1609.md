@@ -783,3 +783,38 @@ Il est interdit de chasser les oiseaux migrateurs considérés comme gibier dans
 - DORS/2020-256, art. 51
 
 </details>
+
+
+## MODIFICATIONS NON EN VIGUEUR
+
+### — DORS/2026-200, art. 1
+
+### 1
+
+Les définitions de **adulte**, **aîné**, **étudiant** et **services d’interprétation**, à l’article 2 du *Règlement sur les réserves d’espèces sauvages*[^], sont abrogées.
+
+### — DORS/2026-200, art. 2
+
+### 2
+
+(1) Le passage du paragraphe 3(1) du même règlement précédant l’alinéa a) est remplacé par ce qui suit :
+
+(2) Le paragraphe 3(2) du même règlement est remplacé par ce qui suit :
+
+### — DORS/2026-200, art. 3
+
+### 3
+
+Le paragraphe 3.1(4) du même règlement est remplacé par ce qui suit :
+
+### — DORS/2026-200, art. 4
+
+### 4
+
+Les articles 8.1 à 8.3 du même règlement sont abrogés.
+
+### — DORS/2026-200, art. 5
+
+### 5
+
+Les annexes II et III du même règlement sont abrogées.

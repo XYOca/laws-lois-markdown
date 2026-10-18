@@ -138,12 +138,12 @@ n’excède pas le nombre total d’oeufs d’incubation de poulet de chair pré
 |  |  | Colonne I | Colonne II |
 | Article | Province | Commerce interprovincial et intraprovincial | Commerce d’exportation |
 | --- | --- | --- | --- |
-| 1 | Ontario | 316 747 951 | 0 |
-| 2 | Québec | 255 441 549 | 0 |
-| 3 | Manitoba | 41 081 528 | 0 |
-| 4 | Colombie-Britannique | 144 806 659 | 0 |
-| 5 | Saskatchewan | 35 387 536 | 0 |
-| 6 | Alberta | 112 597 072 | 0 |
+| 1 | Ontario | 303 751 700 | 0 |
+| 2 | Québec | 247 802 814 | 0 |
+| 3 | Manitoba | 40 027 152 | 0 |
+| 4 | Colombie-Britannique | 140 391 171 | 0 |
+| 5 | Saskatchewan | 34 010 628 | 0 |
+| 6 | Alberta | 109 974 973 | 0 |
 
 <details>
 <summary>Historical Note</summary>
@@ -172,5 +172,15 @@ n’excède pas le nombre total d’oeufs d’incubation de poulet de chair pré
 - DORS/2026-8, art. 1
 - DORS/2026-103, art. 1
 - DORS/2026-104, art. 1
+- DORS/2026-194, art. 1
 
 </details>
+
+
+## MODIFICATIONS NON EN VIGUEUR
+
+### — DORS/2026-196, art. 1
+
+### 1
+
+L’annexe du *Règlement des Producteurs d’oeufs d’incubation du Canada sur le contingentement*[^] est remplacée par l’annexe figurant à l’annexe du présent règlement.

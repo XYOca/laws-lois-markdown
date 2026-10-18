@@ -2693,7 +2693,7 @@ Sections 79.1 to 79.5 provide for an independent and non-partisan Parliamentary 
 
 ### 79.11 Deputy head
 
-(1) The Parliamentary Budget Officer has the rank of a deputy head of a department of the Goverment of Canada and has the control and management of the office of the Parliamentary Budget Officer.
+(1) The Parliamentary Budget Officer has the rank of a deputy head of a department of the Government of Canada and has the control and management of the office of the Parliamentary Budget Officer.
 
 **Powers to contract**
 
@@ -3460,7 +3460,7 @@ Despite Order in Council P.C. 2003-1118 of July 24, 2003 and registered as SI/20
 
 (3) Every reference to the Ethics Commissioner in any deed, contract, agreement, instrument or other document executed by that person is to be read as a reference to the Conflict of Interest and Ethics Commissioner, unless the context otherwise requires.
 
-**Continuation of proccedings**
+**Continuation of proceedings**
 
 (4) Any action, suit or other legal or administrative proceeding to which the Ethics Commissioner is a party that is pending on the coming into force of this section may be continued by or against the Conflict of Interest and Ethics Commissioner in a similar manner and to the same extent as it would have been continued by or against the Ethics Commissioner.
 
