@@ -4177,3 +4177,9 @@ ainsi que de la mention « paragraphe 25(1) » en regard de ce titre de loi.
 L’annexe II de la *Loi sur l’accès à l’information* est modifiée par adjonction, selon l’ordre alphabétique, de ce qui suit :
 
 ainsi que de la mention « articles 55 et 56 » en regard de ce titre de loi.
+
+### — 2026, ch. 23, art. 19
+
+### 19
+
+Le paragraphe 13(3) de la *Loi sur l’accès à l’information* est modifié par adjonction, après l’alinéa c), de ce qui suit :

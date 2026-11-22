@@ -1,6 +1,6 @@
 # Règlements fédéraux
 
-_4900 documents_
+_4904 documents_
 
 | # | Title | Description |
 | --- | --- | --- |
@@ -2232,6 +2232,8 @@ _4900 documents_
 | DORS/2026-186 | [DORS-2026-186-DORS-2026-186](DORS-2026-186-DORS-2026-186.md) | Décret imposant une surtaxe aux États-Unis (2026) |
 | DORS/2026-189 | [DORS-2026-189-DORS-2026-189](DORS-2026-189-DORS-2026-189.md) | Décret sur les privilèges et immunités accordés relativement à la 2^e^ Conférence internationale sur le retour des enfants ukrainiens, des civils détenus et des prisonniers de guerre |
 | DORS/2026-202 | [DORS-2026-202-DORS-2026-202](DORS-2026-202-DORS-2026-202.md) | Règlement sur la banque de données concernant les délinquants sexuels à risque élevé (infractions sexuelles visant les enfants) |
+| DORS/2026-204 | [DORS-2026-204-DORS-2026-204](DORS-2026-204-DORS-2026-204.md) | Décret de remise visant des questions d’admissibilité au Régime canadien de soins dentaires |
+| DORS/2026-226 | [DORS-2026-226-DORS-2026-226](DORS-2026-226-DORS-2026-226.md) | Règlement sur l’ajustement annuel des pensions et allocations |
 | DORS/2026-34 | [DORS-2026-34-DORS-2026-34](DORS-2026-34-DORS-2026-34.md) | Décret de remise de la surtaxe sur les marchandises dérivées de l’acier |
 | DORS/2026-4 | [DORS-2026-4-DORS-2026-4](DORS-2026-4-DORS-2026-4.md) | Arrêté visant l’habitat essentiel du méné à grandes écailles (Macrhybopsis storeriana) populations des Grands Lacs et du haut Saint-Laurent |
 | DORS/2026-48 | [DORS-2026-48-DORS-2026-48](DORS-2026-48-DORS-2026-48.md) | Décret prolongeant la période de validité du Règlement sur le blocage des biens de dirigeants étrangers corrompus (Tunisie) |
@@ -4483,6 +4485,8 @@ _4900 documents_
 | TR/2026-52 | [TR-2026-52-TR-2026-52](TR-2026-52-TR-2026-52.md) | Décret accusant réception des évaluations faites conformément au paragraphe 23(1) de la Loi sur les espèces en péril (Pèlerin population de l’Atlantique et quatorze autres espèces sauvages) |
 | TR/2026-55 | [TR-2026-55-TR-2026-55](TR-2026-55-TR-2026-55.md) | Décret ordonnant que le rapport annuel de la Commission canadienne de sûreté nucléaire et le rapport annuel du conseil d’administration de la Régie canadienne de l’énergie ne soient plus préparés |
 | TR/2026-57 | [TR-2026-57-TR-2026-57](TR-2026-57-TR-2026-57.md) | Décret transférant du Secrétariat du Conseil du Trésor à Services partagés Canada la responsabilité à l’égard du Secteur de la transformation de la gestion financière et de la Division des solutions de planification des ressources de l’entreprise |
+| TR/2026-60 | [TR-2026-60-TR-2026-60](TR-2026-60-TR-2026-60.md) | Décret accusant réception de l’évaluation faite conformément au paragraphe 23(1) de la Loi sur les espèces en péril (Bar rayé) |
+| TR/2026-61 | [TR-2026-61-TR-2026-61](TR-2026-61-TR-2026-61.md) | Décret concernant la liste des espèces en péril (décision de ne pas inscrire le bar rayé) |
 | TR/2026-7 | [TR-2026-7-TR-2026-7](TR-2026-7-TR-2026-7.md) | Décret de remise des frais payés ou à payer pour l’acquisition du statut de résident permanent (Afghanistan) |
 | TR/2026-8 | [TR-2026-8-TR-2026-8](TR-2026-8-TR-2026-8.md) | Décret de remise des frais payés ou à payer pour l’acquisition du statut de résident permanent et pour l’examen d’une demande de parrainage relative aux regroupements familiaux (Soudan) |
 | TR/2026-9 | [TR-2026-9-TR-2026-9](TR-2026-9-TR-2026-9.md) | Décret de remise des frais payés ou à payer pour l’acquisition du statut de résident permanent (certains ressortissants étrangers) |

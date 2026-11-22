@@ -26168,3 +26168,11 @@ Dans la présente annexe, **valeur résiduelle** signifie la valeur estimative d
 ### 99
 
 (1) L’alinéa 103(6)d.1) du même règlement est remplacé par ce qui suit :
+
+### — DORS/2026-228, art. 1
+
+### 1
+
+(1) L’article 7100 du *Règlement de l’impôt sur le revenu*[^] est modifié par adjonction, après l’alinéa k) de ce qui suit :
+
+(2) Le paragraphe (1) entre en vigueur à la date de sa publication dans la *Gazette du Canada*.

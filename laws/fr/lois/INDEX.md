@@ -1,6 +1,6 @@
 # Lois fédérales
 
-_971 documents_
+_973 documents_
 
 | # | Title | Description |
 | --- | --- | --- |
@@ -372,6 +372,7 @@ _971 documents_
 | F-1.4 | [Loi d’aide à l’exécution des ordonnances et des ententes familiales](F-1.4-loi-daide-à-lexécution-des-ordonnances-et-des-ententes-familiales.md) | Loi concernant la communication de renseignements, la saisie-arrêt de sommes entre les mains de Sa Majesté du chef du Canada et la prise de mesures en matière de refus d’autorisation à l’égard d’ordonnances familiales |
 | F-10 | [Loi sur les engrais](F-10-loi-sur-les-engrais.md) | Loi concernant les engrais et les suppléments |
 | F-10.6 | [Loi sur la lutte contre le travail forcé et le travail des enfants dans les chaines d’approvisionnement](F-10.6-loi-sur-la-lutte-contre-le-travail-forcé-et-le-travail-des-enfants-dans-les-chai.md) | Loi édictant la Loi sur la lutte contre le travail forcé et le travail des enfants dans les chaines d’approvisionnement et modifiant le Tarif des douanes |
+| F-10.8 | [Loi sur l’accord définitif sur l’autonomie gouvernementale des Tłegǫ́hłı̨ Got’įnę](F-10.8-loi-sur-laccord-définitif-sur-lautonomie-gouvernementale-des-tłegǫhłı-gotįnę.md) | Loi portant mise en vigueur de l’accord définitif sur l’autonomie gouvernementale des Tłegǫ́hłı̨ Got’įnę et modifiant certaines lois en conséquence |
 | F-11 | [Loi sur la gestion des finances publiques](F-11-loi-sur-la-gestion-des-finances-publiques.md) | Loi relative à la gestion des finances publiques, à la création et à la tenue des comptes du Canada et au contrôle des sociétés d’État |
 | F-11.1 | [Loi sur l’Agence de la consommation en matière financière du Canada](F-11.1-loi-sur-lagence-de-la-consommation-en-matière-financière-du-canada.md) | Loi constituant l’Agence de la consommation en matière financière du Canada et modifiant certaines lois relatives aux institutions financières |
 | F-11.2 | [Institutions financières](F-11.2-institutions-financières.md) | Loi modifiant la législation sur les institutions financières et édictant une loi nouvelle |
@@ -913,6 +914,7 @@ _971 documents_
 | T-6.1 | [Loi sur la réorganisation et l’aliénation de Télésat Canada](T-6.1-loi-sur-la-réorganisation-et-laliénation-de-télésat-canada.md) | Loi prévoyant la prorogation de Télésat Canada sous le régime de la Loi canadienne sur les sociétés par actions et la cession des actions de Sa Majesté du chef du Canada |
 | T-7 | [Loi sur les terres territoriales](T-7-loi-sur-les-terres-territoriales.md) | Loi concernant les terres domaniales situées dans les Territoires du Nord-Ouest et au Nunavut |
 | U-0.4 | [Loi sur le Jour commémoratif de la famine et du génocide ukrainiens (« l’Holodomor »)](U-0.4-loi-sur-le-jour-commémoratif-de-la-famine-et-du-génocide-ukrainiens-lholodomor.md) | Loi instituant le Jour commémoratif de la famine et du génocide ukrainiens (« l’Holodomor ») et reconnaissant la famine ukrainienne de 1932-1933 comme un génocide |
+| U-0.45 | [Loi sur le Mois du patrimoine ukrainien](U-0.45-loi-sur-le-mois-du-patrimoine-ukrainien.md) | Loi instituant le Mois du patrimoine ukrainien |
 | U-0.5 | [Loi sur la taxe sur les logements sous-utilisés](U-0.5-loi-sur-la-taxe-sur-les-logements-sous-utilisés.md) | Loi visant la taxation des logements sous-utilisés |
 | U-0.6 | [Loi sur l’assistance-chômage](U-0.6-loi-sur-lassistance-chômage.md) | Loi autorisant des contributions fédérales relativement aux frais d’assistance-chômage dans les provinces |
 | U-1.5 | [Loi sur le réexamen de l’admissibilité aux prestations d’assurance-chômage (pension)](U-1.5-loi-sur-le-réexamen-de-ladmissibilité-aux-prestations-dassurance-chômage-pension.md) | Loi concernant la prise en compte de la pension pour la détermination de l’admissibilité aux prestations d’assurance-chômage et modifiant la Loi de 1971 sur l’assurance-chômage |

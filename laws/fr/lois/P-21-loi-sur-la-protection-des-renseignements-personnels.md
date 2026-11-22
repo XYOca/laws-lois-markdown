@@ -2259,3 +2259,15 @@ L’annexe de la *Loi sur la protection des renseignements personnels* est modif
 ### 128
 
 L’annexe de la même loi est modifiée par adjonction, selon l’ordre alphabétique, sous l’intertitre « Autres institutions fédérales », de ce qui suit :
+
+### — 2026, ch. 23, art. 21
+
+### 21
+
+Le paragraphe 8(7) de la *Loi sur la protection des renseignements personnels* est modifié par adjonction, après l’alinéa c), de ce qui suit :
+
+### — 2026, ch. 23, art. 22
+
+### 22
+
+Le paragraphe 19(1) de la même loi est modifié par adjonction, après l’alinéa g), de ce qui suit :

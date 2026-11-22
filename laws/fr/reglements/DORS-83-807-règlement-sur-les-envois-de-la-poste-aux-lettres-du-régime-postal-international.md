@@ -64,18 +64,9 @@ Le présent règlement s’applique aux envois de la poste aux lettres postés a
 
 [Abrogé, DORS/87-681, art. 1]
 
-## Tarif
-
 ### 4
 
-Les tarifs de port applicables aux envois de la poste aux lettres sont prévus à l’annexe IV.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/88-436, art. 2; DORS/94-198, art. 1; DORS/2003-380, art. 2; DORS/2010-286, art. 1
-
-</details>
+[Abrogé, DORS/2026-207, art. 7]
 
 ## Limites de dimensions et de poids
 
@@ -281,33 +272,3 @@ Les lettres et cartes postales doivent porter, du côté où figure l’adresse 
 
 
 ## ANNEXE IV
-
-(article 4)
-
-| Article | Colonne I | Colonne II |
-| Description | Tarif par envoi ($) |  |
-| --- | --- | --- |
-| 1 | *Lettres, cartes et cartes postales* |  |
-| a)à destination des États-Unis ou de leurs territoires ou possessions |  |  |
-| (i)lettres, cartes ou cartes postales mesurant au plus 245 mm de longueur, 156 mm de largeur et 5 mm d’épaisseur | jusqu’à 30 g  ...  1,75 |  |
-| plus de 30 g, jusqu’à 50 g  ...  2,61 |  |  |
-| (ii)lettres visées au sous-alinéa (i) pesant plus de 50 g ou lettres mesurant plus de 245 mm de longueur, 156 mm de largeur et 5 mm d’épaisseur, mais au plus 380 mm de longueur, 270 mm de largeur et 20 mm d’épaisseur | jusqu’à 100 g  ...  4,29 |  |
-| plus de 100 g, jusqu’à 200 g  ...  7,49 |  |  |
-| plus de 200 g, jusqu’à 500 g  ... 14,99 |  |  |
-| b)à destination de tout pays étranger autre que les États-Unis ou leurs territoires et possessions |  |  |
-| (i)lettres, cartes ou cartes postales mesurant au plus 245 mm de longueur, 156 mm de largeur et 5 mm d’épaisseur | jusqu’à 30 g  ...  3,65 |  |
-| plus de 30 g, jusqu’à 50 g  ...  5,21 |  |  |
-| (ii)lettres visées au sous-alinéa (i) pesant plus de 50 g ou lettres mesurant plus de 245 mm de longueur, 156 mm de largeur et 5 mm d’épaisseur, mais au plus 380 mm de longueur, 270 mm de largeur et 20 mm d’épaisseur | jusqu’à 100 g  ...  8,60 |  |
-| plus de 100 g, jusqu’à 200 g  ...  14,99 |  |  |
-| plus de 200 g, jusqu’à 500 g  ...  29,96 |  |  |
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/88-436, art. 11; DORS/88-614, art. 1; DORS/90-14, art. 8 à 10; DORS/90-133, art. 1; DORS/90-798, art. 12 à 14; DORS/91-181, art. 3; DORS/91-624, art. 5 à 7; DORS/91-640, art. 1; DORS/92-697, art. 1 à 3; DORS/92-702, art. 1; DORS/94-198, art. 4 à 7; DORS/94-206, art. 1; DORS/94-211, art. 3; DORS/95-307, art. 1; DORS/96-449, art. 5; DORS/98-560, art. 1; DORS/2000-378, art. 14; DORS/2000-380, art. 2 à 6; DORS/2001-445, art. 7; DORS/2003-377, art. 1; DORS/2003-380, art. 8; DORS/2004-295, art. 3; DORS/2005-359, art. 1; DORS/2006-343, art. 1; DORS/2007-9, art. 1; DORS/2007-296, art. 1; DORS/2008-283, art. 1; DORS/2009-288, art. 1; DORS/2010-286, art. 2; DORS/2011-298, art. 1; DORS/2012-276, art. 1; DORS/2014-49, art. 1
-- DORS/2018-273, art. 1
-- DORS/2020-6, art. 1
-- DORS/2024-67, art. 2
-- DORS/2024-262, art. 2, err., Vol. 159, no 5
-
-</details>

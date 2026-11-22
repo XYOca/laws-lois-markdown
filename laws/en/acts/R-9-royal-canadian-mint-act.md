@@ -557,6 +557,8 @@ The Board may make by-laws respecting
 <summary>Historical Note</summary>
 
 - R.S., 1985, c. 35 (3rd Supp.), s. 15; SOR/88-410; SOR/90-475; SOR/91-432, 510; SOR/93-105; 1995, c. 26, s. 1; SOR/95-45; SOR/96-75, 104, 488; SOR/98-92, 94, 96, 141, 192; 1999, c. 4, s. 8; SOR/2000-161, 360; SOR/2003-250, 368; SOR/2005-322, 323, 324, 325; SOR/2006-17, 233; SOR/2007-22, 177; SOR/2011-192, 324; SOR/2014-165
+- SOR/2026-224, s. 1
+- SOR/2026-224, s. 2
 
 </details>
 

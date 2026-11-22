@@ -46,18 +46,9 @@ Les définitions qui suivent s’appliquent au présent règlement.
 
 </details>
 
-## Tarifs de port — services spéciaux
-
 ### 2.1
 
-Les tarifs de port payables pour les services spéciaux visés au présent règlement sont prévus à l’annexe VII.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/88-441, art. 1
-
-</details>
+[Abrogé, DORS/2026-207, art. 4]
 
 ## [Abrogée, DORS/91-635, art. 2]
 
@@ -67,11 +58,7 @@ Les tarifs de port payables pour les services spéciaux visés au présent règl
 
 ### 6
 
-(1) Sont acceptés à la recommandation au tarif de port applicable prévu à la colonne II de l’article 1 de l’annexe VII les objets suivants :
-
-- a) les envois poste-lettres, au sens du *Règlement sur les envois poste-lettres*;
-
-- b) les lettres visées dans le *Règlement sur les envois de la poste aux lettres du régime postal international*.
+(1) [Abrogé, DORS/2026-207, art. 5]
 
 (2) [Abrogé, DORS/91-635, art. 3]
 
@@ -87,12 +74,13 @@ Les tarifs de port payables pour les services spéciaux visés au présent règl
 
 (9) N’est pas accepté à la recommandation un objet qui ne porte que les initiales ou le nom de famille du destinataire, lorsque ces renseignements ne permettent pas de l’identifier clairement.
 
-(10) Lorsqu’un ruban adhésif est utilisé pour fermer un objet visé au paragraphe (1), l’expéditeur appose son nom, sa marque, son tampon ou sa signature sur le ruban.
+(10) Lorsqu’un ruban adhésif est utilisé pour fermer un objet, l’expéditeur appose son nom, sa marque, son tampon ou sa signature sur le ruban.
 
 <details>
 <summary>Historical Note</summary>
 
 - DORS/78-902, art. 1; DORS/82-25, art. 2; DORS/83-802, art. 1; DORS/85-565, art. 2; DORS/86-241, art. 5; DORS/88-441, art. 4; DORS/88-621, art. 1; DORS/90-17, art. 3; DORS/90-800, art. 3; DORS/91-628, art. 2; DORS/91-635, art. 3; DORS/2000-199, art. 10; DORS/2001-447, art. 1; DORS/2002-167, art. 1; DORS/2003-378, art. 2; DORS/2003-382, art. 5(F); DORS/2008-285, art. 3(F); DORS/2010-287, art. 1
+- DORS/2026-207, art. 5
 
 </details>
 
@@ -379,41 +367,6 @@ et que
 
 
 ## ANNEXE VII
-
-(articles 2.1 et 6 et paragraphe 16(1))
-
-|  | Colonne I | Colonne II |
-| Article | Description | Tarif |
-| --- | --- | --- |
-| 1 | *Courrier recommandé* |  |
-| (1)Pour livraison au Canada |  |  |
-| a)livraison | 13,15 $ |  |
-| b)[Abrogé DORS/2006-345, art. 2] |  |  |
-| (2)[Abrogé DORS/2006-345, art. 2] |  |  |
-| 2 | *Avis de réception d’un envoi recommandé* |  |
-| (1)Envoi recommandé devant être livré au Canada, si : |  |  |
-| a)un avis de réception sur papier est demandé après le dépôt de l’envoi | 7,25 $ |  |
-| b)[Abrogé DORS/2006-345, art. 3] |  |  |
-| (2)[Abrogé DORS/2006-345, art. 3] |  |  |
-| 3 | [Abrogé, DORS/98-559, art. 6] |  |
-| 4 | [Abrogé, DORS/91-635, art. 7] |  |
-| 5 | [Abrogé, DORS/2003-378, art. 13] |  |
-| 6 | [Abrogé, DORS/95-311, art. 6] |  |
-| 7 | [Abrogé, DORS/91-635, art. 8] |  |
-| 8 | [Abrogé, DORS/96-210, art. 4] |  |
-| 9 | [Abrogé, DORS/91-184, art. 3] |  |
-| 10 à 14 | [Abrogés, DORS/90-17, art. 21] |  |
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/88-441, art. 25; DORS/88-621, art. 4 et 5; DORS/90-17, art. 19 à 21; DORS/90-800, art. 7 à 9; DORS/91-184, art. 3; DORS/91-628, art. 9 à 11; DORS/91-635, art. 6 à 8; DORS/91-642, art. 1; DORS/92-698, art. 3 et 4; DORS/92-704, art. 1; DORS/94-199, art. 1 à 3; DORS/94-205, art. 1; DORS/95-141, art. 1; DORS/95-308, art. 1 à 3; DORS/95-311, art. 5 et 6; DORS/96-210, art. 3 et 4; DORS/98-558, art. 2; DORS/98-559, art. 5 à 7; DORS/2001-448, art. 1 à 3; DORS/2002-167, art. 6; DORS/2003-378, art. 12 et 13; DORS/2003-382, art. 6(A); DORS/2004-296, art. 1 et 2; DORS/2005-360, art. 3; DORS/2006-344, art. 1; DORS/2006-345, art. 2 et 3; DORS/2007-297, art. 1; DORS/2008-284, art. 2; DORS/2009-289, art. 1; DORS/2010-287, art. 8; DORS/2011-297, art. 1; DORS/2012-277, art. 1; DORS/2014-50, art. 1
-- DORS/2018-274, art. 1
-- DORS/2020-7, art. 1
-- DORS/2024-67, art. 1
-- DORS/2024-262, art. 1, err., Vol. 159, no 5
-
-</details>
 
 
 ## ANNEXE VIII

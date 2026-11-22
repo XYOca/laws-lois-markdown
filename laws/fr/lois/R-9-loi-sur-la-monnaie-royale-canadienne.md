@@ -559,6 +559,8 @@ Le conseil peut, par règlement administratif, prévoir :
 <summary>Historical Note</summary>
 
 - L.R. (1985), ch. 35 (3^e^ suppl.), art. 15; DORS/88-410; DORS/90-475; DORS/91-432, 510; DORS/93-105; 1995, ch. 26, art. 1; DORS/95-45; DORS/96-75, 104, 488; DORS/98-92, 94, 96, 141, 192; 1999, ch. 4, art. 8; DORS/2000-161, 360; DORS/2003-250, 368; DORS/2005-322, 323, 324, 325; DORS/2006-17, 233; DORS/2007-22, 177; DORS/2011-192, 324; DORS/2014-165
+- DORS/2026-224, art. 1
+- DORS/2026-224, art. 2
 
 </details>
 

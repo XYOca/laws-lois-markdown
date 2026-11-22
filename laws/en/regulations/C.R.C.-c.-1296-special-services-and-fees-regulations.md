@@ -46,18 +46,9 @@ In these Regulations,
 
 </details>
 
-## Rates of Postage — Special Services
-
 ### 2.1
 
-The rates of postage for special services under these Regulations are the applicable rates set out in Schedule VII.
-
-<details>
-<summary>Historical Note</summary>
-
-- SOR/88-441, s. 1
-
-</details>
+[Repealed, SOR/2026-207, s. 4]
 
 ## [Repealed, SOR/91-635, s. 2]
 
@@ -67,11 +58,7 @@ The rates of postage for special services under these Regulations are the applic
 
 ### 6
 
-(1) The following mailable matter shall be accepted for registration at the applicable rate set out in column II of item 1 of Schedule VII:
-
-- (a) letter mail as defined in the *Letter Mail Regulations*; and
-
-- (b) letters referred to in the *International Letter-post Items Regulations*.
+(1) [Repealed, SOR/2026-207, s. 5]
 
 (2) [Repealed, SOR/91-635, s. 3]
 
@@ -87,12 +74,13 @@ The rates of postage for special services under these Regulations are the applic
 
 (9) Mailable matter on which the addressee is described only by his initials or his surname, in a manner that does not permit the clear identification of the addressee, shall not be accepted for registration.
 
-(10) If adhesive tape is used to close an item of mailable matter referred to in subsection (1), the sender must apply their name, mark, stamp or signature on the tape.
+(10) If adhesive tape is used to close an item of mailable matter, the sender must apply their name, mark, stamp or signature on the tape.
 
 <details>
 <summary>Historical Note</summary>
 
 - SOR/78-902, s. 1; SOR/82-25, s. 2; SOR/83-802, s. 1; SOR/85-565, s. 2; SOR/86-241, s. 5; SOR/88-441, s. 4; SOR/88-621, s. 1; SOR/90-17, s. 3; SOR/90-800, s. 3; SOR/91-628, s. 2; SOR/91-635, s. 3; SOR/2000-199, s. 10; SOR/2001-447, s. 1; SOR/2002-167, s. 1; SOR/2003-378, s. 2; SOR/2003-382, s. 5(F); SOR/2008-285, s. 3(F); SOR/2010-287, s. 1
+- SOR/2026-207, s. 5
 
 </details>
 
@@ -379,41 +367,6 @@ if
 
 
 ## SCHEDULE VII
-
-(Sections 2.1 and 6 subsection 16(1))
-
-|  | Column I | Column II |
-| Item | Description | Rate |
-| --- | --- | --- |
-| 1 | *Registered Mail* |  |
-| (1)For delivery in Canada |  |  |
-| (a)delivery | $13.15 |  |
-| (b)[Repealed, SOR/2006-345, s. 2] |  |  |
-| (2)[Repealed, SOR/2006-345, s. 2] |  |  |
-| 2 | *Advice of Receipt of a Registered Item* |  |
-| (1)For a registered item addressed to a destination in Canada, if |  |  |
-| (a)a hard copy of an advice of receipt is requested subsequent to the posting of the registered item | $7.25 |  |
-| (b)[Repealed, SOR/2006-345, s. 3] |  |  |
-| (2)[Repealed, SOR/2006-345, s. 3] |  |  |
-| 3 | [Repealed, SOR/98-559, s. 6] |  |
-| 4 | [Repealed, SOR/91-635, s. 7] |  |
-| 5 | [Repealed, SOR/2003-378, s. 13] |  |
-| 6 | [Repealed, SOR/95-311, s. 6] |  |
-| 7 | [Repealed, SOR/91-635, s. 8] |  |
-| 8 | [Repealed, SOR/96-210, s. 4] |  |
-| 9 | [Repealed, SOR/91-184, s. 3] |  |
-| 10 to 14 | [Repealed, SOR/90-17, s. 21] |  |
-
-<details>
-<summary>Historical Note</summary>
-
-- SOR/88-441, s. 25; SOR/88-621, ss. 4, 5; SOR/90-17, ss. 19 to 21; SOR/90-800, ss. 7 to 9; SOR/91-184, s. 3; SOR/91-628, ss. 9 to 11; SOR/91-635, ss. 6 to 8; SOR/91-642, s. 1; SOR/92-698, ss. 3, 4; SOR/92-704, s. 1; SOR/94-199, ss. 1 to 3; SOR/94-205, s. 1; SOR/95-141, s. 1; SOR/95-308, ss. 1 to 3; SOR/95-311, ss. 5, 6; SOR/96-210, ss. 3, 4; SOR/98-558, s. 2; SOR/98-559, ss. 5 to 7; SOR/2001-448, ss. 1 to 3; SOR/2002-167, s. 6; SOR/2003-378, ss. 12, 13; SOR/2003-382, s. 6(E); SOR/2004-296, ss. 1, 2; SOR/2005-360, s. 3; SOR/2006-344, s. 1; SOR/2006-345, ss. 2, 3; SOR/2007-297, s. 1; SOR/2008-284, s. 2; SOR/2009-289, s. 1; SOR/2010-287, s. 8; SOR/2011-297, s. 1; SOR/2012-277, s. 1; SOR/2014-50, s. 1
-- SOR/2018-274, s. 1
-- SOR/2020-7, s. 1
-- SOR/2024-67, s. 1
-- SOR/2024-262, s. 1, err., Vol. 159, No. 5
-
-</details>
 
 
 ## SCHEDULE VIII

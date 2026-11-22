@@ -4194,3 +4194,9 @@ and a corresponding reference to “subsection 25(1)”.
 Schedule II to the *Access to Information Act* is amended by adding, in alphabetical order, a reference to
 
 and a corresponding reference to “sections 55 and 56”.
+
+### — 2026, c. 23, s. 19
+
+### 19
+
+Subsection 13(3) of the *Access to Information Act* is amended by adding the following after paragraph (c):

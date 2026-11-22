@@ -80,26 +80,9 @@ Les définitions qui suivent s’appliquent au présent règlement.
 
 </details>
 
-## Tarifs de port
-
 ### 3
 
-(1) Les tarifs prévus à l’article 1 de l’annexe s’appliquent aux envois poste-lettres qui sont conformes aux exigences applicables aux envois standard.
-
-(2) [Abrogé, DORS/2004-294, art. 1]
-
-(3) Les tarifs prévus à l’article 2 de l’annexe s’appliquent aux envois poste-lettres autres que ceux visés au paragraphe (1).
-
-(4) à (7) [Abrogés, DORS/2009-286, art. 2]
-
-(8) [Abrogé, DORS/2014-48, art. 2]
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/88-613, art. 2; DORS/90-801, art. 4; DORS/91-625, art. 2; DORS/2000-221, art. 2; DORS/2001-178, art. 1; DORS/2001-443, art. 1; DORS/2003-382, art. 21(F); DORS/2004-294, art. 1; DORS/2009-5, art. 1; DORS/2009-141, art. 1; DORS/2009-286, art. 2; DORS/2014-48, art. 2
-
-</details>
+[Abrogé, DORS/2026-207, art. 9]
 
 ### 4
 
@@ -111,12 +94,13 @@ Les définitions qui suivent s’appliquent au présent règlement.
 
 (1) L’envoi poste-lettres doit être bien emballé et suffisamment protégé au moyen de matériaux de calage et de renforcement pour empêcher la perte ou la détérioration de l’envoi, la détérioration des autres envois, l’endommagement de l’équipement postal et des blessures aux personnes qui manipulent cet envoi.
 
-(2) Toute enveloppe et tout envoi à découvert autres qu’un envoi visé à l’article 2 de l’annexe doivent être cachetés.
+(2) Toute enveloppe et tout envoi à découvert autres qu’un envoi poste-lettres de plus de 245 mm de longueur, 156 mm de largeur ou 5 mm d’épaisseur ou de plus de 50 g doivent être cachetés.
 
 <details>
 <summary>Historical Note</summary>
 
 - DORS/90-801, art. 5; DORS/91-625, art. 3; DORS/2003-382, art. 21(F)
+- DORS/2026-207, art. 10
 
 </details>
 
@@ -308,11 +292,11 @@ L’envoi standard, lorsqu’il repose sur deux supports de niveau situés à 10
 
 (1) L’envoi poste-lettres ne peut mesurer :
 
-- a) plus de 380 mm de longueur, 270 mm de largeur et 20 mm d’épaisseur;
+- a) plus de 380 mm de longueur, 270 mm de largeur ou 20 mm d’épaisseur;
 
-- b) moins de 140 mm de longueur, 90 mm de largeur et 0,18 mm d’épaisseur.
+- b) moins de 140 mm de longueur, 90 mm de largeur ou 0,18 mm d’épaisseur.
 
-(2) L’envoi standard ne peut mesurer plus de 245 mm de longueur, 156 mm de largeur et 5 mm d’épaisseur.
+(2) L’envoi standard ne peut mesurer plus de 245 mm de longueur, 156 mm de largeur ou 5 mm d’épaisseur.
 
 (3) [Abrogé, DORS/90-13, art. 7]
 
@@ -320,6 +304,7 @@ L’envoi standard, lorsqu’il repose sur deux supports de niveau situés à 10
 <summary>Historical Note</summary>
 
 - DORS/88-613, art. 5; DORS/90-13, art. 7; DORS/90-801, art. 7; DORS/96-448, art. 2; DORS/2003-382, art. 20; DORS/2014-48, art. 9
+- DORS/2026-207, art. 11(F)
 
 </details>
 
@@ -339,7 +324,7 @@ La carte ou la carte postale doit être faite de carton ou de toute autre matiè
 
 Le poids maximal d’un envoi poste-lettres est de :
 
-- a) 50 g dans le cas d’un envoi standard visé à l’article 1 de l’annexe;
+- a) 50 g dans le cas d’un envoi standard d’au plus 245 mm de longueur, 156 mm de largeur ou 5 mm d’épaisseur;
 
 - b) 500 g dans tout autre cas.
 
@@ -347,6 +332,7 @@ Le poids maximal d’un envoi poste-lettres est de :
 <summary>Historical Note</summary>
 
 - DORS/88-613, art. 6; DORS/90-13, art. 8; DORS/90-801, art. 8; DORS/91-625, art. 5; DORS/2003-382, art. 21(F); DORS/2004-294, art. 2
+- DORS/2026-207, art. 12
 
 </details>
 
@@ -374,38 +360,6 @@ Le poids minimal d’un envoi standard sous forme d’envoi à découvert est de
 
 
 ## ANNEXE
-
-(article 3, paragraphe 5(2) et alinéa 33a))
-
-| Article | Colonne 1 | Colonne 2 |
-| Description | Tarif |  |
-| --- | --- | --- |
-| 1 | *Envois poste-lettres d’au plus 245 mm de longueur, 156 mm de largeur et 5 mm d’épaisseur* |  |
-| (1)jusqu’à 30 g |  |  |
-| a)envoi poste-lettre | 1,44 $ |  |
-| b)envoi poste-lettre : carnet, rouleau ou feuillet | 1,24 $ |  |
-| (2)plus de 30 g, jusqu’à 50 g | 1,75 $ |  |
-| 2 | *Envois poste-lettres autres que ceux visés à l’article 1* |  |
-| (1)jusqu’à 100 g | 2,61 $ |  |
-| (2)plus de 100 g, jusqu’à 200 g | 4,29 $ |  |
-| (3)plus de 200 g, jusqu’à 300 g | 5,98 $ |  |
-| (4)plus de 300 g, jusqu’à 400 g | 6,85 $ |  |
-| (5)plus de 400 g, jusqu’à 500 g | 7,36 $ |  |
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/88-613, art. 8; DORS/90-13, art. 9; DORS/90-801, art. 9; DORS/91-625, art. 7 et 8; DORS/92-696, art. 1 et 2; DORS/94-197, art. 1 et 2; DORS/95-305, art. 1; DORS/95-306, art. 2 et 3; DORS/98-554, art. 1; DORS/98-555, art. 1 et 2; DORS/2000-221, art. 3; DORS/2000-377, art. 1 et 2; DORS/2001-444, art. 1 et 2; DORS/2003-375, art. 1 et 2; DORS/2003-382, art. 21(F) et 22; DORS/2004-294, art. 3 et 4; DORS/2005-358, art. 1 et 2; DORS/2006-342, art. 2 et 3; DORS/2007-295, art. 1 et 2; DORS/2009-13, art. 1 et 2; DORS/2009-141, art. 2 et 3; DORS/2009-286, art. 3; DORS/2009-287, art. 5 à 7; DORS/2009-335, art. 2(F); DORS/2010-281, art. 2 à 4; DORS/2011-296, art. 1 à 3; DORS/2012-275, art. 1 à 3; DORS/2014-48, art. 10
-- DORS/2018-272, art. 1
-- DORS/2018-272, art. 2
-- DORS/2020-5, art. 1
-- DORS/2020-5, art. 2
-- DORS/2024-67, art. 3
-- DORS/2024-67, art. 4
-- DORS/2024-262, art. 3, err., Vol. 159, no 5
-- DORS/2024-262, art. 4, err., Vol. 159, no 5
-
-</details>
 
 
 ## ANNEXE II

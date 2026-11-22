@@ -1,6 +1,6 @@
 # Federal Regulations
 
-_4900 documents_
+_4904 documents_
 
 | # | Title | Description |
 | --- | --- | --- |
@@ -1416,6 +1416,8 @@ _4900 documents_
 | SI/2026-52 | [SI-2026-52-SI-2026-52](SI-2026-52-SI-2026-52.md) | Order Acknowledging Receipt of the Assessments Done Under Subsection 23(1) of the Species at Risk Act (Basking Shark Atlantic Population and 14 Other Wildlife Species) |
 | SI/2026-55 | [SI-2026-55-SI-2026-55](SI-2026-55-SI-2026-55.md) | Order in Council Directing that the Annual Report of the Canadian Nuclear Safety Commission and the Annual Report of the Canada Energy Regulator Board of Directors Be Discontinued |
 | SI/2026-57 | [SI-2026-57-SI-2026-57](SI-2026-57-SI-2026-57.md) | Order Transferring from the Treasury Board Secretariat to Shared Services Canada the Control and Supervision of the Financial Management Transformation Sector and the Enterprise Resource Planning Solutions Division |
+| SI/2026-60 | [SI-2026-60-SI-2026-60](SI-2026-60-SI-2026-60.md) | Order Acknowledging Receipt of the Assessment Done Under Subsection 23(1) of the Species at Risk Act (Striped Bass) |
+| SI/2026-61 | [SI-2026-61-SI-2026-61](SI-2026-61-SI-2026-61.md) | List of Wildlife Species at Risk (Decision Not to Add the Striped Bass) Order |
 | SI/2026-7 | [SI-2026-7-SI-2026-7](SI-2026-7-SI-2026-7.md) | Fee Paid or Payable for the Acquisition of Permanent Resident Status (Afghanistan) Remission Order |
 | SI/2026-8 | [SI-2026-8-SI-2026-8](SI-2026-8-SI-2026-8.md) | Fees Paid or Payable for the Acquisition of Permanent Resident Status and for the Processing of a Sponsorship Application for Family Classes (Sudan) Remission Order |
 | SI/2026-9 | [SI-2026-9-SI-2026-9](SI-2026-9-SI-2026-9.md) | Fee Paid or Payable for the Acquisition of Permanent Resident Status (Certain Foreign Nationals) Remission Order |
@@ -3488,6 +3490,8 @@ _4900 documents_
 | SOR/2026-186 | [SOR-2026-186-SOR-2026-186](SOR-2026-186-SOR-2026-186.md) | United States Surtax Order (2026) |
 | SOR/2026-189 | [SOR-2026-189-SOR-2026-189](SOR-2026-189-SOR-2026-189.md) | Second International Conference on Returning Ukrainian Children, Detained Civilians, and Prisoners of War Privileges and Immunities Order |
 | SOR/2026-202 | [SOR-2026-202-SOR-2026-202](SOR-2026-202-SOR-2026-202.md) | High Risk Child Sex Offender Database Regulations |
+| SOR/2026-204 | [SOR-2026-204-SOR-2026-204](SOR-2026-204-SOR-2026-204.md) | Remission Order in Respect of Canadian Dental Care Plan Eligibility Issues |
+| SOR/2026-226 | [SOR-2026-226-SOR-2026-226](SOR-2026-226-SOR-2026-226.md) | Pensions and Allowances Annual Adjustment Regulations |
 | SOR/2026-34 | [SOR-2026-34-SOR-2026-34](SOR-2026-34-SOR-2026-34.md) | Steel Derivative Goods Surtax Remission Order |
 | SOR/2026-4 | [SOR-2026-4-SOR-2026-4](SOR-2026-4-SOR-2026-4.md) | Critical Habitat of the Silver Chub (Macrhybopsis storeriana) Great Lakes – Upper St. Lawrence Populations Order |
 | SOR/2026-48 | [SOR-2026-48-SOR-2026-48](SOR-2026-48-SOR-2026-48.md) | Order Extending the Application of the Freezing Assets of Corrupt Foreign Officials (Tunisia) Regulations |

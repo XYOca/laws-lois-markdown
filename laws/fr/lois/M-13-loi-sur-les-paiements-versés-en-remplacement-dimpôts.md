@@ -643,3 +643,9 @@ Par dérogation aux autres dispositions de la présente loi et à ses règlement
 ### 567
 
 L’annexe III de la *Loi sur les paiements versés en remplacement d’impôts* est modifiée par suppression de ce qui suit :
+
+### — 2026, ch. 23, art. 20
+
+### 20
+
+La définition de **autorité taxatrice**, au paragraphe 2(1) de la *Loi sur les paiements versés en remplacement d’impôts*, est modifiée par adjonction, après l’alinéa g.1), de ce qui suit :

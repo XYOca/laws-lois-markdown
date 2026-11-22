@@ -2276,3 +2276,15 @@ The schedule to the *Privacy Act* is amended by striking out the following under
 ### 128
 
 The schedule to the Act is amended by adding the following in alphabetical order under the heading “Other Government Institutions”:
+
+### — 2026, c. 23, s. 21
+
+### 21
+
+Subsection 8(7) of the *Privacy Act* is amended by adding the following after paragraph (c):
+
+### — 2026, c. 23, s. 22
+
+### 22
+
+Subsection 19(1) of the Act is amended by striking out “or” at the end of paragraph (f), by adding “or” at the end of paragraph (g) and by adding the following after paragraph (g):

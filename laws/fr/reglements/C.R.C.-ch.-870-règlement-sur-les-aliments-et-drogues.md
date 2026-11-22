@@ -62,7 +62,7 @@ Dans le présent règlement,
 
 **Liste des drogues sur ordonnance** Liste établie par le ministre en vertu de l’article 29.1 de la Loi; (**Prescription Drug List**)
 
-**Loi** Sauf pour l’application des parties G et J, la *Loi sur les aliments et drogues*; (**Act**)
+**Loi** La *Loi sur les aliments et drogues*; (**Act**)
 
 **méthode acceptable** Méthode d’analyse ou d’examen désignée par le ministre comme étant acceptable aux fins de l’application de la Loi et du présent règlement; (**acceptable method**)
 
@@ -75,6 +75,7 @@ Dans le présent règlement,
 
 - DORS/84-300, art. 1(F); DORS/85-141, art. 1; DORS/89-455, art. 1; DORS/97-12, art. 1; DORS/2000-353, art. 1; DORS/2001-272, art. 5; DORS/2003-135, art. 1; DORS/2013-122, art. 1; DORS/2018-69, art. 1 et 27
 - DORS/2022-197, art. 1
+- DORS/2025-246, art. 1
 
 </details>
 
@@ -5747,35 +5748,35 @@ Est interdite la vente de lait écrémé évaporé ou de lait évaporé partiell
 
 ### B.08.016
 
-DORS/2024-244, art. 52
+[Abrogé, DORS/2024-244, art. 52]
 
 ### B.08.017
 
-DORS/2024-244, art. 52
+[Abrogé, DORS/2024-244, art. 52]
 
 ### B.08.018
 
-DORS/2024-244, art. 52
+[Abrogé, DORS/2024-244, art. 52]
 
 ### B.08.019
 
-DORS/2024-244, art. 52
+[Abrogé, DORS/2024-244, art. 52]
 
 ### B.08.020
 
-DORS/2024-244, art. 52
+[Abrogé, DORS/2024-244, art. 52]
 
 ### B.08.021
 
-DORS/2024-244, art. 52
+[Abrogé, DORS/2024-244, art. 52]
 
 ### B.08.022
 
-DORS/2024-244, art. 52
+[Abrogé, DORS/2024-244, art. 52]
 
 ### B.08.023
 
-DORS/2024-244, art. 52
+[Abrogé, DORS/2024-244, art. 52]
 
 ### B.08.024
 
@@ -5791,11 +5792,11 @@ Est interdite la vente de lait aux fins de fabrication de produits laitiers, sau
 
 ### B.08.025
 
-DORS/2024-244, art. 53
+[Abrogé, DORS/2024-244, art. 53]
 
 ### B.08.026
 
-DORS/2024-244, art. 53
+[Abrogé, DORS/2024-244, art. 53]
 
 ### B.08.027
 
@@ -5833,7 +5834,7 @@ Malgré toute autre disposition du présent règlement, nul n’est tenu d’ajo
 
 ### B.08.028
 
-DORS/2024-244, art. 53
+[Abrogé, DORS/2024-244, art. 53]
 
 #### Lait de chèvre
 
@@ -6096,27 +6097,27 @@ Tout produit laitier employé dans la préparation du fromage cottage doit avoir
 
 ### B.08.054
 
-DORS/2024-244, art. 58
+[Abrogé, DORS/2024-244, art. 58]
 
 ### B.08.056
 
-DORS/2024-244, art. 58
+[Abrogé, DORS/2024-244, art. 58]
 
 ### B.08.057
 
-DORS/2024-244, art. 58
+[Abrogé, DORS/2024-244, art. 58]
 
 ### B.08.061
 
-DORS/2024-244, art. 58
+[Abrogé, DORS/2024-244, art. 58]
 
 ### B.08.062
 
-DORS/2024-244, art. 58
+[Abrogé, DORS/2024-244, art. 58]
 
 ### B.08.063
 
-DORS/2024-244, art. 58
+[Abrogé, DORS/2024-244, art. 58]
 
 #### Mélange pour crème glacée et mélange pour lait glacé
 
@@ -6134,7 +6135,7 @@ Est interdite la vente de mélange pour crème glacée ou de mélange pour lait 
 
 ### B.08.072
 
-DORS/2024-244, art. 58
+[Abrogé, DORS/2024-244, art. 58]
 
 ### B.08.073
 
@@ -6142,7 +6143,7 @@ DORS/2024-244, art. 58
 
 ### B.08.074
 
-DORS/2024-244, art. 58
+[Abrogé, DORS/2024-244, art. 58]
 
 ### B.08.075
 
@@ -6170,7 +6171,7 @@ Est interdite la vente de crème sure, sauf si celle-ci a été préparée à pa
 
 ### B.09.001
 
-DORS/2024-244, art. 60
+[Abrogé, DORS/2024-244, art. 60]
 
 ### B.09.002
 
@@ -10095,7 +10096,7 @@ Le fabricant dont le nom figure sur la *Liste des fortifiants pour lait humain v
 
 **hôpital** S’entend au sens de l’article B.24.001; (**hospital**)
 
-**infirmier praticien** S’entend au sens de l’article 1 du *Règlement sur les nouvelles catégories de praticiens*; (**nurse practitioner**)
+**infirmier praticien** S’entend au sens du paragraphe 1(1) du *Règlement sur les substances désignées*; (**nurse practitioner**)
 
 **médecin** S’entend au sens de l’article B.24.001. (**physician**)
 
@@ -10103,6 +10104,7 @@ Le fabricant dont le nom figure sur la *Liste des fortifiants pour lait humain v
 <summary>Historical Note</summary>
 
 - DORS/2021-57, art. 13
+- DORS/2025-246, art. 2
 
 </details>
 
@@ -12328,10 +12330,10 @@ Il est interdit de vendre une drogue qui n’est pas étiquetée selon le prése
   - (v) en français et en anglais, la mention « *stérile* » « *sterile* » s’il s’agit d’une drogue dont l’état stérile est exigé par le présent règlement;
 
 - b) sur le quart supérieur gauche de l’espace principal :
-  - (i) le symbole « Pr », s’il s’agit d’une drogue sur ordonnance, lequel symbole ne peut figurer sur l’étiquette d’aucune autre drogue,
-  - (ii) le symbole « Symbole qui consiste en un losange dans lequel un C majuscule est centré. » inscrit clairement, d’une couleur et de dimensions bien visibles, s’il s’agit d’une drogue contrôlée autre qu’une drogue contrôlée contenue dans un implant agricole et mentionnée à la partie III de l’annexe de la partie G,
-  - (iii) le symbole « N » d’une couleur faisant contraste avec le reste de l’étiquette ou en caractères d’au moins la moitié de la taille de toute autre lettre utilisée sur l’étiquette, s’il s’agit d’un stupéfiant au sens du *Règlement sur les stupéfiants*,
-  - (iv) s’il s’agit d’une substance ciblée au sens de l’article 1 du *Règlement sur les benzodiazépines et autres substances ciblées*, le symbole suivant, d’une couleur contrastant avec le reste de l’étiquette et en caractères d’au moins la moitié de la taille de toute autre lettre utilisée sur l’espace principal :
+  - (i) s’agissant d’une drogue sur ordonnance, le symbole « Pr », qui ne peut figurer sur l’étiquette d’aucune autre drogue,
+  - (ii) s’agissant d’une **drogue contrôlée** au sens du paragraphe 1(1) du *Règlement sur les substances désignées*, autre que celle contenue dans un produit fini visé à l’article 3 de ce règlement, le symbole ci-après qui paraît clairement et qui est d’une couleur et de dimensions le mettant en évidence :
+  - (iii) s’agissant d’un **stupéfiant** au sens du paragraphe 1(1) du *Règlement sur les substances désignées*, le symbole « N » d’une couleur faisant contraste avec le reste de l’étiquette ou en caractères d’une taille au moins égale à la moitié de celle de toute autre lettre figurant sur l’étiquette,
+  - (iv) s’agissant d’une **substance ciblée** au sens du paragraphe 1(1) du *Règlement sur les substances désignées*, le symbole ci-après, d’une couleur faisant contraste avec le reste de l’étiquette ou en caractères d’une taille au moins égale à la moitié de celle de toute autre lettre figurant sur l’espace principal :
 
 - c) sur une partie quelconque :
   - (i) le nom et l’adresse du fabricant de la drogue,
@@ -12382,6 +12384,7 @@ Il est interdit de vendre une drogue qui n’est pas étiquetée selon le prése
 - DORS/2019-170, art. 18
 - DORS/2023-247, art. 2
 - DORS/2024-238, art. 3
+- DORS/2025-246, art. 3
 
 </details>
 
@@ -13535,12 +13538,13 @@ Les dispositions de l’article C.01.025 ne s’appliquent pas
 
 - b) à une drogue délivrée sur ordonnance;
 
-- c) à une drogue sur ordonnance ou à une drogue qui doit être vendue conformément à une ordonnance aux termes de la partie G, du *Règlement sur les benzodiazépines et autres substances ciblées* ou du *Règlement sur les stupéfiants*.
+- c) à une drogue sur ordonnance, à une **drogue contrôlée**, à un **stupéfiant** ou à une **substance ciblée** au sens du paragraphe 1(1) du *Règlement sur les substances désignées* qui doit être vendu selon ce règlement conformément à une **prescription** au sens de ce paragraphe.
 
 <details>
 <summary>Historical Note</summary>
 
 - DORS/86-93, art. 2; DORS/88-323, art. 2(F); DORS/93-411, art. 2; DORS/2013-122, art. 7
+- DORS/2025-246, art. 4
 
 </details>
 
@@ -13613,9 +13617,9 @@ Les dispositions de l’article C.01.025 ne s’appliquent pas
 
 ### C.01.031.2
 
-(1) Les articles C.01.029 à C.01.031 ne s’appliquent pas à :
+(1) Les articles C.01.029 à C.01.031 ne s’appliquent pas aux drogues suivantes :
 
-- a) une drogue sur ordonnance ou une drogue qui doit être vendue conformément à une ordonnance aux termes de la partie G, du *Règlement sur les benzodiazépines et autres substances ciblées* ou du *Règlement sur les stupéfiants*;
+- a) une drogue sur ordonnance, une **drogue contrôlée**, un **stupéfiant** ou une **substance ciblée** au sens du paragraphe 1(1) du *Règlement sur les substances désignées* qui doit être vendu selon ce règlement conformément à une **prescription** au sens de ce paragraphe;
 
 - b) une drogue destinée exclusivement à l’usage parentéral;
 
@@ -13643,6 +13647,7 @@ Les dispositions de l’article C.01.025 ne s’appliquent pas
 <summary>Historical Note</summary>
 
 - DORS/86-93, art. 2; DORS/87-484, art. 4; DORS/88-323, art. 5(F); DORS/93-468, art. 3; DORS/2013-122, art. 8
+- DORS/2025-246, art. 5
 
 </details>
 
@@ -14129,13 +14134,13 @@ Est interdite l’importation de drogues sur ordonnance par les personnes autres
 
 (1) La personne qui reçoit une commande signée par un praticien ou un pharmacien peut distribuer ou faire distribuer à celui-ci, à titre d’échantillon, une drogue sous forme posologique, autre que celles mentionnées ci-après, dont le nom propre ou le nom usuel, la marque nominative et la quantité sont précisés dans la commande, si la drogue est conforme aux exigences du présent règlement :
 
-- a) un **stupéfiant** au sens du *Règlement sur les stupéfiants*;
+- a) une **drogue contrôlée** ou un **stupéfiant** au sens du paragraphe 1(1) du *Règlement sur les substances désignées*;
 
-- b) une **drogue contrôlée** au sens de l’article G.01.001;
+- b) une **drogue sur ordonnance** au sens du paragraphe 1(2) du *Règlement sur le cannabis*.
 
 - c) [Abrogé, DORS/2020-74, art. 3]
 
-- d) une **drogue sur ordonnance** au sens du paragraphe 1(2) du *Règlement sur le cannabis*.
+- d) [Abrogé, DORS/2025-246, art. 6]
 
 (1.1) Il n’est permis, en vertu du paragraphe (1), de distribuer ou de faire distribuer une drogue sur ordonnance, à titre d’échantillon, à un praticien ou à un pharmacien que si celui-ci est autorisé à prescrire ou à dispenser la drogue en vertu des lois de la province où il exerce.
 
@@ -14157,6 +14162,7 @@ Est interdite l’importation de drogues sur ordonnance par les personnes autres
 - DORS/93-202, art. 9; DORS/97-228, art. 2; DORS/2018-144, art. 366
 - DORS/2019-171, art. 24
 - DORS/2020-74, art. 3
+- DORS/2025-246, art. 6
 
 </details>
 
@@ -14222,7 +14228,7 @@ Il est permis de distribuer ou de faire distribuer aux consommateurs agés de 18
 
 - a) les drogues sur ordonnance;
 
-- b) les drogues qui doivent être vendues conformément à une ordonnance aux termes de la partie G, du *Règlement sur les benzodiazépines et autres substances ciblées* ou du *Règlement sur les stupéfiants*;
+- b) les **drogues contrôlées**, les **stupéfiants** ou les **substances ciblées** au sens du paragraphe 1(1) du *Règlement sur les substances désignées* qui doivent être vendus selon ce règlement conformément à une **prescription** au sens de ce paragraphe;
 
 - c) les drogues qui peuvent être vendues sans ordonnance, mais à administrer uniquement sous la surveillance d’un praticien.
 
@@ -14239,6 +14245,7 @@ Il est permis de distribuer ou de faire distribuer aux consommateurs agés de 18
 
 - DORS/2018-84, art. 2
 - DORS/2020-262, art. 2(F)
+- DORS/2025-246, art. 7
 
 </details>
 
@@ -14441,7 +14448,7 @@ Le pouvoir du ministre de donner un ordre visant une drogue en vertu de l’arti
 
 - b) aucun emballage ne peut contenir un nombre d’unités posologiques inférieur à celui indiqué sur l’étiquette, sous réserve des écarts prévus au tableau du présent article;
 
-- c) dans le cas d’une drogue contrôlée au sens de l’article G.01.001 ou d’un stupéfiant au sens du *Règlement sur les stupéfiants*, aucun emballage ne peut contenir un nombre d’unités posologiques supérieur à celui indiqué sur l’étiquette, sous réserve des écarts prévus au tableau du présent article.
+- c) s’agissant d’une **drogue contrôlée** ou d’un **stupéfiant** au sens du paragraphe 1(1) du *Règlement sur les substances désignées*, aucun emballage ne peut contenir un nombre d’unités posologiques supérieur à celui qui est indiqué sur l’étiquette, sous réserve des écarts prévus au tableau du présent article.
 
 | Article | Colonne I | Colonne II |
 | Nombre d’unités posologiques indiqué sur l’étiquette, par emballage | Écart admissible par rapport au nombre indiqué sur l’étiquette |  |
@@ -14455,6 +14462,7 @@ Le pouvoir du ministre de donner un ordre visant une drogue en vertu de l’arti
 
 - DORS/82-429, art. 4; DORS/89-455, art. 4; DORS/97-228, art. 3
 - DORS/2019-171, art. 24
+- DORS/2025-246, art. 8
 
 </details>
 
@@ -15167,9 +15175,9 @@ Les drogues anticonceptionnelles qui sont fabriquées, vendues ou présentées p
 **emballer-étiqueter** Emballer une drogue dans son récipient immédiat ou apposer l’étiquette intérieure ou extérieure sur la drogue. (**package/label**)
 
 **grossiste** Personne, autre qu’un distributeur visé à l’article C.01A.003, qui vend une ou plusieurs des drogues ci-après autrement qu’au détail :
-  - a) toute drogue sous forme posologique visée aux annexes C ou D de la Loi, toute drogue qui est une drogue sur ordonnance ou toute drogue contrôlée au sens de l’article G.01.001;
+  - a) toute drogue sous forme posologique visée aux annexes C ou D de la Loi ou toute drogue sur ordonnance;
   - b) un ingrédient actif;
-  - c) un stupéfiant au sens du *Règlement sur les stupéfiants*;
+  - c) une **drogue contrôlée** ou un **stupéfiant** au sens du paragraphe 1(1) du *Règlement sur les substances désignées*;
   - d) une drogue contenant du **cannabis** au sens du paragraphe 2(1) de la *Loi sur le cannabis*.
 L’expression « vendre en gros » a un sens correspondant. (**wholesaler**)
 
@@ -15227,6 +15235,7 @@ L’expression « vendre en gros » a un sens correspondant. (**wholesaler**
 - DORS/2020-73, art. 1
 - DORS/2024-132, art. 86
 - DORS/2024-132, art. 87
+- DORS/2025-246, art. 9
 
 </details>
 
@@ -15322,11 +15331,11 @@ Pour l’application du présent titre et des dispositions des titres 2 à 4 qui
 
 (3) Il est interdit d’exercer une activité visée au paragraphe (1), à moins d’être titulaire de l’une ou l’autre des licences suivantes :
 
-- a) s’agissant d’un **stupéfiant** au sens du *Règlement sur les stupéfiants*, la licence prévue pour ce stupéfiant dans ce même règlement;
+- a) s’agissant d’une activité à l’égard d’une **drogue contrôlée** ou d’un **stupéfiant** au sens du paragraphe 1(1) du *Règlement sur les substances désignées*, la licence de distributeur autorisé délivrée en application du paragraphe 12(1) de ce règlement;
 
-- b) s’agissant d’une **drogue contrôlée** au sens de l’article G.01.001, la licence prévue pour cette drogue à la partie G;
+- b) s’agissant d’une activité à l’égard d’une drogue contenant du **cannabis** au sens du paragraphe 2(1) de la *Loi sur le cannabis*, la licence délivrée en vertu de cette loi pour l’exercice de cette activité conformément au *Règlement sur le cannabis*.
 
-- c) s’agissant d’une drogue contenant du **cannabis** au sens du paragraphe 2(1) de la *Loi sur le cannabis*, la licence prévue pour cette drogue afin d’exercer cette activité au titre du *Règlement sur le cannabis*.
+- c) [Abrogé, DORS/2025-246, art. 10]
 
 <details>
 <summary>Historical Note</summary>
@@ -15334,6 +15343,7 @@ Pour l’application du présent titre et des dispositions des titres 2 à 4 qui
 - DORS/97-12, art. 5; DORS/2002-368, art. 3; DORS/2013-74, art. 4; DORS/2017-259, art. 13; DORS/2018-144, art. 368
 - DORS/2019-171, art. 24
 - DORS/2022-100, art. 3
+- DORS/2025-246, art. 10
 
 </details>
 
@@ -15362,7 +15372,7 @@ Pour l’application du présent titre et des dispositions des titres 2 à 4 qui
 - i) pour tout bâtiment visé aux alinéas g) ou h), une mention indiquant s’il s’agit d’une maison d’habitation;
 
 - j) l’identification numérique, le cas échéant, ou le nom qui identifie clairement la drogue s’il s’agit :
-  - (i) d’un **stupéfiant** au sens du *Règlement sur les stupéfiants*, d’une **drogue contrôlée** au sens de l’article G.01.001 ou d’une drogue contenant du **cannabis** au sens du paragraphe 2(1) de la *Loi sur le cannabis*, pour lequel la licence est demandée,
+  - (i) d’une drogue visée par la demande qui est soit une **drogue contrôlée** ou un **stupéfiant** au sens du paragraphe 1(1) du *Règlement sur les substances désignées*, soit une drogue contenant du **cannabis** au sens du paragraphe 2(1) de la *Loi sur le cannabis*,
   - (ii) de toute autre drogue d’une catégorie visée par la demande, à moins que la licence ne vise les analyses effectuées conformément au titre 2, la distribution à titre de distributeur visé à l’alinéa C.01A.003a) ou la vente en gros;
 
 - k) la date de la dernière inspection des bâtiments visés à l’alinéa g), le cas échéant, effectuée aux termes de la Loi ou du présent règlement;
@@ -15391,6 +15401,7 @@ Pour l’application du présent titre et des dispositions des titres 2 à 4 qui
 - DORS/2019-171, art. 24
 - DORS/2021-45, art. 3
 - DORS/2024-238, art. 9
+- DORS/2025-246, art. 11
 
 </details>
 
@@ -15488,7 +15499,7 @@ Pour l’application du présent titre et des dispositions des titres 2 à 4 qui
 | 3 | [Abrogé, DORS/2013-179, art. 2] |
 | 4 | Drogue, autre qu’un vaccin, visée à l’annexe D de la Loi |
 | 5 | Drogue visée à l’annexe C de la Loi |
-| 6 | Drogue qui est une drogue sur ordonnance, **drogue contrôlée** au sens de l’article G.01.001, **stupéfiant** au sens du *Règlement sur les stupéfiants*, et drogue contenant du **cannabis** au sens du paragraphe 2(1) de la *Loi sur le cannabis* |
+| 6 | Drogue sur ordonnance, drogue qui est une **drogue contrôlée** ou un **stupéfiant** au sens du paragraphe 1(1) du *Règlement sur les substances désignées* et drogue contenant du **cannabis** au sens du paragraphe 2(1) de la *Loi sur le cannabis* |
 | 7 | Ingrédient actif pharmaceutique figurant dans la Liste A qui est destiné à un usage vétérinaire |
 
 <details>
@@ -15500,6 +15511,7 @@ Pour l’application du présent titre et des dispositions des titres 2 à 4 qui
 - DORS/2021-46, art. 11(A)
 - DORS/2022-100, art. 4
 - DORS/2024-238, art. 11
+- DORS/2025-246, art. 12
 
 </details>
 
@@ -20724,16 +20736,19 @@ Un expert en études expérimentales doit
 
 ### C.09.001
 
-Le présent titre ne s’applique pas
+Le présent titre ne s’applique pas aux drogues suivantes :
 
-- a) à une drogue qui doit être vendue sur ordonnance aux termes du présent règlement ou du *Règlement sur les stupéfiants*; ni
+- a) la drogue qui doit être vendue selon le présent règlement conformément à une ordonnance;
 
-- b) à une drogue destinée exclusivement aux animaux.
+- b) la drogue qui est un **stupéfiant** au sens du paragraphe 1(1) du *Règlement sur les substances désignées* et qui doit être vendue selon ce règlement conformément à une **prescription** au sens de ce paragraphe;
+
+- c) la drogue destinée exclusivement aux animaux.
 
 <details>
 <summary>Historical Note</summary>
 
 - DORS/84-145, art. 4
+- DORS/2025-246, art. 13
 
 </details>
 
@@ -22735,288 +22750,55 @@ Tout édulcorant au cyclamate porte sur l’étiquette :
 
 </details>
 
-## Drogues contrôlées
+## [Abrogée, DORS/2025-242, art. 237]
 
-### Dispositions générales
+### G.01.001
 
-#### Définitions
+[Abrogé, DORS/2025-242, art. 237]
 
-### G.01.001 Définitions
+### G.01.002
 
-Les définitions qui suivent s’appliquent à la présente partie.
-
-**autorité compétente** Organisme public d’un pays étranger qui est habilité, au titre des lois du pays, à consentir à l’importation ou à l’exportation de drogues contrôlées. (**competent authority**)
-
-**composé** Vise notamment les préparations. (**compound**)
-
-**destruction** S’agissant d’une drogue contrôlée, le fait de l’altérer ou de la dénaturer au point d’en rendre la consommation impossible ou improbable. (**destroy**)
-
-**Directive en matière de sécurité** La *Directive sur les exigences en matière de sécurité physique pour les substances désignées et les drogues contenant du cannabis*, avec ses modifications successives, publiée par le gouvernement du Canada sur son site Web. (**Security Directive**)
-
-**distributeur autorisé** Titulaire d’une licence délivrée au titre de l’article G.02.007. (**licensed dealer**)
-
-**drogue contrôlée** S’entend de l’une des substances suivantes :
-  - a) toute substance désignée qui est visée à l’annexe de la présente partie;
-  - b) s’agissant d’une sage-femme, d’un infirmier praticien ou d’un podiatre, toute substance désignée qui est visée à l’annexe de la présente partie et que ce praticien peut, au titre des articles 3 et 4 du *Règlement sur les nouvelles catégories de praticiens*, prescrire ou avoir en sa possession ou relativement à laquelle il peut, au titre de ces articles, se livrer à toute autre opération. (**controlled drug**)
-
-**emballage** Vise notamment toute chose dans laquelle une drogue contrôlée est, en tout ou en partie, contenue, placée ou empaquetée. (**package**)
-
-**étiquette** S’entend au sens de l’article 2 de la *Loi sur les aliments et drogues*. (**label**)
-
-**hôpital** L’établissement, selon le cas :
-  - a) qui peut, au titre d’une licence, d’une autorisation ou d’une désignation délivrée par une province sous le régime de ses lois, fournir des soins ou des traitements aux personnes ou aux animaux atteints d’une maladie ou d’une affection;
-  - b) qui fournit des services de santé et qui soit appartient au gouvernement du Canada ou au gouvernement d’une province, soit est exploité par lui. (**hospital**)
-
-**infirmier praticien** S’entend au sens de l’article 1 du *Règlement sur les nouvelles catégories de praticiens*. (**nurse practitioner**)
-
-**infraction désignée en matière criminelle** S’entend des infractions suivantes :
-  - a) infraction relative au financement du terrorisme visée aux articles 83.02 à 83.04 du *Code criminel*;
-  - b) infraction de fraude visée à l’un des articles 380 à 382 du *Code criminel*;
-  - c) infraction de recyclage des produits de la criminalité visée à l’article 462.31 du *Code criminel*;
-  - d) infraction relative à une organisation criminelle visée à l’un des articles 467.11 à 467.13 du *Code criminel*;
-  - e) tentative ou complot en vue de commettre une infraction visée aux alinéas a) à d), complicité après le fait à son égard ou fait de conseiller de la commettre. (**designated criminal offence**)
-
-**Loi** La *Loi réglementant certaines drogues et autres substances*. (**Act**)
-
-**nécessaire d’essai** Nécessaire qui a les caractéristiques suivantes :
-  - a) il contient d’une part une drogue contrôlée et d’autre part un réactif ou une substance tampon;
-  - b) il est utilisé dans un processus chimique ou analytique de dépistage ou de quantification d’une drogue contrôlée à des fins médicales, industrielles, éducatives, pour des travaux de laboratoire ou de recherche ou pour l’application ou l’exécution de la loi;
-  - c) son contenu n’est pas destiné à être consommé par une personne ou un animal, ni à leur être administré, et il n’est pas susceptible de l’être. (**test kit**)
-
-**obligation internationale** Toute obligation relative à une drogue contrôlée prévue par une convention, un traité ou un autre instrument multilatéral ou bilatéral que le Canada a ratifié ou auquel il adhère. (**international obligation**)
-
-**ordonnance** À l’égard d’une drogue contrôlée, l’autorisation d’un praticien d’en dispenser une quantité déterminée pour la personne qui y est nommée ou pour l’animal qui y est identifié. (**prescription**)
-
-**pharmacien** Personne qui est autorisée en vertu des lois d’une province à exercer la profession de pharmacien et qui l’y exerce. (**pharmacist**)
-
-**podiatre** S’entend au sens de l’article 1 du *Règlement sur les nouvelles catégories de praticiens*. (**podiatrist**)
-
-**préparation** Drogue qui contient d’une part une drogue contrôlée et d’autre part un ingrédient actif de nature médicinale en dose thérapeutique reconnue qui n’est pas une drogue contrôlée. (**preparation**)
-
-**publicité** S’entend notamment de la présentation, par tout moyen, d’une drogue contrôlée en vue d’en promouvoir directement ou indirectement la disposition, notamment par vente. (**advertisement**)
-
-**responsable principal** L’individu désigné en application de l’article G.02.003. (**senior person in charge**)
-
-**responsable qualifié** L’individu désigné en application du paragraphe G.02.004(1). (**qualified person in charge**)
-
-**sage-femme** S’entend au sens de l’article 1 du *Règlement sur les nouvelles catégories de praticiens*. (**midwife**)
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/78-220, art. 1; DORS/85-550, art. 1; DORS/86-91, art. 1; DORS/90-261, art. 1(F); DORS/92-386, art. 1; DORS/97-228, art. 7; DORS/97-515, art. 2; DORS/2003-135, art. 2; DORS/2004-238, art. 1; DORS/2012-230, art. 6; DORS/2018-147, art. 29
-- DORS/2019-171, art. 1
-
-</details>
-
-#### Application
-
-### G.01.002 Implants agricoles
-
-(1) La Loi et la présente partie ne s’appliquent pas aux drogues contrôlées contenues dans des implants agricoles et mentionnées à la partie III de l’annexe de la présente partie. Le présent article n’a toutefois pas pour effet d’exempter ces drogues de l’application de la partie C.
-
-**Définition de **implant agricole****
-
-(2) Dans le présent article, **implant agricole** s’entend d’un produit qui est présenté sous une forme permettant la libération prolongée d’un ingrédient actif dans un délai donné et qui est destiné à être inséré sous la peau d’un animal producteur de denrées alimentaires aux fins de l’accroissement du gain pondéral et de l’indice de consommation.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/97-515, art. 3; DORS/99-125, art. 1; DORS/2003-34, art. 1; DORS/2003-413, art. 1; DORS/2018-69, art. 67 et 68
-- DORS/2019-171, art. 1
-
-</details>
+[Abrogé, DORS/2025-242, art. 237]
 
 ### G.01.002.1
 
 [Abrogé, DORS/2019-171, art. 1]
 
-### G.01.003 Membre d’un corps policier
+### G.01.003
 
-Le membre d’un corps policier ou la personne agissant sous son autorité et sa supervision qui, à l’égard de l’une de ses activités, est soustrait à l’application du paragraphe 4(2) ou des articles 5, 6, ou 7 de la Loi en vertu du *Règlement sur l’exécution policière de la Loi réglementant certaines drogues et autres substances* est, à l’égard de cette activité, soustrait à l’application de la présente partie.
+[Abrogé, DORS/2025-242, art. 237]
 
-<details>
-<summary>Historical Note</summary>
+### G.01.004
 
-- DORS/80-543, art. 11; DORS/2004-238, art. 2(F)
-- DORS/2019-171, art. 1
+[Abrogé, DORS/2025-242, art. 237]
 
-</details>
+### G.01.005
 
-### G.01.004 Application des parties C et D
+[Abrogé, DORS/2025-242, art. 237]
 
-Sauf disposition contraire de la présente partie, il est interdit de vendre ou de fournir une drogue contrôlée ou une préparation qui n’est pas conforme à toutes les dispositions des parties C et D qui s’y appliquent.
+### G.01.006
 
-<details>
-<summary>Historical Note</summary>
+[Abrogé, DORS/2025-242, art. 237]
 
-- DORS/92-386, art. 2; DORS/97-228, art. 8
-- DORS/2019-171, art. 1
+### G.01.007
 
-</details>
+[Abrogé, DORS/2025-242, art. 237]
 
-#### Possession
+### G.01.008
 
-### G.01.005 Personnes autorisées
+[Abrogé, DORS/2025-242, art. 237]
 
-(1) Toute personne est autorisée à avoir en sa possession une drogue contrôlée mentionnée à l’un des articles 1 à 3, 8 à 10, 12 à 14, 16 et 17 de la partie I de l’annexe de la présente partie si elle l’obtient soit en vertu du présent règlement, soit lors d’une activité se rapportant à l’application ou à l’exécution d’une loi ou d’un règlement, soit d’une personne bénéficiant d’une exemption accordée en vertu de l’article 56 de la Loi relativement à l’application du paragraphe 5(1) de la Loi à cette drogue, et si elle remplit l’une des conditions suivantes :
+### G.01.009
 
-- a) elle a besoin de la drogue contrôlée pour son entreprise ou sa profession et est :
-  - (i) soit un distributeur autorisé,
-  - (ii) soit un pharmacien,
-  - (iii) soit un praticien inscrit et autorisé à exercer dans la province où il a la drogue en sa possession;
-
-- b) elle est un praticien inscrit et autorisé à exercer dans une province autre que la province où elle a la drogue contrôlée en sa possession seulement pour des urgences médicales;
-
-- c) elle est un employé d’un hôpital ou un praticien y exerçant;
-
-- d) elle obtient la drogue contrôlée pour son utilisation personnelle de l’une des façons suivantes :
-  - (i) d’un praticien,
-  - (ii) en vertu d’une ordonnance qui n’a pas été faite ou obtenue en contravention du présent règlement;
-
-- e) elle est un médecin qui a reçu la drogue contrôlée au titre des paragraphes G.06.003(1) ou (2) et qui l’a en sa possession pour la fournir ou la livrer à l’une des personnes visées au paragraphe G.06.003(3);
-
-- f) elle est un mandataire d’un médecin qui a reçu la drogue contrôlée au titre du paragraphe G.06.003(1) et qui l’a en sa possession pour la fournir ou la livrer à l’une des personnes visées au paragraphe G.06.003(2);
-
-- g) elle est employée à titre d’inspecteur, de membre de la Gendarmerie royale du Canada, d’agent de police, d’agent de la paix ou de membre du personnel technique ou scientifique du gouvernement du Canada, du gouvernement d’une province ou d’une université au Canada et elle a la drogue contrôlée en sa possession dans le cadre de ses fonctions;
-
-- h) elle n’est pas un médecin visé à l’alinéa e) ni un mandataire visé à l’alinéa f), elle bénéficie d’une exemption relative à la possession de la drogue contrôlée et accordée en vertu de l’article 56 de la Loi et elle en a la possession aux fins énoncées dans l’exemption;
-
-- i) elle est le ministre.
-
-**Mandataires**
-
-(2) Toute personne est autorisée à avoir une drogue contrôlée visée au paragraphe (1) en sa possession si elle agit comme mandataire d’une personne autorisée à en avoir la possession au titre de l’un des alinéas (1)a) à e), h) et i).
-
-**Mandataires — personne visée à l’alinéa (1)g)**
-
-(3) Toute personne est autorisée à avoir une drogue contrôlée visée au paragraphe (1) en sa possession si les conditions ci-après sont réunies :
-
-- a) elle agit comme mandataire d’une personne dont elle a des motifs raisonnables de croire que celle-ci est une personne visée à l’alinéa (1)g);
-
-- b) la possession de la drogue contrôlée a pour but d’aider la personne dont elle est mandataire dans l’application ou l’exécution d’une loi ou d’un règlement.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 1
-
-</details>
-
-#### Nécessaires d’essai
-
-### G.01.006 Opérations autorisées
-
-Toute personne peut vendre un nécessaire d’essai, en avoir un en sa possession ou effectuer toute autre opération relative à celui-ci si les conditions ci-après sont remplies :
-
-- a) un numéro d’enregistrement a été attribué au nécessaire d’essai au titre de l’article G.01.008 et n’a pas été annulé en application de l’article G.01.009;
-
-- b) le nécessaire d’essai porte, sur sa surface extérieure, les renseignements suivants :
-  - (i) le nom du fabricant,
-  - (ii) le nom commercial ou la marque de commerce,
-  - (iii) le numéro d’enregistrement;
-
-- c) le nécessaire d’essai sera utilisé à des fins médicales, industrielles ou éducatives, pour des travaux de laboratoire ou de recherche ou pour l’application ou l’exécution de la loi.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 1
-
-</details>
-
-### G.01.007 Numéro d’enregistrement — demande
-
-(1) Le fabricant d’un nécessaire d’essai peut obtenir un numéro d’enregistrement en présentant au ministre une demande qui contient les renseignements suivants :
-
-- a) une description détaillée de la conception et de la fabrication du nécessaire d’essai;
-
-- b) une description détaillée de la drogue contrôlée et, le cas échéant, des autres substances que contient le nécessaire d’essai, ainsi que la description qualitative et quantitative de chacun des composants;
-
-- c) une description de l’utilisation à laquelle est destiné le nécessaire d’essai.
-
-**Signature et attestation**
-
-(2) La demande satisfait aux exigences suivantes :
-
-- a) elle est signée et datée par la personne autorisée à cette fin par le demandeur;
-
-- b) elle comprend une attestation de celle-ci portant qu’à sa connaissance, tous les renseignements fournis à l’appui de la demande sont exacts et complets.
-
-**Renseignements et documents complémentaires**
-
-(3) Le demandeur fournit au ministre, au plus tard à la date précisée dans la demande écrite de celui-ci à cet effet, tout renseignement ou document que le ministre juge nécessaire pour compléter l’examen de la demande du numéro d’enregistrement.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 1
-
-</details>
-
-### G.01.008 Numéro d’enregistrement — attribution
-
-Le ministre, au terme de l’examen de la demande de numéro d’enregistrement, attribue un numéro d’enregistrement précédé des lettres « TK » au nécessaire d’essai s’il établit que ce dernier satisfait à l’une des exigences ci-après et sera utilisé seulement à des fins médicales, industrielles ou éducatives, pour des travaux de laboratoire ou de recherche ou pour l’application ou l’exécution de la loi :
-
-- a) il contient une drogue contrôlée et un agent d’adultération ou un dénaturant, mélangés de telle manière et en quantités, proportions ou concentrations telles que la préparation ou le mélange ne présente pas un risque notable de toxicomanie;
-
-- b) il contient des quantités ou des concentrations d’une drogue contrôlée si infimes qu’il ne présente pas un risque notable de toxicomanie.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 1
-
-</details>
-
-### G.01.009 Numéro d’enregistrement — annulation
-
-Le ministre annule le numéro d’enregistrement d’un nécessaire d’essai dans les cas suivants :
-
-- a) le fabricant retire le nécessaire d’essai du marché;
-
-- b) le ministre a des motifs raisonnables de croire que le nécessaire d’essai n’est pas utilisé à des fins médicales, industrielles ou éducatives, pour des travaux de laboratoire ou de recherche ou pour l’application ou l’exécution de la loi, ou qu’il est susceptible de ne pas l’être;
-
-- c) le ministre a des motifs raisonnables de croire que l’annulation est nécessaire pour protéger la sécurité ou la santé publiques, notamment pour prévenir le détournement d’une drogue contrôlée vers un marché ou un usage illicites.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 1
-
-</details>
+[Abrogé, DORS/2025-242, art. 237]
 
 ### G.01.010
 
 [Abrogé, DORS/2019-171, art. 1]
 
-### Distributeurs autorisés
+### G.02.001
 
-#### Opérations autorisées
-
-### G.02.001 Général
-
-(1) Le distributeur autorisé peut produire, assembler, vendre, fournir, transporter, expédier, livrer, importer ou exporter une drogue contrôlée s’il se conforme à la présente partie ainsi qu’aux conditions de sa licence de distributeur autorisé et de tout permis délivré en vertu de la présente partie.
-
-**Présence d’un responsable qualifié**
-
-(2) Le distributeur autorisé ne peut effectuer à son installation une opération relative à une drogue contrôlée que si le responsable qualifié ou un responsable qualifié suppléant est présent à l’installation.
-
-**Permis — importation et exportation**
-
-(3) Le distributeur autorisé est tenu d’obtenir un permis pour importer ou exporter une drogue contrôlée.
-
-**Possession à des fins d’exportation**
-
-(4) Le distributeur autorisé peut avoir en sa possession une drogue contrôlée en vue de son exportation s’il l’a obtenue conformément à la présente partie.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2004-238, art. 3
-- DORS/2019-171, art. 1
-
-</details>
+[Abrogé, DORS/2025-242, art. 237]
 
 ### G.02.001.1
 
@@ -23026,42 +22808,17 @@ Le ministre annule le numéro d’enregistrement d’un nécessaire d’essai da
 
 [Abrogé, DORS/2019-171, art. 1]
 
-#### Licences de distributeur autorisé
+### G.02.002
 
-#### Exigences préalables
-
-### G.02.002 Personnes admissibles
-
-Les personnes ci-après peuvent demander une licence de distributeur autorisé :
-
-- a) l’individu qui réside de façon habituelle au Canada;
-
-- b) la personne morale qui a son siège social au Canada ou qui y exploite une succursale;
-
-- c) le titulaire d’un poste qui est responsable des questions relatives aux drogues contrôlées pour le compte du gouvernement du Canada ou d’un gouvernement provincial, d’un service de police, d’un hôpital ou d’une université au Canada.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 1
-
-</details>
+[Abrogé, DORS/2025-242, art. 237]
 
 ### G.02.002.1
 
 [Abrogé, DORS/2019-171, art. 1]
 
-### G.02.003 Responsable principal
+### G.02.003
 
-La personne qui demande une licence de distributeur autorisé désigne un seul individu à titre de responsable principal, le demandeur pouvant se désigner lui-même s’il est un individu, qui est responsable de la gestion de l’ensemble des opérations relatives aux drogues contrôlées précisées dans la demande de licence.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2004-238, art. 4; DORS/2010-222, art. 2; DORS/2012-230, art. 8; DORS/2014-260, art. 1 et 16(F)
-- DORS/2019-171, art. 1
-
-</details>
+[Abrogé, DORS/2025-242, art. 237]
 
 ### G.02.003.1
 
@@ -23103,288 +22860,37 @@ La personne qui demande une licence de distributeur autorisé désigne un seul i
 
 [Abrogé, DORS/2019-171, art. 1]
 
-### G.02.004 Responsable qualifié
+### G.02.004
 
-(1) La personne qui demande une licence de distributeur autorisé désigne un seul individu à titre de responsable qualifié, le demandeur pouvant se désigner lui-même s’il est un individu, qui est à la fois responsable de superviser les opérations relatives aux drogues contrôlées précisées dans la demande de licence et de veiller à la conformité de ces opérations avec la présente partie.
+[Abrogé, DORS/2025-242, art. 237]
 
-**Responsable qualifié suppléant**
+### G.02.005
 
-(2) La personne qui demande une licence de distributeur autorisé peut désigner un individu à titre de responsable qualifié suppléant, le demandeur pouvant se désigner lui-même s’il est un individu, qui est autorisé à remplacer le responsable qualifié lorsque celui-ci est absent.
+[Abrogé, DORS/2025-242, art. 237]
 
-**Qualifications**
+### G.02.006
 
-(3) Seul l’individu qui satisfait aux exigences ci-après peut être désigné à titre de responsable qualifié ou de responsable qualifié suppléant :
+[Abrogé, DORS/2025-242, art. 237]
 
-- a) il travaille à l’installation précisée dans la licence de distributeur autorisé;
+### G.02.007
 
-- b) il est :
-  - (i) soit une personne autorisée ou, le cas échéant, inscrite et autorisée, par une autorité provinciale attributive de licences en matière d’activités professionnelles ou par une association professionnelle au Canada, à exercer sa profession dans un domaine lié à ses fonctions, notamment celle de pharmacien, de praticien, de technicien en pharmacie ou de technicien de laboratoire,
-  - (ii) soit titulaire d’un diplôme, d’un certificat ou d’une attestation décerné par un établissement d’enseignement postsecondaire au Canada dans un domaine qui est lié à ses fonctions, notamment la pharmacie, la médecine, la dentisterie, la médecine vétérinaire, la pharmacologie, la chimie, la biologie, la réglementation pharmaceutique, la sécurité ou la gestion des chaînes d’approvisionnement, les techniques en pharmacie ou les techniques de laboratoire,
-  - (iii) soit titulaire d’un diplôme, d’un certificat ou d’une attestation décerné par un établissement d’enseignement étranger dans l’un des domaines visés au sous-alinéa (ii) et titulaire de l’une des attestations suivantes :
-    - (A) une **attestation d’équivalence**, au sens du paragraphe 73(1) du *Règlement sur l’immigration et la protection des réfugiés*,
-    - (B) une attestation d’équivalence délivrée par une institution ou une organisation chargée de faire de telles attestations et reconnue par une province;
+[Abrogé, DORS/2025-242, art. 237]
 
-- c) il possède des connaissances et une expérience relatives à l’utilisation et à la manutention des drogues contrôlées précisées dans la licence de distributeur autorisé qui sont suffisantes pour lui permettre de bien exercer ses fonctions;
+### G.02.008
 
-- d) il possède une connaissance suffisante des dispositions de la Loi et de la présente partie s’appliquant aux opérations précisées dans la licence de distributeur autorisé pour lui permettre de bien exercer ses fonctions.
+[Abrogé, DORS/2025-242, art. 237]
 
-**Exception**
+### G.02.009
 
-(4) La personne qui demande une licence de distributeur autorisé peut désigner à titre de responsable qualifié ou de responsable qualifié suppléant un individu qui ne satisfait à aucune des exigences prévues à l’alinéa (3)b) si les conditions ci-après sont réunies :
+[Abrogé, DORS/2025-242, art. 237]
 
-- a) aucun autre individu travaillant à l’installation ne satisfait à l’une de ces exigences;
+### G.02.010
 
-- b) ces exigences ne sont pas nécessaires pour effectuer les opérations précisées dans la licence;
+[Abrogé, DORS/2025-242, art. 237]
 
-- c) l’individu possède des connaissances suffisantes acquises par la combinaison de ses études, de sa formation ou de son expérience de travail pour lui permettre de bien exercer ses fonctions.
+### G.02.011
 
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2004-238, art. 4
-- DORS/2019-171, art. 1
-
-</details>
-
-### G.02.005 Inadmissibilité
-
-Ne peut être désigné à titre de responsable principal, de responsable qualifié ou de responsable qualifié suppléant l’individu qui, dans les dix années précédant la date de présentation de la demande de licence de distributeur autorisé :
-
-- a) à l’égard d’une infraction désignée, d’une infraction désignée en matière criminelle ou d’une **infraction désignée**, au sens du paragraphe 2(1) de la *Loi sur le cannabis* :
-  - (i) soit a été condamné en tant qu’adulte,
-  - (ii) soit s’est vu imposer en tant qu’**adolescent**, au sens du paragraphe 2(1) de la *Loi sur le système de justice pénale pour les adolescents*, une **peine applicable aux adultes**, au sens de ce paragraphe;
-
-- b) à l’égard d’une infraction commise dans un pays étranger qui, si elle avait été commise au Canada, aurait constitué une infraction désignée, une infraction désignée en matière criminelle ou une **infraction désignée**, au sens du paragraphe 2(1) de la *Loi sur le cannabis* :
-  - (i) soit a été condamné en tant qu’adulte,
-  - (ii) soit s’est vu imposer, pour une infraction commise alors qu’il avait au moins quatorze ans et moins de dix-huit ans, une peine plus longue que la peine maximale prévue par la **peine spécifique**, au sens du paragraphe 2(1) de la *Loi sur le système de justice pénale pour les adolescents* pour une telle infraction.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 1
-
-</details>
-
-#### Délivrance d’une licence
-
-### G.02.006 Demande
-
-(1) La personne qui prévoit d’effectuer l’une des opérations visées à l’article G.02.001 doit obtenir une licence de distributeur autorisé pour chaque installation où elle prévoit d’effectuer celle-ci en présentant au ministre une demande qui contient les renseignements suivants :
-
-- a) les précisions ci-après à l’égard de la personne qui demande la licence :
-  - (i) s’agissant d’un individu, son nom,
-  - (ii) s’agissant d’une personne morale, sa dénomination sociale et toute autre dénomination enregistrée dans une province sous laquelle elle entend s’identifier ou effectuer les opérations précisées dans la licence,
-  - (iii) s’agissant du titulaire d’un poste visé à l’alinéa G.02.002c), son nom et le titre de son poste;
-
-- b) l’adresse municipale, le numéro de téléphone et, le cas échéant, l’adresse électronique de l’installation de même que, si elle diffère de l’adresse municipale, son adresse postale;
-
-- c) les nom, numéro de téléphone et adresse électronique du responsable principal proposé ainsi que sa date de naissance;
-
-- d) à l’égard du responsable qualifié et de tout responsable qualifié suppléant proposés :
-  - (i) leurs nom, numéro de téléphone et adresse électronique ainsi que leur date de naissance,
-  - (ii) le titre de leur poste à l’installation,
-  - (iii) les nom et titre du poste de leur supérieur immédiat à l’installation,
-  - (iv) le cas échéant, la profession exercée qui est liée à leurs fonctions, le nom de la province les autorisant à l’exercer et le numéro de cette autorisation,
-  - (v) leurs études, formation et expérience de travail liées à l’exercice de leurs fonctions;
-
-- e) les opérations proposées et les drogues contrôlées visées par chacune de celles-ci;
-
-- f) si la demande vise la fabrication ou l’assemblage d’un produit ou d’un composé contenant une drogue contrôlée, sauf si elle vise la fabrication ou l’assemblage d’un nécessaire d’essai, une liste qui contient les précisions ci-après pour chaque produit ou composé :
-  - (i) la marque nominative du produit ou le nom du composé,
-  - (ii) l’identification numérique qui a été attribuée au produit aux termes de l’article C.01.014.2, s’il y a lieu,
-  - (iii) le nom de la drogue contrôlée qu’il contient,
-  - (iv) la concentration de la drogue contrôlée qu’il contient dans chacune de ses unités, le nombre d’unités contenues dans son emballage et le nombre d’emballages,
-  - (v) s’il est fabriqué ou assemblé sur mesure aux termes d’une commande spéciale pour un autre distributeur autorisé ou s’il l’est par un distributeur autorisé différent, les nom, adresse municipale et numéro de licence de celui-ci,
-  - (vi) si le nom du demandeur figure sur l’étiquette du produit ou du composé, une copie de l’étiquette intérieure;
-
-- g) si la demande vise la production d’une drogue contrôlée, exception faite des produits ou composés contenant une drogue contrôlée, les précisions ci-après concernant cette drogue :
-  - (i) son nom,
-  - (ii) la quantité que le demandeur prévoit de produire en vertu de la licence et la période prévue pour la production,
-  - (iii) si elle est produite sur mesure aux termes d’une commande spéciale pour un autre distributeur autorisé, les nom, adresse municipale et numéro de licence de celui-ci;
-
-- h) si la demande vise une opération qui n’est pas visée par les alinéas f) et g), le nom de la drogue contrôlée qui fera l’objet de l’opération et le but de cette dernière;
-
-- i) la description détaillée des mesures de sécurité mises en place à l’installation et établies conformément à la Directive en matière de sécurité;
-
-- j) la description détaillée de la méthode de consignation des renseignements que le demandeur prévoit d’utiliser en application de l’article G.02.071.
-
-**Documents**
-
-(2) La demande est accompagnée des documents suivants :
-
-- a) dans le cas où le demandeur est une personne morale :
-  - (i) une copie de son certificat de constitution ou de tout autre acte constitutif,
-  - (ii) une copie de tout document déposé auprès de la province où se trouve son installation et qui indique sa dénomination sociale et tout autre nom enregistré dans la province sous lequel elle entend s’identifier ou effectuer les opérations précisées dans la licence;
-
-- b) les déclarations individuelles signées et datées par le responsable principal, le responsable qualifié et tout responsable qualifié suppléant proposés attestant que le signataire n’est pas visé par l’article G.02.005;
-
-- c) à l’égard de chaque personne visée à l’alinéa b), un document délivré par un corps policier canadien précisant si, au cours des dix années précédant la présentation de la demande, elle a fait l’objet d’une condamnation visée au sous-alinéa G.02.005a)(i) ou s’est vu imposer une peine visée au sous-alinéa G.02.005a)(ii);
-
-- d) à l’égard de chaque personne visée à l’alinéa b) qui a résidé de façon habituelle dans un pays étranger au cours des dix années précédant la présentation de la demande, un document délivré par un corps policier de ce pays précisant si elle a fait l’objet d’une condamnation visée au sous-alinéa G.02.005b)(i) ou s’est vu imposer une peine visée au sous-alinéa G.02.005b)(ii) dans ce pays au cours de cette période;
-
-- e) une déclaration, signée et datée par le responsable principal, attestant que le responsable qualifié et tout responsable qualifié suppléant proposés ont les connaissances et l’expérience exigées aux alinéas G.02.004(3)c) et d);
-
-- f) dans le cas où le responsable qualifié ou tout responsable qualifié suppléant proposé ne satisfait pas à l’exigence visée au sous-alinéa G.02.004(3)b)(i) :
-  - (i) une copie du diplôme, du certificat ou de l’attestation visé aux sous-alinéas G.02.004(3)b)(ii) ou (iii),
-  - (ii) une description détaillée des études, de la formation et de l’expérience de travail visées à l’alinéa G.02.004(4)c), accompagnée de pièces justificatives telle une copie des relevés de notes ou de l’attestation faite par la personne qui a donné la formation.
-
-**Signature et attestation**
-
-(3) La demande satisfait aux exigences suivantes :
-
-- a) elle est signée et datée par le responsable principal proposé;
-
-- b) elle comprend une attestation de celui-ci portant sur les faits suivants :
-  - (i) à sa connaissance, tous les renseignements et documents fournis à l’appui de la demande sont exacts et complets,
-  - (ii) il est habilité à lier le demandeur.
-
-**Renseignements et documents complémentaires**
-
-(4) Le demandeur fournit au ministre, au plus tard à la date précisée dans la demande écrite de celui-ci à cet effet, tout renseignement ou document que le ministre juge nécessaire pour compléter l’examen de la demande de licence.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 1
-
-</details>
-
-### G.02.007 Délivrance
-
-Le ministre, au terme de l’examen de la demande de licence et sous réserve de l’article G.02.009, délivre une licence de distributeur autorisé, avec ou sans conditions, qui contient les renseignements suivants :
-
-- a) le numéro de la licence;
-
-- b) le nom du distributeur, sa dénomination sociale ou le titre de son poste;
-
-- c) les opérations autorisées et le nom des drogues contrôlées visées par chacune de celles-ci;
-
-- d) l’adresse municipale de l’installation où le distributeur peut effectuer les opérations autorisées;
-
-- e) le niveau de sécurité applicable à l’installation, établi conformément à la Directive en matière de sécurité;
-
-- f) la date de prise d’effet de la licence;
-
-- g) la date d’expiration de la licence, qui ne peut être postérieure à la troisième année suivant sa date de prise d’effet;
-
-- h) toute condition que le ministre estime nécessaire, sur le fondement de motifs raisonnables, pour atteindre l’une des fins suivantes :
-  - (i) le respect d’une obligation internationale,
-  - (ii) la conformité aux exigences associées au niveau de sécurité visé à l’alinéa e),
-  - (iii) la réduction d’un risque d’atteinte à la sécurité ou à la santé publiques, notamment le risque de détournement d’une drogue contrôlée vers un marché ou un usage illicites;
-
-- i) si le distributeur produit une drogue contrôlée, la quantité qu’il peut produire et la période de production autorisée.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 1
-
-</details>
-
-### G.02.008 Validité
-
-La licence de distributeur autorisé est valide jusqu’à la date d’expiration qui y est indiquée ou, si elle est antérieure, jusqu’à la date de sa suspension ou de sa révocation au titre des articles G.02.027 ou G.02.028.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 1
-
-</details>
-
-### G.02.009 Refus
-
-(1) Le ministre refuse de délivrer une licence de distributeur autorisé dans les cas suivants :
-
-- a) le demandeur ne peut pas demander une licence en vertu de l’article G.02.002;
-
-- b) le demandeur a contrevenu, dans les dix années précédant la présentation de la demande de licence :
-  - (i) soit à une disposition de la Loi, de la *Loi sur le cannabis* ou de leurs règlements,
-  - (ii) soit à une condition d’une licence ou d’un permis qui lui a été délivré en vertu d’un règlement pris en vertu de la Loi ou qui lui a été délivré en vertu de la *Loi sur le cannabis* ou de ses règlements;
-
-- c) dans les dix années précédant la présentation de la demande de licence, le responsable principal, le responsable qualifié ou tout responsable qualifié suppléant proposé a fait l’objet d’une condamnation visée aux sous-alinéas G.02.005a)(i) ou b)(i) ou s’est vu imposer une peine visée aux sous-alinéas G.02.005a)(ii) ou b)(ii);
-
-- d) l’une des opérations pour lesquelles la licence est demandée entraînerait la violation d’une obligation internationale;
-
-- e) le demandeur n’a pas mis en place à l’installation les mesures de sécurité prévues dans la Directive en matière de sécurité à l’égard d’une opération pour laquelle il demande la licence;
-
-- f) la méthode visée à l’alinéa G.02.006(1)j) ne permet pas la consignation des renseignements conformément à l’article G.02.071;
-
-- g) soit le demandeur ne s’est pas conformé aux exigences prévues au paragraphe G.02.006(4), soit il s’y est conformé, mais les renseignements ou documents fournis sont insuffisants pour terminer l’examen de la demande de licence;
-
-- h) le ministre a des motifs raisonnables de croire que le demandeur a fourni, dans sa demande de licence ou à l’appui de celle-ci, des renseignements faux ou trompeurs ou des documents faux ou falsifiés;
-
-- i) le ministre a des motifs raisonnables de croire, sur le fondement de renseignements reçus d’une autorité compétente ou de l’Organisation des Nations Unies, que le demandeur a participé au détournement d’une drogue contrôlée vers un marché ou un usage illicites ou qu’il a participé à des opérations qui ont entraîné la violation d’une obligation internationale;
-
-- j) le ministre a des motifs raisonnables de croire que la délivrance de la licence risquerait vraisemblablement de porter atteinte à la sécurité ou à la santé publiques, notamment en raison du risque de détournement d’une drogue contrôlée vers un marché ou un usage illicites.
-
-**Exceptions**
-
-(2) Le ministre ne peut, dans les cas visés aux alinéas (1)b) ou h), refuser de délivrer la licence si le demandeur remplit les conditions ci-après, sauf s’il a des motifs raisonnables de croire que le refus est nécessaire pour protéger la sécurité ou la santé publiques, notamment pour prévenir le détournement d’une drogue contrôlée vers un marché ou un usage illicites :
-
-- a) le demandeur n’a pas d’antécédents de contravention à la Loi, à la *Loi sur le cannabis* ou à leurs règlements;
-
-- b) il a soit pris les mesures correctives nécessaires pour veiller à respecter la Loi, la *Loi sur le cannabis* et leurs règlements, soit signé un engagement à cet effet.
-
-**Préavis**
-
-(3) Le ministre, avant de refuser de délivrer la licence, envoie au demandeur un préavis motivé l’informant qu’il peut présenter ses observations à cet égard.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 1
-
-</details>
-
-#### Renouvellement de la licence
-
-### G.02.010 Demande
-
-(1) Le distributeur autorisé présente au ministre, pour obtenir le renouvellement de sa licence de distributeur autorisé, une demande qui contient les renseignements et documents visés aux paragraphes G.02.006(1) et (2).
-
-**Signature et attestation**
-
-(2) La demande satisfait aux exigences suivantes :
-
-- a) elle est signée et datée par le responsable principal de l’installation précisée dans la demande;
-
-- b) elle comprend une attestation de celui-ci portant sur les faits suivants :
-  - (i) à sa connaissance, tous les renseignements et documents fournis à l’appui de la demande sont exacts et complets,
-  - (ii) il est habilité à lier le distributeur autorisé.
-
-**Renseignements et documents complémentaires**
-
-(3) Le distributeur autorisé fournit au ministre, au plus tard à la date précisée dans la demande écrite de celui-ci à cet effet, tout renseignement ou document que le ministre juge nécessaire pour compléter l’examen de la demande de renouvellement.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 1
-
-</details>
-
-### G.02.011 Renouvellement
-
-(1) Le ministre, au terme de l’examen de la demande de renouvellement et sous réserve de l’article G.02.013, renouvelle la licence de distributeur autorisé, qui contient les renseignements visés à l’article G.02.007.
-
-**Conditions**
-
-(2) Le ministre peut, lorsqu’il renouvelle la licence du distributeur autorisé, ajouter toute condition à la licence, en modifier les conditions ou supprimer l’une de celles-ci s’il a des motifs raisonnables de le croire nécessaire pour atteindre l’une des fins suivantes :
-
-- a) le respect d’une obligation internationale;
-
-- b) la conformité aux exigences associées au niveau de sécurité précisé dans la licence ou à tout nouveau niveau qui s’impose à la suite du renouvellement;
-
-- c) la réduction d’un risque d’atteinte à la sécurité ou à la santé publiques, notamment le risque de détournement d’une drogue contrôlée vers un marché ou un usage illicites.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2004-238, art. 5; DORS/2010-222, art. 7
-- DORS/2019-171, art. 1
-
-</details>
+[Abrogé, DORS/2025-242, art. 237]
 
 ### G.02.011.1
 
@@ -23394,329 +22900,57 @@ La licence de distributeur autorisé est valide jusqu’à la date d’expiratio
 
 [Abrogé, DORS/2019-171, art. 1]
 
-### G.02.012 Validité
+### G.02.012
 
-La licence de distributeur autorisé renouvelée est valide jusqu’à la date d’expiration qui y est indiquée ou, si elle est antérieure, jusqu’à la date de sa suspension ou de sa révocation au titre des articles G.02.027 ou G.02.028.
+[Abrogé, DORS/2025-242, art. 237]
 
-<details>
-<summary>Historical Note</summary>
+### G.02.013
 
-- DORS/2004-238, art. 5
-- DORS/2019-171, art. 1
+[Abrogé, DORS/2025-242, art. 237]
 
-</details>
+### G.02.014
 
-### G.02.013 Refus
+[Abrogé, DORS/2025-242, art. 237]
 
-(1) Le ministre refuse de renouveler la licence de distributeur autorisé dans les cas suivants :
+### G.02.015
 
-- a) le distributeur autorisé ne peut plus demander une licence en vertu de l’article G.02.002;
+[Abrogé, DORS/2025-242, art. 237]
 
-- b) le distributeur autorisé a contrevenu, dans les dix années précédant la présentation de la demande de renouvellement :
-  - (i) soit à une disposition de la Loi, de la *Loi sur le cannabis* ou de leurs règlements,
-  - (ii) soit à une condition d’une licence ou d’un permis qui lui a été délivré en vertu d’un règlement pris en vertu de la Loi ou qui lui a été délivré en vertu de la *Loi sur le cannabis* ou de ses règlements;
+### G.02.016
 
-- c) dans les dix années précédant la présentation de la demande de renouvellement, le responsable principal, le responsable qualifié ou tout responsable qualifié suppléant proposé a fait l’objet d’une condamnation visée aux sous-alinéas G.02.005a)(i) ou b)(i) ou s’est vu imposer une peine visée aux sous-alinéas G.02.005a)(ii) ou b)(ii);
+[Abrogé, DORS/2025-242, art. 237]
 
-- d) l’une des opérations pour lesquelles le renouvellement est demandé entraînerait la violation d’une obligation internationale;
+### G.02.017
 
-- e) le distributeur autorisé n’a pas mis en place à l’installation les mesures de sécurité prévues dans la Directive en matière de sécurité à l’égard d’une opération pour laquelle il demande le renouvellement;
+[Abrogé, DORS/2025-242, art. 237]
 
-- f) la méthode visée à l’alinéa G.02.006(1)j) ne permet pas la consignation des renseignements conformément à l’article G.02.071;
+### G.02.018
 
-- g) soit le distributeur autorisé ne s’est pas conformé aux exigences prévues au paragraphe G.02.010(3), soit il s’y est conformé, mais les renseignements ou documents fournis sont insuffisants pour terminer l’examen de la demande de renouvellement;
+[Abrogé, DORS/2025-242, art. 237]
 
-- h) le ministre a des motifs raisonnables de croire que le distributeur autorisé a fourni, dans sa demande de renouvellement ou à l’appui de celle-ci, des renseignements faux ou trompeurs ou des documents faux ou falsifiés;
+### G.02.019
 
-- i) le ministre a des motifs raisonnables de croire, sur le fondement de renseignements reçus d’une autorité compétente ou de l’Organisation des Nations Unies, que le distributeur autorisé a participé au détournement d’une drogue contrôlée vers un marché ou un usage illicites ou qu’il a participé à des opérations qui ont entraîné la violation d’une obligation internationale;
+[Abrogé, DORS/2025-242, art. 237]
 
-- j) le ministre a des motifs raisonnables de croire que le renouvellement de la licence risquerait vraisemblablement de porter atteinte à la sécurité ou à la santé publiques, notamment en raison du risque de détournement d’une drogue contrôlée vers un marché ou un usage illicites.
+### G.02.020
 
-**Exceptions**
+[Abrogé, DORS/2025-242, art. 237]
 
-(2) Le ministre ne peut, dans les cas visés aux alinéas (1)b) ou h), refuser de renouveler la licence si le distributeur autorisé remplit les conditions ci-après, sauf s’il a des motifs raisonnables de croire que le refus est nécessaire pour protéger la sécurité ou la santé publiques, notamment pour prévenir le détournement d’une drogue contrôlée vers un marché ou un usage illicites :
+### G.02.021
 
-- a) le distributeur autorisé n’a pas d’antécédents de contravention à la Loi, à la *Loi sur le cannabis* ou à leurs règlements;
+[Abrogé, DORS/2025-242, art. 237]
 
-- b) il a soit pris les mesures correctives nécessaires pour veiller à respecter la Loi, la *Loi sur le cannabis* et leurs règlements, soit signé un engagement à cet effet.
+### G.02.022
 
-**Préavis**
+[Abrogé, DORS/2025-242, art. 237]
 
-(3) Le ministre, avant de refuser de renouveler la licence, envoie au distributeur autorisé un préavis motivé l’informant qu’il peut présenter ses observations à cet égard.
+### G.02.023
 
-<details>
-<summary>Historical Note</summary>
+[Abrogé, DORS/2025-242, art. 237]
 
-- DORS/2019-171, art. 1
+### G.02.024
 
-</details>
-
-#### Modification de la licence
-
-### G.02.014 Demande
-
-(1) Le distributeur autorisé présente au ministre, avant d’apporter un changement ayant une incidence sur tout renseignement visé à l’article G.02.007 figurant sur sa licence de distributeur autorisé, une demande de modification de sa licence qui contient la description du changement prévu ainsi que les renseignements et documents pertinents visés à l’article G.02.006.
-
-**Signature et attestation**
-
-(2) La demande satisfait aux exigences suivantes :
-
-- a) elle est signée et datée par le responsable principal de l’installation précisée dans la demande;
-
-- b) elle comprend une attestation de celui-ci portant sur les faits suivants :
-  - (i) à sa connaissance, tous les renseignements et documents fournis à l’appui de la demande sont exacts et complets,
-  - (ii) il est habilité à lier le distributeur autorisé.
-
-**Renseignements et documents complémentaires**
-
-(3) Le distributeur autorisé fournit au ministre, au plus tard à la date précisée dans la demande écrite de celui-ci à cet effet, tout renseignement ou document que le ministre juge nécessaire pour compléter l’examen de la demande de modification.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/78-427, art. 1; DORS/97-228, art. 10; DORS/2004-238, art. 6; DORS/2010-222, art. 8(A)
-- DORS/2019-171, art. 1
-
-</details>
-
-### G.02.015 Modification
-
-(1) Le ministre, au terme de l’examen de la demande de modification et sous réserve de l’article G.02.017, modifie la licence de distributeur autorisé.
-
-**Conditions**
-
-(2) Le ministre peut, lorsqu’il modifie la licence du distributeur autorisé, ajouter toute condition à la licence, en modifier les conditions ou supprimer l’une de celles-ci s’il a des motifs raisonnables de le croire nécessaire pour atteindre l’une des fins suivantes :
-
-- a) le respect d’une obligation internationale;
-
-- b) la conformité aux exigences associées au niveau de sécurité précisé dans la licence ou à tout nouveau niveau qui s’impose à la suite de la modification;
-
-- c) la réduction d’un risque d’atteinte à la sécurité ou à la santé publiques, notamment le risque de détournement d’une drogue contrôlée vers un marché ou un usage illicites.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/78-427, art. 2; DORS/2004-238, art. 7; DORS/2010-222, art. 9
-- DORS/2019-171, art. 1
-
-</details>
-
-### G.02.016 Validité
-
-La licence de distributeur autorisé modifiée est valide jusqu’à la date d’expiration qui y est indiquée ou, si elle est antérieure, jusqu’à la date de sa suspension ou de sa révocation au titre des articles G.02.027 ou G.02.028.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 1
-
-</details>
-
-### G.02.017 Refus
-
-(1) Le ministre refuse de modifier la licence de distributeur autorisé dans les cas suivants :
-
-- a) l’une des opérations pour lesquelles la modification est demandée entraînerait la violation d’une obligation internationale;
-
-- b) le distributeur autorisé n’a pas mis en place à l’installation les mesures de sécurité prévues dans la Directive en matière de sécurité à l’égard d’une opération pour laquelle il demande la modification;
-
-- c) la méthode visée à l’alinéa G.02.006(1)j) ne permet pas la consignation des renseignements conformément à l’article G.02.071;
-
-- d) soit le distributeur autorisé ne s’est pas conformé aux exigences prévues au paragraphe G.02.014(3), soit il s’y est conformé, mais les renseignements ou documents fournis sont insuffisants pour terminer l’examen de la demande de modification;
-
-- e) le ministre a des motifs raisonnables de croire que le distributeur autorisé a fourni, dans sa demande de modification ou à l’appui de celle-ci, des renseignements faux ou trompeurs ou des documents faux ou falsifiés;
-
-- f) le ministre a des motifs raisonnables de croire que la modification de la licence risquerait vraisemblablement de porter atteinte à la sécurité ou à la santé publiques, notamment en raison du risque de détournement d’une drogue contrôlée vers un marché ou un usage illicites.
-
-**Exceptions**
-
-(2) Le ministre ne peut, dans le cas visé à l’alinéa (1)e), refuser de modifier la licence si le distributeur autorisé remplit les conditions ci-après, sauf s’il a des motifs raisonnables de croire que le refus est nécessaire pour protéger la sécurité ou la santé publiques, notamment pour prévenir le détournement d’une drogue contrôlée vers un marché ou un usage illicites :
-
-- a) le distributeur autorisé n’a pas d’antécédents de contravention à la Loi, à la *Loi sur le cannabis* ou à leurs règlements;
-
-- b) il a soit pris les mesures correctives nécessaires pour veiller à respecter la Loi, la *Loi sur le cannabis* et leurs règlements, soit signé un engagement à cet effet.
-
-**Préavis**
-
-(3) Le ministre, avant de refuser de modifier la licence, envoie au distributeur autorisé un préavis motivé l’informant qu’il peut présenter ses observations à cet égard.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 1
-
-</details>
-
-#### Changements exigeant une approbation préalable du ministre
-
-### G.02.018 Demande
-
-(1) Le distributeur autorisé doit obtenir l’approbation du ministre, en lui présentant une demande écrite, avant de procéder à l’un des changements suivants :
-
-- a) toute modification ayant une incidence sur les mesures de sécurité mises en place à l’installation précisée dans sa licence;
-
-- b) le remplacement du responsable principal;
-
-- c) le remplacement du responsable qualifié;
-
-- d) le remplacement ou l’adjonction de tout responsable qualifié suppléant.
-
-**Renseignements et documents**
-
-(2) Le distributeur autorisé fournit au ministre, pour tout changement visé au paragraphe (1), ce qui suit :
-
-- a) les précisions concernant la modification ayant une incidence sur les mesures de sécurité mises en place à l’installation précisée dans sa licence;
-
-- b) s’agissant du responsable principal :
-  - (i) les renseignements visés à l’alinéa G.02.006(1)c),
-  - (ii) la déclaration visée à l’alinéa G.02.006(2)b) et les documents visés aux alinéas G.02.006(2)c) et d);
-
-- c) s’agissant du responsable qualifié ou d’un responsable qualifié suppléant :
-  - (i) les renseignements visés à l’alinéa G.02.006(1)d),
-  - (ii) les déclarations visées aux alinéas G.02.006(2)b) et e) ainsi que les documents visés aux alinéas G.02.006(2)c), d) et f).
-
-**Renseignements et documents complémentaires**
-
-(3) Le distributeur autorisé fournit au ministre, au plus tard à la date précisée dans la demande écrite de celui-ci à cet effet, tout renseignement ou document que le ministre juge nécessaire pour compléter l’examen de la demande d’approbation.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2004-238, art. 8; DORS/2010-222, art. 10
-- DORS/2019-171, art. 1
-
-</details>
-
-### G.02.019 Approbation
-
-(1) Le ministre, au terme de l’examen de la demande d’approbation et sous réserve de l’article G.02.020, approuve le changement.
-
-**Conditions**
-
-(2) Le ministre peut, lorsqu’il approuve le changement, ajouter toute condition à la licence de distributeur autorisé, en modifier les conditions ou supprimer l’une de celles-ci s’il a des motifs raisonnables de le croire nécessaire pour atteindre l’une des fins suivantes :
-
-- a) le respect d’une obligation internationale;
-
-- b) la conformité aux exigences associées au niveau de sécurité précisé dans la licence;
-
-- c) la réduction d’un risque d’atteinte à la sécurité ou à la santé publiques, notamment le risque de détournement d’une drogue contrôlée vers un marché ou un usage illicites.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/88-482, art. 2(F)
-- DORS/2019-171, art. 1
-
-</details>
-
-### G.02.020 Refus
-
-(1) Le ministre refuse d’approuver le changement dans les cas suivants :
-
-- a) dans les dix années précédant la présentation de la demande d’approbation de changement, le responsable principal, le responsable qualifié ou tout responsable qualifié suppléant proposé a fait l’objet d’une condamnation visée aux sous-alinéas G.02.005a)(i) ou b)(i) ou s’est vu imposer une peine visée aux sous-alinéas G.02.005a)(ii) ou b)(ii);
-
-- b) soit le distributeur autorisé ne s’est pas conformé aux exigences prévues au paragraphe G.02.018(3), soit il s’y est conformé, mais les renseignements ou documents fournis sont insuffisants pour terminer l’examen de la demande d’approbation de changement;
-
-- c) le ministre a des motifs raisonnables de croire que le distributeur autorisé a fourni, dans sa demande d’approbation de changement ou à l’appui de celle-ci, des renseignements faux ou trompeurs ou des documents faux ou falsifiés;
-
-- d) le ministre a des motifs raisonnables de croire que le changement risquerait vraisemblablement de porter atteinte à la sécurité ou à la santé publiques, notamment en raison du risque de détournement d’une drogue contrôlée vers un marché ou un usage illicites.
-
-**Exceptions**
-
-(2) Le ministre ne peut, dans le cas visé à l’alinéa (1)c), refuser d’approuver le changement si le distributeur autorisé a pris les mesures correctives nécessaires pour veiller à respecter la Loi, la *Loi sur le cannabis* et leurs règlements ou a signé un engagement à cet effet, sauf s’il a des motifs raisonnables de croire que le refus est nécessaire pour protéger la sécurité ou la santé publiques, notamment pour prévenir le détournement d’une drogue contrôlée vers un marché ou un usage illicites.
-
-**Préavis**
-
-(3) Le ministre, avant de refuser d’approuver le changement, envoie au distributeur autorisé un préavis motivé l’informant qu’il peut présenter ses observations à cet égard.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 1
-
-</details>
-
-#### Changements exigeant un avis au ministre
-
-### G.02.021 Avis préalable
-
-(1) Le distributeur autorisé avise le ministre par écrit avant de faire l’un des changements suivants :
-
-- a) la fabrication ou l’assemblage d’un produit ou d’un composé qui ne figure pas sur la plus récente version de la liste visée à l’alinéa G.02.006(1)f) qui a été présentée au ministre;
-
-- b) la modification d’un produit ou d’un composé qui figure sur cette liste, si la modification a une incidence sur les renseignements déjà fournis à son égard.
-
-**Renseignements et liste**
-
-(2) L’avis contient les précisions visées à l’alinéa G.02.006(1)f) qui sont nécessaires pour mettre à jour la liste et est accompagné de la version révisée de celle-ci.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 1
-
-</details>
-
-### G.02.022 Avis — cinq jours
-
-Le distributeur autorisé avise le ministre par écrit du fait que le responsable qualifié ou tout responsable qualifié suppléant cesse d’exercer cette fonction dans les cinq jours suivant la cessation.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 1
-
-</details>
-
-### G.02.023 Avis — dix jours
-
-(1) Le distributeur autorisé avise le ministre par écrit de l’un des changements ci-après dans les dix jours suivant celui-ci :
-
-- a) le responsable principal visé par sa licence cesse d’exercer cette fonction;
-
-- b) le distributeur autorisé cesse de fabriquer ou d’assembler un produit ou un composé qui figure sur la plus récente version de la liste visée à l’alinéa G.02.006(1)f) qui a été présentée au ministre.
-
-**Renseignements et liste**
-
-(2) L’avis prévu à l’alinéa (1)b) contient les précisions visées à l’alinéa G.02.006(1)f) qui font l’objet du changement et est accompagné de la version révisée de la liste.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 1
-
-</details>
-
-### G.02.024 Avis — cessation des opérations
-
-(1) Le distributeur autorisé qui entend cesser les opérations à son installation avant l’expiration de sa licence ou à l’expiration de celle-ci en avise le ministre par écrit au moins trente jours avant la cessation.
-
-**Contenu de l’avis**
-
-(2) L’avis est signé et daté par le responsable principal et contient les renseignements suivants :
-
-- a) la date prévue de la cessation des opérations à l’installation;
-
-- b) la description de la façon dont le distributeur autorisé disposera de la totalité des drogues contrôlées restant à l’installation à cette date, notamment les précisions suivantes :
-  - (i) dans le cas où elles seront en tout ou en partie vendues ou fournies à un autre distributeur autorisé qui effectuera des opérations à la même installation, le nom de celui-ci,
-  - (ii) dans le cas où elles seront en tout ou en partie vendues ou fournies à un autre distributeur autorisé qui n’effectuera pas d’opérations à la même installation, le nom de celui-ci et l’adresse municipale de son installation,
-  - (iii) dans le cas où elles seront en tout ou en partie détruites, la date de la destruction et l’adresse municipale du lieu de la destruction;
-
-- c) l’adresse municipale du lieu où les documents du distributeur autorisé seront conservés après la cessation des opérations;
-
-- d) les nom, adresse municipale, numéro de téléphone et, le cas échéant, l’adresse électronique de la personne que le ministre pourra contacter après la cessation des opérations pour obtenir plus amples renseignements.
-
-**Mise à jour**
-
-(3) Une fois que les opérations ont cessé, le distributeur autorisé présente au ministre une mise à jour détaillée, signée et datée par le responsable principal, des renseignements visés au paragraphe (2), s’ils diffèrent de ceux indiqués sur l’avis.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/78-220, art. 3; DORS/85-550, art. 2; DORS/99-125, art. 2; DORS/2004-238, art. 9; DORS/2010-222, art. 11; DORS/2012-230, art. 9
-- DORS/2019-171, art. 1
-
-</details>
+[Abrogé, DORS/2025-242, art. 237]
 
 ### G.02.024.1
 
@@ -23726,1972 +22960,377 @@ Le distributeur autorisé avise le ministre par écrit du fait que le responsabl
 
 [Abrogé, DORS/2019-171, art. 1]
 
-#### Changement des conditions de la licence
+### G.02.025
 
-### G.02.025 Ajout ou modification de conditions
+[Abrogé, DORS/2025-242, art. 237]
 
-(1) Le ministre peut, à un moment autre que celui de la délivrance, du renouvellement ou de la modification de la licence du distributeur autorisé, ajouter toute condition à la licence ou en modifier les conditions s’il a des motifs raisonnables de le croire nécessaire pour atteindre l’une des fins suivantes :
+### G.02.026
 
-- a) le respect d’une obligation internationale;
+[Abrogé, DORS/2025-242, art. 237]
 
-- b) la conformité aux exigences associées au niveau de sécurité précisé dans la licence;
+### G.02.027
 
-- c) la réduction d’un risque d’atteinte à la sécurité ou à la santé publiques, notamment le risque de détournement d’une drogue contrôlée vers un marché ou un usage illicites.
+[Abrogé, DORS/2025-242, art. 237]
 
-**Préavis**
+### G.02.028
 
-(2) Le ministre, avant d’ajouter une condition à la licence ou d’en modifier les conditions, envoie au distributeur autorisé un préavis motivé l’informant qu’il peut présenter ses observations à cet égard.
+[Abrogé, DORS/2025-242, art. 237]
 
-**Urgence**
+### G.02.029
 
-(3) Malgré le paragraphe (2), le ministre peut ajouter toute condition à la licence ou en modifier les conditions sans préavis s’il a des motifs raisonnables de le croire nécessaire pour protéger la sécurité ou la santé publiques, notamment pour prévenir le détournement d’une drogue contrôlée vers un marché ou un usage illicites.
+[Abrogé, DORS/2025-242, art. 237]
 
-**Urgence — avis**
+### G.02.030
 
-(4) L’ajout ou la modification d’une condition en vertu du paragraphe (3) prend effet dès que le ministre envoie au distributeur autorisé un avis à cet égard qui contient les précisions suivantes :
+[Abrogé, DORS/2025-242, art. 237]
 
-- a) les motifs de l’ajout ou de la modification;
+### G.02.031
 
-- b) le fait que le distributeur autorisé a la possibilité de présenter ses observations à cet égard;
+[Abrogé, DORS/2025-242, art. 237]
 
-- c) les mesures correctives à prendre et le délai accordé à cette fin, s’il y a lieu.
+### G.02.032
 
-<details>
-<summary>Historical Note</summary>
+[Abrogé, DORS/2025-242, art. 237]
 
-- DORS/78-220, art. 4; DORS/78-427, art. 4; DORS/85-550, art. 3; DORS/88-482, art. 3(F); DORS/90-261, art. 2(F); DORS/97-228, art. 11; DORS/2004-238, art. 11; DORS/2010-222, art. 12; DORS/2012-230, art. 10; DORS/2014-260, art. 6(A) et 14(F)
-- DORS/2019-171, art. 1
+### G.02.033
 
-</details>
+[Abrogé, DORS/2025-242, art. 237]
 
-### G.02.026 Suppression d’une condition
+### G.02.034
 
-(1) Le ministre peut supprimer toute condition qu’il ne juge plus nécessaire de la licence de distributeur autorisé.
+[Abrogé, DORS/2025-242, art. 237]
 
-**Avis**
+### G.02.035
 
-(2) La suppression prend effet dès que le ministre envoie un avis de suppression au distributeur autorisé.
+[Abrogé, DORS/2025-242, art. 237]
 
-<details>
-<summary>Historical Note</summary>
+### G.02.036
 
-- DORS/2004-238, art. 12; DORS/2010-222, art. 13(F); DORS/2014-260, art. 7
-- DORS/2019-171, art. 1
+[Abrogé, DORS/2025-242, art. 237]
 
-</details>
+### G.02.037
 
-#### Suspension et révocation de la licence
+[Abrogé, DORS/2025-242, art. 237]
 
-### G.02.027 Suspension
+### G.02.038
 
-(1) Le ministre suspend sans préavis la licence d’un distributeur autorisé s’il a des motifs raisonnables de le croire nécessaire pour protéger la sécurité ou la santé publiques, notamment pour prévenir le détournement d’une drogue contrôlée vers un marché ou un usage illicites.
+[Abrogé, DORS/2025-242, art. 237]
 
-**Avis**
+### G.02.039
 
-(2) La suspension prend effet dès que le ministre envoie au distributeur autorisé un avis de suspension qui contient les précisions suivantes :
+[Abrogé, DORS/2025-242, art. 237]
 
-- a) les motifs de la suspension;
+### G.02.040
 
-- b) le fait que le distributeur autorisé a la possibilité de présenter ses observations à cet égard;
+[Abrogé, DORS/2025-242, art. 237]
 
-- c) les mesures correctives à prendre et le délai accordé à cette fin, s’il y a lieu.
+### G.02.041
 
-**Rétablissement de la licence**
+[Abrogé, DORS/2025-242, art. 237]
 
-(3) Le ministre rétablit la licence s’il a des motifs raisonnables de croire que la suspension n’est plus nécessaire.
+### G.02.042
 
-<details>
-<summary>Historical Note</summary>
+[Abrogé, DORS/2025-242, art. 237]
 
-- DORS/2019-171, art. 1
+### G.02.043
 
-</details>
+[Abrogé, DORS/2025-242, art. 237]
 
-### G.02.028 Révocation
+### G.02.044
 
-(1) Le ministre, sous réserve du paragraphe (2), révoque la licence de distributeur autorisé dans les cas suivants :
+[Abrogé, DORS/2025-242, art. 237]
 
-- a) le distributeur autorisé ne peut plus demander une licence en vertu de l’article G.02.002;
+### G.02.045
 
-- b) le distributeur autorisé lui en fait la demande ou l’informe de la perte, du vol ou de toute utilisation non autorisée de la licence, que celle-ci soit réelle ou potentielle;
+[Abrogé, DORS/2025-242, art. 237]
 
-- c) le distributeur autorisé cesse ses opérations à son installation avant l’expiration de sa licence;
+### G.02.046
 
-- d) le distributeur autorisé ne prend pas les mesures correctives précisées dans un engagement ou un avis;
+[Abrogé, DORS/2025-242, art. 237]
 
-- e) le distributeur autorisé a contrevenu :
-  - (i) soit à une disposition de la Loi, de la *Loi sur le cannabis* ou de leurs règlements,
-  - (ii) soit à une condition d’une licence ou d’un permis qui lui a été délivré en vertu d’un règlement pris en vertu de la Loi ou qui lui a été délivré en vertu de la *Loi sur le cannabis* ou de ses règlements;
+### G.02.047
 
-- f) dans les dix années précédant la révocation, le responsable principal, le responsable qualifié ou tout responsable qualifié suppléant a fait l’objet d’une condamnation visée aux sous-alinéas G.02.005a)(i) ou b)(i) ou s’est vu imposer une peine visée aux sous-alinéas G.02.005a)(ii) ou b)(ii);
+[Abrogé, DORS/2025-242, art. 237]
 
-- g) le ministre a des motifs raisonnables de croire que le distributeur autorisé a fourni, dans toute demande relative à la licence ou à l’appui de celle-ci, des renseignements faux ou trompeurs ou des documents faux ou falsifiés;
+### G.02.048
 
-- h) le ministre a des motifs raisonnables de croire, sur le fondement de renseignements reçus d’une autorité compétente ou de l’Organisation des Nations Unies, que le distributeur autorisé a participé au détournement d’une drogue contrôlée vers un marché ou un usage illicites.
+[Abrogé, DORS/2025-242, art. 237]
 
-**Exceptions**
+### G.02.049
 
-(2) Le ministre ne peut, dans les cas visés aux alinéas (1)e) ou g), révoquer la licence si le distributeur autorisé remplit les conditions ci-après, sauf s’il a des motifs raisonnables de croire que la révocation est nécessaire pour protéger la sécurité ou la santé publiques, notamment pour prévenir le détournement d’une drogue contrôlée vers un marché ou un usage illicites :
+[Abrogé, DORS/2025-242, art. 237]
 
-- a) le distributeur autorisé n’a pas d’antécédents de contravention à la Loi, à la *Loi sur le cannabis* ou à leurs règlements;
+### G.02.050
 
-- b) il a soit pris les mesures correctives nécessaires pour veiller à respecter la Loi, la *Loi sur le cannabis* et leurs règlements, soit signé un engagement à cet effet.
+[Abrogé, DORS/2025-242, art. 237]
 
-**Préavis**
+### G.02.051
 
-(3) Le ministre, avant de révoquer la licence, envoie au distributeur autorisé un préavis motivé l’informant qu’il peut présenter ses observations à cet égard.
+[Abrogé, DORS/2025-242, art. 237]
 
-<details>
-<summary>Historical Note</summary>
+### G.02.052
 
-- DORS/2019-171, art. 1
+[Abrogé, DORS/2025-242, art. 237]
 
-</details>
+### G.02.053
 
-### G.02.029 Retour de la licence
+[Abrogé, DORS/2025-242, art. 237]
 
-Le distributeur autorisé retourne au ministre l’original de la licence dans les quinze jours suivant la date de prise d’effet de la révocation.
+### G.02.054
 
-<details>
-<summary>Historical Note</summary>
+[Abrogé, DORS/2025-242, art. 237]
 
-- DORS/2019-171, art. 1
+### G.02.055
 
-</details>
+[Abrogé, DORS/2025-242, art. 237]
 
-#### Permis d’importation
+### G.02.056
 
-### G.02.030 Demande
+[Abrogé, DORS/2025-242, art. 237]
 
-(1) Le distributeur autorisé présente au ministre, pour chaque importation prévue de drogues contrôlées, une demande de permis d’importation qui contient les renseignements suivants :
+### G.02.057
 
-- a) ses nom, adresse municipale et numéro de licence de distributeur autorisé;
+[Abrogé, DORS/2025-242, art. 237]
 
-- b) les précisions ci-après concernant la drogue contrôlée qu’il prévoit d’importer :
-  - (i) son nom, tel qu’il figure sur la licence de distributeur autorisé,
-  - (ii) s’agissant d’un sel, son nom,
-  - (iii) sa quantité,
-  - (iv) s’agissant d’une matière première, son degré de pureté et son contenu anhydre;
+### G.02.058
 
-- c) si la drogue contrôlée est contenue dans un produit qu’il prévoit d’importer, les précisions ci-après concernant ce produit :
-  - (i) sa marque nominative,
-  - (ii) l’identification numérique qui lui a été attribuée aux termes de l’article C.01.014.2, s’il y a lieu,
-  - (iii) la concentration de la drogue contrôlée qu’il contient dans chacune de ses unités, le nombre d’unités contenues dans son emballage et le nombre d’emballages;
+[Abrogé, DORS/2025-242, art. 237]
 
-- d) les nom et adresse municipale, dans le pays d’exportation, de l’exportateur duquel il obtient la drogue contrôlée;
+### G.02.059
 
-- e) le nom du bureau de douane où est prévue l’importation;
+[Abrogé, DORS/2025-242, art. 237]
 
-- f) les modes de transport prévus et chaque pays de transit ou de transbordement prévu.
+### G.02.060
 
-**Signature et attestation**
+[Abrogé, DORS/2025-242, art. 237]
 
-(2) La demande satisfait aux exigences suivantes :
+### G.02.061
 
-- a) elle est signée et datée par le responsable qualifié ou un responsable qualifié suppléant;
+[Abrogé, DORS/2025-242, art. 237]
 
-- b) elle comprend une attestation de celui-ci portant qu’à sa connaissance, tous les renseignements fournis à l’appui de la demande sont exacts et complets.
+### G.02.062
 
-**Renseignements et documents complémentaires**
+[Abrogé, DORS/2025-242, art. 237]
 
-(3) Le distributeur autorisé fournit au ministre, au plus tard à la date précisée dans la demande écrite de celui-ci à cet effet, tout renseignement ou document que le ministre juge nécessaire pour compléter l’examen de la demande de permis d’importation.
+### G.02.063
 
-<details>
-<summary>Historical Note</summary>
+[Abrogé, DORS/2025-242, art. 237]
 
-- DORS/2019-171, art. 1
+### G.02.064
 
-</details>
+[Abrogé, DORS/2025-242, art. 237]
 
-### G.02.031 Délivrance
+### G.02.065
 
-Le ministre, au terme de l’examen de la demande de permis d’importation et sous réserve de l’article G.02.034, délivre au distributeur autorisé un permis d’importation qui contient les renseignements suivants :
+[Abrogé, DORS/2025-242, art. 237]
 
-- a) le numéro du permis;
+### G.02.066
 
-- b) les renseignements visés au paragraphe G.02.030(1);
+[Abrogé, DORS/2025-242, art. 237]
 
-- c) la date de prise d’effet du permis;
+### G.02.067
 
-- d) la date d’expiration du permis, qui correspond à celle des dates ci-après qui est antérieure aux autres :
-  - (i) la date précisée par le ministre, qui ne peut être postérieure au cent quatre-vingtième jour suivant sa date de prise d’effet,
-  - (ii) la date d’expiration de la licence du distributeur autorisé;
+[Abrogé, DORS/2025-242, art. 237]
 
-- e) toute condition que le ministre estime nécessaire, sur le fondement de motifs raisonnables, pour atteindre l’une des fins suivantes :
-  - (i) le respect d’une obligation internationale,
-  - (ii) la réduction d’un risque d’atteinte à la sécurité ou à la santé publiques, notamment le risque de détournement d’une drogue contrôlée vers un marché ou un usage illicites.
+### G.02.068
 
-<details>
-<summary>Historical Note</summary>
+[Abrogé, DORS/2025-242, art. 237]
 
-- DORS/2019-171, art. 1
+### G.02.069
 
-</details>
+[Abrogé, DORS/2025-242, art. 237]
 
-### G.02.032 Validité
+### G.02.070
 
-Le permis d’importation est valide jusqu’à celle des dates ci-après qui est antérieure aux autres :
+[Abrogé, DORS/2025-242, art. 237]
 
-- a) la date d’expiration qui y est indiquée;
+### G.02.071
 
-- b) la date de sa suspension ou de sa révocation au titre des articles G.02.037 ou G.02.038;
+[Abrogé, DORS/2025-242, art. 237]
 
-- c) la date de suspension ou de révocation, au titre des articles G.02.027 ou G.02.028, de la licence du distributeur autorisé;
+### G.02.072
 
-- d) la date de suspension ou de révocation du permis d’exportation délivré par l’autorité compétente du pays d’exportation à l’égard de la drogue contrôlée à importer.
+[Abrogé, DORS/2025-242, art. 237]
 
-<details>
-<summary>Historical Note</summary>
+### G.02.073
 
-- DORS/2019-171, art. 1
+[Abrogé, DORS/2025-242, art. 237]
 
-</details>
+### G.02.074
 
-### G.02.033 Retour du permis
+[Abrogé, DORS/2025-242, art. 237]
 
-Le distributeur autorisé dont le permis d’importation expire retourne l’original de celui-ci au ministre dans les quinze jours suivant la date d’expiration.
+### G.02.075
 
-<details>
-<summary>Historical Note</summary>
+[Abrogé, DORS/2025-242, art. 237]
 
-- DORS/2019-171, art. 1
+### G.02.076
 
-</details>
+[Abrogé, DORS/2025-242, art. 237]
 
-### G.02.034 Refus
+### G.02.077
 
-(1) Le ministre refuse de délivrer un permis d’importation dans les cas suivants :
+[Abrogé, DORS/2025-242, art. 237]
 
-- a) la licence du distributeur autorisé ne l’autorise pas à importer la drogue contrôlée visée ou elle expirera avant la date d’importation;
+### G.02.078
 
-- b) le ministre a des motifs raisonnables de croire que l’importation entraînerait la violation d’une obligation internationale;
+[Abrogé, DORS/2025-242, art. 237]
 
-- c) le distributeur autorisé n’a pas mis en place à l’installation les mesures de sécurité prévues dans la Directive en matière de sécurité à l’égard de l’importation;
+### G.02.079
 
-- d) soit le distributeur autorisé ne s’est pas conformé aux exigences prévues au paragraphe G.02.030(3), soit il s’y est conformé, mais les renseignements ou documents fournis sont insuffisants pour terminer l’examen de la demande de permis;
+[Abrogé, DORS/2025-242, art. 237]
 
-- e) le ministre a des motifs raisonnables de croire que le distributeur autorisé a fourni, dans sa demande de permis ou à l’appui de celle-ci, des renseignements faux ou trompeurs ou des documents faux ou falsifiés;
+### G.03.001
 
-- f) le distributeur autorisé a été avisé que la demande de renouvellement de sa licence de distributeur autorisé ou la demande de modification de celle-ci sera refusée;
+[Abrogé, DORS/2025-242, art. 237]
 
-- g) le ministre a des motifs raisonnables de croire que l’importation contreviendrait aux règles de droit du pays d’exportation, de tout pays de transit ou de tout pays de transbordement;
+### G.03.002
 
-- h) le ministre a des motifs raisonnables de croire que la délivrance du permis risquerait vraisemblablement de porter atteinte à la sécurité ou à la santé publiques, notamment en raison du risque de détournement d’une drogue contrôlée vers un marché ou un usage illicites.
+[Abrogé, DORS/2025-242, art. 237]
 
-**Préavis**
+### G.03.002.1
 
-(2) Le ministre, avant de refuser de délivrer le permis d’importation, envoie au distributeur autorisé un préavis motivé l’informant qu’il peut présenter ses observations à cet égard.
+[Abrogé, DORS/2025-242, art. 237]
 
-<details>
-<summary>Historical Note</summary>
+### G.03.002.2
 
-- DORS/2019-171, art. 1
+[Abrogé, DORS/2025-242, art. 237]
 
-</details>
+### G.03.003
 
-### G.02.035 Production d’une copie du permis
+[Abrogé, DORS/2025-242, art. 237]
 
-Le titulaire du permis d’importation en produit une copie au bureau de douane lors de l’importation.
+### G.03.004
 
-<details>
-<summary>Historical Note</summary>
+[Abrogé, DORS/2025-242, art. 237]
 
-- DORS/2019-171, art. 1
+### G.03.005
 
-</details>
+[Abrogé, DORS/2025-242, art. 237]
 
-### G.02.036 Déclaration
+### G.03.006
 
-Le titulaire du permis d’importation fournit au ministre, dans les quinze jours suivant la date du dédouanement de la drogue contrôlée visée par le permis conformément à la *Loi sur les douanes*, une déclaration comprenant les renseignements suivants :
+[Abrogé, DORS/2025-242, art. 237]
 
-- a) son nom ainsi que les numéros de sa licence de distributeur autorisé et de son permis d’importation relatifs à la drogue contrôlée;
+### G.03.007
 
-- b) les précisions ci-après concernant la drogue contrôlée :
-  - (i) son nom, tel qu’il figure sur la licence de distributeur autorisé,
-  - (ii) s’agissant d’un sel, son nom,
-  - (iii) sa quantité;
+[Abrogé, DORS/2025-242, art. 237]
 
-- c) si la drogue contrôlée est contenue dans un produit qu’il a importé, les précisions ci-après concernant ce produit :
-  - (i) sa marque nominative,
-  - (ii) l’identification numérique qui lui a été attribuée aux termes de l’article C.01.014.2, s’il y a lieu,
-  - (iii) la concentration de la drogue contrôlée qu’il contient dans chacune de ses unités, le nombre d’unités par emballage et le nombre d’emballages;
+### G.03.008
 
-- d) le nom du bureau de douane où a eu lieu le dédouanement et la date de celui-ci.
+[Abrogé, DORS/2025-242, art. 237]
 
-<details>
-<summary>Historical Note</summary>
+### G.03.009
 
-- DORS/2019-171, art. 1
+[Abrogé, DORS/2025-242, art. 237]
 
-</details>
+### G.03.010
 
-### G.02.037 Suspension
+[Abrogé, DORS/2025-242, art. 237]
 
-(1) Le ministre suspend sans préavis le permis d’importation dans les cas suivants :
+### G.03.011
 
-- a) la licence du distributeur autorisé est suspendue;
+[Abrogé, DORS/2025-242, art. 237]
 
-- b) il a des motifs raisonnables de le croire nécessaire pour protéger la sécurité ou la santé publiques, notamment pour prévenir le détournement d’une drogue contrôlée vers un marché ou un usage illicites;
+### G.03.012
 
-- c) l’importation contreviendrait aux règles de droit du pays d’exportation, de tout pays de transit ou de tout pays de transbordement.
+[Abrogé, DORS/2025-242, art. 237]
 
-**Avis**
+### G.03.013
 
-(2) La suspension prend effet dès que le ministre envoie au distributeur autorisé un avis de suspension qui contient les précisions suivantes :
+[Abrogé, DORS/2025-242, art. 237]
 
-- a) les motifs de la suspension;
+### G.03.014
 
-- b) le fait que le distributeur autorisé a la possibilité de présenter ses observations à cet égard;
+[Abrogé, DORS/2025-242, art. 237]
 
-- c) les mesures correctives à prendre et le délai accordé à cette fin, s’il y a lieu.
+### G.03.015
 
-**Rétablissement du permis**
+[Abrogé, DORS/2025-242, art. 237]
 
-(3) Le ministre rétablit le permis d’importation s’il a des motifs raisonnables de croire que la suspension n’est plus nécessaire.
+### G.03.016
 
-<details>
-<summary>Historical Note</summary>
+[Abrogé, DORS/2025-242, art. 237]
 
-- DORS/2019-171, art. 1
+### G.03.017
 
-</details>
+[Abrogé, DORS/2025-242, art. 237]
 
-### G.02.038 Révocation
+### G.03.017.1
 
-(1) Le ministre, sous réserve du paragraphe (2), révoque le permis d’importation dans les cas suivants :
+[Abrogé, DORS/2025-242, art. 237]
 
-- a) le distributeur autorisé lui en fait la demande ou l’informe de la perte, du vol ou de toute utilisation non autorisée du permis, que celle-ci soit réelle ou potentielle;
+### G.03.017.2
 
-- b) le distributeur autorisé ne prend pas les mesures correctives précisées par le ministre en vertu de l’alinéa G.02.037(2)c) dans le délai imparti;
+[Abrogé, DORS/2025-242, art. 237]
 
-- c) le distributeur autorisé a contrevenu à une condition de son permis;
+### G.03.017.3
 
-- d) le ministre a des motifs raisonnables de croire que le distributeur autorisé a fourni, dans sa demande de permis ou à l’appui de celle-ci, des renseignements faux ou trompeurs ou des documents faux ou falsifiés;
-
-- e) le ministre a des motifs raisonnables de croire, sur le fondement de renseignements reçus d’une autorité compétente ou de l’Organisation des Nations Unies, que le distributeur autorisé a participé au détournement d’une drogue contrôlée vers un marché ou un usage illicites;
-
-- f) la licence du distributeur autorisé a été révoquée.
-
-**Exceptions**
-
-(2) Le ministre ne peut, dans les cas visés aux alinéas (1)d) ou G.02.028(1)e) ou g), révoquer le permis d’importation si le distributeur autorisé remplit les conditions ci-après, sauf s’il a des motifs raisonnables de croire que la révocation est nécessaire pour protéger la sécurité ou la santé publiques, notamment pour prévenir le détournement d’une drogue contrôlée vers un marché ou un usage illicites :
-
-- a) le distributeur autorisé n’a pas d’antécédents de contravention à la Loi, à la *Loi sur le cannabis* ou à leurs règlements;
-
-- b) il a soit pris les mesures correctives nécessaires pour veiller à respecter la Loi, la *Loi sur le cannabis* et leurs règlements, soit signé un engagement à cet effet.
-
-**Préavis**
-
-(3) Le ministre, avant de révoquer le permis d’importation, envoie au distributeur autorisé un préavis motivé l’informant qu’il peut présenter ses observations à cet égard.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 1
-
-</details>
-
-### G.02.039 Retour du permis
-
-Le distributeur autorisé retourne au ministre l’original du permis d’importation dans les quinze jours suivant la date de prise d’effet de la révocation.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 1
-
-</details>
-
-#### Permis d’exportation
-
-### G.02.040 Demande
-
-(1) Le distributeur autorisé présente au ministre, pour chaque exportation prévue de drogues contrôlées, une demande de permis d’exportation qui contient les renseignements et documents suivants :
-
-- a) ses nom, adresse municipale et numéro de licence de distributeur autorisé;
-
-- b) les précisions ci-après concernant la drogue contrôlée qu’il prévoit d’exporter :
-  - (i) son nom, tel qu’il figure sur la licence de distributeur autorisé,
-  - (ii) s’agissant d’un sel, son nom,
-  - (iii) sa quantité,
-  - (iv) s’agissant d’une matière première, son degré de pureté et son contenu anhydre;
-
-- c) si la drogue contrôlée est contenue dans un produit qu’il prévoit d’exporter, les précisions ci-après concernant ce produit :
-  - (i) sa marque nominative,
-  - (ii) l’identification numérique qui lui a été attribuée aux termes de l’article C.01.014.2, s’il y a lieu,
-  - (iii) la concentration de la drogue contrôlée qu’il contient dans chacune de ses unités, le nombre d’unités par emballage et le nombre d’emballages;
-
-- d) les nom et adresse municipale, dans le pays de destination finale, de l’importateur;
-
-- e) le nom du bureau de douane où est prévue l’exportation;
-
-- f) les modes de transport prévus et chaque pays de transit ou de transbordement prévu;
-
-- g) une copie du permis d’importation délivré par l’autorité compétente du pays de destination finale précisant le nom de l’importateur et l’adresse municipale de son installation située dans ce pays.
-
-**Signature et attestation**
-
-(2) La demande satisfait aux exigences suivantes :
-
-- a) elle est signée et datée par le responsable qualifié ou un responsable qualifié suppléant;
-
-- b) elle comprend une attestation de celui-ci portant sur les faits suivants :
-  - (i) à sa connaissance, l’exportation prévue ne contrevient à aucune règle de droit du pays de destination finale, de tout pays de transit ou de tout pays de transbordement,
-  - (ii) à sa connaissance, tous les renseignements et documents fournis à l’appui de la demande sont exacts et complets.
-
-**Renseignements et documents complémentaires**
-
-(3) Le distributeur autorisé fournit au ministre, au plus tard à la date précisée dans la demande écrite de celui-ci à cet effet, tout renseignement ou document que le ministre juge nécessaire pour compléter l’examen de la demande de permis d’exportation.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 1
-
-</details>
-
-### G.02.041 Délivrance
-
-Le ministre, au terme de l’examen de la demande de permis d’exportation et sous réserve de l’article G.02.044, délivre au distributeur autorisé un permis d’exportation qui contient les renseignements suivants :
-
-- a) le numéro du permis;
-
-- b) les renseignements visés aux alinéas G.02.040(1)a) à f);
-
-- c) la date de prise d’effet du permis;
-
-- d) la date d’expiration du permis, qui correspond à celle des dates ci-après qui est antérieure aux autres :
-  - (i) la date précisée par le ministre, qui ne peut être postérieure au cent quatre-vingtième jour suivant sa date de prise d’effet,
-  - (ii) la date d’expiration de la licence du distributeur autorisé,
-  - (iii) la date d’expiration du permis d’importation délivré par l’autorité compétente du pays de destination finale;
-
-- e) toute condition que le ministre estime nécessaire, sur le fondement de motifs raisonnables, pour atteindre l’une des fins suivantes :
-  - (i) le respect d’une obligation internationale,
-  - (ii) la réduction d’un risque d’atteinte à la sécurité ou à la santé publiques, notamment le risque de détournement d’une drogue contrôlée vers un marché ou un usage illicites.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 1
-
-</details>
-
-### G.02.042 Validité
-
-Le permis d’exportation est valide jusqu’à celle des dates ci-après qui est antérieure aux autres :
-
-- a) la date d’expiration qui y est indiquée;
-
-- b) la date de sa suspension ou de sa révocation au titre des articles G.02.047 ou G.02.048;
-
-- c) la date de suspension ou de révocation, au titre des articles G.02.027 ou G.02.028, de la licence du distributeur autorisé;
-
-- d) la date d’expiration, de suspension ou de révocation du permis d’importation délivré par l’autorité compétente du pays de destination finale à l’égard de la drogue contrôlée à exporter.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 1
-
-</details>
-
-### G.02.043 Retour du permis
-
-Le distributeur autorisé dont le permis d’exportation expire retourne l’original de celui-ci au ministre dans les quinze jours suivant la date d’expiration.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 1
-
-</details>
-
-### G.02.044 Refus
-
-(1) Le ministre refuse de délivrer un permis d’exportation dans les cas suivants :
-
-- a) la licence du distributeur autorisé ne l’autorise pas à exporter la drogue contrôlée visée ou elle expirera avant la date d’exportation;
-
-- b) le ministre a des motifs raisonnables de croire que l’exportation entraînerait la violation d’une obligation internationale;
-
-- c) soit le distributeur autorisé ne s’est pas conformé aux exigences prévues au paragraphe G.02.040(3), soit il s’y est conformé, mais les renseignements ou documents fournis sont insuffisants pour terminer l’examen de la demande de permis;
-
-- d) le ministre a des motifs raisonnables de croire que le distributeur autorisé a fourni, dans sa demande de permis ou à l’appui de celle-ci, des renseignements faux ou trompeurs ou des documents faux ou falsifiés;
-
-- e) le distributeur autorisé a été avisé que la demande de renouvellement de sa licence de distributeur autorisé ou la demande de modification de celle-ci sera refusée;
-
-- f) le ministre a des motifs raisonnables de croire que l’exportation ne serait pas conforme au permis d’importation délivré par l’autorité compétente du pays de destination finale;
-
-- g) le ministre a des motifs raisonnables de croire que l’exportation contreviendrait aux règles de droit du pays de destination finale, de tout pays de transit ou de tout pays de transbordement;
-
-- h) le ministre a des motifs raisonnables de croire que la délivrance du permis risquerait vraisemblablement de porter atteinte à la sécurité ou à la santé publiques, notamment en raison du risque de détournement d’une drogue contrôlée vers un marché ou un usage illicites.
-
-**Préavis**
-
-(2) Le ministre, avant de refuser de délivrer le permis d’exportation, envoie au distributeur autorisé un préavis motivé l’informant qu’il peut présenter ses observations à cet égard.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 1
-
-</details>
-
-### G.02.045 Production d’une copie du permis
-
-Le titulaire du permis d’exportation en produit une copie au bureau de douane lors de l’exportation.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 1
-
-</details>
-
-### G.02.046 Déclaration
-
-Le titulaire du permis d’exportation fournit au ministre, dans les quinze jours suivant la date d’exportation de la drogue contrôlée visée par le permis, une déclaration comprenant les renseignements suivants :
-
-- a) son nom ainsi que les numéros de sa licence de distributeur autorisé et du permis d’exportation relatifs à la drogue contrôlée;
-
-- b) les précisions ci-après concernant la drogue contrôlée :
-  - (i) son nom, tel qu’il figure sur la licence de distributeur autorisé,
-  - (ii) s’agissant d’un sel, son nom,
-  - (iii) sa quantité;
-
-- c) si la drogue contrôlée est contenue dans un produit qu’il a exporté, les précisions ci-après concernant ce produit :
-  - (i) sa marque nominative,
-  - (ii) l’identification numérique qui lui a été attribuée aux termes de l’article C.01.014.2, s’il y a lieu,
-  - (iii) la concentration de la drogue contrôlée qu’il contient dans chacune de ses unités, le nombre d’unités par emballage et le nombre d’emballages;
-
-- d) le nom du bureau de douane où a eu lieu l’exportation et la date de celle-ci.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 1
-
-</details>
-
-### G.02.047 Suspension
-
-(1) Le ministre suspend sans préavis le permis d’exportation dans les cas suivants :
-
-- a) la licence du distributeur autorisé est suspendue;
-
-- b) il a des motifs raisonnables de le croire nécessaire pour protéger la sécurité ou la santé publiques, notamment pour prévenir le détournement d’une drogue contrôlée vers un marché ou un usage illicites;
-
-- c) l’exportation contreviendrait aux règles de droit du pays de destination finale, de tout pays de transit ou de tout pays de transbordement.
-
-**Avis**
-
-(2) La suspension prend effet dès que le ministre envoie au distributeur autorisé un avis de suspension qui contient les précisions suivantes :
-
-- a) les motifs de la suspension;
-
-- b) le fait que le distributeur autorisé a la possibilité de présenter ses observations à cet égard;
-
-- c) les mesures correctives à prendre et le délai accordé à cette fin, s’il y a lieu.
-
-**Rétablissement du permis**
-
-(3) Le ministre rétablit le permis d’exportation s’il a des motifs raisonnables de croire que la suspension n’est plus nécessaire.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 1
-
-</details>
-
-### G.02.048 Révocation
-
-(1) Le ministre, sous réserve du paragraphe (2), révoque le permis d’exportation dans les cas suivants :
-
-- a) le distributeur autorisé lui en fait la demande ou l’informe de la perte, du vol ou de toute utilisation non autorisée du permis, que celle-ci soit réelle ou potentielle;
-
-- b) le distributeur autorisé ne prend pas les mesures correctives précisées par le ministre en vertu de l’alinéa G.02.047(2)c) dans le délai imparti;
-
-- c) le distributeur autorisé a contrevenu à une condition de son permis;
-
-- d) le ministre a des motifs raisonnables de croire que le distributeur autorisé a fourni, dans sa demande de permis ou à l’appui de celle-ci, des renseignements faux ou trompeurs ou des documents faux ou falsifiés;
-
-- e) le ministre a des motifs raisonnables de croire, sur le fondement de renseignements reçus d’une autorité compétente ou de l’Organisation des Nations Unies, que le distributeur autorisé a participé au détournement d’une drogue contrôlée vers un marché ou un usage illicites;
-
-- f) la licence du distributeur autorisé a été révoquée.
-
-**Exceptions**
-
-(2) Le ministre ne peut, dans les cas visés aux alinéas (1)d) ou G.02.028(1)e) ou g), révoquer le permis d’exportation si le distributeur autorisé remplit les conditions ci-après, sauf s’il a des motifs raisonnables de croire que la révocation est nécessaire pour protéger la sécurité ou la santé publiques, notamment pour prévenir le détournement d’une drogue contrôlée vers un marché ou un usage illicites :
-
-- a) le distributeur autorisé n’a pas d’antécédents de contravention à la Loi, à la *Loi sur le cannabis* ou à leurs règlements;
-
-- b) il a soit pris les mesures correctives nécessaires pour veiller à respecter la Loi, la *Loi sur le cannabis* et leurs règlements, soit signé un engagement à cet effet.
-
-**Préavis**
-
-(3) Le ministre, avant de révoquer le permis d’exportation, envoie au distributeur autorisé un préavis motivé l’informant qu’il peut présenter ses observations à cet égard.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 1
-
-</details>
-
-### G.02.049 Retour du permis
-
-Le distributeur autorisé retourne au ministre l’original du permis d’exportation dans les quinze jours suivant la date de prise d’effet de la révocation.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 1
-
-</details>
-
-#### Identification
-
-### G.02.050 Nom
-
-Le distributeur autorisé veille à ce que son nom, tel qu’il apparaît sur sa licence, figure sur tout ce qu’il utilise pour s’identifier lors de ses opérations à l’égard des drogues contrôlées, notamment les étiquettes, les bons de commande, les documents d’expédition, les factures et les publicités.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 1
-
-</details>
-
-#### Vente de drogues contrôlées
-
-### G.02.051 Vente à un autre distributeur autorisé
-
-Le distributeur autorisé peut vendre ou fournir une drogue contrôlée à un autre distributeur autorisé.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 1
-
-</details>
-
-### G.02.052 Vente à un pharmacien
-
-(1) Le distributeur autorisé peut, sous réserve du paragraphe (2), vendre ou fournir une drogue contrôlée à un pharmacien.
-
-**Exception — pharmacien nommé dans un avis**
-
-(2) Le distributeur autorisé ne peut vendre ou fournir à un pharmacien nommé dans un avis donné conformément à l’article G.03.017.2 les drogues contrôlées visées par l’avis, sauf s’il reçoit l’avis de rétractation visé à l’article G.03.017.3.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 1
-
-</details>
-
-### G.02.053 Vente à un praticien
-
-(1) Le distributeur autorisé peut, sous réserve du paragraphe (2), vendre ou fournir une drogue contrôlée à un praticien.
-
-**Exceptions — praticien nommé dans un avis**
-
-(2) Le distributeur autorisé ne peut vendre ou fournir à un praticien nommé dans un avis donné conformément à l’article G.04.004.2 les drogues contrôlées visées par l’avis, sauf s’il reçoit l’avis de rétractation visé à l’article G.04.004.3.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 1
-
-</details>
-
-### G.02.054 Fourniture à un employé d’un hôpital
-
-Le distributeur autorisé peut fournir une drogue contrôlée à l’employé d’un hôpital.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 1
-
-</details>
-
-### G.02.055 Vente à une personne exemptée
-
-Le distributeur autorisé peut vendre ou fournir une drogue contrôlée à une personne qui bénéficie d’une exemption relative à la possession de cette drogue et accordée en vertu de l’article 56 de la Loi.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 1
-
-</details>
-
-### G.02.056 Vente au ministre
-
-Le distributeur autorisé peut vendre ou fournir une drogue contrôlée au ministre.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 1
-
-</details>
-
-### G.02.057 Commande écrite
-
-Le distributeur autorisé peut vendre ou fournir une drogue contrôlée en vertu des articles G.02.051 à G.02.055 si les conditions ci-après sont remplies :
-
-- a) il reçoit une commande écrite qui précise le nom et la quantité de la drogue contrôlée commandée et qui est signée et datée conformément à ce qui suit :
-  - (i) si la drogue contrôlée doit être fournie à un employé d’un hôpital ou à un praticien exerçant dans un hôpital, par le pharmacien responsable de la pharmacie de l’hôpital ou par un praticien autorisé à signer la commande par le responsable de l’hôpital,
-  - (ii) dans tout autre cas, par la personne à qui est vendue ou fournie la drogue contrôlée;
-
-- b) il vérifie la signature s’il ne la reconnaît pas.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 1
-
-</details>
-
-### G.02.058 Commande verbale
-
-(1) Le distributeur autorisé peut vendre ou fournir une drogue contrôlée mentionnée aux parties II ou III de l’annexe de la présente partie si les conditions ci-après sont remplies :
-
-- a) il reçoit une commande verbale qui précise le nom et la quantité de la drogue contrôlée commandée;
-
-- b) si la drogue contrôlée doit être fournie à un employé d’un hôpital ou à un praticien exerçant dans un hôpital, la commande a été faite par le pharmacien responsable de la pharmacie de l’hôpital ou par un praticien autorisé à faire la commande par le responsable de l’hôpital.
-
-**Reçu**
-
-(2) Le distributeur autorisé qui reçoit une commande verbale d’un pharmacien ou d’un praticien doit obtenir, dans les cinq jours ouvrables suivant l’exécution de la commande, un reçu qu’il conserve et qui satisfait aux exigences suivantes :
-
-- a) il est signé par le pharmacien ou le praticien qui a reçu la drogue contrôlée;
-
-- b) il précise la date de la réception de la drogue contrôlée par celui-ci;
-
-- c) il précise le nom ainsi que la quantité de la drogue contrôlée.
-
-**Interdiction de vente ultérieure sans reçu**
-
-(3) Le distributeur autorisé qui n’obtient pas le reçu dans les cinq jours ouvrables ne peut, à la réception d’une autre commande verbale du pharmacien ou du praticien, lui vendre ou fournir une autre drogue contrôlée jusqu’à ce qu’il obtienne ce reçu.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 1
-
-</details>
-
-### G.02.059 Ventes multiples prévues
-
-(1) Le distributeur autorisé peut vendre ou fournir une drogue contrôlée plus d’une fois à l’égard de la même commande si la commande précise les renseignements suivants :
-
-- a) le nombre de ventes ou de fournitures, celui-ci ne dépassant pas quatre;
-
-- b) la quantité précise pour chaque vente ou fourniture;
-
-- c) les intervalles entre chacune d’elles.
-
-**Ventes multiples — quantité disponible insuffisante**
-
-(2) Le distributeur autorisé qui, lorsqu’il reçoit la commande, ne dispose pas temporairement de toute la quantité de la drogue contrôlée demandée peut vendre ou fournir la quantité de la drogue dont il dispose alors et livrer le reste par la suite.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 1
-
-</details>
-
-#### Emballage et transport
-
-### G.02.060 Emballage — vente et fourniture
-
-(1) Le distributeur autorisé qui vend ou fournit une drogue contrôlée l’emballe solidement dans un contenant immédiat qui est scellé de telle manière qu’il est impossible de l’ouvrir sans briser le sceau.
-
-**Emballage — transport et exportation**
-
-(2) Le distributeur autorisé qui transporte ou exporte une drogue contrôlée veille à ce que son emballage soit scellé de telle manière qu’il est impossible de l’ouvrir sans briser le sceau.
-
-**Exception**
-
-(3) Le paragraphe (1) ne s’applique pas au nécessaire d’essai qui contient une drogue contrôlée et auquel un numéro d’enregistrement a été attribué.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 1
-
-</details>
-
-### G.02.061 Transport
-
-(1) Le distributeur autorisé qui prend livraison d’une drogue contrôlée qu’il a importée ou qui fait la livraison d’une drogue contrôlée satisfait aux exigences suivantes :
-
-- a) il prend les mesures nécessaires pour veiller à la sécurité de la drogue contrôlée durant son transport;
-
-- b) il utilise un moyen de transport qui permet, sous réserve du paragraphe (2), de consigner fidèlement toute manutention de la drogue contrôlée ainsi que la signature de toute personne ayant effectué cette manutention pendant la durée du transport, jusqu’à sa livraison au destinataire;
-
-- c) s’agissant d’une drogue contrôlée importée, il la transporte, après son dédouanement en vertu de la *Loi sur les douanes*, directement à l’installation précisée dans sa licence;
-
-- d) s’agissant d’une drogue contrôlée qui doit être exportée, il la transporte directement de l’installation précisée dans sa licence au bureau de douane d’où la drogue sera exportée.
-
-**Exception**
-
-(2) Le distributeur autorisé peut faire transporter une préparation par un voiturier public.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 1
-
-</details>
-
-#### Pertes, vols et transactions douteuses
-
-### G.02.062 Mesures de protection
-
-Le distributeur autorisé prend toute mesure nécessaire pour veiller à la sécurité des drogues contrôlées, des licences et des permis qui sont en sa possession.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 1
-
-</details>
-
-### G.02.063 Pertes et vols — licences et permis
-
-Le distributeur autorisé qui prend connaissance de la perte ou du vol de sa licence ou de son permis fournit un rapport écrit au ministre dans les soixante-douze heures suivantes.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 1
-
-</details>
-
-### G.02.064 Pertes inexplicables et vols — drogues contrôlées
-
-Le distributeur autorisé qui prend connaissance d’une perte de drogues contrôlées ne pouvant pas s’expliquer dans le cadre des pratiques d’opération normalement acceptées ou d’un vol de drogues contrôlées se conforme aux exigences suivantes :
-
-- a) il fournit un rapport écrit à un membre d’un corps policier dans les vingt-quatre heures suivantes;
-
-- b) il fournit un rapport écrit au ministre dans les soixante-douze heures suivantes et lui confirme que le rapport prévu à l’alinéa a) a été fourni.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 1
-
-</details>
-
-### G.02.065 Transactions douteuses
-
-(1) Le distributeur autorisé qui prend connaissance d’une transaction effectuée au cours de ses opérations à l’égard de laquelle il a des motifs raisonnables de soupçonner qu’elle pourrait être liée au détournement d’une drogue contrôlée vers un marché ou un usage illicites fournit au ministre, au plus tard soixante-douze heures après en avoir pris connaissance, un rapport écrit contenant les renseignements suivants :
-
-- a) ses nom, adresse municipale et numéro de téléphone ainsi que, si le distributeur autorisé est une personne morale, le poste de l’individu ayant fait le rapport;
-
-- b) les nom et adresse municipale de l’autre partie à la transaction;
-
-- c) les détails de la transaction, notamment ses date et heure, son type, le nom de la drogue contrôlée, la quantité en cause et, s’agissant d’un produit ou d’un composé, la quantité de toute drogue contrôlée qu’il contient;
-
-- d) exception faite d’un nécessaire d’essai, l’identification numérique qui a été attribuée au produit contenant la drogue contrôlée aux termes de l’article C.01.014.2, s’il y a lieu;
-
-- e) une description détaillée des motifs de ses soupçons.
-
-**Bonne foi**
-
-(2) Le distributeur autorisé ne peut faire l’objet d’une poursuite civile pour avoir fourni ce rapport de bonne foi.
-
-**Non-divulgation**
-
-(3) Le distributeur autorisé ne peut, dans l’intention de nuire à une enquête criminelle en cours ou à venir, révéler qu’il a fourni le rapport ou en dévoiler les détails.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 1
-
-</details>
-
-### G.02.066 Protection partielle contre l’auto-incrimination
-
-Ni le rapport fourni en application de l’un des articles G.02.063 à G.02.065 ni aucune preuve qui en provient ne peuvent être utilisés ou admis pour incriminer le distributeur autorisé dans le cadre de poursuites criminelles intentées contre lui, sauf s’il s’agit de poursuites intentées en vertu des articles 132, 136 ou 137 du *Code criminel*.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 1
-
-</details>
-
-#### Destruction de drogues contrôlées
-
-### G.02.067 Destruction à l’installation
-
-Le distributeur autorisé qui prévoit de détruire une drogue contrôlée à l’installation précisée dans sa licence veille à ce que les conditions ci-après soient remplies :
-
-- a) il obtient au préalable l’approbation du ministre;
-
-- b) la destruction est effectuée en présence de deux personnes parmi les suivantes, dont au moins une est visée au sous-alinéa (i) :
-  - (i) le responsable principal, le responsable qualifié ou tout responsable qualifié suppléant,
-  - (ii) une personne qui travaille pour le distributeur autorisé ou qui lui fournit des services et qui occupe un poste de niveau supérieur;
-
-- c) la destruction est effectuée selon une méthode conforme à la législation fédérale, provinciale et municipale sur la protection de l’environnement applicable au lieu de destruction;
-
-- d) dès la destruction terminée, la personne qui l’a effectuée et les deux personnes visées à l’alinéa b) qui étaient présentes font une déclaration commune signée et datée qui atteste que la drogue contrôlée a été complètement détruite, chaque signataire ajoutant à la déclaration son nom en lettres moulées.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 1
-
-</details>
-
-### G.02.068 Destruction ailleurs qu’à l’installation
-
-Le distributeur autorisé qui prévoit de détruire une drogue contrôlée ailleurs qu’à l’installation précisée dans sa licence veille à ce que les conditions ci-après soient remplies :
-
-- a) il obtient au préalable l’approbation du ministre;
-
-- b) il prend les mesures nécessaires pour veiller à la sécurité de la drogue contrôlée durant son transport afin de prévenir le détournement de celle-ci vers un marché ou un usage illicites;
-
-- c) la destruction est effectuée par une personne travaillant pour une entreprise spécialisée dans la destruction de marchandises dangereuses et en présence d’une autre personne travaillant pour cette entreprise;
-
-- d) la destruction est effectuée selon une méthode conforme à la législation fédérale, provinciale et municipale sur la protection de l’environnement applicable au lieu de destruction;
-
-- e) dès la destruction terminée, la personne qui l’a effectuée fournit au distributeur autorisé une déclaration datée qui atteste que la drogue contrôlée a été complètement détruite et qui contient les renseignements suivants :
-  - (i) l’adresse municipale du lieu où la destruction a été effectuée,
-  - (ii) le nom et la quantité de la drogue contrôlée et, le cas échéant, la marque nominative et la quantité du produit qui en contenait ou le nom et la quantité du composé qui en contenait,
-  - (iii) la méthode de destruction,
-  - (iv) la date de la destruction,
-  - (v) les nom en lettres moulées et signature de cette personne ainsi que de l’autre personne présente lors de la destruction.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 1
-
-</details>
-
-### G.02.069 Demande d’approbation préalable
-
-(1) Le distributeur autorisé présente au ministre une demande qui contient les renseignements ci-après afin d’obtenir une approbation préalable à la destruction d’une drogue contrôlée :
-
-- a) ses nom, adresse municipale et numéro de licence de distributeur autorisé;
-
-- b) la date prévue de la destruction;
-
-- c) l’adresse municipale du lieu où la destruction sera effectuée;
-
-- d) une brève description de la méthode de destruction;
-
-- e) si la destruction doit être effectuée à l’installation précisée dans sa licence, le nom des personnes proposées pour l’application de l’alinéa G.02.067b) et des renseignements établissant que celles-ci remplissent les conditions visées à cet alinéa;
-
-- f) le nom de la drogue contrôlée et, le cas échéant, la marque nominative du produit qui en contient ou le nom du composé qui en contient;
-
-- g) la forme et la quantité soit de la drogue contrôlée, soit du produit ou du composé qui en contient et, le cas échéant, la concentration de la drogue contenue dans chaque unité, le nombre d’unités par emballage et le nombre d’emballages.
-
-**Signature et attestation**
-
-(2) La demande satisfait aux exigences suivantes :
-
-- a) elle est signée et datée par le responsable qualifié ou tout responsable qualifié suppléant;
-
-- b) elle comprend une attestation de celui-ci portant sur les faits suivants :
-  - (i) la méthode de destruction prévue est conforme à la législation fédérale, provinciale et municipale sur la protection de l’environnement applicable au lieu de destruction,
-  - (ii) à sa connaissance, tous les renseignements et documents fournis à l’appui de la demande sont exacts et complets.
-
-**Renseignements et documents complémentaires**
-
-(3) Le distributeur autorisé fournit au ministre, au plus tard à la date précisée dans la demande écrite de celui-ci à cet effet, tout renseignement ou document que le ministre juge nécessaire pour compléter l’examen de la demande d’approbation.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 1
-
-</details>
-
-### G.02.070 Approbation
-
-Le ministre, au terme de l’examen de la demande d’approbation, approuve la destruction de la drogue contrôlée, sauf dans les cas suivants :
-
-- a) si la destruction doit être effectuée à l’installation précisée dans la licence du distributeur autorisé, les personnes proposées pour l’application de l’alinéa G.02.067b) ne remplissent pas les conditions visées à cet alinéa;
-
-- b) le ministre a des motifs raisonnables de croire que la drogue contrôlée ne serait pas détruite;
-
-- c) le ministre a des motifs raisonnables de croire que le distributeur autorisé a fourni, dans sa demande d’approbation ou à l’appui de celle-ci, des renseignements faux ou trompeurs ou des documents faux ou falsifiés;
-
-- d) la drogue contrôlée est, en tout ou en partie, nécessaire dans le cadre d’une enquête criminelle, administrative ou préliminaire, d’un procès ou d’une autre procédure engagée sous le régime d’une loi ou de ses règlements;
-
-- e) le ministre a des motifs raisonnables de croire que l’approbation risquerait vraisemblablement de porter atteinte à la sécurité ou à la santé publiques, notamment en raison du risque de détournement de la drogue contrôlée vers un marché ou un usage illicites.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 1
-
-</details>
-
-#### Documents
-
-### G.02.071 Méthode de consignation
-
-Le distributeur autorisé qui consigne des renseignements en application de la présente partie le fait selon une méthode qui en permet la vérification à tout moment.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 1
-
-</details>
-
-### G.02.072 Renseignements généraux
-
-Le distributeur autorisé consigne les renseignements suivants :
-
-- a) le nom, la forme et la quantité de toute drogue contrôlée qu’il commande, le nom de la personne qui fait la commande pour son compte et la date de la commande;
-
-- b) le nom, la forme et la quantité de toute drogue contrôlée qu’il reçoit ainsi que les nom et adresse municipale de la personne qui la lui a vendue ou fournie et la date de réception;
-
-- c) s’agissant d’une drogue contrôlée qu’il vend ou fournit, les précisions ci-après la concernant :
-  - (i) la marque nominative du produit ou le nom du composé contenant la drogue contrôlée et le nom de celle-ci,
-  - (ii) l’identification numérique qui a été attribuée au produit aux termes de l’article C.01.014.2, s’il y a lieu,
-  - (iii) la forme et la quantité de la drogue contrôlée et, le cas échéant, la concentration de la drogue contenue dans chaque unité, le nombre d’unités par emballage et le nombre d’emballages,
-  - (iv) les nom et adresse municipale de la personne à laquelle il l’a vendue ou fournie,
-  - (v) la date de la vente ou de la fourniture;
-
-- d) le nom, la forme et la quantité de toute drogue contrôlée qu’il fabrique ou assemble ainsi que sa date d’entreposage et, le cas échéant, la concentration de la drogue contenue dans chaque unité, le nombre d’unités par emballage et le nombre d’emballages;
-
-- e) d’une part, le nom et la quantité de toute drogue contrôlée qu’il utilise dans la fabrication ou l’assemblage d’un produit ou d’un composé et, d’autre part, la marque nominative et la quantité de ce produit ou le nom et la quantité de ce composé ainsi que la date d’entreposage;
-
-- f) le nom, la forme et la quantité de toute drogue contrôlée entreposée à la fin de chaque mois;
-
-- g) le nom, la forme et la quantité de toute drogue contrôlée qu’il livre, transporte ou expédie, les nom et adresse municipale du destinataire ainsi que la date de la livraison, du transport ou de l’expédition;
-
-- h) le nom, la forme et la quantité de toute drogue contrôlée qu’il importe, la date de l’importation, les nom et adresse municipale de l’exportateur ainsi que le nom du pays d’exportation et de tout pays de transit ou de transbordement;
-
-- i) le nom, la forme et la quantité de toute drogue contrôlée qu’il exporte, la date de l’exportation, les noms et adresse municipale de l’importateur ainsi que le nom du pays de destination finale et de tout pays de transit ou de transbordement.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 1
-
-</details>
-
-### G.02.073 Commandes verbales
-
-Le distributeur autorisé qui reçoit une commande verbale pour une drogue contrôlée mentionnée aux parties II ou III de l’annexe de la présente partie et qui vend ou fournit cette drogue à un pharmacien, à un praticien ou à un employé d’un hôpital consigne immédiatement les renseignements suivants :
-
-- a) le nom de la personne qui a fait la commande;
-
-- b) la date à laquelle il a reçu la commande;
-
-- c) le nom de la personne qui consigne la commande.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 1
-
-</details>
-
-### G.02.074 Pertes explicables de drogues contrôlées
-
-Le distributeur autorisé qui prend connaissance d’une perte de drogues contrôlées pouvant s’expliquer dans le cadre des pratiques d’opération normalement acceptées consigne les renseignements suivants :
-
-- a) le nom de chaque drogue contrôlée perdue et, le cas échéant, la marque nominative du produit ou le nom du composé qui en contenait;
-
-- b) la forme et la quantité de cette drogue contrôlée et, le cas échéant, la forme du produit ou du composé qui en contenait, la concentration de la drogue contrôlée contenue dans chaque unité, le nombre d’unités par emballage et le nombre d’emballages;
-
-- c) la date à laquelle il a pris connaissance de la perte;
-
-- d) l’explication de la perte.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 1
-
-</details>
-
-### G.02.075 Destruction
-
-Le distributeur autorisé consigne les renseignements ci-après concernant toute drogue contrôlée qu’il a détruite à l’installation précisée dans sa licence :
-
-- a) l’adresse municipale du lieu où la destruction a été effectuée;
-
-- b) le nom, la forme et la quantité de la drogue contrôlée et, le cas échéant, la marque nominative et la quantité du produit qui en contenait ou le nom et la quantité du composé qui en contenait;
-
-- c) la méthode de destruction;
-
-- d) la date de la destruction.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 1
-
-</details>
-
-### G.02.076 Rapport annuel
-
-(1) Le distributeur autorisé fournit au ministre, sous réserve des paragraphes (2) et (3), un rapport annuel contenant les renseignements ci-après dans les trois mois suivant la fin de chaque année civile :
-
-- a) le nom, la forme et la quantité totale de chaque drogue contrôlée qu’il a reçue, produite, vendue, fournie, importée, exportée ou détruite au cours de l’année civile ainsi que le nom et la quantité totale de chaque drogue contrôlée utilisée pour la fabrication ou l’assemblage d’un produit ou d’un composé;
-
-- b) le nom, la forme et la quantité de chaque drogue contrôlée selon l’inventaire physique établi à la fin de l’année civile à l’installation précisée dans la licence;
-
-- c) le nom, la forme et la quantité de chaque drogue contrôlée perdue ou volée lors des opérations effectuées au cours de l’année civile.
-
-**Non-renouvellement ou révocation dans les trois premiers mois**
-
-(2) Le distributeur autorisé dont la licence expire sans être renouvelée ou est révoquée dans les trois premiers mois d’une année civile fournit au ministre les rapports ci-après dans les délais suivants :
-
-- a) dans les trois mois suivant la fin de l’année civile précédente, le rapport annuel pour celle-ci;
-
-- b) dans les trois mois suivant l’expiration ou la révocation, un rapport pour la période de l’année civile courante durant laquelle la licence était valide contenant les renseignements visés au paragraphe (1), la quantité devant être évaluée selon l’inventaire physique établi à la date d’expiration ou de révocation.
-
-**Non-renouvellement ou révocation après le troisième mois**
-
-(3) Le distributeur autorisé dont la licence expire sans être renouvelée ou est révoquée après le troisième mois d’une année civile fournit au ministre, dans les trois mois suivant l’expiration ou la révocation, un rapport pour la période de l’année civile durant lesquels la licence était valide contenant les renseignements visés au paragraphe (1), la quantité devant être évaluée selon l’inventaire physique établi à la date d’expiration ou de révocation.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 1
-
-</details>
-
-### G.02.077 Période de conservation
-
-Le distributeur autorisé et l’ancien titulaire d’une licence de distributeur autorisé conservent tout document comprenant les renseignements consignés en application de la présente partie, notamment chaque déclaration ainsi qu’une copie de chaque rapport, pendant une période de deux ans suivant la date de la dernière consignation et selon une méthode qui permet la vérification du document à tout moment.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 1
-
-</details>
-
-### G.02.078 Lieu
-
-Les documents sont conservés aux lieux suivants :
-
-- a) s’agissant d’un distributeur autorisé, à l’installation précisée dans sa licence;
-
-- b) s’agissant d’un ancien distributeur autorisé, en un lieu au Canada.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 1
-
-</details>
-
-### G.02.079 Caractéristiques des documents
-
-Les documents sont complets ainsi que facilement accessibles et les renseignements qui y figurent sont lisibles et indélébiles.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 1
-
-</details>
-
-### Pharmaciens
-
-#### Consignation de drogues contrôlées reçues
-
-### G.03.001 Renseignements généraux
-
-(1) Sur réception d’une drogue contrôlée provenant d’un distributeur autorisé ou d’un autre pharmacien, le pharmacien consigne le nom et la quantité de la drogue contrôlée reçue, les nom et adresse de celui qui la lui a vendue ou fournie et la date de réception.
-
-**Dossier**
-
-(2) Les renseignements visés au paragraphe (1) doivent être conservés
-
-- a) de manière à en permettre la vérification; et
-
-- b) sous réserve du paragraphe (3), dans un cahier, un registre ou un autre dossier semblable réservé exclusivement aux drogues contrôlées.
-
-**Exception**
-
-(3) Les renseignements visés au paragraphe (1) peuvent, dans le cas d’une drogue contrôlée mentionnée aux parties II ou III de l’annexe de la présente partie, être conservés sous une forme autre que celle précisée à l’alinéa (2)b).
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/78-427, art. 5; DORS/85-550, art. 4; DORS/86-91, art. 2(F); DORS/90-261, art. 3(F); DORS/97-228, art. 12; DORS/2004-238, art. 13; DORS/2010-222, art. 14(A)
-
-</details>
-
-#### Vente de drogues contrôlées
-
-### G.03.002 Interdiction de vente sans ordonnance
-
-Il est interdit à tout pharmacien, sous réserve des autres dispositions de la présente partie, de vendre ou de fournir une drogue contrôlée à qui que ce soit, à moins d’avoir reçu au préalable une ordonnance à cet effet et d’avoir pris à son égard les mesures suivantes :
-
-- a) si l’ordonnance est écrite, s’assurer qu’elle est signée et datée par le praticien dont elle émane et vérifier lui-même toute signature qu’il ne connaît pas;
-
-- b) si l’ordonnance est verbale, prendre les précautions raisonnables pour s’assurer que la personne la prescrivant est bien un praticien.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2004-238, art. 14
-
-</details>
-
-### G.03.002.1 Interdiction — pharmacien ou praticien nommé dans un avis
-
-Sous réserve de l’article G.03.002.2 et nonobstant les articles G.03.002, G.03.003 et G.03.005, il est interdit à un pharmacien de
-
-- a) vendre ou fournir une drogue contrôlée, autre qu’une préparation, à un pharmacien nommé dans un avis communiqué par le ministre selon l’article G.03.017.2;
-
-- b) vendre ou fournir une préparation à un pharmacien nommé dans un avis communiqué par le ministre selon l’article G.03.017.2;
-
-- c) dispenser, vendre ou fournir une drogue contrôlée autre qu’une préparation, soit à un praticien, soit en vertu d’une ordonnance ou d’une commande faite par un praticien nommé dans un avis communiqué par le ministre en application de l’article G.04.004.2;
-
-- d) dispenser, vendre ou fournir une préparation soit à un praticien, soit en vertu d’une ordonnance ou d’une commande faite par un praticien nommé dans un avis communiqué par le ministre en application de l’article G.04.004.2.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2003-135, art. 7 et 8; DORS/2004-238, art. 15
-- DORS/2019-171, art. 4(F)
-
-</details>
-
-### G.03.002.2 Exception — avis de rétractation
-
-L’article G.03.002.1 ne s’applique pas au pharmacien auquel le ministre a donné un avis de rétractation de l’avis :
-
-- a) selon l’article G.03.017.3, à l’égard de tout pharmacien nommé dans un avis donné par le ministre selon l’article G.03.017.2;
-
-- b) selon l’article G.04.004.3, à l’égard de tout praticien nommé dans un avis donné par le ministre selon l’article G.04.004.2.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2003-135, art. 4
-
-</details>
-
-### G.03.003 Vente à un praticien — commande
-
-(1) Le pharmacien peut vendre ou fournir une drogue contrôlée à un praticien pour l’usage de sa pratique professionnelle dans l’une des circonstances suivantes :
-
-- a) sur réception d’une commande écrite, signée et datée par le praticien, pourvu qu’il vérifie la signature du praticien si elle lui est inconnue;
-
-- b) sur réception d’une commande verbale, précisant le nom et la quantité de la drogue, s’il prend les moyens raisonnables pour s’assurer que la personne qui fait la commande est un praticien.
-
-(2) [Abrogé, DORS/2019-171, art. 5]
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/85-550, art. 5; DORS/2004-238, art. 16; DORS/2012-230, art. 11
-- DORS/2019-171, art. 5
-
-</details>
-
-### G.03.004 Registre des ordonnances
-
-Tout pharmacien doit, à l’égard des drogues contrôlées vendues ou fournies à un praticien en vertu de l’article G.03.003, tenir un registre spécial des ordonnances, où seront consignés la date de l’ordonnance, les nom et adresse du praticien et la nature et la quantité de la drogue contrôlée vendue ou fournie.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2004-238, art. 17
-
-</details>
-
-### G.03.005 Fourniture à un hôpital
-
-Le pharmacien peut, à la réception d’une commande écrite datée et signée par le pharmacien responsable de la pharmacie d’un l’hôpital ou par un praticien autorisé à signer la commande par le responsable de l’hôpital, fournir une drogue contrôlée à l’employé d’un hôpital ou à un praticien exerçant dans l’hôpital si le pharmacien reconnaît la signature du pharmacien responsable ou du praticien ou, dans le cas contraire, qu’il l’a vérifiée.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/85-550, art. 6; DORS/2004-238, art. 18(A)
-- DORS/2019-171, art. 6
-
-</details>
-
-### G.03.006 Renouvellement de l’ordonnance
-
-Il est interdit à un pharmacien de remplir de nouveau une ordonnance pour une drogue contrôlée, à moins
-
-- a) que le praticien, au moment où il l’a prescrite, n’ait indiqué, par écrit dans le cas d’une drogue contrôlée mentionnée à la partie I de l’annexe de la présente partie, et par écrit ou verbalement dans le cas d’une drogue contrôlée mentionnée aux parties II ou III de cette annexe, que cette ordonnance est renouvelable pour un certain nombre de fois à des dates ou des intervalles précis;
-
-- b) que le pharmacien ne consigne au registre chaque renouvellement d’une ordonnance.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/78-427, art. 6; DORS/97-228, art. 13
-
-</details>
-
-#### Dossiers
-
-### G.03.007 Commandes et ordonnances écrites
-
-Le pharmacien qui, conformément à une commande ou à une ordonnance écrites, dispense une drogue contrôlée mentionnée à la partie I de l’annexe de la présente partie, autre qu’une préparation, consigne immédiatement les renseignements ci-après dans un cahier, un registre ou un autre dossier réservé à cette fin :
-
-- a) ses nom ou initiales;
-
-- b) les nom, initiales et adresse municipale du praticien qui a fait la commande ou l’ordonnance;
-
-- c) les nom et adresse municipale de la personne nommée dans la commande ou l’ordonnance;
-
-- d) le nom, la forme et la quantité de la drogue contrôlée;
-
-- e) la date à laquelle il dispense la drogue;
-
-- f) le numéro attribué à la commande ou l’ordonnance.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/78-427, art. 7; DORS/81-359, art. 1(F); DORS/97-228, art. 14; DORS/2004-238, art. 19
-- DORS/2019-171, art. 7
-
-</details>
-
-### G.03.008 Commandes et ordonnances verbales
-
-Le pharmacien consigne les renseignements ci-après dans un document écrit avant de dispenser une drogue contrôlée conformément à une commande ou une ordonnance verbales :
-
-- a) ses nom ou initiales;
-
-- b) les nom, initiales et adresse municipale du praticien qui a fait la commande ou l’ordonnance;
-
-- c) les nom et adresse municipale de la personne nommée dans l’ordonnance;
-
-- d) le nom, la forme et la quantité de la drogue contrôlée;
-
-- e) le mode d’emploi indiqué dans la commande ou l’ordonnance;
-
-- f) la date à laquelle il dispense la drogue contrôlée;
-
-- g) le numéro attribué à la commande ou à l’ordonnance.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/85-550, art. 7; DORS/2004-238, art. 20
-- DORS/2019-171, art. 7
-
-</details>
-
-### G.03.009 Classement par ordre chronologique et numérique
-
-Le pharmacien tient un dossier spécial pour les ordonnances de drogues contrôlées dans lequel sont conservées, par ordre chronologique et numérique, chaque commande et ordonnance écrites relativement aux drogues contrôlées qu’il a dispensées ainsi que chaque document écrit comprenant les renseignements consignés relativement aux drogues contrôlées qu’il a dispensées conformément à une commande ou à une ordonnance verbales.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 7
-
-</details>
-
-### G.03.010 Période de conservation
-
-Tout pharmacien doit conserver en sa possession durant au moins deux ans, tous les dossiers et registres dont la tenue est exigée par la présente partie.
-
-#### Obligations générales du pharmacien
-
-### G.03.011 Fourniture de renseignements et assistance à l’inspecteur
-
-Tout pharmacien doit
-
-- a) fournir tout renseignement relatif aux transactions dudit pharmacien à l’égard de toute drogue contrôlée, dans la manière et au moment que peut fixer le ministre;
-
-- b) présenter à un inspecteur, sur demande, son registre spécial des ordonnances, ainsi que tout autre cahier, registre ou document qu’il est obligé de tenir;
-
-- c) permettre à l’inspecteur de prendre copie ou de noter des extraits de tous lesdits cahiers, registres, dossiers ou documents; et
-
-- d) permettre à l’inspecteur de vérifier tous les stocks de drogues contrôlées dans son établissement.
-
-### G.03.012 Pertes et vols — mesures de protection
-
-Le pharmacien doit prendre toutes les mesures raisonnables qui sont nécessaires pour protéger contre la perte et le vol les drogues contrôlées qui se trouvent dans son établissement ou dont il a la garde.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/85-550, art. 8
-
-</details>
-
-### G.03.013 Pertes et vols — avis
-
-Tout pharmacien doit signaler au ministre toute perte ou tout vol d’une drogue contrôlée, 10 jours au plus après en avoir fait la découverte.
-
-#### Retour, vente et transfert
-
-### G.03.014 Commandes écrites
-
-Le pharmacien peut, lorsqu’il reçoit une commande écrite pour une drogue contrôlée, signée et datée
-
-- a) par le distributeur autorisé qui lui a vendu ou fourni la drogue, lui retourner cette drogue;
-
-- b) par un autre pharmacien, lui vendre ou lui fournir la quantité de drogue demandée pour une urgence;
-
-- c) par le ministre, lui vendre ou lui fournir la quantité de drogue, précisée dans la commande, dont il a besoin dans l’exercice de ses fonctions;
-
-- d) par une personne qui bénéficie d’une exemption relative à cette drogue et accordée en vertu de l’article 56 de la Loi, lui vendre ou lui fournir la quantité précisée dans la commande.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/81-359, art. 2; DORS/85-550, art. 9; DORS/99-125, art. 3; DORS/2004-238, art. 21; DORS/2014-260, art. 8(A); DORS/2018-69, art. 65
-- DORS/2019-171, art. 10
-
-</details>
-
-### G.03.015 Dossier
-
-Le pharmacien, immédiatement après avoir reçu, vendu ou fourni une drogue contrôlée conformément aux alinéas G.03.014b) ou c) ou au paragraphe G.05.003(4), consigne les détails de la transaction dans un cahier, un registre ou tout autre dossier approprié.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/85-550, art. 10; DORS/2004-238, art. 22
-
-</details>
-
-### G.03.016 Avis au ministre
-
-Un pharmacien doit, immédiatement après avoir retiré, transporté ou transféré une drogue contrôlée de son établissement d’affaires à tout autre établissement d’affaires exploité par lui-même, avertir le ministre en précisant les détails.
-
-#### Renseignements fournis par le ministre aux autorités attributives de licences
-
-### G.03.017 Contraventions par le pharmacien
-
-Le ministre fournit par écrit les renseignements factuels sur un pharmacien qui ont été obtenus sous le régime de la Loi ou de la présente partie à une autorité provinciale attributive de licences en matière d’activités professionnelles qui est responsable d’autoriser les personnes à exercer leur profession dans les cas suivants :
-
-- a) s’agissant de l’autorité d’une province où le pharmacien est ou était autorisé à exercer :
-  - (i) soit l’autorité soumet au ministre une demande écrite qui précise les nom et adresse du pharmacien, la nature des renseignements demandés et une déclaration portant que les renseignements sont nécessaires pour l’aider à mener une enquête licite,
-  - (ii) soit le ministre a des motifs raisonnables de croire à l’existence de l’un des faits ci-après concernant le pharmacien :
-    - (A) il a contrevenu à une règle de conduite établie par l’autorité,
-    - (B) il a été condamné pour une infraction désignée,
-    - (C) il a contrevenu à la présente partie;
-
-- b) s’agissant de l’autorité d’une province où le pharmacien n’est pas autorisé à exercer, l’autorité soumet au ministre les documents suivants :
-  - (i) une demande écrite qui précise les nom et adresse du pharmacien ainsi que la nature des renseignements demandés,
-  - (ii) un document qui démontre :
-    - (A) soit que le pharmacien a demandé à l’autorité l’autorisation d’exercer dans cette province,
-    - (B) soit que l’autorité a des motifs raisonnables de croire que le pharmacien exerce dans cette province sans autorisation.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/86-881, art. 1; DORS/97-228, art. 15; DORS/2003-135, art. 5; DORS/2010-222, art. 15
-- DORS/2019-171, art. 11
-
-</details>
-
-#### Avis d’interdiction de vente
-
-### G.03.017.1 Demande du pharmacien
-
-Tout pharmacien peut demander par écrit au ministre d’envoyer aux personnes et aux autorités visées au paragraphe G.03.017.2(3) un avis, émis conformément à l’article G.03.017.2, les informant que ne doivent pas lui être vendu ou fourni toute drogue contrôlée autre qu’une préparation, toute préparation, ou les deux.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2003-135, art. 5
-
-</details>
-
-### G.03.017.2 Avis par le ministre
-
-(1) Le ministre envoie, dans les cas prévus au paragraphe (2), un avis aux destinataires visés au paragraphe (3) les informant que les pharmaciens qui exercent dans les pharmacies ayant reçu l’avis et les distributeurs autorisés ne peuvent pas vendre ou fournir de drogues contrôlées autres que des préparations ou de préparations au pharmacien nommé dans l’avis.
-
-**Cas exigeant l’avis**
-
-(2) Les cas exigeant l’avis sont les suivants :
-
-- a) le pharmacien nommé dans l’avis en fait la demande au ministre en vertu de l’article G.03.017.1;
-
-- b) il a contrevenu à une règle de conduite établie par l’autorité provinciale attributive de licences en matière d’activités professionnelles de la province où il exerce et l’autorité a demandé au ministre par écrit d’envoyer l’avis;
-
-- c) il a été condamné pour une infraction désignée ou pour une contravention au présent règlement.
-
-**Destinataires**
-
-(3) Les destinataires de l’avis sont les suivants :
-
-- a) tous les distributeurs autorisés;
-
-- b) les pharmacies de la province où le pharmacien nommé dans l’avis, d’une part, est autorisé en vertu des lois de celle-ci à exercer sa profession et, d’autre part, l’y exerce;
-
-- c) l’autorité provinciale attributive de licences en matière d’activités professionnelles de la province où le pharmacien nommé dans l’avis est autorisé à exercer;
-
-- d) les pharmacies d’une province adjacente qui pourraient exécuter une commande faite par le pharmacien nommé dans l’avis;
-
-- e) l’autorité provinciale attributive de licences en matière d’activités professionnelles d’une autre province qui en a fait la demande par écrit au ministre.
-
-**Autres cas**
-
-(4) Le ministre peut envoyer l’avis visé au paragraphe (1) au destinataire visé au paragraphe (3) s’il a pris les mesures prévues au paragraphe (5) et s’il a des motifs raisonnables de croire que le pharmacien nommé dans l’avis se trouve dans l’un des cas suivants :
-
-- a) il a contrevenu à une disposition de la Loi ou du présent règlement;
-
-- b) il s’est administré à plus d’une reprise une drogue contrôlée autre qu’une préparation obtenue d’une façon non conforme aux pratiques pharmaceutiques reconnues;
-
-- c) il s’est administré à plus d’une reprise une préparation obtenue d’une façon non conforme aux pratiques pharmaceutiques reconnues;
-
-- d) il a, à plus d’une reprise, fourni ou administré une drogue contrôlée autre qu’une préparation à son époux ou conjoint de fait, à son père, à sa mère ou à son enfant, y compris un enfant adopté de fait, d’une façon non conforme aux pratiques pharmaceutiques reconnues;
-
-- e) il a, à plus d’une reprise, il a fourni ou administré une préparation à son époux ou conjoint de fait, à son père, à sa mère ou à son enfant, y compris un enfant adopté de fait, d’une façon non conforme aux pratiques pharmaceutiques reconnues;
-
-- f) il est dans l’impossibilité de rendre compte de la quantité d’une drogue contrôlée dont il avait la responsabilité en application de la présente partie.
-
-**Mesures préalables**
-
-(5) Les mesures que le ministre doit prendre avant d’envoyer un avis sont les suivantes :
-
-- a) consulter l’autorité provinciale attributive de licences en matière d’activités professionnelles de la province où le pharmacien est autorisé à exercer;
-
-- b) donner au pharmacien l’occasion de présenter ses observations à cet égard;
-
-- c) prendre en considération les éléments suivants :
-  - (i) les antécédents du pharmacien quant au respect de la Loi et de ses règlements,
-  - (ii) la question de savoir si la conduite du pharmacien représente un risque d’atteinte à la santé ou à la sécurité publiques, notamment un risque de détournement de la drogue contrôlée vers un marché ou un usage illicites.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2003-135, art. 5; DORS/2010-222, art. 16 et 35(F)
-- DORS/2019-171, art. 12
-
-</details>
-
-### G.03.017.3 Avis de rétractation
-
-Le ministre envoie à tous les destinataires d’un avis visé au paragraphe G.03.017.2(1) un avis de rétractation de l’avis d’interdiction si les exigences ci-après sont respectées, selon le cas :
-
-- a) dans le cas visé à l’alinéa G.03.017.2(2)a), les conditions prévues aux sous-alinéas b)(i) et (ii) sont remplies et il s’est écoulé un an depuis l’envoi de l’avis d’interdiction;
-
-- b) dans les cas visés aux alinéas G.03.017.2(2)b) et c) et (4)a) à f), le pharmacien nommé dans l’avis a satisfait aux exigences suivantes :
-  - (i) il lui a demandé par écrit d’envoyer un avis de rétractation de l’avis,
-  - (ii) il lui a fourni une lettre de l’autorité provinciale attributive de licences en matière d’activités professionnelles de la province où il est autorisé à exercer, dans laquelle l’autorité accepte la rétractation de l’avis d’interdiction.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2003-135, art. 5; DORS/2010-222, art. 17
-- DORS/2019-171, art. 12
-
-</details>
+[Abrogé, DORS/2025-242, art. 237]
 
 ### G.03.017.4 et G.03.017.5
 
 [Abrogés, DORS/2003-135, art. 5]
 
-### Praticiens
+### G.04.001
 
-#### Administration de drogues désignées et autres drogues contrôlées
+[Abrogé, DORS/2025-242, art. 237]
 
-### G.04.001 Restriction
+### G.04.002
 
-(1) Le praticien ne peut, sous réserve des paragraphes (2) et (3) ainsi que d’une exemption relative à l’administration de la drogue contrôlée que l’exemption précise et accordée en vertu de l’article 56 de la Loi, administrer une drogue contrôlée à une personne ou à un animal.
+[Abrogé, DORS/2025-242, art. 237]
 
-**Conditions**
+### G.04.002A
 
-(2) Le praticien peut administrer à une personne ou à un animal une drogue contrôlée, autre qu’une drogue désignée, si les conditions ci-après sont remplies :
-
-- a) le praticien traite la personne ou l’animal à titre professionnel;
-
-- b) la drogue contrôlée est nécessaire pour traiter l’état de la personne ou de l’animal.
-
-**Fins visées**
-
-(3) Le médecin, le dentiste, le vétérinaire ou l’infirmier praticien peut administrer une drogue désignée à une personne ou à un animal qu’il traite à titre professionnel si la drogue est destinée au traitement de l’un des états suivants :
-
-- a) s’agissant d’une personne :
-  - (i) la narcolepsie,
-  - (ii) les troubles hypercinétiques chez l’enfant,
-  - (iii) l’épilepsie,
-  - (iv) le syndrome parkinsonien,
-  - (v) l’hypotension liée à l’anesthésie;
-
-- b) s’agissant d’un animal, la dépression des centres cardiaques et respiratoires.
-
-**Définitions**
-
-(4) Les définitions qui suivent s’appliquent au présent article.
-
-**administrer** Est assimilé au fait d’administrer une drogue celui de la prescrire, de la vendre ou de la fournir. (**administer**)
-
-**drogue désignée** S’entend des drogues contrôlées suivantes :
-  - a) amphétamine et ses sels;
-  - b) benzphétamine et ses sels;
-  - c) méthamphétamine et ses sels;
-  - d) phenmétrazine et ses sels;
-  - e) phendimétrazine et ses sels. (**designated drug**)
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/99-125, art. 4; DORS/2004-238, art. 23; DORS/2012-230, art. 12
-- DORS/2019-171, art. 13
-
-</details>
-
-#### Documents
-
-### G.04.002 Registre des drogues contrôlées vendues et fournies
-
-(1) Tout praticien qui vend ou fournit à une personne une drogue contrôlée qu’elle s’administrera à elle-même ou qu’elle administrera à un animal, qu’il la facture ou non, consigne le nom et la quantité de la drogue contrôlée vendue ou fournie, les nom et adresse de la personne à laquelle elle l’a été et la date de la transaction, s’il s’agit d’une quantité :
-
-- a) supérieure à trois fois la dose quotidienne maximale recommandée par le fabricant ou l’assembleur de cette drogue contrôlée;
-
-- b) supérieure à trois fois la dose thérapeutique quotidienne maximale généralement admise pour cette drogue contrôlée, si le fabricant ou l’assembleur n’a pas spécifié de dose quotidienne maximale.
-
-**Accessibilité au registre**
-
-(2) Tout praticien qui est requis, par le présent article, de tenir un registre doit garder le registre en un endroit et le tenir sous une forme et d’une manière qui permettent à un inspecteur de l’examiner et d’y trouver des renseignements avec facilité.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/88-482, art. 4(F); DORS/2004-238, art. 24
-- DORS/2019-171, art. 14
-
-</details>
-
-#### Obligations générales du praticien
-
-### G.04.002A Exigences
-
-Tout praticien doit
-
-- a) fournir au ministre, sur demande, tout renseignement concernant
-  - (i) l’usage que ce praticien fait des drogues contrôlées qu’il reçoit — y compris les cas où il les administre, les vend ou les fournit à une personne,
-  - (ii) les ordonnances de drogues contrôlées que délivre ce praticien,
-  selon que peut l’exiger le ministre;
-
-- b) présenter à un inspecteur, sur demande, tout registre que ce praticien est requis de tenir en vertu du présent règlement;
-
-- c) permettre à un inspecteur de prendre copie de ces registres ou de noter des extraits desdits registres;
-
-- d) permettre à un inspecteur de vérifier tous les stocks de drogues contrôlées dans les locaux de ce praticien;
-
-- e) conserver en sa possession durant au moins deux ans tout registre qu’il est requis de tenir en vertu du présent règlement;
-
-- f) prendre les mesures appropriées pour protéger les drogues contrôlées qu’il a en sa possession contre la perte ou le vol; et
-
-- g) signaler au ministre tout vol ou perte d’une drogue contrôlée au plus tard 10 jours après avoir constaté un tel vol ou une telle perte.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2004-238, art. 25
-
-</details>
+[Abrogé, DORS/2025-242, art. 237]
 
 ### G.04.003
 
 [Abrogé, DORS/2010-222, art. 18]
 
-#### Renseignements fournis par le ministre aux autorités attributives de licences
+### G.04.004
 
-### G.04.004 Contraventions par le praticien
+[Abrogé, DORS/2025-242, art. 237]
 
-Le ministre fournit par écrit les renseignements factuels sur un praticien qui ont été obtenus sous le régime de la Loi ou de la présente partie à une autorité provinciale attributive de licences en matière d’activités professionnelles qui est responsable d’inscrire les personnes et de les autoriser à exercer leur profession dans les cas suivants :
+### G.04.004.1
 
-- a) s’agissant de l’autorité d’une province où le praticien est ou était inscrit et autorisé à exercer :
-  - (i) soit l’autorité soumet au ministre une demande écrite qui précise les nom et adresse du praticien, la nature des renseignements demandés et une déclaration portant que les renseignements sont nécessaires pour l’aider à mener une enquête licite,
-  - (ii) soit le ministre a des motifs raisonnables de croire à l’existence de l’un des faits ci-après concernant le praticien :
-    - (A) il a contrevenu à une règle de conduite établie par l’autorité,
-    - (B) il a été condamné pour une infraction désignée,
-    - (C) il a contrevenu à la présente partie;
+[Abrogé, DORS/2025-242, art. 237]
 
-- b) s’agissant de l’autorité d’une province où le praticien n’est pas inscrit ni autorisé à exercer, l’autorité soumet au ministre les documents suivants :
-  - (i) une demande écrite qui précise les nom et adresse du praticien ainsi que la nature des renseignements demandés,
-  - (ii) un document qui démontre :
-    - (A) soit que le praticien a demandé à cette autorité l’autorisation d’exercer dans cette province,
-    - (B) soit que cette autorité a des motifs raisonnables de croire que le praticien exerce dans cette province sans autorisation.
+### G.04.004.2
 
-<details>
-<summary>Historical Note</summary>
+[Abrogé, DORS/2025-242, art. 237]
 
-- DORS/86-881, art. 2; DORS/97-228, art. 17; DORS/2003-135, art. 6; DORS/2010-222, art. 19
-- DORS/2019-171, art. 16
+### G.04.004.3
 
-</details>
-
-#### Avis d’interdiction de vente
-
-### G.04.004.1 Demande du praticien
-
-Tout praticien peut demander par écrit au ministre d’envoyer aux pharmacies et aux distributeurs autorisés un avis, émis conformément à l’article G.04.004.2, les informant de tout ou partie des exigences suivantes :
-
-- a) aucune drogue contrôlée, autre qu’une préparation, ne doit lui être vendue ou fournie par un destinataire de cet avis;
-
-- b) aucune préparation ne doit lui être vendue ou fournie par un destinataire de cet avis;
-
-- c) aucune de ses ordonnances ou commandes de drogue contrôlée, autre qu’une préparation, ne doit être remplie par des pharmaciens exerçant dans les pharmacies ayant reçu l’avis;
-
-- d) aucune de ses ordonnances ou commandes de préparation ne doit être remplie par des pharmaciens exerçant dans les pharmacies ayant reçu l’avis.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2003-135, art. 6
-
-</details>
-
-### G.04.004.2 Avis par le ministre
-
-(1) Le ministre envoie, dans les cas prévus au paragraphe (2), l’un des avis ci-après aux destinataires visés au paragraphe (3) :
-
-- a) soit que les pharmaciens qui exercent dans les pharmacies ayant reçu l’avis et les distributeurs autorisés ne peuvent pas vendre ou fournir de drogues contrôlées autres que des préparations ou de préparations au praticien nommé dans l’avis;
-
-- b) soit que les pharmaciens qui exercent dans les pharmacies ayant reçu l’avis ne peuvent pas exécuter les commandes ou les ordonnances de drogues contrôlées autres que des préparations ou de préparations faites par le praticien nommé dans l’avis;
-
-- c) soit que les interdictions prévues aux alinéas a) et b) s’appliquent concurremment relativement au praticien nommé dans l’avis.
-
-**Cas exigeant l’avis**
-
-(2) Les cas exigeant l’avis sont les suivants :
-
-- a) le praticien nommé dans l’avis en fait la demande au ministre en vertu de l’article G.04.004.1;
-
-- b) il a contrevenu à une règle de conduite établie par l’autorité provinciale attributive de licences en matière d’activités professionnelles de la province où il exerce et l’autorité a demandé au ministre par écrit d’envoyer l’avis;
-
-- c) il a été condamné pour une infraction désignée ou pour une contravention à la présente partie.
-
-**Destinataires**
-
-(3) Les destinataires de l’avis sont les suivants :
-
-- a) tous les distributeurs autorisés;
-
-- b) les pharmacies de la province où le praticien nommé dans l’avis, d’une part, est inscrit et autorisé en vertu des lois de celle-ci à exercer sa profession et, d’autre part, l’y exerce;
-
-- c) l’autorité provinciale attributive de licences en matière d’activités professionnelles de la province où le praticien nommé dans l’avis est inscrit et autorisé à exercer;
-
-- d) les pharmacies d’une province adjacente qui pourraient exécuter une commande ou une ordonnance faites par le praticien nommé dans l’avis;
-
-- e) l’autorité provinciale attributive de licences en matière d’activités professionnelles d’une autre province qui en a fait la demande par écrit au ministre.
-
-**Autres cas**
-
-(4) Le ministre peut envoyer l’avis visé au paragraphe (1) au destinataire visé au paragraphe (3) s’il a pris les mesures prévues au paragraphe (5) et s’il a des motifs raisonnables de croire que le praticien nommé dans l’avis se trouve dans l’un des cas suivants :
-
-- a) il a contrevenu à une disposition de la Loi ou du présent règlement;
-
-- b) il s’est administré à plus d’une reprise une drogue contrôlée, autre qu’une préparation, obtenue sur commande ou ordonnance faites par lui ou, à défaut de commande ou d’ordonnance, d’une façon non conforme aux pratiques professionnelles reconnues;
-
-- c) il s’est administré à plus d’une reprise une préparation obtenue sur commande ou ordonnance faites par lui ou, à défaut de commande ou d’ordonnance, d’une façon non conforme aux pratiques professionnelles reconnues;
-
-- d) il a, à plus d’une reprise, fait une ordonnance pour une drogue contrôlée autre qu’une préparation, l’a fournie ou l’a administrée à son époux ou conjoint de fait, à son père, à sa mère ou à son enfant, y compris un enfant adopté de fait, d’une façon non conforme aux pratiques professionnelles reconnues;
-
-- e) il a, à plus d’une reprise, fait une ordonnance pour une préparation, l’a fournie ou l’a administrée à son époux ou conjoint de fait, à son père, à sa mère ou à son enfant, y compris un enfant adopté de fait, d’une façon non conforme aux pratiques professionnelles reconnues;
-
-- f) il est dans l’impossibilité de rendre compte de la quantité d’une drogue contrôlée dont avait la responsabilité en application de la présente partie.
-
-**Mesures préalables**
-
-(5) Les mesures que le ministre doit prendre avant d’envoyer un avis sont les suivantes :
-
-- a) consulter l’autorité provinciale attributive de licences en matière d’activités professionnelles de la province où le praticien est inscrit et autorisé à exercer;
-
-- b) donner au praticien l’occasion de présenter ses observations à cet égard;
-
-- c) prendre en considération les éléments suivants :
-  - (i) les antécédents du praticien quant au respect de la Loi et de ses règlements,
-  - (ii) la question de savoir si la conduite du praticien représente un risque d’atteinte à la santé ou à la sécurité publiques, notamment un risque de détournement de la drogue contrôlée vers un marché ou un usage illicites.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2003-135, art. 6; DORS/2010-222, art. 20 et 35(F)
-- DORS/2019-171, art. 17
-
-</details>
-
-### G.04.004.3 Avis de rétractation
-
-Le ministre envoie à tous les destinataires d’un avis visé au paragraphe G.04.004.2(1) un avis de rétractation de l’avis d’interdiction si les exigences ci-après sont respectées, selon le cas :
-
-- a) dans le cas visé à l’alinéa G.04.004.2(2)a), les conditions prévues aux sous-alinéas b)(i) et (ii) sont remplies et il s’est écoulé un an depuis l’envoi de l’avis d’interdiction;
-
-- b) dans les cas visés aux alinéas G.04.004.2(2)b) et c) et (4)a) à f), le praticien nommé dans l’avis satisfait aux exigences suivantes :
-  - (i) il lui a demandé par écrit d’envoyer un avis de rétractation de l’avis,
-  - (ii) il lui a fourni une lettre de l’autorité provinciale attributive de licences en matière d’activités professionnelles de la province où il est inscrit et autorisé à exercer, dans laquelle l’autorité accepte la rétractation de l’avis d’interdiction.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/88-482, art. 5(F); DORS/2003-135, art. 6; DORS/2010-222, art. 21
-- DORS/2019-171, art. 17
-
-</details>
+[Abrogé, DORS/2025-242, art. 237]
 
 ### G.04.004.4 et G.04.004.5
 
 [Abrogés, DORS/2003-135, art. 6]
 
-### Hôpitaux
+### G.05.001
 
-### G.05.001 Registre des drogues contrôlées
+[Abrogé, DORS/2025-242, art. 237]
 
-(1) Le responsable d’un hôpital doit tenir ou faire tenir un registre indiquant les renseignements suivants :
+### G.05.002
 
-- a) le nom et la quantité de toute drogue contrôlée reçue, au nom de l’hôpital, par un employé de cet hôpital ou un praticien exerçant dans cet hôpital;
+[Abrogé, DORS/2025-242, art. 237]
 
-- b) le nom et l’adresse du fournisseur, ainsi que la date de réception;
+### G.05.003
 
-- c) le nom et la quantité de toute drogue contrôlée employée dans la fabrication ou l’assemblage d’un produit ou d’un composé qui contient cette drogue, le nom et la quantité du produit ou du composé fabriqué ou assemblé et la date à laquelle ce produit ou ce composé a été stocké;
+[Abrogé, DORS/2025-242, art. 237]
 
-- c.1) le nom et la quantité de toute drogue contrôlée produite et la date à laquelle elle a été stockée;
+### G.05.004
 
-- d) le nom du malade pour lequel cette drogue a été dispensée;
+[Abrogé, DORS/2025-242, art. 237]
 
-- e) le nom du praticien qui la commande ou la prescrit; et
+### G.06.001
 
-- f) la date à laquelle une drogue contrôlée est commandée ou prescrite, ainsi que la forme et la quantité concernées.
+[Abrogé, DORS/2025-242, art. 237]
 
-**Tenue du registre**
+### G.06.002
 
-(2) Sous réserve des paragraphes (3) et (4), le registre visé au paragraphe (1) doit :
-
-- a) être tenu de façon à en permettre la vérification;
-
-- b) se présenter sous forme de cahier, de livre ou d’un autre document semblable réservé aux drogues contrôlées;
-
-- c) être conservé pendant au moins deux ans.
-
-**Exception — préparations**
-
-(3) Dans le cas d’une préparation, un registre autre que celui décrit à l’alinéa (2)b) peut être utilisé pour l’inscription des renseignements visés aux alinéas (1)d) à f).
-
-**Exception — parties II ou III de l’annexe**
-
-(4) Les renseignements visés au paragraphe (1) peuvent, dans le cas d’une drogue contrôlée mentionnée aux parties II ou III de l’annexe de la présente partie, être conservés sous une forme autre que celle précisée à l’alinéa (2)b).
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/78-427, art. 8; DORS/85-550, art. 11; DORS/88-482, art. 6; DORS/97-228, art. 18; DORS/2004-238, art. 27
-- DORS/2019-171, art. 18(F)
-
-</details>
-
-### G.05.002 Fourniture de renseignements et assistance à l’inspecteur
-
-Le responsable d’un hôpital doit
-
-- a) fournir tout renseignement relatif à l’emploi des drogues contrôlées dans ledit hôpital, dans la forme et au moment que peut fixer le ministre;
-
-- b) présenter à un inspecteur tous les cahiers, dossiers, registres ou documents que le présent règlement exige de tenir;
-
-- c) permettre à un inspecteur de prendre copie ou de noter des extraits desdits cahiers, registres ou documents; et
-
-- d) permettre à un inspecteur de vérifier tous les stocks de drogues contrôlées dans ledit hôpital.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 25(F)
-
-</details>
-
-### G.05.003 Administration, vente et fourniture de drogues contrôlées
-
-(1) Il est interdit au responsable d’un hôpital de permettre qu’une drogue contrôlée soit administrée, vendue ou fournie si ce n’est en conformité avec le présent article.
-
-**Commandes écrites ou ordonnances**
-
-(2) Le responsable d’un hôpital peut permettre qu’une drogue contrôlée soit administrée à la personne ou à l’animal qui reçoit un traitement comme patient hospitalisé ou externe de cet hôpital, ou soit vendue ou fournie à cette personne ou au responsable de l’animal, sur réception d’une ordonnance ou d’une commande écrite, signée et datée par un praticien.
-
-**Urgence — autre hôpital**
-
-(3) Sous réserve du paragraphe (6), le responsable d’un hôpital peut permettre qu’une drogue contrôlée soit fournie pour une urgence à un employé d’un autre hôpital ou à un praticien exerçant dans un autre hôpital, sur réception d’une commande écrite, signée et datée par le pharmacien de l’autre hôpital ou par le praticien autorisé par le responsable de l’autre hôpital à signer une telle commande.
-
-**Urgence — pharmacien**
-
-(4) Sous réserve du paragraphe (6), le responsable d’un hôpital peut permettre qu’une drogue contrôlée soit vendue ou fournie à un pharmacien pour une urgence, sur réception d’une commande écrite, signée et datée par ce pharmacien.
-
-**Recherche**
-
-(5) Le responsable d’un hôpital peut permettre qu’une drogue contrôlée soit fournie, à des fins de recherches, à un employé d’un laboratoire de recherche de cet hôpital.
-
-**Signature**
-
-(6) Il est interdit au responsable d’un hôpital de permettre que la drogue contrôlée soit vendue ou fournie en vertu des paragraphes (3) ou (4) à moins que la personne qui vend ou fournit la drogue contrôlée vérifie la signature, lorsqu’elle ne la reconnaît pas, du pharmacien de l’autre hôpital ou du praticien autorisé à signer une commande par le responsable de l’autre hôpital.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/85-550, art. 12; DORS/88-482, art. 7; DORS/2004-238, art. 28; DORS/2010-222, art. 22(F)
-- DORS/2019-171, art. 19(F)
-- DORS/2019-171, art. 25(F)
-
-</details>
-
-### G.05.004 Pertes et vols
-
-Le responsable d’un hôpital doit prendre toutes les mesures nécessaires pour empêcher, dans son établissement, la perte ou le vol de drogues contrôlées et doit signaler au ministre toute perte ou tout vol dans les 10 jours en suivant la découverte.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/78-427, art. 9
-
-</details>
-
-### Dispositions générales
-
-### G.06.001 Étiquetage — drogue dispensée conformément à une ordonnance
-
-L’article C.01.004 ne s’applique pas à la drogue contrôlée dispensée par un pharmacien conformément à une ordonnance, mais les renseignements ci-après doivent figurer sur l’étiquette de l’emballage de la drogue contrôlée :
-
-- a) les nom et adresse municipale de la pharmacie ou du pharmacien;
-
-- b) la date et le numéro de l’ordonnance;
-
-- c) le nom de la personne pour laquelle la drogue contrôlée est dispensée;
-
-- d) le nom du praticien;
-
-- e) le mode d’emploi;
-
-- f) tout autre renseignement devant figurer, conformément à l’ordonnance, sur l’étiquette.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/99-125, art. 5; DORS/2004-238, art. 29; DORS/2018-69, art. 67 et 69
-- DORS/2019-171, art. 20
-
-</details>
-
-### G.06.002 Étiquetage — nécessaire d’essai
-
-L’article C.01.004 ne s’applique pas au nécessaire d’essai qui contient une drogue contrôlée et auquel un numéro d’enregistrement a été attribué.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/85-550, art. 13; DORS/88-482, art. 8(F); DORS/99-125, art. 6
-- DORS/2019-171, art. 20
-
-</details>
+[Abrogé, DORS/2025-242, art. 237]
 
 ### G.06.002.1
 
@@ -25709,117 +23348,25 @@ L’article C.01.004 ne s’applique pas au nécessaire d’essai qui contient u
 
 [Abrogé, DORS/2019-171, art. 20]
 
-### G.06.003 Identification ou analyse de drogues contrôlées
+### G.06.003
 
-(1) Toute personne peut, malgré toute disposition de la présente partie, fournir ou livrer une drogue contrôlée à des fins d’identification ou d’analyse aux personnes suivantes :
+[Abrogé, DORS/2025-242, art. 237]
 
-- a) le médecin;
+### G.06.004
 
-- b) le mandataire d’un médecin, si le mandataire bénéficie d’une exemption relative à la possession de cette drogue à ces fins et accordée en vertu de l’article 56 de la Loi.
+[Abrogé, DORS/2025-242, art. 237]
 
-**Mandataire d’un médecin**
+### G.06.005
 
-(2) Le mandataire d’un médecin qui reçoit la drogue contrôlée la fournit ou la livre immédiatement à l’une des personnes suivantes :
+[Abrogé, DORS/2025-242, art. 237]
 
-- a) le médecin;
+### G.06.006
 
-- b) le ministre.
+[Abrogé, DORS/2025-242, art. 237]
 
-**Médecin**
+### G.06.007
 
-(3) Le médecin qui reçoit la drogue contrôlée la fournit ou la livre immédiatement à l’une des personnes suivantes :
-
-- a) la personne qui bénéficie d’une exemption relative à la possession de cette drogue à ces fins et accordée en vertu de l’article 56 de la Loi si la drogue lui est fournie ou livrée à des fins d’identification ou d’analyse;
-
-- b) le ministre.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 20
-
-</details>
-
-### G.06.004 Publicité
-
-Il est interdit, à l’égard d’une drogue contrôlée :
-
-- a) d’en faire la publicité auprès du grand public;
-
-- b) d’en faire la publicité par écrit, sauf si le symbole ci-après figure de façon bien visible, par sa couleur et sa taille, sur le quart supérieur gauche de la première page de la publicité :Le symbole est représenté par un losange au centre duquel figure un C majuscule.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 20
-
-</details>
-
-### G.06.005 Conservation des documents — cas spécifiques
-
-La personne qui bénéficie d’une exemption relative à la possession ou à l’administration d’une drogue contrôlée et accordée en vertu de l’article 56 de la Loi ainsi le médecin qui a reçu une drogue contrôlée en vertu des paragraphes G.06.003(1) ou (2) et le mandataire d’un médecin qui a reçu une drogue contrôlée en vertu du paragraphe G.06.003(1) doivent satisfaire aux exigences suivantes :
-
-- a) ils consignent dans un registre les renseignements ci-après et les conservent pendant une période de deux ans suivant la date de leur consignation :
-  - (i) le nom et la quantité de toute drogue contrôlée achetée ou reçue ainsi que la date d’acquisition ou la date de la réception,
-  - (ii) les nom et adresse de la personne de qui ils ont acheté et de qui ils ont reçu la drogue contrôlée,
-  - (iii) les précisions concernant l’utilisation de la drogue contrôlée;
-
-- b) ils fournissent au ministre tout renseignement que celui-ci exige à l’égard de la drogue contrôlée;
-
-- c) ils donnent accès aux registres dont la tenue est requise par la présente partie.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 20
-
-</details>
-
-### G.06.006 Renseignements fournis par le ministre à un organisme régissant la profession d’infirmier
-
-(1) Le ministre peut fournir à un organisme régissant la profession d’infirmier tout renseignement concernant un de ses membres qui a été obtenu sous le régime de la présente partie, de la Loi ou de la *Loi sur les aliments et drogues*.
-
-**Non-application**
-
-(2) Le paragraphe (1) ne s’applique pas aux infirmiers praticiens.
-
-**Définitions**
-
-(3) Les définitions qui suivent s’appliquent au présent article.
-
-**membre** Personne autorisée par un organisme régissant la profession d’infirmier à exercer la profession d’infirmier. (**member**)
-
-**organisme régissant la profession d’infirmier** Autorité provinciale attributive de licences en matière d’activités professionnelles qui, en vertu des lois d’une province, autorise des personnes à exercer la profession d’infirmier. (**nursing statutory body**)
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 20
-
-</details>
-
-### G.06.007 Préavis de la demande d’ordonnance de restitution
-
-(1) Pour l’application du paragraphe 24(1) de la Loi, le préavis de la demande d’ordonnance de restitution qui est donné au procureur général est présenté par écrit et est mis à la poste sous pli recommandé au moins quinze jours avant la date à laquelle la demande sera présentée au juge de paix.
-
-**Contenu du préavis**
-
-(2) Le préavis contient les renseignements suivants :
-
-- a) le nom du juge de paix à qui la demande sera présentée;
-
-- b) le lieu et l’heure de l’audition de la demande;
-
-- c) les précisions concernant la drogue contrôlée ou toute autre chose faisant l’objet de la demande;
-
-- d) les éléments de preuve que le demandeur prévoit de présenter pour établir qu’il a le droit de posséder la drogue contrôlée ou l’autre chose visée à l’alinéa c).
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 20
-
-</details>
+[Abrogé, DORS/2025-242, art. 237]
 
 ### G.07.001
 
@@ -25829,111 +23376,19 @@ La personne qui bénéficie d’une exemption relative à la possession ou à l�
 
 [Abrogé, DORS/2019-171, art. 20]
 
-## Drogues d’usage restreint
+## [Abrogée, DORS/2025-242, art. 237]
 
-### Définitions
+### J.01.001
 
-### J.01.001 Définitions
+[Abrogé, DORS/2025-242, art. 237]
 
-Les définitions qui suivent s’appliquent la présente partie.
+### J.01.002
 
-**autorité compétente** Organisme public d’un pays étranger qui est habilité, au titre des lois du pays, à consentir à l’importation ou à l’exportation de drogues d’usage restreint. (**competent authority**)
+[Abrogé, DORS/2025-242, art. 237]
 
-**chercheur compétent** Personne ci-après autorisée par le ministre, en vertu du paragraphe J.01.059(4), à utiliser et à posséder une drogue d’usage restreint :
-  - a) celle qui est employée par un établissement ou qui y est associée;
-  - b) celle qui fait des essais cliniques ou de la recherche en laboratoire à l’égard de cette drogue à un établissement. (**qualified investigator**)
+### J.01.003
 
-**composé** Vise notamment les préparations. (**compound**)
-
-**destruction** S’agissant d’une drogue d’usage restreint, le fait de l’altérer ou de la dénaturer au point d’en rendre la consommation impossible ou improbable. (**destroy**)
-
-**Directive en matière de sécurité** La *Directive sur les exigences en matière de sécurité physique pour les substances désignées et les drogues contenant du cannabis*, avec ses modifications successives, publiée par le gouvernement du Canada sur son site Web. (**Security Directive**)
-
-**distributeur autorisé** Titulaire d’une licence délivrée au titre de l’article J.01.015. (**licensed dealer**)
-
-**drogue d’usage restreint** S’entend des substances désignées qui sont visées à l’annexe de la présente partie. (**restricted drug**)
-
-**emballage** Vise notamment toute chose dans laquelle une drogue d’usage restreint est, en tout ou en partie, contenue, placée ou empaquetée. (**package**)
-
-**établissement** Établissement qui fait de la recherche sur les drogues, y compris l’hôpital, l’université au Canada, le ministère ou l’organisme du gouvernement du Canada ou du gouvernement d’une province ou une partie quelconque de ceux-ci. (**institution**)
-
-**étiquette** S’entend au sens de l’article 2 de la *Loi sur les aliments et drogues*. (**label**)
-
-**hôpital** L’établissement, selon le cas :
-  - a) qui peut, au titre d’une licence, d’une autorisation ou d’une désignation délivrée par une province sous le régime de ses lois, fournir des soins ou des traitements aux personnes ou aux animaux atteints d’une maladie ou d’une affection;
-  - b) qui fournit des services de santé et qui soit appartient au gouvernement du Canada ou au gouvernement d’une province, soit est exploité par lui. (**hospital**)
-
-**infraction désignée en matière criminelle** S’entend des infractions suivantes :
-  - a) infraction relative au financement du terrorisme visée à l’un des articles 83.02 à 83.04 du *Code criminel*;
-  - b) infraction de fraude visée à l’un des articles 380 à 382 du *Code criminel*;
-  - c) infraction de recyclage des produits de la criminalité visée à l’article 462.31 du *Code criminel*;
-  - d) infraction relative à une organisation criminelle visée à l’un des articles 467.11 à 467.13 du *Code criminel*;
-  - e) tentative ou complot en vue de commettre une infraction visée à l’un des alinéas a) à d), complicité après le fait à son égard ou fait de conseiller de la commettre. (**designated criminal offence**)
-
-**Loi** La *Loi réglementant certaines drogues et autres substances*. (**Act**)
-
-**nécessaire d’essai** Nécessaire qui a les caractéristiques suivantes :
-  - a) il contient d’une part une drogue d’usage restreint et d’autre part un réactif ou une substance tampon;
-  - b) il est utilisé dans un processus chimique ou analytique de dépistage ou de quantification d’une drogue d’usage restreint à des fins médicales, industrielles, éducatives, pour des travaux de laboratoire ou de recherche ou pour l’application ou l’exécution de la loi;
-  - c) son contenu n’est pas destiné à être consommé par une personne ou un animal, ni à leur être administré, et il n’est pas susceptible de l’être. (**test kit**)
-
-**nom propre** S’agissant d’une drogue d’usage restreint, l’un des noms français ou anglais suivants :
-  - a) celui figurant à l’article C.01.002;
-  - b) celui figurant en caractères gras dans le présent règlement et celui de toute forme autre que celle visée à la partie C sous laquelle la drogue est dispensée;
-  - c) s’agissant d’une drogue non visée aux alinéas a) ou b), celui figurant dans l’une des publications mentionnées à l’annexe B de la *Loi sur les aliments et drogues*. (**proper name**)
-
-**obligation internationale** Toute obligation relative à une drogue d’usage restreint prévue par une convention, un traité ou un autre instrument multilatéral ou bilatéral que le Canada a ratifié ou auquel il adhère. (**international obligation**)
-
-**ordonnance**[Abrogée, DORS/2021-271, art. 1]
-
-**pharmacien**[Abrogée, DORS/2021-271, art. 1]
-
-**responsable principal** L’individu désigné en application de l’article J.01.011. (**senior person in charge**)
-
-**responsable qualifié** L’individu désigné en application du paragraphe J.01.012(1). (**qualified person in charge**)
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/97-228, art. 22; DORS/2004-238, art. 31; DORS/2013-172, art. 1
-- DORS/2019-171, art. 22
-- DORS/2021-271, art. 1
-
-</details>
-
-### Dispositions générales
-
-### J.01.002 Inscription accélérée temporaire
-
-(1) Le ministre peut, par arrêté, ajouter à la colonne 1 de la partie III de l’annexe de la présente partie tout ou partie d’un article qui figure à l’annexe V de la Loi pour la période prévue à la colonne 2 correspondant à la même période que celle inscrite à l’annexe V pour cet article.
-
-**Abrogation**
-
-(2) Le ministre peut, par arrêté, supprimer de la colonne 1 de la partie III de l’annexe de la présente partie tout ou partie d’un article qui y figure.
-
-**Abrogation à l’annexe V de la Loi**
-
-(3) Tout ou partie d’un article figurant à la partie III de l’annexe à la présente partie est réputé en être supprimé le jour où il n’est plus inscrit à l’annexe V de la Loi.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/97-228, art. 23; DORS/99-125, art. 7; DORS/2010-222, art. 23; DORS/2015-210, art. 2; DORS/2018-85, art. 1
-- DORS/2019-171, art. 22
-
-</details>
-
-### J.01.003 Non-application — membre d’un corps policier
-
-Le membre d’un corps policier ou la personne agissant sous son autorité et sa supervision qui, à l’égard de l’une de ses activités, est soustrait à l’application du paragraphe 4(2) ou des articles 5, 6 ou 7 de la Loi, en vertu du *Règlement sur l’exécution policière de la Loi réglementant certaines drogues et autres substances* est, à l’égard de cette activité, soustrait à l’application de la présente partie.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2004-238, art. 32
-- DORS/2019-171, art. 22
-
-</details>
+[Abrogé, DORS/2025-242, art. 237]
 
 ### J.01.003.1
 
@@ -25943,112 +23398,25 @@ Le membre d’un corps policier ou la personne agissant sous son autorité et sa
 
 [Abrogé, DORS/2019-171, art. 22]
 
-### Possession
+### J.01.004
 
-### J.01.004 Personnes autorisées
-
-(1) Les personnes ci-après sont autorisées à avoir en leur possession une drogue d’usage restreint mentionnée à la partie I de l’annexe de la présente partie :
-
-- a) le distributeur autorisé;
-
-- b) le chercheur compétent qui l’a en sa possession dans le but de faire des essais cliniques ou de la recherche en laboratoire à un établissement;
-
-- c) l’inspecteur, le membre de la Gendarmerie royale du Canada, l’agent de police, l’agent de la paix ou le membre du personnel technique ou scientifique du gouvernement du Canada, du gouvernement d’une province ou d’une université au Canada qui la possède dans le cadre de ses fonctions;
-
-- d) la personne qui bénéficie d’une exemption relative à la possession de cette drogue et accordée en vertu de l’article 56 de la Loi;
-
-- e) le ministre.
-
-**Mandataires**
-
-(2) Toute personne est autorisée à avoir en sa possession une drogue d’usage restreint mentionnée à la partie I de l’annexe de la présente partie si elle agit comme mandataire d’une personne visée aux alinéas (1)a), b), d) ou e).
-
-**Mandataires — personne visée à l’alinéa (1)c)**
-
-(3) Toute personne est autorisée à avoir en sa possession une drogue d’usage restreint mentionnée à la partie I de l’annexe de la présente partie si les conditions ci-après sont réunies :
-
-- a) elle agit comme mandataire d’une personne dont elle a des motifs raisonnables de croire que celle-ci est visée à l’alinéa (1)c);
-
-- b) la possession de la drogue a pour but d’aider la personne dont elle est mandataire dans l’application ou l’exécution d’une loi ou d’un règlement.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 22
-- DORS/2021-271, art. 2
-
-</details>
+[Abrogé, DORS/2025-242, art. 237]
 
 ### J.01.004.1
 
 [Abrogé, DORS/2019-171, art. 22]
 
-### Nécessaires d’essai
+### J.01.005
 
-### J.01.005 Opérations autorisées
+[Abrogé, DORS/2025-242, art. 237]
 
-Toute personne peut vendre un nécessaire d’essai, en avoir un en sa possession ou effectuer toute autre opération relative à celui-ci si les conditions ci-après sont remplies :
+### J.01.006
 
-- a) un numéro d’enregistrement a été attribué au nécessaire d’essai au titre de l’article J.01.007 et n’a pas été annulé en application de l’article J.01.008;
+[Abrogé, DORS/2025-242, art. 237]
 
-- b) le nécessaire d’essai porte, sur sa surface extérieure, les renseignements suivants :
-  - (i) le nom du fabricant,
-  - (ii) le nom commercial ou la marque de commerce,
-  - (iii) le numéro d’enregistrement;
+### J.01.007
 
-- c) le nécessaire d’essai sera utilisé à des fins médicales, industrielles ou éducatives, pour des travaux de laboratoire ou de recherche ou pour l’application ou l’exécution de la loi.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 22
-
-</details>
-
-### J.01.006 Numéro d’enregistrement — demande
-
-(1) Le fabricant d’un nécessaire d’essai peut obtenir un numéro d’enregistrement en présentant au ministre une demande qui contient les renseignements suivants :
-
-- a) une description détaillée de la conception et de la fabrication du nécessaire d’essai;
-
-- b) une description détaillée de la drogue d’usage restreint et, le cas échéant, des autres substances que contient le nécessaire d’essai, ainsi que la description qualitative et quantitative de chacun des composants;
-
-- c) une description de l’utilisation à laquelle est destiné le nécessaire d’essai.
-
-**Signature et attestation**
-
-(2) La demande satisfait aux exigences suivantes :
-
-- a) elle est signée et datée par la personne autorisée à cette fin par le demandeur;
-
-- b) elle comprend une attestation de celle-ci portant qu’à sa connaissance, tous les renseignements fournis à l’appui de la demande sont exacts et complets.
-
-**Renseignements et documents complémentaires**
-
-(3) Le demandeur fournit au ministre, au plus tard à la date précisée dans la demande écrite de celui-ci à cet effet, tout renseignement ou document que le ministre juge nécessaire pour compléter l’examen de la demande du numéro d’enregistrement.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 22
-
-</details>
-
-### J.01.007 Numéro d’enregistrement — attribution
-
-Le ministre, au terme de l’examen de la demande de numéro d’enregistrement, attribue un numéro d’enregistrement précédé des lettres « TK » au nécessaire d’essai s’il établit que ce dernier satisfait à l’une des exigences ci-après et sera utilisé seulement à des fins médicales, industrielles ou éducatives, pour des travaux de laboratoire ou de recherche ou pour l’application ou l’exécution de la loi :
-
-- a) il contient une drogue d’usage restreint et un agent d’adultération ou un dénaturant, mélangés de telle manière et en quantités, proportions ou concentrations telles que la préparation ou le mélange ne présente pas un risque notable de toxicomanie;
-
-- b) il contient des quantités ou des concentrations d’une drogue d’usage restreint si infimes qu’il ne présente pas un risque notable de toxicomanie.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2004-238, art. 33; DORS/2010-222, art. 25; DORS/2014-260, art. 9 et 16(F)
-- DORS/2019-171, art. 22
-
-</details>
+[Abrogé, DORS/2025-242, art. 237]
 
 ### J.01.007.1
 
@@ -26090,125 +23458,25 @@ Le ministre, au terme de l’examen de la demande de numéro d’enregistrement,
 
 [Abrogé, DORS/2019-171, art. 22]
 
-### J.01.008 Numéro d’enregistrement — annulation
+### J.01.008
 
-Le ministre annule le numéro d’enregistrement d’un nécessaire d’essai dans les cas suivants :
+[Abrogé, DORS/2025-242, art. 237]
 
-- a) le fabricant retire le nécessaire d’essai du marché;
+### J.01.009
 
-- b) le ministre a des motifs raisonnables de croire que le nécessaire d’essai n’est pas utilisé à des fins médicales, industrielles ou éducatives, pour des travaux de laboratoire ou de recherche ou pour l’application ou l’exécution de la loi, ou qu’il est susceptible de ne pas l’être;
+[Abrogé, DORS/2025-242, art. 237]
 
-- c) le ministre a des motifs raisonnables de croire que l’annulation est nécessaire pour protéger la sécurité ou la santé publiques, notamment pour prévenir le détournement d’une drogue d’usage restreint vers un marché ou un usage illicites.
+### J.01.010
 
-<details>
-<summary>Historical Note</summary>
+[Abrogé, DORS/2025-242, art. 237]
 
-- DORS/2019-171, art. 22
+### J.01.011
 
-</details>
+[Abrogé, DORS/2025-242, art. 237]
 
-### Distributeurs autorisés
+### J.01.012
 
-#### Opérations autorisées
-
-### J.01.009 Exigences générales
-
-(1) Le distributeur autorisé peut produire, assembler, vendre, fournir, transporter, expédier, livrer, importer ou exporter une drogue d’usage restreint s’il se conforme à la présente partie ainsi qu’aux conditions de sa licence de distributeur autorisé et de tout permis délivré en vertu de la présente partie.
-
-**Présence d’un responsable qualifié**
-
-(2) Le distributeur autorisé ne peut effectuer à son installation une opération relative à une drogue d’usage restreint que si le responsable qualifié ou un responsable qualifié suppléant est présent à l’installation.
-
-**Permis — importation et exportation**
-
-(3) Le distributeur autorisé est tenu d’obtenir un permis pour importer ou exporter une drogue d’usage restreint.
-
-**Possession à des fins d’exportation**
-
-(4) Le distributeur autorisé peut avoir en sa possession une drogue d’usage restreint en vue de son exportation s’il l’a obtenue conformément à la présente partie.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 22
-
-</details>
-
-#### Licences de distributeur autorisé
-
-#### Exigences préalables
-
-### J.01.010 Personnes admissibles
-
-Les personnes ci-après peuvent demander une licence de distributeur autorisé :
-
-- a) l’individu qui réside de façon habituelle au Canada;
-
-- b) la personne morale qui a son siège social au Canada ou qui y exploite une succursale;
-
-- c) le titulaire d’un poste qui est responsable des questions relatives aux drogues d’usage restreint pour le compte du gouvernement du Canada ou d’un gouvernement provincial, d’un service de police, d’un hôpital ou d’une université au Canada.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 22
-
-</details>
-
-### J.01.011 Responsable principal
-
-La personne qui demande une licence de distributeur autorisé désigne un seul individu à titre de responsable principal, le demandeur pouvant se désigner lui-même s’il est un individu, qui est responsable de la gestion de l’ensemble des opérations relatives aux drogues d’usage restreint précisées dans la demande de licence.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2004-238, art. 34
-- DORS/2019-171, art. 22
-
-</details>
-
-### J.01.012 Responsable qualifié
-
-(1) La personne qui demande une licence de distributeur autorisé désigne un seul individu à titre de responsable qualifié, le demandeur pouvant se désigner lui-même s’il est un individu, qui est à la fois responsable de superviser les opérations relatives aux drogues d’usage restreint précisées dans la demande de licence et de veiller à la conformité de ces opérations avec la présente partie.
-
-**Responsable qualifié suppléant**
-
-(2) La personne qui demande une licence de distributeur autorisé peut désigner un individu à titre de responsable qualifié suppléant, le demandeur pouvant se désigner lui-même s’il est un individu, qui est autorisé à remplacer le responsable qualifié lorsque celui-ci est absent.
-
-**Qualifications**
-
-(3) Seul l’individu qui satisfait aux exigences ci-après peut être désigné à titre de responsable qualifié ou de responsable qualifié suppléant :
-
-- a) il travaille à l’installation précisée dans la licence de distributeur autorisé;
-
-- b) il est :
-  - (i) soit une personne autorisée ou, le cas échéant, inscrite et autorisée, par une autorité provinciale attributive de licences en matière d’activités professionnelles ou par une association professionnelle au Canada, à exercer sa profession dans un domaine lié à ses fonctions, notamment celle de pharmacien, de praticien, de technicien en pharmacie ou de technicien de laboratoire,
-  - (ii) soit titulaire d’un diplôme, d’un certificat ou d’une attestation décerné par un établissement d’enseignement postsecondaire au Canada dans un domaine qui est lié à ses fonctions, notamment la pharmacie, la médecine, la dentisterie, la médecine vétérinaire, la pharmacologie, la chimie, la biologie, la réglementation pharmaceutique, la sécurité ou la gestion des chaînes d’approvisionnement, les techniques en pharmacie ou les techniques de laboratoire,
-  - (iii) soit titulaire d’un diplôme, d’un certificat ou d’une attestation décerné par un établissement d’enseignement étranger dans l’un des domaines visés au sous-alinéa (ii) et titulaire de l’une des attestations suivantes :
-    - (A) une **attestation d’équivalence**, au sens du paragraphe 73(1) du *Règlement sur l’immigration et la protection des réfugiés*,
-    - (B) une attestation d’équivalence délivrée par une institution ou une organisation chargée de faire des attestations d’équivalences et reconnue par une province;
-
-- c) il possède des connaissances et une expérience relatives à l’utilisation et à la manutention des drogues d’usage restreint précisées dans la licence de distributeur autorisé qui sont suffisantes pour lui permettre de bien exercer ses fonctions;
-
-- d) il possède une connaissance suffisante des dispositions de la Loi et de la présente partie s’appliquant aux opérations précisées dans la licence de distributeur autorisé pour lui permettre de bien exercer ses fonctions.
-
-**Exception**
-
-(4) La personne qui demande une licence de distributeur autorisé peut désigner à titre de responsable qualifié ou de responsable qualifié suppléant un individu qui ne satisfait à aucune des exigences prévues à l’alinéa (3)b) si les conditions ci-après sont réunies :
-
-- a) aucun autre individu travaillant à l’installation ne satisfait à l’une de ces exigences;
-
-- b) ces exigences ne sont pas nécessaires pour effectuer les opérations précisées dans par la licence;
-
-- c) l’individu possède des connaissances suffisantes acquises par la combinaison de ses études, de sa formation et de son expérience de travail pour lui permettre de bien exercer ses fonctions.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2004-238, art. 34; DORS/2010-222, art. 30
-- DORS/2019-171, art. 22
-
-</details>
+[Abrogé, DORS/2025-242, art. 237]
 
 ### J.01.012.1
 
@@ -26218,611 +23486,93 @@ La personne qui demande une licence de distributeur autorisé désigne un seul i
 
 [Abrogé, DORS/2019-171, art. 22]
 
-### J.01.013 Inadmissibilité
+### J.01.013
 
-Ne peut être désigné à titre de responsable principal, de responsable qualifié ou de responsable qualifié suppléant l’individu qui, dans les dix années précédant la date de présentation de la demande de licence de distributeur autorisé :
+[Abrogé, DORS/2025-242, art. 237]
 
-- a) à l’égard d’une infraction désignée, d’une infraction désignée en matière criminelle ou d’une **infraction désignée** au sens du paragraphe 2(1) de la *Loi sur le cannabis* :
-  - (i) soit a été condamné en tant qu’adulte,
-  - (ii) soit s’est vu imposer en tant qu’**adolescent**, au sens du paragraphe 2(1) de la *Loi sur le système de justice pénale pour les adolescents*, une **peine applicable aux adultes**, au sens de ce paragraphe;
+### J.01.014
 
-- b) à l’égard d’une infraction commise dans un pays étranger qui, si elle avait été commise au Canada, aurait constitué une infraction désignée, une infraction désignée en matière criminelle ou une **infraction désignée** au sens du paragraphe 2(1) de la *Loi sur le cannabis* :
-  - (i) soit a été condamné en tant qu’adulte,
-  - (ii) soit s’est vu imposer, pour une infraction commise alors qu’il avait au moins quatorze ans et moins de dix-huit ans, une peine plus longue que la peine maximale prévue par la **peine spécifique**, au sens du paragraphe 2(1) de la *Loi sur le système de justice pénale pour les adolescents* pour une telle infraction.
+[Abrogé, DORS/2025-242, art. 237]
 
-<details>
-<summary>Historical Note</summary>
+### J.01.015
 
-- DORS/2004-238, art. 34
-- DORS/2019-171, art. 22
+[Abrogé, DORS/2025-242, art. 237]
 
-</details>
+### J.01.016
 
-#### Délivrance d’une licence
+[Abrogé, DORS/2025-242, art. 237]
 
-### J.01.014 Demande
+### J.01.017
 
-(1) La personne qui prévoit d’effectuer l’une des opérations visées à l’article J.01.009 doit obtenir une licence de distributeur autorisé pour chaque installation où elle prévoit d’effectuer celle-ci en présentant au ministre une demande qui contient les renseignements suivants :
+[Abrogé, DORS/2025-242, art. 237]
 
-- a) les précisions ci-après à l’égard de la personne qui demande la licence :
-  - (i) s’agissant d’un individu, son nom,
-  - (ii) s’agissant d’une personne morale, sa dénomination sociale et tout autre nom enregistré dans une province sous lequel elle entend s’identifier ou effectuer les opérations précisées dans la licence,
-  - (iii) s’agissant du titulaire d’un poste visé à l’alinéa J.01.010c), son nom et le titre de son poste;
+### J.01.018
 
-- b) l’adresse municipale, le numéro de téléphone et, le cas échéant, l’adresse électronique de l’installation de même que, si elle diffère de l’adresse municipale, son adresse postale;
+[Abrogé, DORS/2025-242, art. 237]
 
-- c) les nom, numéro de téléphone et adresse électronique du responsable principal proposé ainsi que sa date de naissance;
+### J.01.019
 
-- d) à l’égard du responsable qualifié et de tout responsable qualifié suppléant proposés :
-  - (i) leurs nom, numéro de téléphone et adresse électronique ainsi que leur date de naissance,
-  - (ii) le titre de leur poste à l’installation,
-  - (iii) les nom et titre du poste de leur supérieur immédiat à l’installation,
-  - (iv) le cas échéant, la profession exercée qui est liée à leurs fonctions, le nom de la province les autorisant à l’exercer et le numéro de cette autorisation,
-  - (v) leurs études, formation et expérience de travail liées à l’exercice de leurs fonctions;
+[Abrogé, DORS/2025-242, art. 237]
 
-- e) les opérations proposées et les drogues d’usage restreint visées par chacune de celles-ci;
+### J.01.020
 
-- f) si la demande vise la fabrication ou l’assemblage d’un produit ou d’un composé contenant une drogue d’usage restreint, sauf si elle vise la fabrication ou l’assemblage d’un nécessaire d’essai, une liste qui contient les précisions ci-après pour chaque produit ou composé :
-  - (i) la marque nominative du produit ou le nom du composé,
-  - (ii) le nom de la drogue d’usage restreint qu’il contient,
-  - (iii) la concentration de la drogue d’usage restreint qu’il contient dans chacune de ses unités, le nombre d’unités par emballage et le nombre d’emballages,
-  - (iv) s’il est fabriqué ou assemblé sur mesure aux termes d’une commande spéciale pour un autre distributeur autorisé ou s’il l’est par un distributeur autorisé différent, les nom, adresse municipale et numéro de licence de celui-ci,
-  - (v) si le nom du demandeur figure sur l’étiquette du produit ou du composé, une copie de l’étiquette intérieure;
+[Abrogé, DORS/2025-242, art. 237]
 
-- g) si la demande vise la production d’une drogue d’usage restreint, exception faite des produits ou composés contenant une drogue d’usage restreint, les précisions ci-après concernant cette drogue :
-  - (i) son nom,
-  - (ii) la quantité que le demandeur prévoit de produire en vertu de la licence et la période prévue pour la production,
-  - (iii) si elle est produite sur mesure aux termes d’une commande spéciale pour un autre distributeur autorisé, les nom, adresse municipale et numéro de licence de celui-ci;
+### J.01.021
 
-- h) si la demande vise une opération qui n’est pas visée par les alinéas f) et g), le nom de la drogue d’usage restreint qui fera l’objet de l’opération et le but de cette dernière;
+[Abrogé, DORS/2025-242, art. 237]
 
-- i) la description détaillée des mesures de sécurité mises en place à l’installation et établies conformément à la Directive en matière de sécurité;
+### J.01.022
 
-- j) la description détaillée de la méthode de consignation des renseignements que le demandeur prévoit d’utiliser en application de l’article J.01.075.
+[Abrogé, DORS/2025-242, art. 237]
 
-**Documents**
+### J.01.023
 
-(2) La demande est accompagnée des documents suivants :
+[Abrogé, DORS/2025-242, art. 237]
 
-- a) dans le cas où le demandeur est une personne morale :
-  - (i) une copie de son certificat de constitution ou de tout autre acte constitutif,
-  - (ii) une copie de tout document déposé auprès de la province où se trouve son installation et qui indique sa dénomination sociale et tout autre nom enregistré dans la province sous lequel elle entend s’identifier ou effectuer les opérations précisées dans la licence;
+### J.01.024
 
-- b) les déclarations individuelles signées et datées par le responsable principal, le responsable qualifié et tout responsable qualifié suppléant proposés attestant que le signataire n’est pas visé par l’article J.01.013;
+[Abrogé, DORS/2025-242, art. 237]
 
-- c) à l’égard de chaque personne visée à l’alinéa b), un document délivré par un corps policier canadien précisant si, au cours des dix années précédant la présentation de la demande, elle a fait l’objet d’une condamnation visée au sous-alinéa J.01.013a)(i) ou s’est vu imposer une peine visée au sous-alinéa J.01.013a)(ii);
+### J.01.025
 
-- d) à l’égard de chaque personne visée à l’alinéa b) qui a résidé de façon habituelle dans un pays étranger au cours des dix années précédant la présentation de la demande, un document délivré par un corps policier de ce pays précisant si elle a fait l’objet d’une condamnation visée au sous-alinéa J.01.013b)(i) ou s’est vu imposer une peine visée au sous-alinéa J.01.013b)(ii) dans ce pays au cours de cette période;
+[Abrogé, DORS/2025-242, art. 237]
 
-- e) une déclaration, signée et datée par le responsable principal, attestant que le responsable qualifié et tout responsable qualifié suppléant proposés ont les connaissances et l’expérience exigées aux alinéas J.01.012(3)c) et d);
+### J.01.026
 
-- f) dans le cas où le responsable qualifié ou tout responsable qualifié suppléant proposé ne satisfait pas à l’exigence visée au sous-alinéa J.01.012(3)b)(i) :
-  - (i) une copie du diplôme, du certificat ou de l’attestation visé aux sous-alinéas J.01.012(3)b)(ii) ou (iii),
-  - (ii) une description détaillée des études, de la formation et de l’expérience de travail visées à l’alinéa J.01.012(4)c), accompagnée de pièces justificatives telle une copie des relevés de notes ou de l’attestation faite par la personne qui a dispensé la formation.
+[Abrogé, DORS/2025-242, art. 237]
 
-**Signature et attestation**
+### J.01.027
 
-(3) La demande satisfait aux exigences suivantes :
+[Abrogé, DORS/2025-242, art. 237]
 
-- a) elle est signée et datée par le responsable principal proposé;
+### J.01.028
 
-- b) elle comprend une attestation de celui-ci portant sur les faits suivants :
-  - (i) à sa connaissance, tous les renseignements et documents fournis à l’appui de la demande sont exacts et complets,
-  - (ii) il est habilité à lier le demandeur.
+[Abrogé, DORS/2025-242, art. 237]
 
-**Renseignements et documents complémentaires**
+### J.01.029
 
-(4) Le demandeur fournit au ministre, au plus tard à la date précisée dans la demande écrite de celui-ci à cet effet, tout renseignement ou document que le ministre juge nécessaire pour compléter l’examen de la demande de licence.
+[Abrogé, DORS/2025-242, art. 237]
 
-<details>
-<summary>Historical Note</summary>
+### J.01.030
 
-- DORS/2019-171, art. 22
+[Abrogé, DORS/2025-242, art. 237]
 
-</details>
+### J.01.031
 
-### J.01.015 Délivrance
+[Abrogé, DORS/2025-242, art. 237]
 
-Le ministre, au terme de l’examen de la demande de licence et sous réserve de l’article J.01.017, délivre une licence de distributeur autorisé, avec ou sans conditions, qui contient les renseignements suivants :
+### J.01.032
 
-- a) le numéro de la licence;
-
-- b) le nom du distributeur, sa dénomination sociale ou le titre de son poste;
-
-- c) les opérations autorisées et le nom des drogues d’usage restreint visées par chacune de celles-ci;
-
-- d) l’adresse municipale de l’installation où le distributeur peut effectuer les opérations autorisées;
-
-- e) le niveau de sécurité applicable à l’installation, établi conformément à la Directive en matière de sécurité;
-
-- f) la date de prise d’effet de la licence;
-
-- g) la date d’expiration de la licence, qui ne peut être postérieure à la troisième année suivant sa date de prise d’effet;
-
-- h) toute condition que le ministre estime nécessaire, sur le fondement de motifs raisonnables, pour atteindre l’une des fins suivantes :
-  - (i) le respect d’une obligation internationale,
-  - (ii) la conformité aux exigences associées au niveau de sécurité visé à l’alinéa e),
-  - (iii) la réduction d’un risque d’atteinte à la sécurité ou à la santé publiques, notamment le risque de détournement d’une drogue d’usage restreint vers un marché ou un usage illicites;
-
-- i) si le distributeur produit une drogue d’usage restreint, la quantité qu’il peut produire et la période de production autorisée.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 22
-
-</details>
-
-### J.01.016 Validité
-
-La licence de distributeur autorisé est valide jusqu’à la date d’expiration qui y est indiquée ou, si elle est antérieure, jusqu’à la date de sa suspension ou de sa révocation au titre des articles J.01.035 ou J.01.036.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 22
-
-</details>
-
-### J.01.017 Refus
-
-(1) Le ministre refuse de délivrer une licence de distributeur autorisé dans les cas suivants :
-
-- a) le demandeur ne peut pas demander une licence en vertu de l’article J.01.010;
-
-- b) le demandeur a contrevenu, dans les dix années précédant la présentation de la demande de licence :
-  - (i) soit à une disposition de la Loi, de la *Loi sur le cannabis* ou de leurs règlements,
-  - (ii) soit à une condition d’une licence ou d’un permis qui lui a été délivré en vertu d’un règlement pris en vertu de la Loi ou qui lui a été délivré en vertu de la *Loi sur le cannabis* ou de ses règlements;
-
-- c) dans les dix années précédant la présentation de la demande de licence, le responsable principal, le responsable qualifié ou tout responsable qualifié suppléant proposé a fait l’objet d’une condamnation visée aux sous-alinéas J.01.013a)(i) ou b)(i) ou s’est vu imposer une peine visée aux sous-alinéas J.01.013a)(ii) ou b)(ii);
-
-- d) l’une des opérations pour lesquelles la licence est demandée entraînerait la violation d’une obligation internationale;
-
-- e) le demandeur n’a pas mis en place à l’installation les mesures de sécurité prévues dans la Directive en matière de sécurité à l’égard d’une opération pour laquelle il demande la licence;
-
-- f) la méthode visée à l’alinéa J.01.014(1)j) ne permet pas la consignation des renseignements conformément à l’article J.01.075;
-
-- g) soit le demandeur ne s’est pas conformé aux exigences prévues au paragraphe J.01.014(4), soit il s’y est conformé, mais les renseignements ou documents fournis sont insuffisants pour terminer l’examen de la demande de licence;
-
-- h) le ministre a des motifs raisonnables de croire que le demandeur a fourni, dans sa demande de licence ou à l’appui de celle-ci, des renseignements faux ou trompeurs ou des documents faux ou falsifiés;
-
-- i) le ministre a des motifs raisonnables de croire, sur le fondement de renseignements reçus d’une autorité compétente ou de l’Organisation des Nations Unies, que le demandeur a participé au détournement d’une drogue d’usage restreint vers un marché ou un usage illicites ou qu’il a participé à des opérations qui ont entraîné la violation d’une obligation internationale;
-
-- j) le ministre a des motifs raisonnables de croire que la délivrance de la licence risquerait vraisemblablement de porter atteinte à la sécurité ou à la santé publiques, notamment en raison du risque de détournement d’une drogue d’usage restreint vers un marché ou un usage illicites.
-
-**Exceptions**
-
-(2) Le ministre ne peut, dans les cas visés aux alinéas (1)b) ou h), refuser de délivrer la licence si le demandeur remplit les conditions ci-après, sauf s’il a des motifs raisonnables de croire que le refus est nécessaire pour protéger la sécurité ou la santé publiques, notamment pour prévenir le détournement d’une drogue d’usage restreint vers un marché ou un usage illicites :
-
-- a) le demandeur n’a pas d’antécédents de contravention à la Loi, à la *Loi sur le cannabis* ou à leurs règlements;
-
-- b) il a soit pris les mesures correctives nécessaires pour veiller à respecter la Loi, la *Loi sur le cannabis* et leurs règlements, soit signé un engagement à cet effet.
-
-**Préavis**
-
-(3) Le ministre, avant de refuser de délivrer la licence, envoie au demandeur un préavis motivé l’informant qu’il peut présenter ses observations à cet égard.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 22
-
-</details>
-
-#### Renouvellement de la licence
-
-### J.01.018 Demande
-
-(1) Le distributeur autorisé présente au ministre, pour obtenir le renouvellement de sa licence de distributeur autorisé, une demande qui contient les renseignements et documents visés aux paragraphes J.01.014(1) et (2).
-
-**Signature et attestation**
-
-(2) La demande satisfait aux exigences suivantes :
-
-- a) elle est signée et datée par le responsable principal de l’installation précisée dans la demande;
-
-- b) elle comprend une attestation de celui-ci portant sur les faits suivants :
-  - (i) à sa connaissance, tous les renseignements et documents fournis à l’appui de la demande sont exacts et complets,
-  - (ii) il est habilité à lier le distributeur autorisé.
-
-**Renseignements et documents complémentaires**
-
-(3) Le distributeur autorisé fournit au ministre, au plus tard à la date précisée dans la demande écrite de celui-ci à cet effet, tout renseignement ou document que le ministre juge nécessaire pour compléter l’examen de la demande de renouvellement.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 22
-
-</details>
-
-### J.01.019 Renouvellement
-
-(1) Le ministre, au terme de l’examen de la demande de renouvellement et sous réserve de l’article J.01.021, renouvelle la licence de distributeur autorisé, qui contient les renseignements visés à l’article J.01.015.
-
-**Conditions**
-
-(2) Le ministre peut, lorsqu’il renouvelle la licence du distributeur autorisé, ajouter toute condition à la licence, en modifier les conditions ou supprimer l’une de celles-ci s’il a des motifs raisonnables de le croire nécessaire pour atteindre l’une des fins suivantes :
-
-- a) le respect d’une obligation internationale;
-
-- b) la conformité aux exigences associées au niveau de sécurité précisé dans la licence ou à tout nouveau niveau qui s’impose à la suite du renouvellement;
-
-- c) la réduction d’un risque d’atteinte à la sécurité ou à la santé publiques, notamment le risque de détournement d’une drogue d’usage restreint vers un marché ou un usage illicites.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 22
-
-</details>
-
-### J.01.020 Validité
-
-La licence de distributeur autorisé renouvelée est valide jusqu’à la date d’expiration qui y est indiquée ou, si elle est antérieure, jusqu’à la date de sa suspension ou de sa révocation au titre des articles J.01.035 ou J.01.036.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 22
-
-</details>
-
-### J.01.021 Refus
-
-(1) Le ministre refuse de renouveler la licence de distributeur autorisé dans les cas suivants :
-
-- a) le distributeur autorisé ne peut plus demander une licence en vertu de l’article J.01.010;
-
-- b) le distributeur autorisé a contrevenu, dans les dix années précédant la présentation de la demande de renouvellement :
-  - (i) soit à une disposition de la Loi, de la *Loi sur le cannabis* ou de leurs règlements,
-  - (ii) soit à une condition d’une licence ou d’un permis qui lui a été délivré en vertu d’un règlement pris en vertu de la Loi ou qui lui a été délivré en vertu de la *Loi sur le cannabis* ou de ses règlements;
-
-- c) dans les dix années précédant la présentation de la demande de renouvellement, le responsable principal, le responsable qualifié ou tout responsable qualifié suppléant proposé a fait l’objet d’une condamnation visée aux sous-alinéas J.01.013a)(i), ou b)(i) ou s’est vu imposer une peine visée aux sous-alinéas J.01.013a)(ii) ou b)(ii);
-
-- d) l’une des opérations pour lesquelles le renouvellement est demandé entraînerait la violation d’une obligation internationale;
-
-- e) le distributeur autorisé n’a pas mis en place à l’installation les mesures de sécurité prévues dans la Directive en matière de sécurité à l’égard d’une opération pour laquelle il demande le renouvellement;
-
-- f) la méthode visée à l’alinéa J.01.014(1)j) ne permet pas la consignation des renseignements conformément à l’article J.01.075;
-
-- g) soit le distributeur autorisé ne s’est pas conformé aux exigences prévues au paragraphe J.01.018(3), soit il s’y est conformé, mais les renseignements ou documents fournis sont insuffisants pour terminer l’examen de la demande de renouvellement;
-
-- h) le ministre a des motifs raisonnables de croire que le distributeur autorisé a fourni, dans sa demande de renouvellement ou à l’appui de celle-ci, des renseignements faux ou trompeurs ou des documents faux ou falsifiés;
-
-- i) le ministre a des motifs raisonnables de croire, sur le fondement de renseignements reçus d’une autorité compétente ou de l’Organisation des Nations Unies, que le distributeur autorisé a participé au détournement d’une drogue d’usage restreint vers un marché ou un usage illicites ou qu’il a participé à des opérations qui ont entraîné la violation d’une obligation internationale;
-
-- j) le ministre a des motifs raisonnables de croire que le renouvellement de la licence risquerait vraisemblablement de porter atteinte à la sécurité ou à la santé publiques, notamment en raison du risque de détournement d’une drogue d’usage restreint vers un marché ou un usage illicites.
-
-**Exceptions**
-
-(2) Le ministre ne peut, dans les cas visés aux alinéas (1)b) ou h), refuser de renouveler la licence si le distributeur autorisé remplit les conditions ci-après, sauf s’il a des motifs raisonnables de croire que le refus est nécessaire pour protéger la sécurité ou la santé publiques, notamment pour prévenir le détournement d’une drogue d’usage restreint vers un marché ou un usage illicites :
-
-- a) le distributeur autorisé n’a pas d’antécédents de contravention à la Loi, à la *Loi sur le cannabis* ou à leurs règlements;
-
-- b) il a soit pris les mesures correctives nécessaires pour veiller à respecter la Loi, la *Loi sur le cannabis* et leurs règlements, soit signé un engagement à cet effet.
-
-**Préavis**
-
-(3) Le ministre, avant de refuser de renouveler la licence, envoie au distributeur autorisé un préavis motivé l’informant qu’il peut présenter ses observations à cet égard.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/85-550, art. 15
-- DORS/2019-171, art. 22
-
-</details>
-
-#### Modification de la licence
-
-### J.01.022 Demande
-
-(1) Le distributeur autorisé présente au ministre, avant d’apporter un changement ayant une incidence sur tout renseignement visé à l’article J.01.015 figurant sur sa licence de distributeur autorisé, une demande de modification de sa licence qui contient la description du changement prévu ainsi que les renseignements et documents pertinents visés à l’article J.01.014.
-
-**Signature et attestation**
-
-(2) La demande satisfait aux exigences suivantes :
-
-- a) elle est signée et datée par le responsable principal de l’installation précisée dans la demande;
-
-- b) elle comprend une attestation de celui-ci portant sur les faits suivants :
-  - (i) à sa connaissance, tous les renseignements et documents fournis à l’appui de la demande sont exacts et complets,
-  - (ii) il est habilité à lier le distributeur autorisé.
-
-**Renseignements et documents complémentaires**
-
-(3) Le distributeur autorisé fournit au ministre, au plus tard à la date précisée dans la demande écrite de celui-ci à cet effet, tout renseignement ou document que le ministre juge nécessaire pour compléter l’examen de la demande de modification.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 22
-
-</details>
-
-### J.01.023 Modification
-
-(1) Le ministre, au terme de l’examen de la demande de modification et sous réserve de l’article J.01.025, modifie la licence de distributeur autorisé.
-
-**Conditions**
-
-(2) Le ministre peut, lorsqu’il modifie la licence du distributeur autorisé, ajouter toute condition à la licence, en modifier les conditions ou supprimer l’une de celles-ci s’il a des motifs raisonnables de le croire nécessaire pour atteindre l’une des fins suivantes :
-
-- a) le respect d’une obligation internationale;
-
-- b) la conformité aux exigences associées au niveau de sécurité précisé dans la licence ou à tout nouveau niveau qui s’impose à la suite de la modification;
-
-- c) la réduction d’un risque d’atteinte à la sécurité ou à la santé publiques, notamment le risque de détournement d’une drogue d’usage restreint vers un marché ou un usage illicites.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2004-238, art. 35; DORS/2010-222, art. 31(F)
-- DORS/2019-171, art. 22
-
-</details>
-
-### J.01.024 Validité
-
-La licence de distributeur autorisé modifiée est valide jusqu’à la date d’expiration qui y est indiquée ou, si elle est antérieure, jusqu’à la date de sa suspension ou de sa révocation au titre des articles J.01.035 ou J.01.036.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 22
-
-</details>
-
-### J.01.025 Refus
-
-(1) Le ministre refuse de modifier la licence de distributeur autorisé dans les cas suivants :
-
-- a) l’une des opérations pour lesquelles la modification est demandée entraînerait la violation d’une obligation internationale;
-
-- b) le distributeur autorisé n’a pas mis en place à l’installation les mesures de sécurité prévues dans la Directive en matière de sécurité à l’égard d’une opération pour laquelle il demande la modification;
-
-- c) la méthode visée à l’alinéa J.01.014(1)j) ne permet pas la consignation des renseignements conformément à l’article J.01.075;
-
-- d) soit le distributeur autorisé ne s’est pas conformé aux exigences prévues au paragraphe J.01.022(3), soit il s’y est conformé, mais les renseignements ou documents fournis sont insuffisants pour terminer l’examen de la demande de modification;
-
-- e) le ministre a des motifs raisonnables de croire que le distributeur autorisé a fourni, dans sa demande de modification ou à l’appui de celle-ci, des renseignements faux ou trompeurs ou des documents faux ou falsifiés;
-
-- f) le ministre a des motifs raisonnables de croire que la modification de la licence risquerait vraisemblablement de porter atteinte à la sécurité ou à la santé publiques, notamment en raison du risque de détournement d’une drogue d’usage restreint vers un marché ou un usage illicites.
-
-**Exception**
-
-(2) Le ministre ne peut, dans le cas visé à l’alinéa (1)e), refuser de modifier la licence si le distributeur autorisé remplit les conditions ci-après, sauf s’il a des motifs raisonnables de croire que le refus est nécessaire pour protéger la sécurité ou la santé publiques, notamment pour prévenir le détournement d’une drogue d’usage restreint vers un marché ou un usage illicites :
-
-- a) le distributeur autorisé n’a pas d’antécédents de contravention à la Loi, à la *Loi sur le cannabis* ou à leurs règlements;
-
-- b) il a soit pris les mesures correctives nécessaires pour veiller à respecter la Loi, la *Loi sur le cannabis* et leurs règlements, soit signé un engagement à cet effet.
-
-**Préavis**
-
-(3) Le ministre, avant de refuser de modifier la licence, envoie au distributeur autorisé un préavis motivé l’informant qu’il peut présenter ses observations à cet égard.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2004-238, art. 36; DORS/2010-222, art. 32
-- DORS/2019-171, art. 22
-
-</details>
-
-#### Changements exigeant une approbation préalable du ministre
-
-### J.01.026 Demande
-
-(1) Le distributeur autorisé doit obtenir l’approbation du ministre, en lui présentant une demande écrite, avant de procéder à l’un des changements suivants :
-
-- a) toute modification ayant une incidence sur les mesures de sécurité mises en place à l’installation précisée dans sa licence;
-
-- b) le remplacement du responsable principal;
-
-- c) le remplacement du responsable qualifié;
-
-- d) le remplacement ou l’adjonction de tout responsable qualifié suppléant.
-
-**Renseignements et documents**
-
-(2) Le distributeur autorisé fournit au ministre, pour tout changement visé au paragraphe (1), ce qui suit :
-
-- a) les précisions concernant la modification ayant une incidence sur les mesures de sécurité mises en place à l’installation précisée dans sa licence;
-
-- b) s’agissant du responsable principal :
-  - (i) les renseignements visés à l’alinéa J.01.014(1)c),
-  - (ii) la déclaration visée à l’alinéa J.01.014(2)b) et les documents visés aux alinéas J.01.014(2)c) et d);
-
-- c) s’agissant du responsable qualifié ou d’un responsable qualifié suppléant :
-  - (i) les renseignements visés à l’alinéa J.01.014(1)d),
-  - (ii) les déclarations visées aux alinéas J.01.014(2)b) et e) ainsi que les documents visés aux alinéas J.01.014(2)c), d) et f).
-
-**Renseignements et documents complémentaires**
-
-(3) Le distributeur autorisé fournit au ministre, au plus tard à la date précisée dans la demande écrite de celui-ci à cet effet, tout renseignement ou document que le ministre juge nécessaire pour compléter l’examen de la demande d’approbation de changement.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2004-238, art. 37
-- DORS/2019-171, art. 22
-
-</details>
-
-### J.01.027 Approbation
-
-(1) Le ministre, au terme de l’examen de la demande d’approbation de changement et sous réserve de l’article J.01.028, approuve le changement.
-
-**Conditions**
-
-(2) Le ministre peut, lorsqu’il approuve le changement, ajouter toute condition à la licence de distributeur autorisé, en modifier les conditions ou supprimer l’une de celles-ci s’il a des motifs raisonnables de le croire nécessaire pour atteindre l’une des fins suivantes :
-
-- a) le respect d’une obligation internationale;
-
-- b) la conformité aux exigences associées au niveau de sécurité précisé dans la licence;
-
-- c) la réduction d’un risque d’atteinte à la sécurité ou à la santé publiques, notamment le risque de détournement d’une drogue d’usage restreint vers un marché ou un usage illicites.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2004-238, art. 38; DORS/2010-222, art. 33
-- DORS/2019-171, art. 22
-
-</details>
-
-### J.01.028 Refus
-
-(1) Le ministre refuse d’approuver le changement dans les cas suivants :
-
-- a) dans les dix années précédant la présentation de la demande d’approbation de changement, le responsable principal, le responsable qualifié ou tout responsable qualifié suppléant proposé a fait l’objet d’une condamnation visée aux sous-alinéas J.01.013a)(i) ou b)(i) ou s’est vu imposer une peine visée aux sous-alinéas J.01.013a)(ii) ou b)(ii);
-
-- b) soit le distributeur autorisé ne s’est pas conformé aux exigences prévues au paragraphe J.01.026(3), soit il s’y est conformé, mais les renseignements ou documents fournis sont insuffisants pour terminer l’examen de la demande d’approbation de changement;
-
-- c) le ministre a des motifs raisonnables de croire que le distributeur autorisé a fourni, dans sa demande d’approbation de changement ou à l’appui de celle-ci, des renseignements faux ou trompeurs ou des documents faux ou falsifiés;
-
-- d) le ministre a des motifs raisonnables de croire que le changement risquerait vraisemblablement de porter atteinte à la sécurité ou à la santé publiques, notamment en raison du risque de détournement d’une drogue d’usage restreint vers un marché ou un usage illicites.
-
-**Exception**
-
-(2) Le ministre ne peut, dans le cas visé à l’alinéa (1)c), refuser d’approuver le changement si le distributeur autorisé a pris les mesures correctives nécessaires pour veiller à respecter la Loi, la *Loi sur le cannabis* et leurs règlements ou a signé un engagement à cet effet, sauf s’il a des motifs raisonnables de croire que le refus est nécessaire pour protéger la sécurité ou la santé publiques, notamment pour prévenir le détournement d’une drogue d’usage restreint vers un marché ou un usage illicites.
-
-**Préavis**
-
-(3) Le ministre, avant de refuser d’approuver le changement, envoie au distributeur autorisé un préavis motivé l’informant qu’il peut présenter ses observations à cet égard.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2015-210, art. 3; DORS/2018-85, art. 2
-- DORS/2019-171, art. 22
-
-</details>
-
-#### Changements exigeant un avis au ministre
-
-### J.01.029 Avis préalable
-
-(1) Le distributeur autorisé avise le ministre par écrit de faire avant l’un des changements suivants :
-
-- a) la fabrication ou l’assemblage d’un produit ou d’un composé qui ne figure pas sur la plus récente version de la liste visée à l’alinéa J.01.014(1)f) qui a été présentée au ministre;
-
-- b) la modification d’un produit ou d’un composé qui figure sur cette liste, si la modification a une incidence sur les renseignements déjà fournis à son égard.
-
-**Renseignements et liste**
-
-(2) L’avis contient les précisions visées à l’alinéa J.01.014(1)f) qui sont nécessaires pour mettre à jour la liste et est accompagné de la version révisée de celle-ci.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 22
-
-</details>
-
-### J.01.030 Avis — cinq jours
-
-Le distributeur autorisé avise le ministre par écrit du fait que le responsable qualifié ou tout responsable qualifié suppléant cesse d’exercer cette fonction dans les cinq jours suivant la cessation.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 22
-
-</details>
-
-### J.01.031 Avis — dix jours
-
-(1) Le distributeur autorisé avise le ministre par écrit de l’un des changements ci-après dans les dix jours suivant celui-ci :
-
-- a) le responsable principal cesse d’exercer cette fonction;
-
-- b) le distributeur autorisé cesse de fabriquer ou d’assembler un produit ou un composé qui figure sur la plus récente version de la liste visée à l’alinéa J.01.014(1)f) qui a été présentée au ministre.
-
-**Renseignements et liste**
-
-(2) L’avis prévu à l’alinéa (1)b) contient les précisions visées à l’alinéa J.01.014(1)f) qui font l’objet du changement et est accompagné de la version révisée de la liste.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 22
-
-</details>
-
-### J.01.032 Avis — cessation des opérations
-
-(1) Le distributeur autorisé qui entend cesser les opérations à son installation avant l’expiration de sa licence ou à l’expiration de celle-ci en avise le ministre par écrit au moins trente jours avant la cessation.
-
-**Contenu de l’avis**
-
-(2) L’avis est signé et daté par le responsable principal et contient les renseignements suivants :
-
-- a) la date prévue de la cessation des opérations à l’installation;
-
-- b) la description de la façon dont le distributeur autorisé disposera de la totalité des drogues d’usage restreint restant à l’installation à cette date, notamment les précisions suivantes :
-  - (i) dans le cas où elles seront en tout ou en partie vendues ou fournies à un autre distributeur autorisé qui effectuera des opérations à la même installation, le nom de celui-ci,
-  - (ii) dans le cas où elles seront en tout ou en partie vendues ou fournies à un autre distributeur autorisé qui n’effectuera pas d’opérations à la même installation, le nom de celui-ci et l’adresse municipale de son installation,
-  - (iii) dans le cas où elles seront en tout ou en partie détruites, la date de la destruction et l’adresse municipale du lieu de la destruction;
-
-- c) l’adresse municipale du lieu où les documents du distributeur autorisé seront conservés après la cessation des opérations;
-
-- d) les nom, adresse municipale, numéro de téléphone et, le cas échéant, l’adresse électronique de la personne que le ministre pourra contacter après la cessation des opérations pour obtenir plus amples renseignements.
-
-**Mise à jour**
-
-(3) Une fois que les opérations ont cessé, le distributeur autorisé présente au ministre une mise à jour détaillée, signée et datée par le responsable principal, des renseignements visés au paragraphe (2), s’ils diffèrent de ceux indiqués sur l’avis.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2004-238, art. 39
-- DORS/2019-171, art. 22
-
-</details>
+[Abrogé, DORS/2025-242, art. 237]
 
 ### J.01.032.1
 
 [Abrogé, DORS/2019-171, art. 22]
 
-#### Changement des conditions de la licence
+### J.01.033
 
-### J.01.033 Ajout ou modification de conditions
-
-(1) Le ministre peut, à un moment autre que celui de la délivrance, du renouvellement ou de la modification de la licence du distributeur autorisé, ajouter toute condition à la licence ou en modifier les conditions s’il a des motifs raisonnables de le croire nécessaire pour atteindre l’une des fins suivantes :
-
-- a) le respect d’une obligation internationale;
-
-- b) la conformité aux exigences associées au niveau de sécurité précisé dans la licence;
-
-- c) la réduction d’un risque d’atteinte à la sécurité ou à la santé publiques, notamment le risque de détournement d’une drogue d’usage restreint vers un marché ou un usage illicites.
-
-**Préavis**
-
-(2) Le ministre, avant d’ajouter une condition à la licence ou d’en modifier les conditions, envoie au distributeur autorisé un préavis motivé l’informant qu’il peut présenter ses observations à cet égard.
-
-**Urgence**
-
-(3) Malgré le paragraphe (2), le ministre peut ajouter toute condition à la licence ou en modifier les conditions sans préavis s’il a des motifs raisonnables de le croire nécessaire pour protéger la sécurité ou la santé publiques, notamment pour prévenir le détournement d’une drogue d’usage restreint vers un marché ou un usage illicites.
-
-**Urgence — avis**
-
-(4) L’ajout ou la modification d’une condition en vertu du paragraphe (3) prend effet dès que le ministre envoie au distributeur autorisé un avis à cet égard qui contient les précisions suivantes :
-
-- a) les motifs de l’ajout ou de la modification;
-
-- b) le fait que le distributeur autorisé a la possibilité de présenter ses observations à cet égard;
-
-- c) les mesures correctives à prendre et le délai accordé à cette fin, s’il y a lieu.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/99-125, art. 8; DORS/2004-238, art. 40; DORS/2018-69, art. 67 et 69
-- DORS/2019-171, art. 22
-
-</details>
+[Abrogé, DORS/2025-242, art. 237]
 
 ### J.01.033.1
 
@@ -26840,1225 +23590,221 @@ Le distributeur autorisé avise le ministre par écrit du fait que le responsabl
 
 [Abrogé, DORS/2019-171, art. 22]
 
-### J.01.034 Suppression d’une condition
+### J.01.034
 
-(1) Le ministre peut supprimer toute condition qu’il ne juge plus nécessaire de la licence de distributeur autorisé.
+[Abrogé, DORS/2025-242, art. 237]
 
-**Avis**
+### J.01.035
 
-(2) La suppression prend effet dès que le ministre envoie un avis de suppression au distributeur autorisé.
+[Abrogé, DORS/2025-242, art. 237]
 
-<details>
-<summary>Historical Note</summary>
+### J.01.036
 
-- DORS/2019-171, art. 22
+[Abrogé, DORS/2025-242, art. 237]
 
-</details>
+### J.01.037
 
-#### Suspension et révocation de la licence
+[Abrogé, DORS/2025-242, art. 237]
 
-### J.01.035 Suspension
+### J.01.038
 
-(1) Le ministre suspend sans préavis la licence d’un distributeur autorisé s’il a des motifs raisonnables de le croire nécessaire pour protéger la sécurité ou la santé publiques, notamment pour prévenir le détournement d’une drogue d’usage restreint vers un marché ou un usage illicites.
+[Abrogé, DORS/2025-242, art. 237]
 
-**Avis**
+### J.01.039
 
-(2) La suspension prend effet dès que le ministre envoie au distributeur autorisé un avis de suspension qui contient les précisions suivantes :
+[Abrogé, DORS/2025-242, art. 237]
 
-- a) les motifs de la suspension;
+### J.01.040
 
-- b) le fait que le distributeur autorisé a la possibilité de présenter ses observations à cet égard;
+[Abrogé, DORS/2025-242, art. 237]
 
-- c) les mesures correctives à prendre et le délai accordé à cette fin, s’il y a lieu.
+### J.01.041
 
-**Rétablissement de la licence**
+[Abrogé, DORS/2025-242, art. 237]
 
-(3) Le ministre rétablit la licence s’il a des motifs raisonnables de croire que la suspension n’est plus nécessaire.
+### J.01.042
 
-<details>
-<summary>Historical Note</summary>
+[Abrogé, DORS/2025-242, art. 237]
 
-- DORS/97-228, art. 24
-- DORS/2019-171, art. 22
+### J.01.043
 
-</details>
+[Abrogé, DORS/2025-242, art. 237]
 
-### J.01.036 Révocation
+### J.01.044
 
-(1) Le ministre, sous réserve du paragraphe (2), révoque la licence de distributeur autorisé dans les cas suivants :
+[Abrogé, DORS/2025-242, art. 237]
 
-- a) le distributeur autorisé ne peut plus demander une licence en vertu de l’article J.01.010;
+### J.01.045
 
-- b) le distributeur autorisé lui en fait la demande ou l’informe de la perte, du vol ou de toute utilisation non autorisée de la licence, que celle-ci soit réelle ou potentielle;
+[Abrogé, DORS/2025-242, art. 237]
 
-- c) le distributeur autorisé cesse ses opérations à son installation avant l’expiration de sa licence;
+### J.01.046
 
-- d) le distributeur autorisé ne prend pas les mesures correctives précisées dans un engagement ou un avis;
+[Abrogé, DORS/2025-242, art. 237]
 
-- e) le distributeur autorisé a contrevenu :
-  - (i) soit à une disposition de la Loi, de la *Loi sur le cannabis* ou de leurs règlements,
-  - (ii) soit à une condition d’une licence ou d’un permis qui lui a été délivré en vertu d’un règlement pris en vertu de la Loi ou qui lui a été délivré en vertu de la *Loi sur le cannabis* ou de ses règlements;
+### J.01.047
 
-- f) dans les dix années précédant la révocation, le responsable principal, le responsable qualifié ou tout responsable qualifié suppléant a fait l’objet d’une condamnation visée aux sous-alinéas J.01.013a)(i) ou b)(i) ou s’est vu imposer une peine visée aux sous-alinéas J.01.013a)(ii) ou b)(ii);
+[Abrogé, DORS/2025-242, art. 237]
 
-- g) le ministre a des motifs raisonnables de croire que le distributeur autorisé a fourni, dans toute demande relative à la licence ou à l’appui de celle-ci, des renseignements faux ou trompeurs ou des documents faux ou falsifiés;
+### J.01.048
 
-- h) le ministre a des motifs raisonnables de croire, sur le fondement de renseignements reçus d’une autorité compétente ou de l’Organisation des Nations Unies, que le distributeur autorisé a participé au détournement d’une drogue d’usage restreint vers un marché ou un usage illicites.
+[Abrogé, DORS/2025-242, art. 237]
 
-**Exceptions**
+### J.01.049
 
-(2) Le ministre ne peut, dans les cas visés aux alinéas (1)e) ou g), révoquer la licence si le distributeur autorisé remplit les conditions ci-après, sauf s’il a des motifs raisonnables de croire que la révocation est nécessaire pour protéger la sécurité ou la santé publiques, notamment pour prévenir le détournement d’une drogue d’usage restreint vers un marché ou un usage illicites :
+[Abrogé, DORS/2025-242, art. 237]
 
-- a) le distributeur autorisé n’a pas d’antécédents de contravention à la Loi, à la *Loi sur le cannabis* ou à leurs règlements;
+### J.01.050
 
-- b) il a soit pris les mesures correctives nécessaires pour veiller à respecter la Loi, la *Loi sur le cannabis* et leurs règlements, soit signé un engagement à cet effet.
+[Abrogé, DORS/2025-242, art. 237]
 
-**Préavis**
+### J.01.051
 
-(3) Le ministre, avant de révoquer la licence, envoie au distributeur autorisé un préavis motivé l’informant qu’il peut présenter ses observations à cet égard.
+[Abrogé, DORS/2025-242, art. 237]
 
-<details>
-<summary>Historical Note</summary>
+### J.01.052
 
-- DORS/97-228, art. 25
-- DORS/2019-171, art. 22
+[Abrogé, DORS/2025-242, art. 237]
 
-</details>
+### J.01.053
 
-### J.01.037 Retour de la licence
+[Abrogé, DORS/2025-242, art. 237]
 
-Le distributeur autorisé retourne au ministre l’original de la licence dans les quinze jours suivant la date de prise d’effet de la révocation.
+### J.01.054
 
-<details>
-<summary>Historical Note</summary>
+[Abrogé, DORS/2025-242, art. 237]
 
-- DORS/2018-85, art. 3
-- DORS/2019-171, art. 22
+### J.01.055
 
-</details>
+[Abrogé, DORS/2025-242, art. 237]
 
-#### Permis d’importation
+### J.01.056
 
-### J.01.038 Demande
+[Abrogé, DORS/2025-242, art. 237]
 
-(1) Le distributeur autorisé présente au ministre, pour chaque importation prévue de drogues d’usage restreint, une demande de permis d’importation qui contient les renseignements suivants :
+### J.01.057
 
-- a) ses nom, adresse municipale et numéro de licence de distributeur autorisé;
+[Abrogé, DORS/2025-242, art. 237]
 
-- b) les précisions ci-après concernant la drogue d’usage restreint qu’il prévoit d’importer :
-  - (i) son nom, tel qu’il figure sur la licence de distributeur autorisé,
-  - (ii) s’agissant d’un sel, son nom,
-  - (iii) sa quantité,
-  - (iv) s’agissant d’une matière première, son degré de pureté et son contenu anhydre;
+### J.01.058
 
-- c) si la drogue d’usage restreint est contenue dans un produit qu’il prévoit d’importer, les précisions ci-après concernant ce produit :
-  - (i) sa marque nominative,
-  - (ii) l’identification numérique qui lui a été attribuée aux termes de l’article C.01.014.2, s’il y a lieu,
-  - (iii) la concentration de la drogue d’usage restreint qu’il contient dans chacune de ses unités, le nombre d’unités par emballage et le nombre d’emballages;
+[Abrogé, DORS/2025-242, art. 237]
 
-- d) les nom et adresse municipale, dans le pays d’exportation, de l’exportateur duquel il obtient la drogue d’usage restreint;
+### J.01.059
 
-- e) le nom du bureau de douane où est prévue l’importation;
+[Abrogé, DORS/2025-242, art. 237]
 
-- f) les modes de transport prévus et chaque pays de transit ou de transbordement prévu.
+### J.01.060
 
-**Signature et attestation**
+[Abrogé, DORS/2025-242, art. 237]
 
-(2) La demande satisfait aux exigences suivantes :
+### J.01.061
 
-- a) elle est signée et datée par le responsable qualifié ou un responsable qualifié suppléant;
+[Abrogé, DORS/2025-242, art. 237]
 
-- b) elle comprend une attestation de celui-ci portant qu’à sa connaissance tous les renseignements fournis à l’appui de la demande sont exacts et complets.
+### J.01.062
 
-**Renseignements et documents complémentaires**
+[Abrogé, DORS/2025-242, art. 237]
 
-(3) Le distributeur autorisé fournit au ministre, au plus tard à la date précisée dans la demande écrite de celui-ci à cet effet, tout renseignement ou document que le ministre juge nécessaire pour compléter l’examen de la demande de permis d’importation.
+### J.01.063
 
-<details>
-<summary>Historical Note</summary>
+[Abrogé, DORS/2025-242, art. 237]
 
-- DORS/2019-171, art. 22
+### J.01.064
 
-</details>
+[Abrogé, DORS/2025-242, art. 237]
 
-### J.01.039 Délivrance
+### J.01.065
 
-Le ministre, au terme de l’examen de la demande de permis d’importation et sous réserve de l’article J.01.042, délivre au distributeur autorisé un permis d’importation qui contient les renseignements suivants :
+[Abrogé, DORS/2025-242, art. 237]
 
-- a) le numéro du permis;
+### J.01.066
 
-- b) les renseignements visés au paragraphe J.01.038(1);
+[Abrogé, DORS/2025-242, art. 237]
 
-- c) la date de prise d’effet du permis;
+### J.01.067
 
-- d) la date d’expiration du permis, qui correspond à celle des dates ci-après qui est antérieure aux autres :
-  - (i) la date précisée par le ministre, qui ne peut être postérieure au cent quatre-vingtième jour suivant sa date de prise d’effet,
-  - (ii) la date d’expiration de la licence du distributeur autorisé;
+[Abrogé, DORS/2025-242, art. 237]
 
-- e) toute condition que le ministre estime nécessaire, sur le fondement de motifs raisonnables, pour atteindre l’une des fins suivantes :
-  - (i) le respect d’une obligation internationale,
-  - (ii) la réduction d’un risque d’atteinte à la sécurité ou à la santé publiques, notamment le risque de détournement d’une drogue d’usage restreint vers un marché ou un usage illicites.
+### J.01.068
 
-<details>
-<summary>Historical Note</summary>
+[Abrogé, DORS/2025-242, art. 237]
 
-- DORS/2019-171, art. 22
+### J.01.069
 
-</details>
+[Abrogé, DORS/2025-242, art. 237]
 
-### J.01.040 Validité
+### J.01.070
 
-Le permis d’importation est valide jusqu’à celle des dates ci-après qui est antérieure aux autres :
+[Abrogé, DORS/2025-242, art. 237]
 
-- a) la date d’expiration qui y est indiquée;
+### J.01.071
 
-- b) la date de sa suspension ou de sa révocation, au titre des articles J.01.045 ou J.01.046;
+[Abrogé, DORS/2025-242, art. 237]
 
-- c) la date de suspension ou de révocation, au titre des articles J.01.035 ou J.01.036, de la licence du distributeur autorisé;
+### J.01.072
 
-- d) la date de suspension ou de révocation du permis d’exportation délivré par l’autorité compétente du pays d’exportation à l’égard de la drogue d’usage restreint à importer.
+[Abrogé, DORS/2025-242, art. 237]
 
-<details>
-<summary>Historical Note</summary>
+### J.01.073
 
-- DORS/2019-171, art. 22
+[Abrogé, DORS/2025-242, art. 237]
 
-</details>
+### J.01.074
 
-### J.01.041 Retour du permis
+[Abrogé, DORS/2025-242, art. 237]
 
-Le distributeur autorisé dont le permis d’importation expire retourne l’original de celui-ci au ministre dans les quinze jours suivant la date d’expiration.
+### J.01.075
 
-<details>
-<summary>Historical Note</summary>
+[Abrogé, DORS/2025-242, art. 237]
 
-- DORS/2019-171, art. 22
+### J.01.076
 
-</details>
+[Abrogé, DORS/2025-242, art. 237]
 
-### J.01.042 Refus
+### J.01.077
 
-(1) Le ministre refuse de délivrer un permis d’importation dans les cas suivants :
+[Abrogé, DORS/2025-242, art. 237]
 
-- a) la licence du distributeur autorisé ne l’autorise pas à importer la drogue d’usage restreint visée ou elle expirera avant la date d’importation;
+### J.01.078
 
-- b) le ministre a des motifs raisonnables de croire que l’importation entraînerait la violation d’une obligation internationale;
+[Abrogé, DORS/2025-242, art. 237]
 
-- c) le distributeur autorisé n’a pas mis en place à l’installation les mesures de sécurité prévues dans la Directive en matière de sécurité à l’égard de l’importation;
+### J.01.079
 
-- d) soit le distributeur autorisé ne s’est pas conformé aux exigences prévues au paragraphe J.01.038(3), soit il s’y est conformé, mais les renseignements ou documents fournis sont insuffisants pour terminer l’examen de la demande de permis;
+[Abrogé, DORS/2025-242, art. 237]
 
-- e) le ministre a des motifs raisonnables de croire que le distributeur autorisé a fourni, dans sa demande de permis ou à l’appui de celle-ci, des renseignements faux ou trompeurs ou des documents faux ou falsifiés;
+### J.01.080
 
-- f) le distributeur autorisé a été avisé que la demande de renouvellement de sa licence de distributeur autorisé ou la demande de modification de celle-ci sera refusée;
+[Abrogé, DORS/2025-242, art. 237]
 
-- g) le ministre a des motifs raisonnables de croire que l’importation contreviendrait aux règles de droit du pays d’exportation, de tout pays de transit ou de tout pays de transbordement;
+### J.01.081
 
-- h) le ministre a des motifs raisonnables de croire que la délivrance du permis risquerait vraisemblablement de porter atteinte à la sécurité ou à la santé publiques, notamment en raison du risque de détournement d’une drogue d’usage restreint vers un marché ou un usage illicites.
+[Abrogé, DORS/2025-242, art. 237]
 
-**Préavis**
+### J.01.082
 
-(2) Le ministre, avant de refuser de délivrer le permis d’importation, envoie au distributeur autorisé un préavis motivé l’informant qu’il peut présenter ses observations à cet égard.
+[Abrogé, DORS/2025-242, art. 237]
 
-<details>
-<summary>Historical Note</summary>
+### J.01.083
 
-- DORS/2019-171, art. 22
+[Abrogé, DORS/2025-242, art. 237]
 
-</details>
+### J.01.084
 
-### J.01.043 Production d’une copie du permis
+[Abrogé, DORS/2025-242, art. 237]
 
-Le titulaire du permis d’importation en produit une copie au bureau de douane lors de l’importation.
+### J.01.085
 
-<details>
-<summary>Historical Note</summary>
+[Abrogé, DORS/2025-242, art. 237]
 
-- DORS/2019-171, art. 22
+### J.01.086
 
-</details>
+[Abrogé, DORS/2025-242, art. 237]
 
-### J.01.044 Déclaration
+### J.01.087
 
-Le titulaire du permis d’importation fournit au ministre, dans les quinze jours suivant la date du dédouanement de la drogue d’usage restreint visée par le permis conformément à la *Loi sur les douanes*, une déclaration comprenant les renseignements suivants :
-
-- a) son nom ainsi que les numéros de sa licence de distributeur autorisé et de son permis d’importation relatifs à la drogue d’usage restreint;
-
-- b) les précisions ci-après concernant la drogue d’usage restreint :
-  - (i) son nom, tel qu’il figure sur la licence de distributeur autorisé,
-  - (ii) s’agissant d’un sel, son nom,
-  - (iii) sa quantité;
-
-- c) si la drogue d’usage restreint est contenue dans un produit qu’il a importé, les précisions ci-après concernant ce produit :
-  - (i) sa marque nominative,
-  - (ii) l’identification numérique qui lui a été attribuée aux termes de l’article C.01.014.2, s’il y a lieu,
-  - (iii) la concentration de la drogue d’usage restreint qu’il contient dans chacune de ses unités, le nombre d’unités par emballage et le nombre d’emballages;
-
-- d) le nom du bureau de douane où a eu lieu le dédouanement et la date de celui-ci.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 22
-
-</details>
-
-### J.01.045 Suspension
-
-(1) Le ministre suspend sans préavis le permis d’importation dans les cas suivants :
-
-- a) la licence du distributeur autorisé est suspendue;
-
-- b) il a des motifs raisonnables de le croire nécessaire pour protéger la sécurité ou la santé publiques, notamment pour prévenir le détournement d’une drogue d’usage restreint vers un marché ou un usage illicites;
-
-- c) l’importation contreviendrait aux règles de droit du pays d’exportation, de tout pays de transit ou de tout pays de transbordement.
-
-**Avis**
-
-(2) La suspension prend effet dès que le ministre envoie au distributeur autorisé un avis de suspension qui contient les précisions suivantes :
-
-- a) les motifs de la suspension;
-
-- b) le fait que le distributeur autorisé a la possibilité de présenter ses observations à cet égard;
-
-- c) les mesures correctives à prendre et le délai accordé à cette fin, s’il y a lieu.
-
-**Rétablissement du permis**
-
-(3) Le ministre rétablit le permis d’importation s’il a des motifs raisonnables de croire que la suspension n’est plus nécessaire.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 22
-
-</details>
-
-### J.01.046 Révocation
-
-(1) Le ministre, sous réserve du paragraphe (2), révoque le permis d’importation dans les cas suivants :
-
-- a) le distributeur autorisé lui en fait la demande ou l’informe de la perte, du vol ou de toute utilisation non autorisée du permis, que celle-ci soit réelle ou potentielle;
-
-- b) le distributeur autorisé ne prend pas les mesures correctives précisées par le ministre en vertu de l’alinéa J.01.045(2)c) dans le délai imparti;
-
-- c) le distributeur autorisé a contrevenu à une condition de son permis;
-
-- d) le ministre a des motifs raisonnables de croire que le distributeur autorisé a fourni, dans sa demande de permis ou à l’appui de celle-ci, des renseignements faux ou trompeurs ou des documents faux ou falsifiés;
-
-- e) le ministre a des motifs raisonnables de croire, sur le fondement de renseignements reçus d’une autorité compétente ou de l’Organisation des Nations Unies, que le distributeur autorisé a participé au détournement d’une drogue d’usage restreint vers un marché ou un usage illicites;
-
-- f) la licence du distributeur autorisé a été révoquée.
-
-**Exceptions**
-
-(2) Le ministre ne peut, dans les cas visés aux alinéas (1)d) ou J.01.036(1)e) ou g), révoquer le permis d’importation si le distributeur autorisé remplit les conditions ci-après, sauf s’il a des motifs raisonnables de croire que la révocation est nécessaire pour protéger la sécurité ou la santé publiques, notamment pour prévenir le détournement d’une drogue d’usage restreint vers un marché ou un usage illicites :
-
-- a) le distributeur autorisé n’a pas d’antécédents de contravention à la Loi, à la *Loi sur le cannabis* ou à leurs règlements;
-
-- b) il a soit pris les mesures correctives nécessaires pour veiller à respecter la Loi, la *Loi sur le cannabis* et leurs règlements, soit signé un engagement à cet effet.
-
-**Préavis**
-
-(3) Le ministre, avant de révoquer le permis d’importation, envoie au distributeur autorisé un préavis motivé l’informant qu’il peut présenter ses observations à cet égard.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 22
-
-</details>
-
-### J.01.047 Retour du permis
-
-Le distributeur autorisé retourne au ministre l’original du permis d’importation dans les quinze jours suivant la date de prise d’effet de la révocation.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 22
-
-</details>
-
-#### Permis d’exportation
-
-### J.01.048 Demande
-
-(1) Le distributeur autorisé présente au ministre, pour chaque exportation prévue de drogues d’usage restreint, une demande de permis d’exportation qui contient les renseignements et documents suivants :
-
-- a) ses nom, adresse municipale et numéro de licence de distributeur autorisé;
-
-- b) les précisions ci-après concernant la drogue d’usage restreint qu’il prévoit d’exporter :
-  - (i) son nom, tel qu’il figure sur la licence de distributeur autorisé,
-  - (ii) s’agissant d’un sel, son nom,
-  - (iii) sa quantité,
-  - (iv) s’agissant d’une matière première, son degré de pureté et son contenu anhydre;
-
-- c) si la drogue d’usage restreint est contenue dans un produit qu’il prévoit d’exporter, les précisions ci-après concernant ce produit :
-  - (i) sa marque nominative,
-  - (ii) l’identification numérique qui lui a été attribuée aux termes de l’article C.01.014.2, s’il y a lieu,
-  - (iii) la concentration de la drogue d’usage restreint qu’il contient dans chacune de ses unités, le nombre d’unités par emballage et le nombre d’emballages;
-
-- d) les nom et adresse municipale, dans le pays de destination finale, de l’importateur;
-
-- e) le nom du bureau de douane où est prévue l’exportation;
-
-- f) les modes de transport prévus et chaque pays de transit ou de transbordement prévu;
-
-- g) une copie du permis d’importation délivré par l’autorité compétente du pays de destination finale précisant le nom de l’importateur et l’adresse municipale de son installation située dans ce pays.
-
-**Signature et attestation**
-
-(2) La demande satisfait aux exigences suivantes :
-
-- a) elle est signée et datée par le responsable qualifié ou un responsable qualifié suppléant;
-
-- b) elle comprend une attestation de celui-ci portant sur les faits suivants :
-  - (i) à sa connaissance, l’exportation prévue ne contrevient à aucune règle de droit du pays de destination finale, de tout pays de transit ou de tout pays de transbordement,
-  - (ii) à sa connaissance, tous les renseignements et documents fournis à l’appui de la demande sont exacts et complets.
-
-**Renseignements et documents complémentaires**
-
-(3) Le distributeur autorisé fournit au ministre, au plus tard à la date précisée dans la demande écrite de celui-ci à cet effet, tout renseignement ou document que le ministre juge nécessaire pour compléter l’examen de la demande de permis d’exportation.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 22
-
-</details>
-
-### J.01.049 Délivrance
-
-Le ministre, au terme de l’examen de la demande de permis d’exportation et sous réserve de l’article J.01.052, délivre au distributeur autorisé un permis d’exportation qui contient les renseignements suivants :
-
-- a) le numéro du permis;
-
-- b) les renseignements visés aux alinéas J.01.048(1)a) à f);
-
-- c) la date de prise d’effet du permis;
-
-- d) la date d’expiration du permis, qui correspond à celle des dates ci-après qui est antérieure aux autres :
-  - (i) la date précisée par le ministre, qui ne peut être postérieure au cent quatre-vingtième jour suivant sa date de prise d’effet,
-  - (ii) la date d’expiration de la licence du distributeur autorisé,
-  - (iii) la date d’expiration du permis d’importation délivré par l’autorité compétente du pays de destination finale;
-
-- e) toute condition que le ministre estime nécessaire, sur le fondement de motifs raisonnables, pour atteindre l’une des fins suivantes :
-  - (i) le respect d’une obligation internationale,
-  - (ii) la réduction d’un risque d’atteinte à la sécurité ou à la santé publiques, notamment le risque de détournement d’une drogue d’usage restreint vers un marché ou un usage illicites.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 22
-
-</details>
-
-### J.01.050 Validité
-
-Le permis d’exportation est valide jusqu’à celle des dates ci-après qui est antérieure aux autres :
-
-- a) la date d’expiration qui y est indiquée;
-
-- b) la date de sa suspension ou de sa révocation au titre des articles J.01.055 ou J.01.056;
-
-- c) la date de suspension ou de révocation, au titre des articles J.01.035 ou J.01.036, de la licence du distributeur autorisé;
-
-- d) la date d’expiration, de suspension ou de révocation du permis d’importation délivré par l’autorité compétente du pays de destination finale à l’égard de la drogue d’usage restreint à exporter.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 22
-
-</details>
-
-### J.01.051 Retour du permis
-
-Le distributeur autorisé dont le permis d’exportation expire retourne l’original de celui-ci au ministre dans les quinze jours suivant la date d’expiration.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 22
-
-</details>
-
-### J.01.052 Refus
-
-(1) Le ministre refuse de délivrer un permis d’exportation dans les cas suivants :
-
-- a) la licence du distributeur autorisé ne l’autorise pas à exporter la drogue d’usage restreint visée ou elle expirera avant la date d’exportation;
-
-- b) le ministre a des motifs raisonnables de croire que l’exportation entraînerait la violation d’une obligation internationale;
-
-- c) soit le distributeur autorisé ne s’est pas conformé aux exigences prévues au paragraphe J.01.048(3), soit il s’y est conformé, mais les renseignements ou documents fournis sont insuffisants pour terminer l’examen de la demande de permis;
-
-- d) le ministre a des motifs raisonnables de croire que le distributeur autorisé a fourni, dans sa demande de permis ou à l’appui de celle-ci, des renseignements faux ou trompeurs ou des documents faux ou falsifiés;
-
-- e) le distributeur autorisé a été avisé que la demande de renouvellement de sa licence de distributeur autorisé ou la demande de modification de celle-ci sera refusée;
-
-- f) le ministre a des motifs raisonnables de croire que l’exportation ne serait pas conforme au permis d’importation délivré par l’autorité compétente du pays de destination finale;
-
-- g) le ministre a des motifs raisonnables de croire que l’exportation contreviendrait aux règles de droit du pays de destination finale, de tout pays de transit ou de tout pays de transbordement;
-
-- h) le ministre a des motifs raisonnables de croire que la délivrance du permis risquerait vraisemblablement de porter atteinte à la sécurité ou à la santé publiques, notamment en raison du risque de détournement d’une drogue d’usage restreint vers un marché ou un usage illicites.
-
-**Préavis**
-
-(2) Le ministre, avant de refuser de délivrer le permis d’exportation, envoie au distributeur autorisé un préavis motivé l’informant qu’il peut présenter ses observations à cet égard.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 22
-
-</details>
-
-### J.01.053 Production d’une copie du permis
-
-Le titulaire du permis d’exportation en produit une copie au bureau de douane lors de l’exportation.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 22
-
-</details>
-
-### J.01.054 Déclaration
-
-Le titulaire du permis d’exportation fournit au ministre, dans les quinze jours suivant la date d’exportation de la drogue d’usage restreint visée par le permis, une déclaration comprenant les renseignements suivants :
-
-- a) son nom ainsi que les numéros de sa licence de distributeur autorisé et du permis d’exportation relatifs à la drogue d’usage restreint;
-
-- b) les précisions ci-après concernant la drogue d’usage restreint :
-  - (i) son nom, tel qu’il figure sur la licence de distributeur autorisé,
-  - (ii) s’agissant d’un sel, son nom,
-  - (iii) sa quantité;
-
-- c) si la drogue d’usage restreint est contenue dans un produit qu’il a exporté, les précisions ci-après concernant ce produit :
-  - (i) sa marque nominative,
-  - (ii) l’identification numérique qui lui a été attribuée aux termes de l’article C.01.014.2, s’il y a lieu,
-  - (iii) la concentration de la drogue d’usage restreint qu’il contient dans chacune de ses unités, le nombre d’unités par emballage et le nombre d’emballages;
-
-- d) le nom du bureau de douane où a eu lieu l’exportation et la date de celle-ci.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 22
-
-</details>
-
-### J.01.055 Suspension
-
-(1) Le ministre suspend sans préavis le permis d’exportation dans les cas suivants :
-
-- a) la licence du distributeur autorisé est suspendue;
-
-- b) il a des motifs raisonnables de le croire nécessaire pour protéger la sécurité ou la santé publiques, notamment pour prévenir le détournement d’une drogue d’usage restreint vers un marché ou un usage illicites;
-
-- c) l’exportation contreviendrait aux règles de droit du pays de destination finale, de tout pays de transit ou de tout pays de transbordement.
-
-**Avis**
-
-(2) La suspension prend effet dès que le ministre envoie au distributeur autorisé un avis de suspension qui contient les précisions suivantes :
-
-- a) les motifs de la suspension;
-
-- b) le fait que le distributeur autorisé a la possibilité de présenter ses observations à cet égard;
-
-- c) les mesures correctives à prendre et le délai accordé à cette fin, s’il y a lieu.
-
-**Rétablissement du permis**
-
-(3) Le ministre rétablit le permis d’exportation s’il a des motifs raisonnables de croire que la suspension n’est plus nécessaire.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 22
-
-</details>
-
-### J.01.056 Révocation
-
-(1) Le ministre, sous réserve du paragraphe (2), révoque le permis d’exportation dans les cas suivants :
-
-- a) le distributeur autorisé lui en fait la demande ou l’informe de la perte, du vol ou de toute utilisation non autorisée du permis, que celle-ci soit réelle ou potentielle;
-
-- b) le distributeur autorisé ne prend pas les mesures correctives précisées par le ministre en vertu de l’alinéa J.01.055(2)c) dans le délai imparti;
-
-- c) le distributeur autorisé a contrevenu à une condition de son permis;
-
-- d) le ministre a des motifs raisonnables de croire que le distributeur autorisé a fourni, dans sa demande de permis ou à l’appui de celle-ci, des renseignements faux ou trompeurs ou des documents faux ou falsifiés;
-
-- e) le ministre a des motifs raisonnables de croire, sur le fondement de renseignements reçus d’une autorité compétente ou de l’Organisation des Nations Unies, que le distributeur autorisé a participé au détournement d’une drogue d’usage restreint vers un marché ou un usage illicites;
-
-- f) la licence du distributeur autorisé a été révoquée.
-
-**Exceptions**
-
-(2) Le ministre ne peut, dans les cas visés aux alinéas (1)d) ou J.01.036(1)e) ou g), révoquer le permis d’exportation si le distributeur autorisé remplit les conditions ci-après, sauf s’il a des motifs raisonnables de croire que la révocation est nécessaire pour protéger la sécurité ou la santé publiques, notamment pour prévenir le détournement d’une drogue d’usage restreint vers un marché ou un usage illicites;
-
-- a) le distributeur autorisé n’a pas d’antécédents de contravention à la Loi, à la *Loi sur le cannabis* ou à leurs règlements;
-
-- b) il a soit pris les mesures correctives nécessaires pour veiller à respecter la Loi, la *Loi sur le cannabis* et leurs règlements, soit signé un engagement à cet effet.
-
-**Préavis**
-
-(3) Le ministre, avant de révoquer le permis d’exportation, envoie au distributeur autorisé un préavis motivé l’informant qu’il peut présenter ses observations à cet égard.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 22
-
-</details>
-
-### J.01.057 Retour du permis
-
-Le distributeur autorisé retourne au ministre l’original du permis d’exportation dans les quinze jours suivant la date de prise d’effet de la révocation.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 22
-
-</details>
-
-#### Identification
-
-### J.01.058 Nom
-
-Le distributeur autorisé veille à ce que son nom, tel qu’il apparaît sur sa licence, figure sur tout ce qu’il utilise pour s’identifier lors de ses opérations à l’égard des drogues d’usage restreint, notamment les étiquettes, les bons de commande, les documents d’expédition, les factures et les publicités.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 22
-
-</details>
-
-#### Vente de drogues d’usage restreint
-
-### J.01.059 Vente à un établissement
-
-(1) Le distributeur autorisé peut, malgré l’article C.08.002 et sous réserve des paragraphes (3) et (4), vendre à un établissement une drogue d’usage restreint à l’une des fins ci-après si celui-ci présente au distributeur ou au ministre une demande à cet effet et que le ministre délivre une autorisation écrite avant la vente :
-
-- a) la tenue à l’établissement d’essais cliniques à l’égard de la drogue d’usage restreint par des chercheurs compétents dans le but d’en déterminer les dangers et l’efficacité;
-
-- b) la recherche en laboratoire à l’établissement par des chercheurs compétents.
-
-**Contenu de la demande**
-
-(2) La demande contient les renseignements suivants :
-
-- a) les nom et adresse municipale de l’établissement;
-
-- b) les noms et qualifications des chercheurs compétents;
-
-- c) le nom, la forme et la quantité de la drogue d’usage restreint ainsi que la concentration de la drogue contenue dans chaque unité;
-
-- d) les précisions concernant l’utilisation prévue de la drogue d’usage restreint;
-
-- e) les nom et adresse municipale du distributeur autorisé prévu pour l’achat de la drogue d’usage restreint.
-
-**Demande présentée au distributeur autorisé**
-
-(3) Le distributeur autorisé qui reçoit la demande de l’établissement en fournit une copie au ministre.
-
-**Autorisation par le ministre**
-
-(4) Le ministre, s’il reçoit la demande de l’établissement ou une copie de celle-ci du distributeur autorisé, peut, au terme de l’examen de la demande et sous réserve de toute condition qu’il estime nécessaire sur le fondement de motifs raisonnables, délivrer une autorisation écrite pour l’une des fins suivantes :
-
-- a) la vente à l’établissement par le distributeur autorisé de la drogue d’usage restreint demandée, en la forme, quantité et concentration dans chaque unité qu’il précise;
-
-- b) la possession de la drogue d’usage restreint par des chercheurs compétents pour leur permettre de faire à l’établissement soit des essais cliniques à l’égard de celle-ci dans le but d’en déterminer les dangers et l’efficacité, soit de la recherche en laboratoire.
-
-**Utilisation limitée**
-
-(5) L’établissement ne peut utiliser la drogue d’usage restreint que conformément à l’autorisation écrite.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 22
-
-</details>
-
-### J.01.060 Vente au ministre
-
-Le distributeur autorisé peut vendre ou fournir une drogue d’usage restreint au ministre.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 22
-
-</details>
-
-### J.01.061 Fourniture à des fins d’identification ou d’analyse
-
-(1) Toute personne peut, malgré toute disposition de la présente partie, fournir ou livrer une drogue d’usage restreint à des fins d’identification ou d’analyse aux personnes suivantes :
-
-- a) le médecin;
-
-- b) le mandataire d’un médecin, si le mandataire bénéficie d’une exemption relative à la possession de cette drogue à ces fins et accordée en vertu de l’article 56 de la Loi.
-
-**Mandataire d’un médecin**
-
-(2) Le mandataire d’un médecin qui reçoit la drogue d’usage restreint la fournit ou la livre immédiatement à l’une des personnes suivantes :
-
-- a) le médecin;
-
-- b) le ministre.
-
-**Médecin**
-
-(3) Le médecin qui reçoit la drogue d’usage restreint la fournit ou la livre immédiatement à l’une des personnes suivantes :
-
-- a) la personne qui bénéficie d’une exemption relative à la possession de cette drogue à ces fins et accordée en vertu de l’article 56 de la Loi si la drogue lui est fournie ou livrée à des fins d’identification ou d’analyse;
-
-- b) le ministre.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 22
-
-</details>
-
-#### Emballage, étiquetage et transport
-
-### J.01.062 Emballage — vente et fourniture
-
-(1) Le distributeur autorisé qui vend ou fournit une drogue d’usage restreint l’emballe solidement dans un contenant immédiat qui est scellé de telle manière qu’il est impossible de l’ouvrir sans briser le sceau.
-
-**Emballage — transport et exportation**
-
-(2) Le distributeur autorisé qui transporte ou exporte une drogue d’usage restreint veille à ce que son emballage soit scellé de telle manière qu’il est impossible de l’ouvrir sans briser le sceau.
-
-**Exception**
-
-(3) Le paragraphe (1) ne s’applique pas au nécessaire d’essai qui contient une drogue d’usage restreint et auquel un numéro d’enregistrement a été attribué.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 22
-
-</details>
-
-### J.01.063 Étiquetage
-
-(1) Le distributeur autorisé qui vend ou fournit une drogue d’usage restreint veille à ce que l’emballage de la drogue d’usage restreint porte des étiquettes intérieure et extérieure sur lesquelles figurent les renseignements suivants :
-
-- a) le nom propre ou, à défaut, le nom de la drogue;
-
-- b) la quantité nette du contenu de l’emballage;
-
-- c) la concentration de la drogue d’usage restreint contenue dans chaque unité et le nombre d’unités par emballage, le cas échéant;
-
-- d) le numéro de lot de la drogue;
-
-- e) la mention « Drogue d’usage restreint »;
-
-- f) les nom et adresse municipale du fabricant ou de l’assembleur de la drogue.
-
-**Exception**
-
-(2) Le paragraphe (1) ne s’applique pas au nécessaire d’essai qui contient une drogue d’usage restreint et auquel un numéro d’enregistrement a été attribué.
-
-**Non-application**
-
-(3) Les exigences concernant l’étiquetage prévues à l’article C.01.004 ne s’appliquent pas aux drogues d’usage restreint.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 22
-
-</details>
-
-### J.01.064 Transport
-
-Le distributeur autorisé qui prend livraison d’une drogue d’usage restreint qu’il a importée ou qui fait la livraison d’une drogue d’usage restreint satisfait aux exigences suivantes :
-
-- a) il prend les mesures nécessaires pour veiller à la sécurité de la drogue d’usage restreint durant son transport;
-
-- b) il utilise un moyen de transport qui permet de consigner fidèlement toute manutention de la drogue d’usage restreint ainsi que la signature de toute personne ayant effectué cette manutention pendant la durée du transport, jusqu’à sa livraison au destinataire;
-
-- c) s’agissant d’une drogue d’usage restreint importée, il la transporte, après son dédouanement en vertu de la *Loi sur les douanes*, directement à l’installation précisée dans sa licence;
-
-- d) s’agissant d’une drogue d’usage restreint qui doit être exportée, il la transporte directement de l’installation précisée dans sa licence au bureau de douane d’où la drogue sera exportée.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 22
-
-</details>
-
-### Pertes, vols et transactions douteuses
-
-### J.01.065 Mesures de protection — licences et permis
-
-Le distributeur autorisé prend toute mesure nécessaire pour veiller à la sécurité des licences et des permis qui sont en sa possession.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 22
-
-</details>
-
-### J.01.066 Mesures de protection — drogues d’usage restreint
-
-Les personnes ci-après prennent toute mesure nécessaire pour veiller à la sécurité des drogues d’usage restreint qui sont en leur possession :
-
-- a) le distributeur autorisé;
-
-- b) l’établissement;
-
-- c) le chercheur compétent qui les a en sa possession dans le but de faire des essais cliniques ou de la recherche en laboratoire à un établissement;
-
-- d) la personne qui bénéficie d’une exemption relative à la possession de ces drogues d’usage restreint et accordée en vertu de l’article 56 de la Loi.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 22
-
-</details>
-
-### J.01.067 Pertes et vols — licences et permis
-
-Le distributeur autorisé qui prend connaissance de la perte ou du vol de sa licence ou de son permis fournit un rapport écrit au ministre dans les soixante-douze heures suivantes.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 22
-
-</details>
-
-### J.01.068 Pertes et vols — drogues d’usage restreint
-
-(1) Toute personne visée à l’article J.01.066 qui prend connaissance de la perte ou du vol de drogues d’usage restreint se conforme, sous réserve du paragraphe (2), aux exigences suivantes :
-
-- a) elle fournit un rapport écrit à un membre d’un corps policier dans les vingt-quatre heures suivantes;
-
-- b) elle fournit un rapport écrit au ministre dans les soixante-douze heures suivantes et lui confirme que le rapport prévu à l’alinéa a) a été fourni.
-
-**Pertes explicables — distributeurs autorisés**
-
-(2) Le paragraphe (1) ne s’applique pas au distributeur autorisé qui prend connaissance d’une perte de drogues d’usage restreint pouvant s’expliquer dans le cadre des pratiques d’opération normalement acceptées.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 22
-
-</details>
-
-### J.01.069 Transactions douteuses
-
-(1) Le distributeur autorisé qui prend connaissance d’une transaction effectuée au cours de ses opérations à l’égard de laquelle il a des motifs raisonnables de soupçonner qu’elle pourrait être liée au détournement d’une drogue d’usage restreint vers un marché ou un usage illicites fournit au ministre, au plus tard soixante-douze heures après en avoir pris connaissance, un rapport écrit contenant les renseignements suivants :
-
-- a) ses nom, adresse municipale et numéro de téléphone ainsi que, si le distributeur autorisé est une personne morale, le poste de l’individu ayant fait le rapport;
-
-- b) les nom et adresse municipale de l’autre partie à la transaction;
-
-- c) les détails de la transaction, notamment ses date et heure, son type, le nom de la drogue d’usage restreint, la quantité en cause et, s’agissant d’un produit ou d’un composé, la quantité de toute drogue d’usage restreint qu’il contient;
-
-- d) exception faite d’un nécessaire d’essai, l’identification numérique qui a été attribuée au produit contenant la drogue d’usage restreint aux termes de l’article C.01.014.2, s’il y a lieu;
-
-- e) une description détaillée des motifs de ses soupçons.
-
-**Bonne foi**
-
-(2) Le distributeur autorisé ne peut faire l’objet d’une poursuite civile pour avoir fourni ce rapport de bonne foi.
-
-**Non-divulgation**
-
-(3) Le distributeur autorisé ne peut, dans l’intention de nuire à une enquête criminelle en cours ou à venir, révéler qu’il a fourni le rapport ou en dévoiler les détails.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 22
-
-</details>
-
-### J.01.070 Protection partielle contre l’auto-incrimination
-
-Ni le rapport fourni en application de l’un des articles J.01.067 à J.01.069 ni aucune preuve qui en provient ne peuvent être utilisés ou admis pour incriminer le distributeur autorisé dans le cadre de poursuites criminelles intentées contre lui, sauf s’il s’agit de poursuites intentées en vertu des articles 132, 136 ou 137 du *Code criminel*.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 22
-
-</details>
-
-### Destruction de drogues d’usage restreint
-
-### J.01.071 Destruction à l’installation
-
-Le distributeur autorisé qui prévoit de détruire une drogue d’usage restreint à l’installation précisée dans sa licence veille à ce que les conditions ci-après soient remplies :
-
-- a) il obtient au préalable l’approbation du ministre;
-
-- b) la destruction est effectuée en présence de deux personnes parmi les suivantes, dont au moins une est visée au sous-alinéa (i) :
-  - (i) le responsable principal, le responsable qualifié ou tout responsable qualifié suppléant,
-  - (ii) une personne qui travaille pour le distributeur autorisé ou qui lui fournit des services et qui occupe un poste de niveau supérieur;
-
-- c) la destruction est effectuée selon une méthode conforme à la législation fédérale, provinciale et municipale sur la protection de l’environnement applicable au lieu de destruction;
-
-- d) dès la destruction terminée, la personne qui l’a effectuée et les deux personnes visées à l’alinéa b) qui étaient présentes font une déclaration commune signée et datée qui atteste que la drogue d’usage restreint a été complètement détruite, chaque signataire ajoutant à la déclaration son nom en lettres moulées.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 22
-
-</details>
-
-### J.01.072 Destruction ailleurs qu’à l’installation
-
-Le distributeur autorisé qui prévoit de détruire une drogue d’usage restreint ailleurs qu’à l’installation précisée dans sa licence veille à ce que les conditions ci-après soient remplies :
-
-- a) il obtient au préalable l’approbation du ministre;
-
-- b) il prend les mesures nécessaires pour veiller à la sécurité de la drogue d’usage restreint durant son transport afin de prévenir le détournement de celle-ci vers un marché ou un usage illicites;
-
-- c) la destruction est effectuée par une personne travaillant pour une entreprise spécialisée dans la destruction de marchandises dangereuses et en présence d’une autre personne travaillant pour cette entreprise;
-
-- d) la destruction est effectuée selon une méthode conforme à la législation fédérale, provinciale et municipale sur la protection de l’environnement applicable au lieu de destruction;
-
-- e) dès la destruction terminée, la personne qui l’a effectuée fournit au distributeur autorisé une déclaration datée qui atteste que la drogue d’usage restreint a été complètement détruite et qui contient les renseignements suivants :
-  - (i) l’adresse municipale du lieu où la destruction a été effectuée,
-  - (ii) le nom et la quantité de la drogue d’usage restreint et, le cas échéant, la marque nominative et la quantité du produit qui en contenait ou le nom et la quantité du composé qui en contenait,
-  - (iii) la méthode de destruction,
-  - (iv) la date de la destruction,
-  - (v) les nom en lettres moulées et signature de cette personne ainsi que de l’autre personne présente lors de la destruction.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 22
-
-</details>
-
-### J.01.073 Demande d’approbation préalable
-
-(1) Le distributeur autorisé présente au ministre une demande qui contient les renseignements ci-après afin d’obtenir l’approbation préalable de la destruction d’une drogue d’usage restreint :
-
-- a) ses nom, adresse municipale et numéro de licence de distributeur autorisé;
-
-- b) la date prévue de la destruction;
-
-- c) l’adresse municipale du lieu où la destruction sera effectuée;
-
-- d) une brève description de la méthode de destruction;
-
-- e) si la destruction doit être effectuée à l’installation précisée dans sa licence, le nom des personnes proposées pour l’application de l’alinéa J.01.071b) et des renseignements établissant que celles-ci remplissent les conditions visées à cet alinéa;
-
-- f) le nom de la drogue d’usage restreint et, le cas échéant, la marque nominative du produit qui en contient ou le nom du composé qui en contient;
-
-- g) la forme et la quantité soit de la drogue d’usage restreint, soit du produit ou du composé qui en contient et, le cas échéant, la concentration de la drogue contenue dans chaque unité, le nombre d’unités par emballage et le nombre d’emballages.
-
-**Signature et attestation**
-
-(2) La demande satisfait aux exigences suivantes :
-
-- a) elle est signée et datée par le responsable qualifié ou un responsable qualifié suppléant;
-
-- b) elle comprend une attestation de celui-ci portant sur les faits suivants :
-  - (i) la méthode de destruction prévue est conforme à la législation fédérale, provinciale et municipale sur la protection de l’environnement applicable au lieu de destruction,
-  - (ii) à sa connaissance, tous les renseignements et documents fournis à l’appui de la demande sont exacts et complets.
-
-**Renseignements et documents complémentaires**
-
-(3) Le distributeur autorisé fournit au ministre, au plus tard à la date précisée dans la demande écrite de celui-ci à cet effet, tout renseignement ou document que le ministre juge nécessaire pour compléter l’examen de la demande d’approbation.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 22
-
-</details>
-
-### J.01.074 Approbation
-
-Le ministre, au terme de l’examen de la demande d’approbation, approuve la destruction de la drogue d’usage restreint, sauf dans les cas suivants :
-
-- a) si la destruction doit être effectuée à l’installation précisée dans la licence du distributeur autorisé, les personnes proposées pour l’application de l’alinéa J.01.071b) ne remplissent pas les conditions visées à cet alinéa;
-
-- b) le ministre a des motifs raisonnables de croire que la drogue d’usage restreint ne serait pas détruite;
-
-- c) le ministre a des motifs raisonnables de croire que le distributeur autorisé a fourni, dans sa demande d’approbation ou à l’appui de celle-ci, des renseignements faux ou trompeurs ou des documents faux ou falsifiés;
-
-- d) la drogue d’usage restreint est, en tout ou en partie, nécessaire dans le cadre d’une enquête criminelle, administrative ou préliminaire, d’un procès ou d’une autre procédure engagée sous le régime d’une loi ou de ses règlements;
-
-- e) le ministre a des motifs raisonnables de croire que l’approbation risquerait vraisemblablement de porter atteinte à la sécurité ou à la santé publiques, notamment en raison du risque de détournement de la drogue d’usage restreint vers un marché ou un usage illicites.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 22
-
-</details>
-
-### Documents
-
-#### Distributeurs autorisés
-
-### J.01.075 Méthode de consignation
-
-Le distributeur autorisé qui consigne des renseignements en application de la présente partie le fait selon une méthode qui en permet la vérification à tout moment.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 22
-
-</details>
-
-### J.01.076 Renseignements généraux
-
-Le distributeur autorisé consigne les renseignements suivants :
-
-- a) le nom, la forme et la quantité de toute drogue d’usage restreint qu’il commande, le nom de la personne qui fait la commande pour son compte et la date de la commande;
-
-- b) le nom, la forme et la quantité de toute drogue d’usage restreint qu’il reçoit ainsi que les nom et adresse municipale de la personne qui la lui a vendue ou fournie et la date de réception;
-
-- c) s’agissant d’une drogue d’usage restreint qu’il vend ou fournit, les précisions ci-après la concernant :
-  - (i) la marque nominative du produit ou le nom du composé contenant la drogue d’usage restreint et le nom de celle-ci,
-  - (ii) l’identification numérique qui a été attribuée au produit aux termes de l’article C.01.014.2, s’il y a lieu,
-  - (iii) la forme et la quantité de la drogue d’usage restreint et, le cas échéant, la concentration de la drogue contenue dans chaque unité, le nombre d’unités par emballage et le nombre d’emballages,
-  - (iv) les nom et adresse municipale de la personne à laquelle il l’a vendue ou fournie,
-  - (v) la date de la vente ou de la fourniture;
-
-- d) le nom, la forme et la quantité de toute drogue d’usage restreint qu’il fabrique ou assemble ainsi que sa date d’entreposage et, le cas échéant, la concentration de la drogue contenue dans chaque unité, le nombre d’unités par emballage et le nombre d’emballages;
-
-- e) d’une part, le nom et la quantité de toute drogue d’usage restreint qu’il utilise dans la fabrication ou l’assemblage d’un produit ou d’un composé et, d’autre part, la marque nominative et la quantité de ce produit ou le nom et la quantité de ce composé ainsi que la date d’entreposage;
-
-- f) le nom, la forme et la quantité de toute drogue d’usage restreint entreposée à la fin de chaque mois;
-
-- g) le nom, la forme et la quantité de toute drogue d’usage restreint qu’il livre, transporte ou expédie, les nom et adresse municipale du destinataire ainsi que la date de la livraison, du transport ou de l’expédition;
-
-- h) le nom, la forme et la quantité de toute drogue d’usage restreint qu’il importe, la date de l’importation, les nom et adresse municipale de l’exportateur ainsi que le nom du pays d’exportation et de tout pays de transit ou de transbordement;
-
-- i) le nom, la forme et la quantité de toute drogue d’usage restreint qu’il exporte, la date de l’exportation, les noms et adresse municipale de l’importateur ainsi que le nom du pays de destination finale et de tout pays de transit ou de transbordement.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 22
-
-</details>
-
-### J.01.077 Pertes explicables de drogues d’usage restreint
-
-Le distributeur autorisé qui prend connaissance d’une perte de drogues d’usage restreint pouvant s’expliquer dans le cadre des pratiques d’opération normalement acceptées consigne les renseignements suivants :
-
-- a) le nom de chaque drogue d’usage restreint perdue et, le cas échéant, la marque nominative du produit ou le nom du composé qui en contenait;
-
-- b) la forme et la quantité de cette drogue d’usage restreint et, le cas échéant, la forme du produit ou du composé qui en contenait, la concentration de la drogue d’usage restreint contenue dans chaque unité, le nombre d’unités par emballage et le nombre d’emballages;
-
-- c) la date à laquelle il a pris connaissance de la perte;
-
-- d) l’explication de la perte.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 22
-
-</details>
-
-### J.01.078 Destruction
-
-Le distributeur autorisé consigne les renseignements ci-après concernant toute drogue d’usage restreint qu’il a détruite à l’installation précisée dans sa licence :
-
-- a) l’adresse municipale du lieu où la destruction a été effectuée;
-
-- b) le nom, la forme et la quantité de la drogue d’usage restreint et, le cas échéant, la marque nominative et la quantité du produit qui en contenait ou le nom et la quantité du composé qui en contenait;
-
-- c) la méthode de destruction;
-
-- d) la date de la destruction.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 22
-
-</details>
-
-### J.01.079 Rapport annuel
-
-(1) Le distributeur autorisé fournit au ministre, sous réserve des paragraphes (2) et (3), un rapport annuel contenant les renseignements ci-après dans les trois mois suivant la fin de chaque année civile :
-
-- a) le nom, la forme et la quantité totale de chaque drogue d’usage restreint qu’il a reçue, produite, vendue, fournie, importée, exportée ou détruite au cours de l’année civile ainsi que le nom et la quantité totale de chaque drogue d’usage restreint utilisée pour la fabrication ou l’assemblage d’un produit ou d’un composé;
-
-- b) le nom, la forme et la quantité de chaque drogue d’usage restreint selon l’inventaire physique établi à la fin de l’année civile à l’installation précisée dans la licence;
-
-- c) le nom, la forme et la quantité de chaque drogue d’usage restreint perdue ou volée lors des opérations effectuées au cours de l’année civile.
-
-**Non-renouvellement ou révocation dans les trois premiers mois**
-
-(2) Le distributeur autorisé dont la licence expire sans être renouvelée ou est révoquée dans les trois premiers mois d’une année civile fournit au ministre les rapports ci-après dans les délais suivants :
-
-- a) dans les trois mois suivant la fin de l’année civile précédente, le rapport annuel pour celle-ci;
-
-- b) dans les trois mois suivant l’expiration ou la révocation, un rapport pour la période de l’année civile courante durant lesquels la licence était valide contenant les renseignements visés au paragraphe (1), la quantité devant être évaluée selon l’inventaire physique établi à la date d’expiration ou de révocation.
-
-**Non-renouvellement ou révocation après le troisième mois**
-
-(3) Le distributeur autorisé dont la licence expire sans être renouvelée ou est révoquée après le troisième mois d’une année civile fournit au ministre, dans les trois mois suivant l’expiration ou la révocation, un rapport pour la période de l’année civile durant lesquels la licence était valide contenant les renseignements visés au paragraphe (1), la quantité devant être évaluée selon l’inventaire physique établi à la date d’expiration ou de révocation.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 22
-
-</details>
-
-#### Établissements
-
-### J.01.080 Méthode de consignation
-
-L’établissement qui consigne des renseignements en application de la présente partie le fait selon une méthode qui en permet la vérification à tout moment.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 22
-
-</details>
-
-### J.01.081 Renseignements
-
-L’établissement consigne les renseignements suivants :
-
-- a) le nom, la forme et la quantité de toute drogue d’usage restreint qu’il commande, le nom de la personne qui fait la commande pour son compte et la date de la commande;
-
-- b) le nom, la forme et la quantité de toute drogue d’usage restreint qu’il reçoit ainsi que les nom et adresse municipale du distributeur autorisé qui la lui a vendue ou fournie et la date de réception;
-
-- c) les précisions concernant l’utilisation de toute drogue d’usage restreint dans l’établissement;
-
-- d) les nom et qualifications des personnes utilisant toute drogue d’usage restreint dans l’établissement;
-
-- e) les données cliniques concernant l’utilisation de toute drogue d’usage restreint reçue par l’établissement.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 22
-
-</details>
-
-#### Drogues reçues à des fins d’identification ou d’analyse
-
-### J.01.082 Méthode de consignation
-
-La personne qui consigne des renseignements en application de l’article J.01.083 le fait selon une méthode qui en permet la vérification à tout moment.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 22
-
-</details>
-
-### J.01.083 Renseignements
-
-La personne qui reçoit une drogue d’usage restreint conformément à l’article J.01.061 consigne les renseignements suivants :
-
-- a) le nom, la forme et la quantité de la drogue d’usage restreint ainsi que les nom et adresse municipale de la personne qui la lui a fournie et la date de réception;
-
-- b) les précisions concernant l’identification ou l’analyse de la drogue d’usage restreint;
-
-- c) le nom des personnes qui ont manipulé la drogue d’usage restreint lors du processus d’identification ou d’analyse de la drogue.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 22
-
-</details>
-
-#### Conservation des documents
-
-### J.01.084 Période de conservation
-
-Le distributeur autorisé, l’ancien titulaire d’une licence de distributeur autorisé, l’établissement et la personne visée à l’article J.01.083 conservent tout document comprenant les renseignements consignés en application de la présente partie, notamment chaque déclaration ainsi qu’une copie de chaque rapport, pendant une période de deux ans suivant la date de la dernière consignation et selon une méthode qui permet la vérification du document à tout moment.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 22
-
-</details>
-
-### J.01.085 Lieu
-
-Les documents sont conservés aux lieux suivants :
-
-- a) s’agissant d’un distributeur, à l’installation précisée dans sa licence;
-
-- b) s’agissant d’un établissement, à l’établissement;
-
-- c) s’agissant d’une personne visée à l’article J.01.083, en un lieu au Canada;
-
-- d) s’agissant d’un ancien titulaire d’une licence de distributeur autorisé, en un lieu au Canada.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 22
-
-</details>
-
-### J.01.086 Caractéristiques des documents
-
-Les documents sont complets ainsi que facilement accessibles et les renseignements qui y figurent sont lisibles et indélébiles.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 22
-
-</details>
-
-### Préavis de la demande d’ordonnance de restitution
-
-### J.01.087 Préavis écrit
-
-(1) Pour l’application du paragraphe 24(1) de la Loi, le préavis de la demande d’ordonnance de restitution qui est donné au procureur général est présenté par écrit et est mis à la poste sous pli recommandé au moins quinze jours avant la date à laquelle la demande sera présentée au juge de paix.
-
-**Contenu du préavis**
-
-(2) Le préavis contient les renseignements suivants :
-
-- a) le nom du juge de paix à qui la demande sera présentée;
-
-- b) le lieu et l’heure de l’audition de la demande;
-
-- c) les précisions concernant la drogue d’usage restreint ou toute autre chose faisant l’objet de la demande;
-
-- d) les éléments de preuve que le demandeur prévoit de présenter pour établir qu’il a le droit de posséder la drogue d’usage restreint ou l’autre chose visée à l’alinéa c).
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/2019-171, art. 22
-
-</details>
+[Abrogé, DORS/2025-242, art. 237]
 
 
 ## ANNEXE F
@@ -29217,95 +24963,3 @@ Le même règlement est modifié par adjonction, après l’article C.08.003.2, 
 - b) le plan de gestion des risques le plus récent visant la drogue a été fourni avant la date visée à l’alinéa a) mais le ministre n’a toujours pas fourni à cette date, ou après celle-ci, au fabricant de la drogue des indications selon lesquelles le plan était acceptable.
 
 (2) Le plan de gestion des risques le plus récent qui vise une drogue et qui a été fourni au ministre avant la date d’entrée en vigueur de l’article 8 du présent règlement et à l’égard duquel le ministre a déjà fourni à cette date, ou fournit après cette date, au fabricant de la drogue des indications selon lesquelles le plan est acceptable est considéré comme étant le **plan de gestion des risques existant** au sens de l’article C.01.700 du *Règlement sur les aliments et drogues*.
-
-### — DORS/2025-242, art. 237
-
-### 237
-
-Les parties G et J du *Règlement sur les aliments et drogues*[^] sont abrogées.
-
-### — DORS/2025-246, art. 1
-
-### 1
-
-La définition de **Loi**, à l’article A.01.010 du *Règlement sur les aliments et drogues*[^], est remplacée par ce qui suit :
-
-### — DORS/2025-246, art. 2
-
-### 2
-
-La définition de **infirmier praticien**, au paragraphe B.25.019(2) du même règlement, est remplacée par ce qui suit :
-
-### — DORS/2025-246, art. 3
-
-### 3
-
-Les sous-alinéas C.01.004(1)b)(i) à (iv) du même règlement sont remplacés par ce qui suit :
-
-### — DORS/2025-246, art. 4
-
-### 4
-
-L’alinéa C.01.028(2)c) du même règlement est remplacé par ce qui suit :
-
-### — DORS/2025-246, art. 5
-
-### 5
-
-(1) Le passage du paragraphe C.01.031.2(1) de la version française du même règlement précédant l’alinéa a) est remplacé par ce qui suit :
-
-(2) L’alinéa C.01.031.2(1)a) du même règlement est remplacé par ce qui suit :
-
-### — DORS/2025-246, art. 6
-
-### 6
-
-Les alinéas C.01.048(1)a) à d) du même règlement sont remplacés par ce qui suit :
-
-### — DORS/2025-246, art. 7
-
-### 7
-
-L’alinéa C.01.050(4)b) du même règlement est remplacé par ce qui suit :
-
-### — DORS/2025-246, art. 8
-
-### 8
-
-(1) L’alinéa C.01.061(2)b) de la version anglaise du même règlement est remplacé par ce qui suit :
-
-(2) L’alinéa C.01.061(2)c) du même règlement est remplacé par ce qui suit :
-
-### — DORS/2025-246, art. 9
-
-### 9
-
-(1) L’alinéa a) de la définition de **grossiste**, au paragraphe C.01A.001(1) du même règlement, est remplacé par ce qui suit :
-
-(2) L’alinéa c) de la définition de **grossiste**, au paragraphe C.01A.001(1) du même règlement, est remplacé par ce qui suit :
-
-### — DORS/2025-246, art. 10
-
-### 10
-
-Les alinéas C.01A.004(3)a) à c) du même règlement sont remplacés par ce qui suit :
-
-### — DORS/2025-246, art. 11
-
-### 11
-
-Le sous-alinéa C.01A.005(1)j)(i) du même règlement est remplacé par ce qui suit :
-
-### — DORS/2025-246, art. 12
-
-### 12
-
-L’article 6 du tableau II de l’article C.01A.008 du même règlement est remplacé par ce qui suit :
-
-### — DORS/2025-246, art. 13
-
-### 13
-
-(1) Le passage de l’article C.09.001 de la version française du même règlement précédant l’alinéa a) est remplacé par ce qui suit :
-
-(2) Les alinéas C.09.001a) et b) du même règlement sont remplacés par ce qui suit :

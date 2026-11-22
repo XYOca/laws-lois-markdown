@@ -66,18 +66,9 @@ These Regulations apply to letter-post items that are posted in Canada for deliv
 
 [Repealed, SOR/87-681, s. 1]
 
-## Rates
-
 ### 4
 
-The rates of postage set out in Schedule IV apply in respect of letter-post items.
-
-<details>
-<summary>Historical Note</summary>
-
-- SOR/88-436, s. 2; SOR/94-198, s. 1; SOR/2003-380, s. 2; SOR/2010-286, s. 1
-
-</details>
+[Repealed, SOR/2026-207, s. 7]
 
 ## Limits of Size and Weight
 
@@ -283,33 +274,3 @@ All letters and postcards shall bear on the address side in the upper left-hand 
 
 
 ## SCHEDULE IV
-
-(Section 4)
-
-|  | Column I | Column II |
-| Item | Description | Rate per item ($) |
-| --- | --- | --- |
-| 1 | *Letters, cards and postcards* |  |
-| (a)posted to the United States, its territories and possessions |  |  |
-| (i)if the letters, cards or postcards do not exceed 245 mm in length, 156 mm in width or 5 mm in thickness | 30 g or less  ...  1.75 |  |
-| more than 30 g but not more than 50 g  ...  2.61 |  |  |
-| (ii)if letters referred to in subparagraph (i) exceed 50 g or if letters exceed 245 mm in length, 156 mm in width or 5 mm in thickness but do not exceed 380 mm in length, 270 mm in width or 20 mm in thickness | 100 g or less  ...  4.29 |  |
-| more than 100 g but not more than 200 g  ...  7.49 |  |  |
-| more than 200 g but not more than 500 g  ...  14.99 |  |  |
-| (b)posted to a foreign destination other than the United States, its territories and possessions |  |  |
-| (i)if the letters, cards or postcards do not exceed 245 mm in length, 156 mm in width or 5 mm in thickness | 30 g or less  ...  3.65 |  |
-| more than 30 g but not more than 50 g  ...  5.21 |  |  |
-| (ii)if letters referred to in subparagraph (i) exceed 50 g or if letters exceed 245 mm in length, 156 mm in width or 5 mm in thickness but do not exceed 380 mm in length, 270 mm in width or 20 mm in thickness | 100 g or less  ...  8.60 |  |
-| more than 100 g but not more than 200 g  ...  14.99 |  |  |
-| more than 200 g but not more than 500 g  ...  29.96 |  |  |
-
-<details>
-<summary>Historical Note</summary>
-
-- SOR/88-436, s. 11; SOR/88-614, s. 1; SOR/90-14, ss. 8 to 10; SOR/90-133, s. 1; SOR/90-798, ss. 12 to 14; SOR/91-181, s. 3; SOR/91-624, ss. 5 to 7; SOR/91-640, s. 1; SOR/92-697, ss. 1 to 3; SOR/92-702, s. 1; SOR/94-198, ss. 4 to 7; SOR/94-206, s. 1; SOR/94-211, s. 3; SOR/95-307, s. 1; SOR/96-449, s. 5; SOR/98-560, s. 1; SOR/2000-378, s. 14; SOR/2000-380, ss. 2 to 6; SOR/2001-445, s. 7; SOR/2003-377, s. 1; SOR/2003-380, s. 8; SOR/2004-295, s. 3; SOR/2005-359, s. 1; SOR/2006-343, s. 1; SOR/2007-9, s. 1; SOR/2007-296, s. 1; SOR/2008-283, s. 1; SOR/2009-288, s. 1; SOR/2010-286, s. 2; SOR/2011-298, s. 1; SOR/2012-276, s. 1; SOR/2014-49, s. 1
-- SOR/2018-273, s. 1
-- SOR/2020-6, s. 1
-- SOR/2024-67, s. 2
-- SOR/2024-262, s. 2, err., Vol. 159, No. 5
-
-</details>

@@ -27529,7 +27529,7 @@ Combustible diesel et carburant d’aviation, autre que l’essence d’aviation
 
 ### 9.2
 
-Si la taxe d’accise imposée en vertu de l’article 23 de la présente loi relativement à une quantité d’essence sans plomb, d’essence d’aviation sans plomb, d’essence d’aviation avec plomb, de combustible diesel ou de carburant d’aviation devient payable à un moment qui est postérieur au 19 avril 2026 mais antérieur au 8 septembre 2026, les règles ci-après s’appliquent au calcul du montant de cette taxe :
+Si la taxe d’accise imposée en vertu de l’article 23 de la présente loi relativement à une quantité d’essence sans plomb, d’essence d’aviation sans plomb, d’essence d’aviation avec plomb, de combustible diesel ou de carburant d’aviation devient payable à un moment qui est postérieur au 19 avril 2026 mais antérieur à février 2027, les règles ci-après s’appliquent au calcul du montant de cette taxe :
 
 - a) la mention « 0,10 $ » à l’alinéa 9a) vaut mention de « 0,00 $ »;
 
@@ -27562,6 +27562,7 @@ Le paiement de la taxe imposée en application de l’article 6 peut être diff�
 - [NOTE : Les dispositions d’application ne sont pas incluses dans la présente codification; voir les lois et règlements modificatifs appropriés.]
 - L.R. (1985), ch. E-15, ann. I; L.R. (1985), ch. 15 (1^er^ suppl.), art. 41, ch. 7 (2^e^ suppl.), art. 52, ch. 42 (3^e^ suppl.), art. 2, ch. 12 (4^e^ suppl.), art. 38; 1989, ch. 22, art. 5; 1990, ch. 45, art. 13 à 15; 1993, ch. 27, art. 145 et 146; 1995, ch. 36, art. 8; 2005, ch. 30, art. 25, ch. 55, art. 1; 2006, ch. 4, art. 89; 2007, ch. 29, art. 44; 2012, ch. 19, art. 25 à 28
 - 2026, ch. 22, art. 11
+- 2026, ch. 25, art. 2
 
 </details>
 
@@ -28067,3 +28068,9 @@ Lorsqu’une fourniture est effectuée entre une personne et une personne morale
 ### 88
 
 La division 295(5.04)a)(i)(D) de la *Loi sur la taxe d’accise* est remplacée par ce qui suit :
+
+### — 2026, ch. 25, par. 3(1)
+
+### 3
+
+(1) L’annexe I de la même loi est modifiée par adjonction, après l’article 9.2, de ce qui suit :

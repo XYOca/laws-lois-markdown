@@ -26325,3 +26325,9 @@ In this Schedule, **residual value** means the estimated value of the property i
 ### 99
 
 (1) Paragraph 103(6)(d.1) of the Regulations is replaced by the following:
+
+### — SOR/2026-228, s. 1(1)
+
+### 1
+
+(1) Section 7100 of the *Income Tax Regulations*[^] is amended by striking out “and” the end of paragraph (j), by adding “and” at the end of paragraph (k) and by adding the following after paragraph (k):

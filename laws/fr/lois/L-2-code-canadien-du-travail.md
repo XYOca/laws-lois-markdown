@@ -7034,7 +7034,7 @@ Le gouverneur en conseil peut, par règlement :
 
 </details>
 
-### Égalité des salaires
+### Égalité de traitement
 
 ### 182 Actes discriminatoires
 
@@ -7049,6 +7049,94 @@ Le gouverneur en conseil peut, par règlement :
 
 - L.R. (1985), ch. L-2, art. 182
 - 2018, ch. 27, art. 573
+
+</details>
+
+### 182.1 Interdiction — taux de salaire
+
+(1) Il est interdit à l’employeur de payer un employé à un taux de salaire inférieur à celui qu’il paie à un autre employé en raison d’une différence dans leurs situations d’emploi si les conditions ci-après sont réunies :
+
+- a) les employés travaillent dans le même établissement;
+
+- b) ils exécutent un travail qui est essentiellement le même;
+
+- c) les exigences du travail sont essentiellement les mêmes sur le plan des compétences, de l’effort et des responsabilités;
+
+- d) le travail est exécuté dans des conditions de travail comparables;
+
+- e) toute autre condition prévue par règlement.
+
+**Exception**
+
+(2) Le paragraphe (1) ne s’applique pas si la différence entre les taux de salaire est attribuable à un régime qui, selon le cas :
+
+- a) établit une échelle d’ancienneté;
+
+- b) permet une distinction basée sur le mérite;
+
+- c) est fondé sur la quantité ou la qualité de la production d’un employé;
+
+- d) est fondé sur tout autre critère prévu par règlement.
+
+**Interdiction — réduction du taux de salaire**
+
+(3) Il est interdit à l’employeur de réduire le taux de salaire d’un employé dans le but de se conformer au paragraphe (1).
+
+<details>
+<summary>Historical Note</summary>
+
+- 2018, ch. 27, art. 452
+
+</details>
+
+### 182.2 Demande de révision
+
+(1) Si l’employé qui estime que son taux de salaire n’est pas conforme aux exigences du paragraphe 182.1(1) demande à l’employeur, par écrit, de le réviser, l’employeur doit, dans les quatre-vingt-dix jours suivant la réception de la demande, l’examiner et donner à l’employé une réponse écrite indiquant qu’il augmente le taux de salaire pour le rendre conforme à ces exigences ou expliquant les raisons pour lesquelles le taux de salaire s’y conforme déjà.
+
+**Indemnité**
+
+(2) Si l’employeur augmente le taux de salaire de l’employé de manière à le rendre conforme aux exigences du paragraphe 182.1(1), ce dernier a droit à une indemnité équivalant au montant de la différence entre le salaire qu’il a reçu sur la base de l’ancien taux de salaire et celui auquel il a droit sur la base du taux de salaire majoré, commençant à la date de la demande de révision et se terminant à la date à laquelle le salaire commence à lui être versé au taux de salaire majoré.
+
+**Interdiction — congédiement, etc.**
+
+(3) Il est interdit à l’employeur de congédier, de suspendre, de mettre à pied ou de rétrograder l’employé qui demande la révision au titre du paragraphe (1), ou de prendre des mesures disciplinaires à son égard, ou de tenir compte du fait que l’employé a fait une telle demande dans les décisions à prendre à son égard en matière d’avancement ou de formation.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2018, ch. 27, art. 452
+
+</details>
+
+### 182.3 Information quant aux possibilités d’emploi
+
+Si l’employeur a pour pratique d’informer ses employés par écrit des possibilités d’emploi ou de promotion, il doit les informer tous, sans égard aux différences dans leurs situations d’emploi.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2018, ch. 27, art. 452
+
+</details>
+
+### 182.4 Règlements
+
+Le gouverneur en conseil peut, par règlement :
+
+- a) définir tout terme pour l’application de la présente section;
+
+- b) prévoir d’autres conditions pour l’application de l’alinéa 182.1(1)e);
+
+- c) prévoir d’autres critères pour l’application de l’alinéa 182.1(2)d);
+
+- d) adapter les dispositions des articles 182.1 ou 182.2 au cas de certaines catégories d’employés;
+
+- e) soustraire toute catégorie d’employés à l’application des articles 182.1 ou 182.2.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2018, ch. 27, art. 452
 
 </details>
 
@@ -7542,6 +7630,134 @@ L’article 189 s’applique dans le cadre de la présente section.
 
 - L.R. (1985), ch. L-2, art. 203; L.R. (1985), ch. 9 (1^er^ suppl.), art. 9
 - 2017, ch. 33, art. 204
+
+</details>
+
+### Agences de placement temporaire
+
+### 203.01 Application
+
+La présente section s’applique à l’employeur qui est une agence de placement temporaire ainsi qu’à ceux de ses employés qui travaillent dans l’établissement de son client dans le cadre d’une affectation auprès de celui-ci.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2018, ch. 27, art. 461
+
+</details>
+
+### 203.1 Interdiction
+
+(1) Il est interdit à l’employeur :
+
+- a) d’imposer des frais à une personne afin qu’elle puisse devenir son employé;
+
+- b) d’imposer des frais à son employé afin de lui obtenir ou de tenter de lui obtenir une affectation auprès d’un client;
+
+- c) d’imposer des frais à son employé afin qu’il puisse obtenir un service de préparation à une affectation ou à un emploi, notamment pour la rédaction d’un curriculum vitae ou la préparation à une entrevue;
+
+- d) d’imposer des frais à son employé afin qu’il établisse une relation d’emploi avec un client;
+
+- e) d’imposer à un client des frais afin qu’il établisse une relation d’emploi avec son employé si cette relation est établie plus de six mois après la date du début de la première affectation de l’employé auprès du client;
+
+- f) d’empêcher ou de tenter d’empêcher l’établissement d’une relation d’emploi entre son employé et un client.
+
+**Indemnité**
+
+(2) Si l’employé paie les frais visés à l’un des alinéas (1)a) à d), l’employeur est tenu de lui verser une indemnité équivalant à la somme qu’il a payée.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2018, ch. 27, art. 461
+
+</details>
+
+### 203.2 Égalité de traitement
+
+(1) Il est interdit à un employeur de payer son employé à un taux de salaire inférieur à celui auquel est payé l’employé du client si les conditions ci-après sont réunies :
+
+- a) les employés de l’employeur et du client travaillent dans le même établissement;
+
+- b) ils exécutent un travail qui est essentiellement le même;
+
+- c) les exigences du travail sont essentiellement les mêmes sur le plan des compétences, de l’effort et des responsabilités;
+
+- d) le travail est exécuté dans des conditions de travail comparables;
+
+- e) toute autre condition prévue par règlement.
+
+**Exception**
+
+(2) Le paragraphe (1) ne s’applique pas si la différence entre les taux de salaire est attribuable à un régime qui, selon le cas :
+
+- a) établit une échelle d’ancienneté;
+
+- b) permet une distinction basée sur le mérite;
+
+- c) est fondé sur la quantité ou la qualité de la production d’un employé;
+
+- d) est fondé sur tout autre critère prévu par règlement.
+
+**Interdiction — réduction du taux de salaire**
+
+(3) Il est interdit au client de réduire le taux de salaire d’un employé dans le but de permettre à l’employeur de se conformer au paragraphe (1).
+
+<details>
+<summary>Historical Note</summary>
+
+- 2018, ch. 27, art. 461
+
+</details>
+
+### 203.3 Demande de révision
+
+(1) Si l’employé qui estime que son taux de salaire n’est pas conforme aux exigences du paragraphe 203.2(1) demande à l’employeur, par écrit, de le réviser, l’employeur doit, dans les quatre-vingt-dix jours suivant la réception de la demande, l’examiner et donner à l’employé une réponse écrite indiquant soit qu’il augmente le taux de salaire pour le rendre conforme à ces exigences, soit qu’il ne le fait pas, au motif exposé dans la réponse.
+
+**Indemnité**
+
+(2) Si l’employeur augmente le taux de salaire de l’employé de manière à le rendre conforme aux exigences du paragraphe 203.2(1), ce dernier a droit à une indemnité équivalant au montant de la différence entre le salaire qu’il a reçu sur la base de l’ancien taux de salaire et celui auquel il a droit sur la base du taux de salaire majoré, commençant à la date de la demande de révision et se terminant à la date à laquelle le salaire commence à lui être versé au taux de salaire majoré.
+
+**Interdiction — congédiement, etc.**
+
+(3) Il est interdit à l’employeur de congédier, de suspendre, de mettre à pied ou de rétrograder l’employé qui demande la révision prévue au paragraphe (1), ou de prendre des mesures disciplinaires à son égard, ou de tenir compte du fait que l’employé a fait une telle demande dans les décisions à prendre à son égard en matière d’avancement, de formation ou d’affectation auprès d’un client.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2018, ch. 27, art. 461
+
+</details>
+
+### 203.4 Vérification ou plainte
+
+Dans le cadre soit de la vérification du respect de la présente section par l’employeur, soit d’une plainte déposée en vertu du paragraphe 251.01(1) selon laquelle l’employeur aurait contrevenu à la présente section, l’article 249 s’applique au client de l’employeur comme s’il était l’employeur.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2018, ch. 27, art. 461
+
+</details>
+
+### 203.5 Règlements
+
+Le gouverneur en conseil peut, par règlement :
+
+- a) définir tout terme pour l’application de la présente section;
+
+- b) prévoir d’autres conditions pour l’application de l’alinéa 203.2(1)e);
+
+- c) prévoir d’autres critères pour l’application de l’alinéa 203.2(2)d);
+
+- d) adapter les dispositions de tout article de la présente section au cas de certaines catégories d’employés;
+
+- e) soustraire toute catégorie d’employés à l’application de toute disposition de la présente section.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2018, ch. 27, art. 461
 
 </details>
 
@@ -9743,7 +9959,7 @@ Pour l’application de la présente section, le gouverneur en conseil peut, par
 
 (1) Tout employé peut déposer une plainte écrite auprès du Conseil s’il croit que son employeur a pris l’une ou l’autre des mesures de représailles suivantes contre lui :
 
-- a) toute mesure contrevenant aux paragraphes 173.01(5), 174.1(4) ou 177.1(7) ou aux articles 208, 209.3, 238, 239, 239.1 ou 247.96;
+- a) toute mesure contrevenant aux paragraphes 173.01(5), 174.1(4), 177.1(7), 182.2(3) ou 203.3(3) ou aux articles 208, 209.3, 238, 239, 239.1 ou 247.96;
 
 - a.1) toute mesure contrevenant à l’article 210.5;
 
@@ -9783,10 +9999,13 @@ Pour l’application de la présente section, le gouverneur en conseil peut, par
 
 - 2017, ch. 20, art. 356
 - 2017, ch. 33, art. 215
+- 2018, ch. 27, art. 493
 - 2018, c. 27, s. 506
 - 2018, ch. 27, art. 516
 - 2018, ch. 27, art. 582
 - 2020, ch. 5, art. 43
+- 2020, ch. 5, art. 44
+- 2020, ch. 5, art. 45
 - 2020, ch. 12, art. 4.6
 - 2021, ch. 26, art. 25
 - 2024, ch. 15, art. 203
@@ -10577,6 +10796,10 @@ Le chef peut, dans le cadre du paragraphe 249(2), faire prêter serment et recev
 
 - b) ne se conforme pas à un arrêté.
 
+**Restriction**
+
+(1.1) L’employé qui fait une demande au titre des paragraphes 182.2(1) ou 203.3(1) ne peut déposer une plainte relative à une contravention aux paragraphes 182.1(1) ou 203.2(1) avant soit l’expiration du délai visé à ce paragraphe, soit, si elle est antérieure, la date à laquelle il reçoit la réponse de l’employeur visée aux paragraphes 182.2(1) ou 203.3(1).
+
 **Délai**
 
 (2) La plainte doit être déposée dans les six mois qui suivent l’une ou l’autre des dates suivantes :
@@ -10585,9 +10808,17 @@ Le chef peut, dans le cadre du paragraphe 249(2), faire prêter serment et recev
 
 - b) s’agissant de toute autre plainte, la date à laquelle l’objet de la plainte a pris naissance.
 
+**Plainte — égalité de traitement**
+
+(2.1) Malgré le paragraphe (2), la plainte relative à une contravention aux paragraphes 182.1(1) ou 203.2(1) doit être déposée dans les six mois qui suivent l’une ou l’autre des dates suivantes :
+
+- a) dans le cas où l’employé demande la révision du taux de salaire au titre des paragraphes 182.2(1) ou 203.3(1), la date de réception de la réponse de l’employeur ou, si elle est antérieure, celle de l’expiration du délai visé à ce paragraphe;
+
+- b) dans les autres cas, la date à laquelle l’employé a eu connaissance — ou, selon le chef, aurait dû avoir connaissance — de l’acte ou des circonstances ayant donné lieu à la plainte.
+
 **Prorogation du délai**
 
-(3) Le chef peut, sous réserve des règlements, proroger le délai fixé au paragraphe (2) :
+(3) Le chef peut, sous réserve des règlements, proroger le délai fixé aux paragraphes (2) ou (2.1) :
 
 - a) dans le cas où il est convaincu que l’intéressé a déposé sa plainte à temps mais auprès d’un fonctionnaire qu’il croyait à tort habilité à la recevoir;
 
@@ -10618,6 +10849,7 @@ Le chef peut, dans le cadre du paragraphe 249(2), faire prêter serment et recev
 - 2017, ch. 33, art. 213
 - 2018, ch. 27, art. 498
 - 2018, ch. 27, art. 591
+- 2018, ch. 27, art. 622
 
 </details>
 
@@ -10771,7 +11003,9 @@ Après réception de la plainte, le chef peut aider les parties à régler la pl
 
 - b) dans les autres cas, aux vingt-quatre mois précédant le début de l’inspection faite au titre de la présente partie dans le cadre de laquelle le chef a fait la constatation visée au paragraphe (1).
 
-(1.2) [Abrogé, 2017, ch. 20, art. 361]
+**Égalité de traitement**
+
+(1.2) Malgré le paragraphe (1.1), dans le cas où la plainte de l’employé est fondée sur une contravention aux paragraphes 182.1(1) ou 203.2(1), le montant de l’indemnité qui peut être fixé par un ordre de paiement est calculé sur la base de la période commençant soit à la date du dépôt de la plainte, soit, si elle est antérieure, à la date de la demande de révision faite au titre des paragraphes 182.2(1) ou 203.3(1).
 
 **Plainte non fondée**
 
@@ -10798,6 +11032,7 @@ Après réception de la plainte, le chef peut aider les parties à régler la pl
 
 - 1993, ch. 42, art. 37; 2012, ch. 31, art. 224
 - 2017, ch. 20, art. 361
+- 2018, ch. 27, art. 501
 - 2018, ch. 27, art. 597
 
 </details>
@@ -12305,11 +12540,23 @@ La demande d’exemption présentée au titre du paragraphe 135(3) du *Code cana
 
 L’article 179 du *Code canadien du travail*, édicté par l’article 448 de la présente loi, s’applique à la personne qui, à la date d’entrée en vigueur de cet article 448, a dix-sept ans et est employée par un employeur comme si elle avait dix-huit ans pourvu qu’elle fasse le même travail pour cet employeur.
 
+### — 2018, ch. 27, art. 518
+
+### 518 Article 182.1 du *Code canadien du travail*
+
+La disposition de la convention collective en vigueur à la date d’entrée en vigueur de l’article 452 de la présente loi qui permet des différences de taux de salaire fondées sur la situation d’emploi l’emporte sur l’article 182.1 du *Code canadien du travail*, édicté par cet article 452, dans la mesure où la disposition de la convention collective et cet article 182.1 sont incompatibles. Toutefois, la disposition de la convention collective cesse d’avoir préséance au deuxième anniversaire de l’entrée en vigueur de cet article 452.
+
 ### — 2018, ch. 27, art. 519
 
 ### 519 Paragraphe 189(1.1) du *Code canadien du travail*
 
 Le paragraphe 189(1.1) du *Code canadien du travail* s’applique seulement si le jour où le second employeur visé par ce paragraphe commence à exploiter l’entreprise fédérale est la date d’entrée en vigueur de l’article 457 de la présente loi ou est après cette date.
+
+### — 2018, ch. 27, art. 520
+
+### 520 Article 203.2 du *Code canadien du travail*
+
+La disposition de la convention collective qui permet des différences dans les taux de salaire payés à l’employé d’une agence de placement temporaire et à l’employé du client en vigueur à la date d’entrée en vigueur de l’article 461 de la présente loi l’emporte sur l’article 203.2 du *Code canadien du travail*, édicté par cet article 461, dans la mesure où cette disposition et cet article 203.2 sont incompatibles. Toutefois, la disposition de la convention collective cesse d’avoir préséance au deuxième anniversaire de l’entrée en vigueur de cet article 461.
 
 ### — 2018, ch. 27, art. 522
 
@@ -12436,18 +12683,6 @@ La même loi est modifiée par adjonction, après l’article 259.1, de ce qui s
 
 Dès le premier jour où, à la fois, les effets de l’article 35 de la *Loi visant à aider les familles dans le besoin* ont été produits et l’article 310 de la présente loi est en vigueur, le paragraphe 206.1(3) du *Code canadien du travail* est remplacé par ce qui suit :
 
-### — 2018, ch. 27, art. 451
-
-### 451
-
-Le titre de la section III de la partie III de la même loi est remplacé par ce qui suit :
-
-### — 2018, ch. 27, art. 452
-
-### 452
-
-La même loi est modifiée par adjonction, après l’article 182, de ce qui suit :
-
 ### — 2018, ch. 27, par. 457(2)
 
 ### 457
@@ -12459,12 +12694,6 @@ La même loi est modifiée par adjonction, après l’article 182, de ce qui sui
 ### 460
 
 L’alinéa 203(2)b) de la même loi est remplacé par ce qui suit :
-
-### — 2018, ch. 27, art. 461
-
-### 461
-
-La même loi est modifiée par adjonction, après l’article 203, de ce qui suit :
 
 ### — 2018, ch. 27, art. 478
 
@@ -12510,31 +12739,11 @@ L’article 228 de la même loi est abrogé.
 
 L’article 229.1 de la même loi est remplacé par ce qui suit :
 
-### — 2018, ch. 27, art. 493, modifié par 2020, ch. 5, art. 44
-
-### 493
-
-L’alinéa 246.1(1)a) de la même loi est remplacé par ce qui suit :
-
-### — 2018, ch. 27, art. 498
+### — 2018, ch. 27, par. 498(5)
 
 ### 498
 
-(1) L’article 251.01 de la même loi est modifié par adjonction, après le paragraphe (1), de ce qui suit :
-
-(2) L’article 251.01 de la même loi est modifié par adjonction, après le paragraphe (2), de ce qui suit :
-
-(3) Le passage du paragraphe 251.01(3) de la même loi précédant l’alinéa a) est remplacé par ce qui suit :
-
-(4) [En vigueur]
-
 (5) Le paragraphe 251.01(4) de la même loi est remplacé par ce qui suit :
-
-### — 2018, ch. 27, art. 501
-
-### 501
-
-L’article 251.1 de la même loi est modifié par adjonction, après le paragraphe (1.1), de ce qui suit :
 
 ### — 2018, ch. 27, par. 505(3)
 
@@ -12542,41 +12751,17 @@ L’article 251.1 de la même loi est modifié par adjonction, après le paragra
 
 (3) L’alinéa 264(1)e.1) de la même loi est remplacé par ce qui suit :
 
-### — 2018, ch. 27, art. 518
-
-### 518 Article 182.1 du *Code canadien du travail*
-
-La disposition de la convention collective en vigueur à la date d’entrée en vigueur de l’article 452 de la présente loi qui permet des différences de taux de salaire fondées sur la situation d’emploi l’emporte sur l’article 182.1 du *Code canadien du travail*, édicté par cet article 452, dans la mesure où la disposition de la convention collective et cet article 182.1 sont incompatibles. Toutefois, la disposition de la convention collective cesse d’avoir préséance au deuxième anniversaire de l’entrée en vigueur de cet article 452.
-
-### — 2018, ch. 27, art. 520
-
-### 520 Article 203.2 du *Code canadien du travail*
-
-La disposition de la convention collective qui permet des différences dans les taux de salaire payés à l’employé d’une agence de placement temporaire et à l’employé du client en vigueur à la date d’entrée en vigueur de l’article 461 de la présente loi l’emporte sur l’article 203.2 du *Code canadien du travail*, édicté par cet article 461, dans la mesure où cette disposition et cet article 203.2 sont incompatibles. Toutefois, la disposition de la convention collective cesse d’avoir préséance au deuxième anniversaire de l’entrée en vigueur de cet article 461.
-
 ### — 2018, ch. 27, art. 521
 
 ### 521 Licenciements collectifs
 
 Dans le cas où un employeur donne un avis en vertu du paragraphe 212(1) du *Code canadien du travail* avant la date d’entrée en vigueur de l’article 479 de la présente loi, les sections IX et X de la partie III du *Code canadien du travail*, dans leur version applicable à la date à laquelle l’avis est donné, s’appliquent à l’employeur ainsi qu’aux employés visés par l’avis.
 
-### — 2018, ch. 27, par. 622(1), (6) et (7)
+### — 2018, ch. 27, par. 622(1)
 
 ### 622 Présente loi
 
 (1) Dès le premier jour où l’article 479 et le paragraphe 574(1) sont tous deux en vigueur, le paragraphe 212(1) du *Code canadien du travail* est remplacé par ce qui suit :
-
-(6) Dès le premier jour où le paragraphe 498(2) et l’article 535 sont tous deux en vigueur, l’alinéa 251.01(2.1)b) du *Code canadien du travail* est remplacé par ce qui suit :
-
-(7) Dès le premier jour où les paragraphes 498(3) et 591(2) sont tous deux en vigueur, le passage du paragraphe 251.01(3) du *Code canadien du travail* précédant l’alinéa a) est remplacé par ce qui suit :
-
-### — 2020, ch. 5, par. 45(1) et (3)
-
-### 45 2018, ch. 27
-
-(1) Au présent article, **autre loi** s’entend de la *Loi n^o^ 2 d’exécution du budget de 2018*.
-
-(3) Si le paragraphe 43(2) de la présente loi entre en vigueur avant l’article 493 de l’autre loi, à l’entrée en vigueur de cet article 493, l’alinéa 246.1(1)a) du *Code canadien du travail* est remplacé par ce qui suit :
 
 ### — 2021, ch. 27, art. 7.1, modifié par 2022, ch. 10 art. 424
 

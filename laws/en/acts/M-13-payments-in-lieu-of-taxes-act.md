@@ -653,3 +653,9 @@ Notwithstanding anything in this Act or any regulation made under this Act, a pa
 ### 567
 
 Schedule III to the *Payments in Lieu of Taxes Act* is amended by deleting the following:
+
+### — 2026, c. 23, s. 20
+
+### 20
+
+The definition **taxing authority** in subsection 2(1) of the *Payments in Lieu of Taxes Act* is amended by adding the following after paragraph (g.1):

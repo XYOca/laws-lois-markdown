@@ -6884,6 +6884,12 @@ The following definitions apply in sections 63 and 64.
 
 (1) Subsection 114(2) of the *Canada Pension Plan* does not apply in respect of the amendments to that Act contained in this Division.
 
+### — 2026, c. 22, s. 44(1)
+
+### 44 Non-application — subsection 114(2) of *Canada Pension Plan*
+
+(1) Subsection 114(2) of the *Canada Pension Plan* does not apply in respect of the amendments to that Act contained in this Division.
+
 
 ## AMENDMENTS NOT IN FORCE
 

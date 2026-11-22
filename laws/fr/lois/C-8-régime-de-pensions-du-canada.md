@@ -6739,6 +6739,12 @@ Les définitions qui suivent s’appliquent aux articles 63 et 64.
 
 (1) Le paragraphe 114(2) du *Régime de pensions du Canada* ne s’applique pas aux modifications qui sont apportées à cette loi par la présente section.
 
+### — 2026, ch. 22, par. 44(1)
+
+### 44 Non-application du paragraphe 114(2) du *Régime de pensions du Canada*
+
+(1) Le paragraphe 114(2) du *Régime de pensions du Canada* ne s’applique pas aux modifications qui sont apportées à cette loi par la présente section.
+
 
 ## MODIFICATIONS NON EN VIGUEUR
 
@@ -6759,13 +6765,3 @@ Dans la colonne intitulée « Année » de l’annexe 1 de la même loi, «�
 ### 43
 
 L’annexe 1 de la même loi est modifiée par adjonction, à la fin de cette annexe, de ce qui suit :
-
-### — 2026, ch. 22, art. 44
-
-### 44 Non-application du paragraphe 114(2) du *Régime de pensions du Canada*
-
-(1) Le paragraphe 114(2) du *Régime de pensions du Canada* ne s’applique pas aux modifications qui sont apportées à cette loi par la présente section.
-
-**Décret**
-
-(2) La présente section entre en vigueur, conformément au paragraphe 114(4) du *Régime de pensions du Canada*, à la date fixée par décret.

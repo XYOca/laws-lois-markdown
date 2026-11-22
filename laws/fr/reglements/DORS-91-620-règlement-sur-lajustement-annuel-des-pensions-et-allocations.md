@@ -50,3 +50,12 @@ Le pourcentage mentionné au paragraphe 75(3) de la *Loi sur les pensions* est l
 
 > Sur recommandation du ministre des Anciens combattants et en vertu des paragraphes 75(1)[^] et (3)[^] de la *Loi sur les pensions*, il plaît à Son Excellence le Gouverneur général en conseil d’abroger le *Décret sur l’ajustement annuel des pensions et allocations*, pris par le décret du conseil C.P. 1974-440 du 26 février 1974[^], et de prendre, à compter du 1^er^ janvier 1992, le *Règlement concernant l’ajustement annuel des pensions et allocations*, ci-après.
 
+
+
+## MODIFICATIONS NON EN VIGUEUR
+
+### — DORS/2026-226, art. 6
+
+### 6
+
+Le *Règlement sur l’ajustement annuel des pensions et allocations*[^] est abrogé.

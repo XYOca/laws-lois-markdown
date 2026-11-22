@@ -83,18 +83,9 @@ These Regulations apply to mail sent to or by
 
 - (b) any civilian who normally receives his mail through a Canadian Forces Post Office.
 
-## Rates of Postage
-
 ### 4
 
-The rates set out or referred to in the schedule apply in respect of mail posted pursuant to these Regulations.
-
-<details>
-<summary>Historical Note</summary>
-
-- SOR/78-291, s. 1; SOR/79-189, s. 1; SOR/80-424, s. 2; SOR/81-836, s. 2; SOR/82-27, s. 2; SOR/83-60, s. 1; SOR/83-799, s. 1; SOR/86-248, s. 2; SOR/87-156, s. 2; SOR/87-685, s. 1; SOR/88-432, s. 2; SOR/88-611, s. 2; SOR/90-19, s. 2
-
-</details>
+[Repealed, SOR/2026-207, s. 1]
 
 ### 4.1
 
@@ -166,12 +157,13 @@ The rates set out or referred to in the schedule apply in respect of mail posted
 
 (1) Letter mail, letters and Forces Air Letters shall be accepted for registration if they meet the applicable requirements set out in the *Special Services and Fees Regulations* for posting registered mail in Canada for delivery in Canada.
 
-(2) The rate set out in Schedule VII to the *Special Services and Fees Regulations* for the registration of an item posted in Canada for delivery in Canada applies in respect of an item referred to in subsection (1).
+(2) [Repealed, SOR/2026-207, s. 2]
 
 <details>
 <summary>Historical Note</summary>
 
 - SOR/82-27, s. 6; SOR/88-432, s. 2; SOR/90-802, s. 4; SOR/2003-382, s. 3(F)
+- SOR/2026-207, s. 2
 
 </details>
 
@@ -214,26 +206,6 @@ The rates set out or referred to in the schedule apply in respect of mail posted
 
 
 ## SCHEDULE
-
-(Section 4)
-
-| Item | Column I | Column II |
-| Description | Rate |  |
-| --- | --- | --- |
-| 1 | Letter mail, surface transmission, 500 g or less ... | as set out in the schedule to the *Letter Mail Regulations* |
-| 2 | [Repealed, SOR/91-631, s. 4] |  |
-| 3 | [Repealed, SOR/96-211, s. 2] |  |
-| 4 | [Repealed, SOR/92-700, s. 1] |  |
-| 5 | Letters, air transmission, 500 g or less ... | as set out in paragraph 1(b) of Schedule IV to the *International Letter-post Items Regulations* |
-| 6 | Forces Air Letter, air transmission, 30 g or less ... | as set out in paragraph 1(1)(a) of the schedule to the *Letter Mail Regulations* |
-| 7. and 8. | [Repealed, SOR/2003-381, s. 3] |  |
-
-<details>
-<summary>Historical Note</summary>
-
-- SOR/88-432, s. 5; SOR/88-611, ss. 6, 7; SOR/90-19, s. 7; SOR/90-802, s. 6; SOR/91-182, s. 2; SOR/91-631, s. 4; SOR/91-644, s. 2; SOR/92-700, s. 1; SOR/96-211, s. 2; SOR/2000-379, s. 2; SOR/2001-446, ss. 1, 2; SOR/2003-381, s. 3; SOR/2003-382, s. 3(F)
-
-</details>
 
 
 ## SCHEDULE I

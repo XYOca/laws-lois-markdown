@@ -1,6 +1,6 @@
 # Federal Acts
 
-_971 documents_
+_973 documents_
 
 | # | Title | Description |
 | --- | --- | --- |
@@ -372,6 +372,7 @@ _971 documents_
 | F-1.4 | [Family Orders and Agreements Enforcement Assistance Act](F-1.4-family-orders-and-agreements-enforcement-assistance-act.md) | An Act respecting the release of information, garnishment of moneys payable by Her Majesty in right of Canada and denial of licences in relation to family orders |
 | F-10 | [Fertilizers Act](F-10-fertilizers-act.md) | An Act respecting fertilizers and supplements |
 | F-10.6 | [Fighting Against Forced Labour and Child Labour in Supply Chains Act](F-10.6-fighting-against-forced-labour-and-child-labour-in-supply-chains-act.md) | An Act to enact the Fighting Against Forced Labour and Child Labour in Supply Chains Act and to amend the Customs Tariff |
+| F-10.8 | [Final Self-Government Agreement for the Tłegǫ́hłı̨ Got’įnę Act](F-10.8-final-self-government-agreement-for-the-tłegǫhłı-gotįnę-act.md) | An Act to give effect to the Final Self-Government Agreement for the Tłegǫ́hłı̨ Got’įnę and to make consequential amendments to other Acts |
 | F-11 | [Financial Administration Act](F-11-financial-administration-act.md) | An Act to provide for the financial administration of the Government of Canada, the establishment and maintenance of the accounts of Canada and the control of Crown corporations |
 | F-11.1 | [Financial Consumer Agency of Canada Act](F-11.1-financial-consumer-agency-of-canada-act.md) | An Act to establish the Financial Consumer Agency of Canada and to amend certain Acts in relation to financial institutions |
 | F-11.2 | [Financial Institutions](F-11.2-financial-institutions.md) | An Act to amend, enact and repeal certain laws relating to financial institutions |
@@ -913,6 +914,7 @@ _971 documents_
 | T-6.1 | [Telesat Canada Reorganization and Divestiture Act](T-6.1-telesat-canada-reorganization-and-divestiture-act.md) | An Act to provide for the continuance of Telesat Canada under the Canada Business Corporations Act and for the disposal of the shares therein of Her Majesty in right of Canada |
 | T-7 | [Territorial Lands Act](T-7-territorial-lands-act.md) | An Act respecting Crown lands in the Northwest Territories and Nunavut |
 | U-0.4 | [Ukrainian Famine and Genocide (“Holodomor”) Memorial Day Act](U-0.4-ukrainian-famine-and-genocide-holodomor-memorial-day-act.md) | An Act to establish a Ukrainian Famine and Genocide (“Holodomor”) Memorial Day and to recognize the Ukrainian Famine of 1932-33 as an act of genocide |
+| U-0.45 | [Ukrainian Heritage Month Act](U-0.45-ukrainian-heritage-month-act.md) | An Act respecting Ukrainian Heritage Month |
 | U-0.5 | [Underused Housing Tax Act](U-0.5-underused-housing-tax-act.md) | An Act respecting the taxation of underused housing |
 | U-0.6 | [Unemployment Assistance Act](U-0.6-unemployment-assistance-act.md) | An Act to authorize contributions by Canada in respect of unemployment assistance costs in the provinces |
 | U-1.5 | [Unemployment Insurance Benefit Entitlement Adjustments (Pension Payments) Act](U-1.5-unemployment-insurance-benefit-entitlement-adjustments-pension-payments-act.md) | An Act respecting the treatment of pension payments in determining certain unemployment insurance benefit entitlements and to amend the Unemployment Insurance Act, 1971 |

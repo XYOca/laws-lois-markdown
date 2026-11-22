@@ -85,18 +85,9 @@ Le présent règlement s’applique aux objets de correspondance expédiés à o
 
 - b) tout civil qui reçoit normalement son courrier par l’intermédiaire d’un bureau de poste des Forces canadiennes.
 
-## Tarifs de port
-
 ### 4
 
-Les tarifs indiqués ou visés à l’annexe s’appliquent aux envois déposés conformément au présent règlement.
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/78-291, art. 1; DORS/79-189, art. 1; DORS/80-424, art. 2; DORS/81-836, art. 2; DORS/82-27, art. 2; DORS/83-60, art. 1; DORS/83-799, art. 1; DORS/86-248, art. 2; DORS/87-156, art. 2; DORS/87-685, art. 1; DORS/88-432, art. 2; DORS/88-611, art. 2; DORS/90-19, art. 2
-
-</details>
+[Abrogé, DORS/2026-207, art. 1]
 
 ### 4.1
 
@@ -168,12 +159,13 @@ Les tarifs indiqués ou visés à l’annexe s’appliquent aux envois déposés
 
 (1) Les envois poste-lettres, les lettres et les lettres-avion pour militaires sont acceptés à la recommandation s’ils sont conformes aux exigences du *Règlement sur les droits postaux de services spéciaux* concernant le dépôt du courrier recommandé au Canada pour livraison au Canada.
 
-(2) Le tarif prescrit à l’annexe VII du *Règlement sur les droits postaux de services spéciaux* pour un objet recommandé posté au Canada pour livraison au Canada s’applique aux envois visés au paragraphe (1).
+(2) [Abrogé, DORS/2026-207, art. 2]
 
 <details>
 <summary>Historical Note</summary>
 
 - DORS/82-27, art. 6; DORS/88-432, art. 2; DORS/90-802, art. 4; DORS/2003-382, art. 3(F)
+- DORS/2026-207, art. 2
 
 </details>
 
@@ -216,26 +208,6 @@ Les tarifs indiqués ou visés à l’annexe s’appliquent aux envois déposés
 
 
 ## ANNEXE
-
-(article 4)
-
-| Article | Colonne I | Colonne II |
-| Description | Tarif |  |
-| --- | --- | --- |
-| 1 | Envois poste-lettres, par voie de surface, jusqu’à 500 g ... | tarif prescrit à l’annexe du *Règlement sur les envois poste-lettres* |
-| 2 | [Abrogé, DORS/91-631, art. 4] |  |
-| 3 | [Abrogé, DORS/96-211, art. 2] |  |
-| 4 | [Abrogé, DORS/92-700, art. 1] |  |
-| 5 | Lettres, par avion, jusqu’à 500 g ... | tarif prescrit à l’alinéa 1b) de l’annexe IV du *Règlement sur les envois de la poste aux lettres du régime postal international* |
-| 6 | Lettres-avion pour militaires, par avion, jusqu’à 30 g ... | tarif prescrit à l’alinéa 1(1)a) de l’annexe du *Règlement sur les envois poste-lettres* |
-| 7. et 8. | [Abrogés, DORS/2003-381, art. 3] |  |
-
-<details>
-<summary>Historical Note</summary>
-
-- DORS/88-432, art. 5; DORS/88-611, art. 6 et 7; DORS/90-19, art. 7; DORS/90-802, art. 6; DORS/91-182, art. 2; DORS/91-631, art. 4; DORS/91-644, art. 2; DORS/92-700, art. 1; DORS/96-211, art. 2; DORS/2000-379, art. 2; DORS/2001-446, art. 1 et 2; DORS/2003-381, art. 3; DORS/2003-382, art. 3(F)
-
-</details>
 
 
 ## ANNEXE I

@@ -7091,7 +7091,7 @@ The Governor in Council may make regulations
 
 </details>
 
-### Equal Wages
+### Equal Treatment
 
 ### 182 Application of sections
 
@@ -7106,6 +7106,98 @@ The Governor in Council may make regulations
 
 - R.S., 1985, c. L-2, s. 182
 - 2018, c. 27, s. 573
+
+</details>
+
+### 182.1 Prohibition — rate of wages
+
+(1) An employer is prohibited from paying one employee a rate of wages that is less than the rate paid to another of that employer’s employees due to a difference in their employment status, if
+
+- (a) they work in the same industrial establishment;
+
+- (b) they perform substantially the same kind of work;
+
+- (c) the performance of that work requires substantially the same skill, effort and responsibility;
+
+- (d) their work is performed under similar working conditions; and
+
+- (e) any other factor that may be prescribed by regulation is present.
+
+**Exception**
+
+(2) Subsection (1) does not apply if the difference in employees’ rates of wages is due to a system based on
+
+- (a) seniority;
+
+- (b) merit;
+
+- (c) the quantity or quality of each employee’s production; or
+
+- (d) any other criterion that may be prescribed by regulation.
+
+**Prohibition — reduction in rate of wages**
+
+(3) An employer is prohibited from reducing an employee’s rate of wages in order to comply with subsection (1).
+
+<details>
+<summary>Historical Note</summary>
+
+- 2018, c. 27, s. 452
+
+</details>
+
+### 182.2 Request for review
+
+(1) If an employee who believes that their rate of wages does not comply with subsection 182.1(1) makes a written request to the employer for a review of the rate, the employer must, within 90 days after receiving the request, conduct a review of the employee’s rate of wages and provide the employee with a written response that includes
+
+- (a) a statement that the employer has increased their rate of wages in order to comply with subsection 182.1(1); or
+
+- (b) a statement, including reasons, that the employee’s current rate of wages complies with subsection 182.1(1).
+
+**Payment of wages**
+
+(2) If an employer increases an employee’s rate of wages in order to comply with subsection 182.1(1), the employer must pay the employee an amount equal to the difference between the two rates of wages from the day on which the employee makes their request under subsection (1) to the day on which the employer starts paying the employee the increased rate of wages.
+
+**Prohibition — dismissal etc.**
+
+(3) An employer is prohibited from dismissing, suspending, laying off, demoting or disciplining an employee because the employee has made a request under subsection (1) or taking such a request into account in any decision to promote or train the employee.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2018, c. 27, s. 452
+
+</details>
+
+### 182.3 Notice of employment opportunities
+
+If an employer carries out a practice of informing employees of employment or promotion opportunities in writing, the employer must inform all their employees, regardless of their employment status.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2018, c. 27, s. 452
+
+</details>
+
+### 182.4 Regulations
+
+The Governor in Council may make regulations
+
+- (a) defining any term for the purposes of this Division;
+
+- (b) setting out factors for the purpose of paragraph 182.1(1)(e);
+
+- (c) setting out criteria for the purpose of paragraph 182.1(2)(d);
+
+- (d) modifying the provisions of section 182.1 or 182.2 for the purpose of the application of this Division to any class of employees; and
+
+- (e) exempting any class of employees from the application of section 182.1 or 182.2.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2018, c. 27, s. 452
 
 </details>
 
@@ -7603,6 +7695,138 @@ Section 189 applies for the purposes of this Division.
 
 - R.S., 1985, c. L-2, s. 203; R.S., 1985, c. 9 (1st Supp.), s. 9
 - 2017, c. 33, s. 204
+
+</details>
+
+### Temporary Help Agencies
+
+### 203.01 Application
+
+This Division applies to an employer who is a temporary help agency and to those of its employees who perform work assignments in its clients’ industrial establishments.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2018, c. 27, s. 461
+
+</details>
+
+### 203.1 Prohibition
+
+(1) An employer is prohibited from
+
+- (a) charging a fee to a person in connection with him or her becoming its employee;
+
+- (b) charging a fee to its employee for assigning or attempting to assign him or her to perform work for a client;
+
+- (c) charging a fee to its employee for any assignment or job preparation services, including assisting him or her in preparing resumes or preparing for job interviews;
+
+- (d) charging a fee to its employee for him or her establishing an employment relationship with one of its clients;
+
+- (e) charging a fee to a client for establishing an employment relationship with an employee if the day on which the employee’s first assignment with the client started is more than six months before the day on which the client establishes the employment relationship with the employee; and
+
+- (f) preventing or attempting to prevent an employee from establishing an employment relationship with a client.
+
+**Payment**
+
+(2) If an employee pays any fee described in any of paragraphs (1)(a) to (d), the employer must pay to the employee an amount equal to that fee.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2018, c. 27, s. 461
+
+</details>
+
+### 203.2 Equal treatment
+
+(1) An employer is prohibited from paying an employee a rate of wages that is less than the rate the client pays to its employee if
+
+- (a) they work in the same industrial establishment;
+
+- (b) they perform substantially the same kind of work;
+
+- (c) the performance of that work requires substantially the same skill, effort and responsibility;
+
+- (d) their work is performed under similar working conditions; and
+
+- (e) any other factor that may be prescribed by regulation is present.
+
+**Exception**
+
+(2) Subsection (1) does not apply if the difference in employees’ rates of wages is due to a system based on
+
+- (a) seniority;
+
+- (b) merit;
+
+- (c) the quantity or quality of each employee’s production; or
+
+- (d) any other criterion that may be prescribed by regulation.
+
+**Prohibition — reduction in rate of wages**
+
+(3) A client is prohibited from reducing their employee’s rate of wages in order to enable the employer to comply with subsection (1).
+
+<details>
+<summary>Historical Note</summary>
+
+- 2018, c. 27, s. 461
+
+</details>
+
+### 203.3 Request for review
+
+(1) If an employee who believes that their rate of wages does not comply with subsection 203.2(1) makes a written request to the employer for a review of the rate, the employer must, within 90 days after receiving the request, conduct a review of the employee’s rate of wages and provide the employee with a written response that includes
+
+- (a) a statement that the employer has increased their rate of wages in order to comply with subsection 203.2(1); or
+
+- (b) a statement, including reasons, that the employer has not increased their rate of wages.
+
+**Payment of wages**
+
+(2) If an employer increases an employee’s rate of wages in order to comply with subsection 203.2(1), the employer must pay the employee an amount equal to the difference between the two rates of wages from the day on which the employee makes their request under subsection (1) to the date on which the employer starts paying the employee the increased rate of wages.
+
+**Prohibition — dismissal etc.**
+
+(3) An employer is prohibited from dismissing, suspending, laying off, demoting or disciplining an employee because the employee has made a request under subsection (1) or taking such a request into account in any decision to promote or train the employee or to provide an assignment to them.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2018, c. 27, s. 461
+
+</details>
+
+### 203.4 Inspections and complaints
+
+If an inspection that relates to an employer’s compliance with this Division is carried out under this Part or a complaint is made under section 251.01(1) that relates to the contravention of this Division by the employer, section 249 applies in respect of the employer’s clients as if they were the employer.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2018, c. 27, s. 461
+
+</details>
+
+### 203.5 Regulations
+
+The Governor in Council may make regulations
+
+- (a) defining any term for the purposes of this Division;
+
+- (b) setting out factors for the purpose of paragraph 203.2(1)(e);
+
+- (c) setting out criteria for the purpose of paragraph 203.2(2)(d);
+
+- (d) modifying the provisions of any section of this Division for the purpose of the application of this Division to any class of employees; and
+
+- (e) exempting any class of employees from the application of any provision of this Division.
+
+<details>
+<summary>Historical Note</summary>
+
+- 2018, c. 27, s. 461
 
 </details>
 
@@ -9824,7 +10048,7 @@ For the purposes of this Division, the Governor in Council may make regulations
 
 (1) Any employee may make a complaint in writing to the Board if they believe that their employer has taken any of the following reprisals against them:
 
-- (a) the employer has taken action against the employee in contravention of subsection 173.01(5), 174.1(4) or 177.1(7) or of section 208, 209.3, 238, 239, 239.1 or 247.96;
+- (a) the employer has taken action against the employee in contravention of subsection 173.01(5), 174.1(4), 177.1(7), 182.2(3) or 203.3(3) or of section 208, 209.3, 238, 239, 239.1 or 247.96;
 
 - (a.1) the employer has taken action against the employee in contravention of paragraph 210.5(a) or (b);
 
@@ -9864,10 +10088,13 @@ For the purposes of this Division, the Governor in Council may make regulations
 
 - 2017, c. 20, s. 356
 - 2017, c. 33, s. 215
+- 2018, c. 27, s. 493
 - 2018, c. 27, s. 506
 - 2018, c. 27, s. 516
 - 2018, c. 27, s. 582
 - 2020, c. 5, s. 43
+- 2020, c. 5, s. 44
+- 2020, c. 5, s. 45
 - 2020, c. 12, s. 4.6
 - 2021, c. 26, s. 25
 - 2024, c. 15, s. 203
@@ -10658,6 +10885,10 @@ The Head may administer all oaths and take and receive all affidavits and statut
 
 - (b) any order.
 
+**Restriction**
+
+(1.1) If an employee made a request under subsection 182.2(1) or 203.3(1), they are prohibited from making a complaint in respect of a contravention of subsection 182.1(1) or 203.2(1), as the case may be, until the earlier of the day on which the period set out in the subsection under which they made the request expires and the day on which they receive the employer’s response under that subsection.
+
 **Time for making complaint**
 
 (2) A complaint under subsection (1) shall be made within the following period
@@ -10666,9 +10897,17 @@ The Head may administer all oaths and take and receive all affidavits and statut
 
 - (b) in the case of any other complaint, six months from the day on which the subject-matter of the complaint arose.
 
+**Complaints — equal treatment**
+
+(2.1) Despite subsection (2), a complaint in respect of a contravention of subsection 182.1(1) or 203.2(1) shall be made within six months from
+
+- (a) in the case of an employee who made a request under subsection 182.2(1) or 203.3(1), the earlier of the day on which the complainant received the employer’s response and the day on which the period set out in the subsection under which they made the request expires; and
+
+- (b) in any other case, the day on which the complainant knew, or in the Head’s opinion ought to have known, of the action or circumstances giving rise to the complaint.
+
 **Extension of time**
 
-(3) The Head may, subject to the regulations, extend the period set out in subsection (2)
+(3) The Head may, subject to the regulations, extend the period set out in subsection (2) or (2.1)
 
 - (a) if the Head is satisfied that a complaint was made within that period to a government official who had no authority to deal with the complaint and that the person making the complaint believed the official had that authority;
 
@@ -10699,6 +10938,7 @@ The Head may administer all oaths and take and receive all affidavits and statut
 - 2017, c. 33, s. 213
 - 2018, c. 27, s. 498
 - 2018, c. 27, s. 591
+- 2018, c. 27, s. 622
 
 </details>
 
@@ -10852,7 +11092,9 @@ After receipt of a complaint, the Head may assist the parties to the complaint t
 
 - (b) in any other case, the 24 months immediately before the day on which an inspection under this Part, during the course of which the Head made the finding referred to in subsection (1), began.
 
-(1.2) [Repealed, 2017, c. 20, s. 361]
+**Equal treatment**
+
+(1.2) Despite subsection (1.1), if a complaint is made in respect of a contravention of subsection 182.1(1) or 203.2(1), any payment order respecting that complaint may only take into account the difference in wages from the earlier of the day on which the complaint is made and the day on which the employee makes a request under subsection 182.2(1) or 203.3(1).
 
 **If complaint unfounded**
 
@@ -10879,6 +11121,7 @@ After receipt of a complaint, the Head may assist the parties to the complaint t
 
 - 1993, c. 42, s. 37; 2012, c. 31, s. 224
 - 2017, c. 20, s. 361
+- 2018, c. 27, s. 501
 - 2018, c. 27, s. 597
 
 </details>
@@ -12414,11 +12657,23 @@ A request for an exemption under subsection 135(3) of the *Canada Labour Code*, 
 
 Section 179 of the *Canada Labour Code*, as enacted by section 448 of this Act, applies to each person who, on the day on which that section 448 comes into force, is 17 years of age and is employed by an employer as if they were 18 years of age so long as they remain employed by that employer in the position they held on that day.
 
+### — 2018, c. 27, s. 518
+
+### 518 Section 182.1 of *Canada Labour Code*
+
+If a collective agreement that is in effect on the day on which section 452 of this Act comes into force contains a provision that permits differences in rates of wages based on employment status and there is a conflict between that provision and section 182.1 of the *Canada Labour Code*, as enacted by that section 452, the provision of the collective agreement prevails to the extent of the conflict until the day that is two years after the day on which that section 452 comes into force.
+
 ### — 2018, c. 27, s. 519
 
 ### 519 Subsection 189(1.1) of *Canada Labour Code*
 
 Subsection 189(1.1) of the *Canada Labour Code* applies only if the first day on which the second employer referred to in that subsection carries out the federal work, undertaking or business is on or after the day on which section 457 of this Act comes into force.
+
+### — 2018, c. 27, s. 520
+
+### 520 Section 203.2 of *Canada Labour Code*
+
+If a collective agreement that is in effect on the day on which section 461 of this Act comes into force contains a provision that permits differences in rates of wages between employees of a temporary help agency and rates of wages paid to their client’s employees and there is a conflict between that provision and section 203.2 of the *Canada Labour Code*, as enacted by that section 461, the provision of the collective agreement prevails to the extent of the conflict until the day that is two years after the day on which that section 461 comes into force.
 
 ### — 2018, c. 27, s. 522
 
@@ -12545,18 +12800,6 @@ The Act is amended by adding the following after section 259.1:
 
 On the first day on which both section 35 of the *Helping Families in Need Act* has produced its effects and section 310 of this Act is in force, subsection 206.1(3) of the *Canada Labour Code* is replaced by the following:
 
-### — 2018, c. 27, s. 451
-
-### 451
-
-The heading of Division III of Part III of the Act is replaced by the following:
-
-### — 2018, c. 27, s. 452
-
-### 452
-
-The Act is amended by adding the following after section 182:
-
 ### — 2018, c. 27, s. 457(2)
 
 ### 457
@@ -12568,12 +12811,6 @@ The Act is amended by adding the following after section 182:
 ### 460
 
 Paragraph 203(2)(b) of the Act is replaced by the following:
-
-### — 2018, c. 27, s. 461
-
-### 461
-
-The Act is amended by adding the following after section 203:
 
 ### — 2018, c. 27, s. 478
 
@@ -12619,31 +12856,11 @@ Section 228 of the Act is repealed.
 
 Section 229.1 of the Act is replaced by the following:
 
-### — 2018, c. 27, s. 493, as amended by 2020, c. 5, s. 44
-
-### 493
-
-Paragraph 246.1(1)(a) of the Act is replaced by the following:
-
-### — 2018, c. 27, s. 498
+### — 2018, c. 27, s. 498(5)
 
 ### 498
 
-(1) Section 251.01 of the Act is amended by adding the following after subsection (1):
-
-(2) Section 251.01 of the Act is amended by adding the following after subsection (2):
-
-(3) The portion of subsection 251.01(3) of the Act before paragraph (a) is replaced by the following:
-
-(4) [In force]
-
 (5) Subsection 251.01(4) of the Act is replaced by the following:
-
-### — 2018, c. 27, s. 501
-
-### 501
-
-Section 251.1 of the Act is amended by adding the following after subsection (1.1):
 
 ### — 2018, c. 27, s. 505(3)
 
@@ -12651,41 +12868,17 @@ Section 251.1 of the Act is amended by adding the following after subsection (1.
 
 (3) Paragraph 264(1)(e.1) of the Act is replaced by the following:
 
-### — 2018, c. 27, s. 518
-
-### 518 Section 182.1 of *Canada Labour Code*
-
-If a collective agreement that is in effect on the day on which section 452 of this Act comes into force contains a provision that permits differences in rates of wages based on employment status and there is a conflict between that provision and section 182.1 of the *Canada Labour Code*, as enacted by that section 452, the provision of the collective agreement prevails to the extent of the conflict until the day that is two years after the day on which that section 452 comes into force.
-
-### — 2018, c. 27, s. 520
-
-### 520 Section 203.2 of *Canada Labour Code*
-
-If a collective agreement that is in effect on the day on which section 461 of this Act comes into force contains a provision that permits differences in rates of wages between employees of a temporary help agency and rates of wages paid to their client’s employees and there is a conflict between that provision and section 203.2 of the *Canada Labour Code*, as enacted by that section 461, the provision of the collective agreement prevails to the extent of the conflict until the day that is two years after the day on which that section 461 comes into force.
-
 ### — 2018, c. 27, s. 521
 
 ### 521 Group termination of employment
 
 If an employer gives notice under subsection 212(1) of the *Canada Labour Code* before the day on which section 479 of this Act comes into force, Divisions IX and X of Part III of the *Canada Labour Code*, as they read on the day on which that notice was given, applies to the employer and to the employees affected by the terminations of employment set out in that notice.
 
-### — 2018, c. 27, ss. 622(1), (6), (7)
+### — 2018, c. 27, s. 622(1)
 
 ### 622 This Act
 
 (1) On the first day on which both section 479 and subsection 574(1) are in force, subsection 212(1) of the *Canada Labour Code* is replaced by the following:
-
-(6) On the first day on which both subsection 498(2) and section 535 are in force, paragraph 251.01(2.1)(b) of the *Canada Labour Code* is replaced by the following:
-
-(7) On the first day on which both subsections 498(3) and 591(2) are in force, the portion of subsection 251.01(3) of the *Canada Labour Code* before paragraph (a) is replaced by the following:
-
-### — 2020, c. 5, ss. 45(1), (3)
-
-### 45 2018, c. 27
-
-(1) In this section, **other Act** means the *Budget Implementation Act, 2018, No. 2*.
-
-(3) If subsection 43(2) of this Act comes into force before section 493 of the other Act, then, on the day on which that section 493 comes into force, paragraph 246.1(1)(a) of the *Canada Labour Code* is replaced by the following:
 
 ### — 2021, c. 27, s. 7.1, as amended by 2022, c. 10, s. 424
 

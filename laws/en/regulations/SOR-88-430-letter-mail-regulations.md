@@ -81,26 +81,9 @@ that is posted in Canada for delivery in Canada and meets the requirements of th
 
 </details>
 
-## Rates of Postage
-
 ### 3
 
-(1) The rates set out in item 1 of the schedule apply to an item of letter mail that meets the applicable requirements for standard mail.
-
-(2) [Repealed, SOR/2004-294, s. 1]
-
-(3) The rates set out in item 2 of the schedule apply to an item of letter mail other than an item referred to in subsection (1).
-
-(4) to (7) [Repealed, SOR/2009-286, s. 2]
-
-(8) [Repealed, SOR/2014-48, s. 2]
-
-<details>
-<summary>Historical Note</summary>
-
-- SOR/88-613, s. 2; SOR/90-801, s. 4; SOR/91-625, s. 2; SOR/2000-221, s. 2; SOR/2001-178, s. 1; SOR/2001-443, s. 1; SOR/2003-382, s. 21(F); SOR/2004-294, s. 1; SOR/2009-5, s. 1; SOR/2009-141, s. 1; SOR/2009-286, s. 2; SOR/2014-48, s. 2
-
-</details>
+[Repealed, SOR/2026-207, s. 9]
 
 ### 4
 
@@ -112,12 +95,13 @@ that is posted in Canada for delivery in Canada and meets the requirements of th
 
 (1) Every item of letter mail shall be securely wrapped with sufficient cushioning and reinforcing material as required to prevent loss of or damage to the item, damage to postal equipment or other mail and injury to persons handling the item.
 
-(2) Every envelope or self-mailer shall be sealed except an item referred to in item 2 of the schedule.
+(2) Every envelope or self-mailer shall be sealed except an item of letter mail that exceeds 245 mm in length, 156 mm in width or 5 mm in thickness or that weighs more than 50 g.
 
 <details>
 <summary>Historical Note</summary>
 
 - SOR/90-801, s. 5; SOR/91-625, s. 3; SOR/2003-382, s. 21(F)
+- SOR/2026-207, s. 10
 
 </details>
 
@@ -321,6 +305,7 @@ An item of standard mail, when supported by two level supports located 10 mm fr
 <summary>Historical Note</summary>
 
 - SOR/88-613, s. 5; SOR/90-13, s. 7; SOR/90-801, s. 7; SOR/96-448, s. 2; SOR/2003-382, s. 20; SOR/2014-48, s. 9
+- SOR/2026-207, s. 11(F)
 
 </details>
 
@@ -340,7 +325,7 @@ A card or postcard shall be made of cardboard or any other material that is comm
 
 The maximum weight for an item of letter mail is
 
-- (a) in the case of an item of standard mail referred to in item 1 of the schedule, 50 g; and
+- (a) in the case of an item of standard mail not more than 245 mm in length, 156 mm in width or 5 mm in thickness, 50 g; and
 
 - (b) in any other case, 500 g.
 
@@ -348,6 +333,7 @@ The maximum weight for an item of letter mail is
 <summary>Historical Note</summary>
 
 - SOR/88-613, s. 6; SOR/90-13, s. 8; SOR/90-801, s. 8; SOR/91-625, s. 5; SOR/2003-382, s. 21(F); SOR/2004-294, s. 2
+- SOR/2026-207, s. 12
 
 </details>
 
@@ -375,38 +361,6 @@ The minimum weight for an item of standard mail in the form of a self-mailer is 
 
 
 ## SCHEDULE
-
-(Section 3, subsection 5(2) and paragraph 33(a))
-
-| Item | Column 1 | Column 2 |
-| Description | Rate |  |
-| --- | --- | --- |
-| 1 | *Letter mail not more than 245 mm in length, 156 mm in width or 5 mm in thickness* |  |
-| (1)30 g or less |  |  |
-| (a)letter mail item | $1.44 |  |
-| (b)letter mail item by booklet, coil or pane | $1.24 |  |
-| (2)more than 30 g but not more than 50 g | $1.75 |  |
-| 2 | *Letter mail other than letter mail referred to in item 1* |  |
-| (1)100 g or less | $2.61 |  |
-| (2)more than 100 g but not more than 200 g | $4.29 |  |
-| (3)more than 200 g but not more than 300 g | $5.98 |  |
-| (4)more than 300 g but not more than 400 g | $6.85 |  |
-| (5)more than 400 g but not more than 500 g | $7.36 |  |
-
-<details>
-<summary>Historical Note</summary>
-
-- SOR/88-613, s. 8; SOR/90-13, s. 9; SOR/90-801, s. 9; SOR/91-625, ss. 7, 8; SOR/92-696, ss. 1, 2; SOR/94-197, ss. 1, 2; SOR/95-305, s. 1; SOR/95-306, ss. 2, 3; SOR/98-554, s. 1; SOR/98-555, ss. 1, 2; SOR/2000-221, s. 3; SOR/2000-377, ss. 1, 2; SOR/2001-444, ss. 1, 2; SOR/2003-375, ss. 1, 2; SOR/2003-382, ss. 21(F), 22; SOR/2004-294, ss. 3, 4; SOR/2005-358, ss. 1, 2; SOR/2006-342, ss. 2, 3; SOR/2007-295, ss. 1, 2; SOR/2009-13, ss. 1, 2; SOR/2009-141, ss. 2, 3; SOR/2009-286, s. 3; SOR/2009-287, ss. 5 to 7; SOR/2009-335, s. 2(F); SOR/2010-281, ss. 2 to 4; SOR/2011-296, ss. 1 to 3; SOR/2012-275, ss. 1 to 3; SOR/2014-48, s. 10
-- SOR/2018-272, s. 1
-- SOR/2018-272, s. 2
-- SOR/2020-5, s. 1
-- SOR/2020-5, s. 2
-- SOR/2024-67, s. 3
-- SOR/2024-67, s. 4
-- SOR/2024-262, s. 3, err., Vol. 159, No. 5
-- SOR/2024-262, s. 4, err., Vol. 159, No. 5
-
-</details>
 
 
 ## SCHEDULE II

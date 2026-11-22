@@ -14,13 +14,11 @@ type: "regulation"
 
 Les définitions qui suivent s’appliquent au présent règlement.
 
-**drogue contrôlée** S’entend au sens de l’article G.01.001 du *Règlement sur les aliments et drogues*. (**controlled drug**)
+**drogue contrôlée** S’entend au sens du paragraphe 1(1) du *Règlement sur les substances désignées*. (**controlled drug**)
 
 **emballer-étiqueter** Emballer une drogue contrôlée ou un stupéfiant dans son récipient immédiat ou apposer l’étiquette intérieure ou extérieure sur la drogue contrôlée ou le stupéfiant. (**package/label**)
 
-**licence de distributeur autorisé** Selon le cas :
-  - a) licence délivrée conformément à l’article G.02.007 du *Règlement sur les aliments et drogues*;
-  - b) licence délivrée conformément à l’article 10.1 du *Règlement sur les stupéfiants*. (**dealer’s licence**)
+**licence de distributeur autorisé** Licence qui est délivrée en application du paragraphe 12(1) du *Règlement sur les substances désignées* et qui vise une drogue contrôlée ou un stupéfiant. (**dealer’s licence**)
 
 **licence de distributeur autorisé de drogues contrôlées**[Abrogée, DORS/2011-83, art. 2]
 
@@ -30,7 +28,7 @@ Les définitions qui suivent s’appliquent au présent règlement.
   - a) d’un bâtiment indiqué dans la licence de distributeur autorisé et situé à plus d’un kilomètre de distance de tout autre bâtiment indiqué dans la licence;
   - b) de plusieurs bâtiments indiqués dans la licence de distributeur autorisé et tous situés à au plus un kilomètre de distance les uns des autres. (**site**)
 
-**stupéfiant** S’entend au sens de l’article 2 du *Règlement sur les stupéfiants*. (**narcotic**)
+**stupéfiant** S’entend au sens du paragraphe 1(1) du *Règlement sur les substances désignées*. (**narcotic**)
 
 **vente** Est assimilé à la vente le fait de mettre en vente, d’exposer ou d’avoir en sa possession pour la vente ou de distribuer, que la distribution soit faite ou non à titre onéreux. (**sell**)
 
@@ -39,6 +37,7 @@ Les définitions qui suivent s’appliquent au présent règlement.
 
 - DORS/2011-83, art. 2; DORS/2018-69, art. 82
 - DORS/2019-172, art. 1
+- DORS/2025-245, art. 1
 
 </details>
 
@@ -203,12 +202,3 @@ Le présent règlement entre en vigueur le 1^er^ janvier 1998.
 
 > Sur recommandation du ministre de la Santé et du Conseil du Trésor et en vertu de l’alinéa 19.1a)[^] de la *Loi sur la gestion des finances publiques* ainsi que, estimant que l’intérêt public justifie la remise de certaines dettes, en vertu du paragraphe 23(2.1)[^] de cette loi, Son Excellence le Gouverneur général en conseil prend le *Règlement sur les prix à payer pour les licences de distributeurs autorisés de drogues contrôlées et de stupéfiants* (1056), ci-après.
 
-
-
-## MODIFICATIONS NON EN VIGUEUR
-
-### — DORS/2025-245, art. 1
-
-### 1
-
-Les définitions de **drogue contrôlée**, **licence de distributeur autorisé** et **stupéfiant**, à l’article 1 du *Règlement sur les prix à payer pour les licences de distributeurs autorisés de drogues contrôlées et de stupéfiants (usage vétérinaire)*[^], sont respectivement remplacées par ce qui suit :
