@@ -14718,19 +14718,25 @@ No person shall jettison fuel from an aircraft in flight unless
 
 ### 602.31
 
-(1) Subject to subsection (3), the pilot-in command of an aircraft shall
+(1) The pilot-in-command of an aircraft shall
 
-- (a) comply with and acknowledge, to the appropriate air traffic control unit, all of the air traffic control instructions directed to and received by the pilot-in-command; and
+- (a) subject to subsection (3), comply with all of the air traffic control instructions directed to and received by the pilot-in-command and acknowledge them to the appropriate ATC unit;
 
-- (b) comply with all of the air traffic control clearances received and accepted by the pilot-in-command and
+- (b) subject to subsection (3), comply with all of the air traffic control clearances received and accepted by the pilot-in-command and
   - (i) subject to subsection (2), in the case of an IFR flight, read back to the appropriate air traffic control unit the text of any air traffic control clearance received, and
   - (ii) in the case of a VFR flight, read back to the appropriate air traffic control unit the text of any air traffic control clearance received, when so requested by the air traffic control unit.
+
+- (c) subject to subsection (2.1), read back to the appropriate ATS unit any instruction to hold short of a runway that is directed to and received by the pilot-in-command or any information from that unit indicating the runway in use or the assigned runway, the altimeter setting or the transponder code, if that information is received by means other than ATIS; and
+
+- (d) if they have received information in an ATIS message, indicate, on initial contact with the appropriate ATS unit, the ATIS identifier for the message.
 
 (2) Except if requested to do so by an air traffic control unit, the pilot-in-command of an IFR aircraft is not required to read back the text of an air traffic control clearance pursuant to paragraph (1)(b)(i) where
 
 - (a) the air traffic control clearance is received on the ground by the pilot-in-command before departing from a controlled aerodrome in respect of which a standard instrument departure procedure is specified in the *Canada Air Pilot*; or
 
 - (b) the receipt of the air traffic control clearance is acknowledged by the pilot-in-command by electronic means.
+
+(2.1) The pilot-in-command of an aircraft is not required to read back an instruction or information referred to in paragraph (1)(c) that is not provided orally if they acknowledge it by electronic means.
 
 (3) The pilot-in-command of an aircraft may deviate from an air traffic control clearance or an air traffic control instruction to the extent necessary to carry out a collision avoidance manoeuvre, if the manoeuvre is carried out
 
@@ -14748,6 +14754,7 @@ No person shall jettison fuel from an aircraft in flight unless
 <summary>Historical Note</summary>
 
 - SOR/2012-136, s. 7
+- SOR/2025-226, s. 5
 
 </details>
 
@@ -17191,7 +17198,7 @@ No person shall, in an aircraft operated by a private operator, conduct a landin
 
 - (a) contain aircraft operating procedures that are consistent with those contained in the aircraft flight manual;
 
-- (b) contain, if the aircraft flight manual is not carried on board the aircraft, the aircraft performance data and limitations specified in that manual, and clearly identify them as aircraft flight manual requirements;
+- (b) contain, if the aircraft flight manual is not carried on board the aircraft, the aircraft performance data and limitations and certificated noise levels for the aircraft that are specified in that manual, and clearly identify them as aircraft flight manual requirements;
 
 - (c) contain the private operator’s standard operating procedures, if any; and
 
@@ -17201,6 +17208,7 @@ No person shall, in an aircraft operated by a private operator, conduct a landin
 <summary>Historical Note</summary>
 
 - SOR/2014-131, s. 18
+- SOR/2025-226, s. 6
 
 </details>
 
@@ -23859,19 +23867,30 @@ A flight authorization shall contain
 
 #### Division III — Flight Operations
 
-#### Extended Range Twin-engined Operations
+#### Extended Diversion Time Operations
 
 ### 701.16
 
-(1) Subject to subsection (2), no foreign air operator shall commence a flight in Canada in a twin-engined aeroplane certified for more than 20 passenger seats that is intended to be operated on a route containing a point that is farther from an adequate aerodrome than the distance that can be flown in 60 minutes at the one-engine-inoperative cruise speed, unless the flight is conducted wholly within Canadian Domestic Airspace.
+(1) Subject to subsection (2), unless the flight is conducted wholly within Canadian Domestic Airspace, a foreign air operator must not operate in Canada a multi-engined aeroplane certified for more than 20 passenger seats that is intended to be operated on a route containing a point that is farther from an adequate aerodrome than the distance that can be flown
+
+- (a) in the case of a twin-engined aeroplane, in 60 minutes at the one-engine-inoperative cruise speed; or
+
+- (b) in the case of an aeroplane with three or more engines, in 180 minutes at the all-engines operating cruise speed.
 
 (2) A foreign air operator may commence a flight referred to in subsection (1) where
 
 - (a) the aeroplane is turbine-powered;
 
-- (b) the foreign air operator holds a valid authorization or equivalent document issued by the state of the foreign air operator for extended range twin-engined operations; and
+- (b) the foreign air operator holds a valid authorization or equivalent document issued by the state of the foreign air operator for extended diversion time operations; and
 
 - (c) the foreign air operator is authorized to do so in its Canadian foreign air operator certificate.
+
+<details>
+<summary>Historical Note</summary>
+
+- SOR/2025-226, s. 10
+
+</details>
 
 #### Canadian Minimum Navigation Performance Specifications (CMNPS) or North Atlantic Minimum Navigation Performance Specifications (NAT-MNPS) Airspace
 
@@ -24754,6 +24773,36 @@ No air operator shall permit a person to act and no person shall act as a flight
 (1) Every air operator shall, for each of its aircraft that is required to be operated by two or more pilots, establish and maintain standard operating procedures that enable the crew members to operate the aircraft within the limitations specified in the aircraft flight manual and that meet the *Commercial Air Service Standards*.
 
 (2) An air operator that has established standard operating procedures for an aircraft shall ensure that a copy of the standard operating procedures is carried on board the aircraft.
+
+(3) If an air operator has established an aircraft operating manual, the standard operating procedures for the aircraft shall form part of that manual.
+
+<details>
+<summary>Historical Note</summary>
+
+- SOR/2025-226, s. 11
+
+</details>
+
+#### Aircraft Operating Manual
+
+### 702.85
+
+(1) An air operator may establish and maintain an aircraft operating manual for the use and guidance of crew members in the operation of its aircraft.
+
+(2) An aircraft operating manual must contain
+
+- (a) the standard operating procedures for the aircraft; and
+
+- (b) if the aircraft flight manual is not carried on board the aircraft, the aircraft performance data and limitations and certificated noise levels for the aircraft that are specified in that manual, and clearly identify them as aircraft flight manual requirements.
+
+(3) An air operator that has established an aircraft operating manual must ensure that a copy of the manual is carried on board each aircraft to which it relates.
+
+<details>
+<summary>Historical Note</summary>
+
+- SOR/2025-226, s. 12
+
+</details>
 
 #### Division X — Flight Time, Flight Duty Period Limitations and Rest Periods
 
@@ -25973,6 +26022,36 @@ No air operator shall operate an aircraft with passengers on board in IFR flight
 (1) Every air operator shall, for each of its aircraft that is required to be operated by two or more pilots, establish and maintain standard operating procedures that enable the crew members to operate the aircraft within the limitations specified in the aircraft flight manual and that meet the *Commercial Air Service Standards*.
 
 (2) An air operator that has established standard operating procedures for an aircraft shall ensure that a copy of the standard operating procedures is carried on board the aircraft.
+
+(3) If an air operator has established an aircraft operating manual, the standard operating procedures for the aircraft shall form part of that manual.
+
+<details>
+<summary>Historical Note</summary>
+
+- SOR/2025-226, s. 14
+
+</details>
+
+#### Aircraft Operating Manual
+
+### 703.108
+
+(1) An air operator may establish and maintain an aircraft operating manual for the use and guidance of crew members in the operation of its aircraft.
+
+(2) An aircraft operating manual must contain
+
+- (a) the standard operating procedures for the aircraft; and
+
+- (b) if the aircraft flight manual is not carried on board the aircraft, the aircraft performance data and limitations and certificated noise levels for the aircraft that are specified in that manual, and clearly identify them as aircraft flight manual requirements.
+
+(3) An air operator that has established an aircraft operating manual must ensure that a copy of the manual is carried on board each aircraft to which it relates.
+
+<details>
+<summary>Historical Note</summary>
+
+- SOR/2025-226, s. 15
+
+</details>
 
 ### Subpart 4 — Commuter Operations
 
@@ -27290,9 +27369,9 @@ No air operator shall operate an aircraft with fewer than two pilots, where the 
 
 (2) An aircraft operating manual shall contain the information required by
 
-- (a) section 724.123 of Standard 724 — *Commuter Operations — Aeroplanes* of the *Commercial Air Service Standards*, in the case of an aeroplane, or
+- (a) the standard operating procedures for the aircraft; and
 
-- (b) section 724.123 of Standard 724 — *Commuter Operations — Helicopters* of the *Commercial Air Service Standards*, in the case of a helicopter.
+- (b) if the aircraft flight manual is not carried on board the aircraft, the aircraft performance data and limitations and certificated noise levels for the aircraft that are specified in that manual, and clearly identify them as aircraft flight manual requirements.
 
 (2.1) Where the aircraft flight manual is not carried on board the aircraft, an aircraft operating manual shall contain the aircraft performance data and limitations specified in the aircraft flight manual, which shall be clearly identified as aircraft flight manual requirements.
 
@@ -27302,6 +27381,7 @@ No air operator shall operate an aircraft with fewer than two pilots, where the 
 <summary>Historical Note</summary>
 
 - SOR/2025-26, s. 40
+- SOR/2025-226, s. 16
 
 </details>
 
@@ -27684,11 +27764,15 @@ No air operator shall permit a person to conduct a take-off in an aircraft that 
 
 </details>
 
-#### Extended Range Twin-engined Operations
+#### Extended Diversion Time Operations
 
 ### 705.26
 
-(1) Subject to subsection (2), no air operator shall operate a twin-engined aeroplane on a route containing a point that is farther from an adequate aerodrome than the distance that can be flown in 60 minutes at the one-engine-inoperative cruise speed, unless the flight is conducted wholly within Canadian Domestic Airspace.
+(1) Subject to subsection (2), unless the flight is conducted wholly within Canadian Domestic Airspace, an air operator must not operate a multi-engined aeroplane on a route containing a point that is farther from an adequate aerodrome than the distance that can be flown
+
+- (a) in the case of a twin-engined aeroplane, in 60 minutes at the one-engine-inoperative cruise speed; or
+
+- (b) in the case of an aeroplane with three or more engines, in 180 minutes at the all-engines operating cruise speed.
 
 (2) An air operator may operate an aeroplane on a route referred to in subsection (1) where
 
@@ -27830,7 +27914,7 @@ No person shall commence a VFR flight unless current weather reports and forecas
 
 - (a) in the case of a twin-engined aircraft, within the distance that can be flown in 60 minutes at the one-engine-inoperative cruise speed; or
 
-- (b) in the case of a three- or four-engined aircraft or where an air operator is authorized in its air operator certificate to conduct ETOPS with the type of aircraft operated, within the distance that can be flown in 120 minutes at the one-engine-inoperative cruise speed.
+- (b) in the case of a three- or four-engined aircraft or if the air operator is authorized in its air operator certificate to conduct extended diversion time operations with the type of aircraft operated, within the distance that can be flown in 120 minutes at the one-engine-inoperative cruise speed.
 
 (2) A person may conduct a take-off in an aircraft in IMC where weather conditions are at or above the take-off minima, but below the landing minima, for the runway to be used, if the weather conditions are at or above the landing minima for another suitable runway at that aerodrome, taking into account the aircraft performance operating limitations specified in Division IV.
 
@@ -27841,6 +27925,13 @@ No person shall commence a VFR flight unless current weather reports and forecas
 - (b) complies with the *Commercial Air Service Standards*.
 
 (4) For the purposes of this section, the landing minima are the decision height or the minimum descent altitude and the visibility published for an approach.
+
+<details>
+<summary>Historical Note</summary>
+
+- SOR/2025-226, s. 20
+
+</details>
 
 #### No Alternate Aerodrome — IFR Flight
 
@@ -29108,15 +29199,22 @@ An air operator may conduct emergency training and testing on a cabin emergency 
 
 (2) An aircraft operating manual shall contain
 
-- (a) the aircraft operating procedures; and
+- (a) the standard operating procedures for the aircraft; and
 
-- (b) where the aircraft flight manual is not carried on board the aircraft, the aircraft performance data and limitations specified in the aircraft flight manual, which shall be clearly identified as aircraft flight manual requirements.
+- (b) if the aircraft flight manual is not carried on board the aircraft, the aircraft performance data and limitations and certificated noise levels for the aircraft that are specified in that manual, and clearly identify them as aircraft flight manual requirements.
 
 (3) An air operator that has established an aircraft operating manual shall submit a copy of the manual, and any amendments to that manual, to the Minister for approval.
 
 (4) The Minister shall approve an aircraft operating manual, and any amendments to that manual, where the *Commercial Air Service Standards* are met.
 
 (5) An air operator that has established an aircraft operating manual shall ensure that a copy of the manual is carried on board each aircraft to which it relates.
+
+<details>
+<summary>Historical Note</summary>
+
+- SOR/2025-226, s. 21
+
+</details>
 
 #### Standard Operating Procedures
 
@@ -29343,13 +29441,14 @@ The levels of interference with a crew member are as follows:
   - (ii) the continuation of a level 2 incident that was unresolved,
   - (iii) tampering with any emergency or safety equipment on board the aircraft,
   - (iv) deliberate damage of any part of the aircraft or any property on board the aircraft,
-  - (v) injuring a person on board the aircraft, and
+  - (v) injuring a person on board the aircraft,
   - (vi) violent, argumentative, threatening, intimidating or disorderly behaviour, including harassment and assault; and
+  - (vii) displaying or using a weapon; and
 
 - (d) a level 4 incident, which is an incident that constitutes a security threat and which includes but is not limited to
   - (i) an attempted or unauthorized intrusion into the flight deck,
   - (ii) a credible threat of death or serious bodily injury in an attempt to gain control over the aircraft,
-  - (iii) the display or use of a weapon,
+  - (iii) [Repealed, SOR/2025-226, s. 22]
   - (iv) the sabotage of, or the attempt to sabotage, an aircraft that renders it incapable of flight or that is likely to endanger its safety in flight,
   - (v) any attempt to unlawfully seize control of the aircraft, and
   - (vi) an incident that is required to be reported under section 543 of the *Canadian Aviation Security Regulations, 2012*.
@@ -29360,6 +29459,7 @@ The levels of interference with a crew member are as follows:
 - SOR/2009-90, s. 4; SOR/2015-160, s. 36
 - SOR/2021-152, s. 11
 - SOR/2022-246, s. 30
+- SOR/2025-226, s. 22
 
 </details>
 
@@ -34273,108 +34373,8 @@ The definitions **area of natural hazard or disaster**, **MAAC**, **Regulations*
 
 ## AMENDMENTS NOT IN FORCE
 
-### — SOR/2025-226, s. 5
-
-### 5
-
-(1) The portion of subsection 602.31(1) of the Regulations before subparagraph (b)(i) is replaced by the following:
-
-(2) Subsection 602.31(1) of the Regulations is amended by adding the following after paragraph (b):
-
-(3) Section 602.31 of the Regulations is amended by adding the following after subsection (2):
-
-### — SOR/2025-226, s. 6
-
-### 6
-
-Paragraph 604.37(2)(b) of the Regulations is replaced by the following:
-
-### — SOR/2025-226, s. 9
-
-### 9
-
-The heading before section 701.16 of the Regulations is replaced by the following:
-
-### — SOR/2025-226, s. 10
-
-### 10
-
-(1) Subsection 701.16(1) of the Regulations is replaced by the following:
-
-(2) Paragraph 701.16(2)(b) of the Regulations is replaced by the following:
-
-### — SOR/2025-226, s. 11
-
-### 11
-
-Section 702.84 of the Regulations is amended by adding the following after subsection (2):
-
-### — SOR/2025-226, s. 12
-
-### 12
-
-The reference “[702.85 to 702.90 reserved]” after section 702.84 of the Regulations is replaced by the following:
-
-### — SOR/2025-226, s. 14
-
-### 14
-
-Section 703.107 of the Regulations is amended by adding the following after subsection (2):
-
-### — SOR/2025-226, s. 15
-
-### 15
-
-The reference “[703.108 and 703.109 reserved]” after section 703.107 of the Regulations is replaced by the following:
-
-### — SOR/2025-226, s. 16
-
-### 16
-
-Paragraphs 704.123(2)(a) and (b) of the Regulations are replaced by the following:
-
-### — SOR/2025-226, s. 18
-
-### 18
-
-The heading before section 705.26 of the Regulations is replaced by the following:
-
-### — SOR/2025-226, s. 19(1)
-
-### 19
-
-(1) Subsection 705.26(1) of the Regulations is replaced by the following:
-
-### — SOR/2025-226, s. 20
-
-### 20
-
-Paragraph 705.34(1)(b) of the Regulations is replaced by the following:
-
-### — SOR/2025-226, s. 21
-
-### 21
-
-Paragraphs 705.137(2)(a) and (b) of the Regulations are replaced by the following:
-
-### — SOR/2025-226, s. 22
-
-### 22
-
-(1) Paragraph 705.175(c) of the Regulations is amended by striking out “and” at the end of subparagraph (v) and by adding the following after subparagraph (vi):
-
-(2) Subparagraph 705.175(d)(iii) of the Regulations is repealed.
-
 ### — SOR/2025-241, s. 4(10)
 
 ### 4
 
 (10) Subsections 401.05(3.1) and (3.2) of the Regulations are replaced by the following:
-
-### — SOR/2025-241, s. 26
-
-### 26
-
-(1) The portion of subsection 404.04(7) of the French version of the Regulations before paragraph (a) is replaced by the following:
-
-(2) Subsection 404.04(8) of the Regulations is replaced by the following:

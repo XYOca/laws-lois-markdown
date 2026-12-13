@@ -14722,19 +14722,25 @@ Il est interdit de larguer du carburant d’un aéronef en vol, à moins que les
 
 ### 602.31
 
-(1) Sous réserve du paragraphe (3), le commandant de bord d’un aéronef doit :
+(1) Le commandant de bord d’un aéronef doit :
 
-- a) se conformer à toutes les instructions du contrôle de la circulation aérienne qui lui sont destinées et qu’il reçoit et en accuser réception auprès de l’unité de contrôle de la circulation aérienne compétente;
+- a) sous réserve du paragraphe (3), se conformer à toutes les instructions du contrôle de la circulation aérienne qui lui sont destinées et qu’il reçoit et en accuser réception à l’unité ATC compétente;
 
-- b) se conformer à toutes les autorisations du contrôle de la circulation aérienne qu’il reçoit et qu’il accepte, et :
+- b) sous réserve du paragraphe (3), se conformer à toutes les autorisations du contrôle de la circulation aérienne qu’il reçoit et qu’il accepte, et :
   - (i) sous réserve du paragraphe (2), en vol IFR, relire à l’unité de contrôle de la circulation aérienne compétente le texte de toute autorisation du contrôle de la circulation aérienne qu’il a reçue de celle-ci,
-  - (ii) en vol VFR, relire à l’unité de contrôle de la circulation aérienne compétente, à la demande de celle-ci, le texte de toute autorisation du contrôle de la circulation aérienne qu’il a reçue de celle-ci.
+  - (ii) en vol VFR, relire à l’unité de contrôle de la circulation aérienne compétente, à la demande de celle-ci, le texte de toute autorisation du contrôle de la circulation aérienne qu’il a reçue de celle-ci;
+
+- c) sous réserve du paragraphe (2.1), relire à l’unité ATS compétente les instructions d’attente à l’écart de la piste qui lui sont destinées et qu’il reçoit, ou, s’il les reçoit par des moyens autres que par ATIS, les renseignements fournis par l’unité ATS indiquant la piste en service ou la piste attribuée, les calages altimétriques ou les codes de transpondeur;
+
+- d) si des renseignements ont été reçus par l’intermédiaire d’un message ATIS, indiquer, lors du premier contact avec l’unité ATS compétente, l’identificateur ATIS de ce message.
 
 (2) Sauf à la demande de l’unité de contrôle de la circulation aérienne, le commandant de bord d’un aéronef IFR n’est pas tenu de lui relire le texte d’une autorisation du contrôle de la circulation aérienne qu’il a reçue en application du sous-alinéa (1)b)(i), dans les cas suivants :
 
 - a) l’autorisation du contrôle de la circulation aérienne a été reçue au sol par le commandant de bord avant le décollage à partir d’un aérodrome contrôlé à l’égard duquel une procédure normalisée de départ aux instruments est précisée dans le *Canada Air Pilot*;
 
 - b) le commandant de bord accuse réception de l’autorisation du contrôle de la circulation aérienne par des moyens électroniques.
+
+(2.1) S’il en accuse réception par des moyens électroniques, le commandant de bord d’un aéronef n’est pas tenu de relire les instructions ou les renseignements visés à l’alinéa (1)c) qui ne lui sont pas fournis oralement.
 
 (3) Le commandant de bord d’un aéronef peut déroger à une autorisation du contrôle de la circulation aérienne ou à une instruction du contrôle de la circulation aérienne dans la mesure nécessaire pour exécuter une manoeuvre d’évitement d’abordage lorsque celle-ci est exécutée, selon le cas :
 
@@ -14752,6 +14758,7 @@ Il est interdit de larguer du carburant d’un aéronef en vol, à moins que les
 <summary>Historical Note</summary>
 
 - DORS/2012-136, art. 7
+- DORS/2025-226, art. 5
 
 </details>
 
@@ -17195,7 +17202,7 @@ Il est interdit d’effectuer, à bord d’un aéronef exploité par un exploita
 
 - a) il contient des procédures d’utilisation de l’aéronef qui sont conformes à celles contenues dans le manuel de vol de l’aéronef;
 
-- b) il contient, si le manuel de vol de l’aéronef n’est pas transporté à bord de l’aéronef, les données et limites de performances de l’aéronef précisées dans ce manuel, et indique clairement qu’elles sont des exigences du manuel de vol de l’aéronef;
+- b) il contient, si le manuel de vol de l’aéronef n’est pas transporté à bord de l’aéronef, les données et limites de performances et les niveaux de bruit certifiés de l’aéronef précisés dans le manuel de vol de l’aéronef, et les désigne clairement comme des exigences de ce manuel;
 
 - c) il contient, le cas échéant, les procédures d’utilisation normalisées de l’exploitant privé;
 
@@ -17205,6 +17212,7 @@ Il est interdit d’effectuer, à bord d’un aéronef exploité par un exploita
 <summary>Historical Note</summary>
 
 - DORS/2014-131, art. 18
+- DORS/2025-226, art. 6
 
 </details>
 
@@ -23863,19 +23871,30 @@ L’autorisation de vol contient ce qui suit :
 
 #### Section III — Opérations aériennes
 
-#### Opérations avec distance de vol prolongée — Avion bimoteur
+#### Vols à temps de déroutement prolongé
 
 ### 701.16
 
-(1) Sous réserve du paragraphe (2), il est interdit à l’exploitant aérien étranger de commencer au Canada le vol d’un avion bimoteur certifié pour plus de 20 sièges passagers et destiné à être utilisé sur une route contenant un point qui est plus éloigné de l’aérodrome convenable que la distance qui peut être parcourue en 60 minutes de vol avec un moteur inopérant à la vitesse de croisière, à moins que le vol ne soit effectué en totalité dans l’espace aérien intérieur canadien.
+(1) Sous réserve du paragraphe (2), à moins que le vol ne soit effectué en totalité dans l’espace aérien intérieur canadien, il est interdit à l’exploitant aérien étranger d’utiliser au Canada un avion multimoteur certifié pour plus de 20 sièges passagers et destiné à être utilisé sur une route contenant un point qui est plus éloigné de l’aérodrome convenable que la distance qui peut être parcourue :
+
+- a) dans le cas d’un avion bimoteur, en 60 minutes avec un moteur inopérant à la vitesse de croisière;
+
+- b) dans le cas d’un avion propulsé par trois moteurs ou plus, en 180 minutes avec tous les moteurs opérants à la vitesse de croisière.
 
 (2) L’exploitant aérien étranger peut commencer le vol visé au paragraphe (1) lorsque les conditions suivantes sont réunies :
 
 - a) l’avion est un avion turbomoteur;
 
-- b) l’exploitant aérien étranger est titulaire d’une autorisation ou d’un document équivalent valides délivrés par l’État de l’exploitant aérien étranger pour les opérations d’avions bimoteurs avec distance de vol prolongée;
+- b) l’exploitant aérien étranger est titulaire d’une autorisation ou d’un document équivalent valides délivrés par l’État de l’exploitant aérien étranger pour les vols à temps de déroutement prolongé;
 
 - c) l’exploitant aérien étranger y est autorisé aux termes de son certificat canadien d’exploitant aérien étranger.
+
+<details>
+<summary>Historical Note</summary>
+
+- DORS/2025-226, art. 10
+
+</details>
 
 #### Espace aérien à spécifications canadiennes de performances minimales de navigation (CMNPS) ou espace aérien à spécifications Atlantique Nord de performances minimales de navigation (NAT-MNPS)
 
@@ -24758,6 +24777,36 @@ Il est interdit à l’exploitant aérien de permettre à une personne d’agir 
 (1) L’exploitant aérien doit, pour chacun de ses aéronefs devant être utilisés par au moins deux pilotes, établir et tenir à jour des procédures d’utilisation normalisées qui permettent aux membres d’équipage d’utiliser l’aéronef selon les limites précisées dans le manuel de vol de l’aéronef et qui sont conformes aux *Normes de service aérien commercial*.
 
 (2) L’exploitant aérien qui a établi des procédures d’utilisation normalisées pour un aéronef doit s’assurer qu’un exemplaire de celles-ci est transporté à bord de l’aéronef.
+
+(3) Si l’exploitant aérien a établi un manuel d’utilisation de l’aéronef, les procédures d’utilisation normalisées de l’aéronef doivent en faire partie.
+
+<details>
+<summary>Historical Note</summary>
+
+- DORS/2025-226, art. 11
+
+</details>
+
+#### Manuel d’utilisation de l’aéronef
+
+### 702.85
+
+(1) L’exploitant aérien peut établir et tenir à jour un manuel d’utilisation de l’aéronef à l’intention des membres d’équipage pour les aider dans l’utilisation de ses aéronefs.
+
+(2) Le manuel d’utilisation de l’aéronef doit contenir :
+
+- a) les procédures d’utilisation normalisées de l’aéronef;
+
+- b) si le manuel de vol de l’aéronef n’est pas transporté à bord de l’aéronef, les données et limites de performances et les niveaux de bruit certifiés de l’aéronef précisés dans le manuel de vol de l’aéronef, qui doivent être désignés clairement comme des exigences de ce manuel.
+
+(3) L’exploitant aérien qui a établi un manuel d’utilisation de l’aéronef doit s’assurer qu’un exemplaire de ce manuel est transporté à bord de l’aéronef qui en est l’objet.
+
+<details>
+<summary>Historical Note</summary>
+
+- DORS/2025-226, art. 12
+
+</details>
 
 #### Section X — Limites de temps de vol, de périodes de service de vol et périodes de repos
 
@@ -25977,6 +26026,36 @@ Il est interdit à l’exploitant aérien d’utiliser un aéronef en vol IFR ay
 (1) L’exploitant aérien doit, pour chacun de ses aéronefs devant être utilisés par au moins deux pilotes, établir et tenir à jour des procédures d’utilisation normalisées qui permettent aux membres d’équipage d’utiliser l’aéronef selon les limites précisées dans le manuel de vol de l’aéronef et qui sont conformes aux *Normes de service aérien commercial*.
 
 (2) L’exploitant aérien qui a établi des procédures d’utilisation normalisées pour un aéronef doit s’assurer qu’un exemplaire de celles-ci est transporté à bord de l’aéronef.
+
+(3) Si l’exploitant aérien a établi un manuel d’utilisation de l’aéronef, les procédures d’utilisation normalisées de l’aéronef doivent en faire partie.
+
+<details>
+<summary>Historical Note</summary>
+
+- DORS/2025-226, art. 14
+
+</details>
+
+#### Manuel d’utilisation de l’aéronef
+
+### 703.108
+
+(1) L’exploitant aérien peut établir et tenir à jour un manuel d’utilisation de l’aéronef à l’intention des membres d’équipage pour les aider dans l’utilisation de ses aéronefs.
+
+(2) Le manuel d’utilisation de l’aéronef doit contenir :
+
+- a) les procédures d’utilisation normalisées de l’aéronef;
+
+- b) si le manuel de vol de l’aéronef n’est pas transporté à bord de l’aéronef, les données et limites de performances et les niveaux de bruit certifiés de l’aéronef précisés dans le manuel de vol de l’aéronef, qui doivent être désignés clairement comme des exigences de ce manuel.
+
+(3) L’exploitant aérien qui a établi un manuel d’utilisation de l’aéronef doit s’assurer qu’un exemplaire de ce manuel est transporté à bord de l’aéronef qui en est l’objet.
+
+<details>
+<summary>Historical Note</summary>
+
+- DORS/2025-226, art. 15
+
+</details>
 
 ### Sous-partie 4 — Exploitation d’un service aérien de navette
 
@@ -27294,9 +27373,9 @@ Il est interdit à l’exploitant aérien d’utiliser un aéronef avec moins de
 
 (2) Le manuel d’utilisation de l’aéronef contient les renseignements exigés  :
 
-- a) dans le cas d’un avion, par l’article 724.123 de la norme 724 — *Exploitation d’un service aérien de navette — Avions* des *Normes de service aérien commercial*;
+- a) les procédures d’utilisation normalisées de l’aéronef;
 
-- b) dans le cas d’un hélicoptère, par l’article 724.123 de la norme 724 — *Exploitation d’un service aérien de navette — Hélicoptères* des *Normes de service aérien commercial*.
+- b) si le manuel de vol de l’aéronef n’est pas transporté à bord de l’aéronef, les données et limites de performances et les niveaux de bruit certifiés de l’aéronef précisés dans le manuel de vol de l’aéronef, qui doivent être désignés clairement comme des exigences de ce manuel.
 
 (2.1) Dans les cas où le manuel de vol de l’aéronef n’est pas transporté à bord de l’aéronef, le manuel d’utilisation de l’aéronef comprend les données et les limites de performances de l’aéronef qui sont précisées dans le manuel de vol de l’aéronef, lesquelles doivent être désignées clairement comme étant des exigences de ce manuel de vol.
 
@@ -27306,6 +27385,7 @@ Il est interdit à l’exploitant aérien d’utiliser un aéronef avec moins de
 <summary>Historical Note</summary>
 
 - DORS/2025-26, art. 40
+- DORS/2025-226, art. 16
 
 </details>
 
@@ -27688,11 +27768,15 @@ Il est interdit à l’exploitant aérien de permettre d’effectuer le décolla
 
 </details>
 
-#### Opération avec distance de vol prolongée — Avion bimoteur
+#### Vols à temps de déroutement prolongé
 
 ### 705.26
 
-(1) Sous réserve du paragraphe (2), il est interdit à l’exploitant aérien d’utiliser un avion bimoteur, à moins que le vol ne soit effectué entièrement à l’intérieur de l’espace aérien intérieur canadien, sur une route contenant un point qui est plus éloigné de l’aérodrome convenable que la distance qui peut être parcourue en 60 minutes de vol avec un moteur inopérant à la vitesse de croisière.
+(1) Sous réserve du paragraphe (2), à moins que le vol ne soit effectué en totalité dans l’espace aérien intérieur canadien, il est interdit à l’exploitant aérien d’utiliser un avion multimoteur sur une route contenant un point qui est plus éloigné de l’aérodrome convenable que la distance qui peut être parcourue :
+
+- a) dans le cas d’un avion bimoteur, en 60 minutes avec un moteur inopérant à la vitesse de croisière;
+
+- b) dans le cas d’un avion propulsé par trois moteurs ou plus, en 180 minutes avec tous les moteurs opérants à la vitesse de croisière.
 
 (2) L’exploitant aérien peut utiliser un avion sur une route visée au paragraphe (1), si les conditions suivantes sont réunies :
 
@@ -27834,7 +27918,7 @@ Il est interdit à toute personne de commencer un vol VFR à moins que les derni
 
 - a) dans le cas d’un aéronef bimoteur, à une distance qui peut être parcourue en 60 minutes de vol ou moins avec un moteur inopérant à la vitesse de croisière;
 
-- b) dans le cas d’un aéronef à trois ou quatre moteurs, ou dans le cas où l’exploitant aérien est autorisé, aux termes de son certificat d’exploitation aérienne, à effectuer des ETOPS avec le type d’aéronef utilisé, à une distance qui peut être parcourue en 120 minutes de vol avec un moteur inopérant à la vitesse de croisière.
+- b) dans le cas d’un aéronef à trois ou quatre moteurs, ou dans le cas où l’exploitant aérien est autorisé, aux termes de son certificat d’exploitation aérienne, à effectuer des vols à temps de déroutement prolongé avec le type d’aéronef utilisé, à une distance qui peut être parcourue en 120 minutes de vol avec un moteur inopérant à la vitesse de croisière.
 
 (2) Une personne peut effectuer le décollage d’un aéronef en IMC lorsque les conditions météorologiques sont égales ou supérieures aux minimums de décollage mais inférieures aux minimums d’atterrissage de la piste prévue, pourvu que les conditions météorologiques soient égales ou supérieures aux minimums d’atterrissage d’une autre piste convenable à l’aérodrome, compte tenu des limites d’utilisation relatives aux performances des aéronefs précisées à la section IV.
 
@@ -27845,6 +27929,13 @@ Il est interdit à toute personne de commencer un vol VFR à moins que les derni
 - b) elle satisfait aux *Normes de service aérien commercial*.
 
 (4) Pour l’application du présent article, les minimums d’atterrissage sont la hauteur de décision ou l’altitude minimale de descente et la visibilité publiées pour une approche.
+
+<details>
+<summary>Historical Note</summary>
+
+- DORS/2025-226, art. 20
+
+</details>
 
 #### Aucun aérodrome de dégagement — Vol IFR
 
@@ -29112,15 +29203,22 @@ L’exploitant aérien peut dispenser la formation portant sur les mesures d’u
 
 (2) Le manuel d’utilisation de l’aéronef doit contenir :
 
-- a) les procédures d’utilisation de l’aéronef;
+- a) les procédures d’utilisation normalisées de l’aéronef;
 
-- b) dans les cas où le manuel de vol de l’aéronef n’est pas transporté à bord de l’aéronef, les données et les limites de performances de l’aéronef précisées dans le manuel de vol de l’aéronef, qui doivent être désignées clairement comme étant des exigences de ce manuel.
+- b) si le manuel de vol de l’aéronef n’est pas transporté à bord de l’aéronef, les données et limites de performances et les niveaux de bruit certifiés de l’aéronef précisés dans le manuel de vol de l’aéronef, qui doivent être désignés clairement comme des exigences de ce manuel.
 
 (3) L’exploitant aérien qui a établi un manuel d’utilisation de l’aéronef doit soumettre au ministre, pour approbation, un exemplaire du manuel et toutes les modifications qui y sont apportées.
 
 (4) Le ministre approuve le manuel d’utilisation de l’aéronef, et toutes les modifications qui y sont apportées, lorsque les *Normes de service aérien commercial* sont satisfaites.
 
 (5) L’exploitant aérien qui a établi un manuel d’utilisation de l’aéronef doit s’assurer qu’un exemplaire de ce manuel est transporté à bord de l’aéronef qui en est l’objet.
+
+<details>
+<summary>Historical Note</summary>
+
+- DORS/2025-226, art. 21
+
+</details>
 
 #### Procédures d’utilisation normalisées
 
@@ -29348,12 +29446,13 @@ Les niveaux d’entrave au travail d’un membre d’équipage sont les suivants
   - (iii) une altération de l’équipement de sécurité ou de secours à bord de l’aéronef,
   - (iv) des dommages volontaires à une partie de l’aéronef ou à des biens s’y trouvant,
   - (v) un acte qui cause des blessures à une personne se trouvant à bord de l’aéronef,
-  - (vi) un comportement associé à la violence, à la dispute, à la menace, à l’intimidation ou au désordre, y compris le harcèlement et les voies de fait;
+  - (vi) un comportement associé à la violence, à la dispute, à la menace, à l’intimidation ou au désordre, y compris le harcèlement et les voies de fait,
+  - (vii) le fait de montrer ou d’utiliser une arme;
 
 - d) l’incident de niveau 4, lequel est un incident qui constitue une menace à la sécurité et comprend notamment :
   - (i) une tentative d’intrusion, ou une intrusion non autorisée, dans le poste de pilotage,
   - (ii) une menace plausible pouvant causer la mort ou des blessures graves aux passagers dans une tentative de prise de contrôle de l’aéronef,
-  - (iii) le fait de montrer ou d’utiliser une arme,
+  - (iii) [Abrogé, DORS/2025-226, art. 22]
   - (iv) le sabotage, ou une tentative de sabotage, d’un aéronef qui le met hors d’état de voler ou est susceptible de porter atteinte à sa sécurité en vol,
   - (v) toute tentative de prise de contrôle illicite de l’aéronef,
   - (vi) un incident qui doit être signalé conformément à l’article 543 du *Règlement canadien de 2012 sur la sûreté aérienne*.
@@ -29364,6 +29463,7 @@ Les niveaux d’entrave au travail d’un membre d’équipage sont les suivants
 - DORS/2009-90, art. 4; DORS/2015-160, art. 36
 - DORS/2021-152, art. 11
 - DORS/2022-246, art. 30
+- DORS/2025-226, art. 22
 
 </details>
 
@@ -34275,112 +34375,3 @@ Les définitions de **espace aérien réglementé**, **MAAC**, **région touché
 (1) La redevance qui s’applique à la délivrance d’un certificat d’opérations aériennes spécialisées — SATP, dont la demande est présentée avant la date d’entrée en vigueur de l’article 32, est celle qui s’applique à la date de présentation de la demande.
 
 (2) Pour l’application du paragraphe (1), la date de présentation de la demande est celle de sa livraison ou, si elle est postée, celle de sa mise à la poste, la date du cachet en faisant foi.
-
-
-## MODIFICATIONS NON EN VIGUEUR
-
-### — DORS/2025-226, art. 5
-
-### 5
-
-(1) Le passage du paragraphe 602.31(1) du même règlement précédant le sous-alinéa b)(i) est remplacé par ce qui suit :
-
-(2) Le paragraphe 602.31(1) du même règlement est modifié par adjonction, après l’alinéa b), de ce qui suit :
-
-(3) L’article 602.31 du même règlement est modifié par adjonction, après le paragraphe (2), de ce qui suit :
-
-### — DORS/2025-226, art. 6
-
-### 6
-
-L’alinéa 604.37(2)b) du même règlement est remplacé par ce qui suit :
-
-### — DORS/2025-226, art. 9
-
-### 9
-
-L’intertitre précédant l’article 701.16 du même règlement est remplacé par ce qui suit :
-
-### — DORS/2025-226, art. 10
-
-### 10
-
-(1) Le paragraphe 701.16(1) du même règlement est remplacé par ce qui suit :
-
-(2) L’alinéa 701.16(2)b) du même règlement est remplacé par ce qui suit :
-
-### — DORS/2025-226, art. 11
-
-### 11
-
-L’article 702.84 du même règlement est modifié par adjonction, après le paragraphe (2), de ce qui suit :
-
-### — DORS/2025-226, art. 12
-
-### 12
-
-La mention « [702.85 à 702.90 réservés] » qui suit l’article 702.84 du même règlement est remplacée par ce qui suit :
-
-### — DORS/2025-226, art. 14
-
-### 14
-
-L’article 703.107 du même règlement est modifié par adjonction, après le paragraphe (2), de ce qui suit :
-
-### — DORS/2025-226, art. 15
-
-### 15
-
-La mention « [703.108 et 703.109 réservés] » qui suit l’article 703.107 du même règlement est remplacée par ce qui suit :
-
-### — DORS/2025-226, art. 16
-
-### 16
-
-Les alinéas 704.123(2)a) et b) du même règlement sont remplacés par ce qui suit :
-
-### — DORS/2025-226, art. 18
-
-### 18
-
-L’intertitre précédant l’article 705.26 du même règlement est remplacé par ce qui suit :
-
-### — DORS/2025-226, par. 19(1)
-
-### 19
-
-(1) Le paragraphe 705.26(1) du même règlement est remplacé par ce qui suit :
-
-### — DORS/2025-226, art. 20
-
-### 20
-
-L’alinéa 705.34(1)b) du même règlement est remplacé par ce qui suit :
-
-### — DORS/2025-226, art. 21
-
-### 21
-
-Les alinéas 705.137(2)a) et b) du même règlement sont remplacés par ce qui suit :
-
-### — DORS/2025-226, art. 22
-
-### 22
-
-(1) L’alinéa 705.175c) du même règlement est modifié par adjonction, après le sous-alinéa (vi), de ce qui suit :
-
-(2) Le sous-alinéa 705.175d)(iii) du même règlement est abrogé.
-
-### — DORS/2025-241, par. 4(10)
-
-### 4
-
-(10) Les paragraphes 401.05(3.1) et (3.2) du même règlement sont remplacés par ce qui suit :
-
-### — DORS/2025-241, art. 26
-
-### 26
-
-(1) Le passage du paragraphe 404.04(7) de la version française du même règlement précédant l’alinéa a) est remplacé par ce qui suit :
-
-(2) Le paragraphe 404.04(8) du même règlement est remplacé par ce qui suit :

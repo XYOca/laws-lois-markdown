@@ -927,6 +927,7 @@ Unless this Act provides otherwise, a person who commits an offence under this A
 | Communications Security Establishment | Centre de la sécurité des télécommunications |
 | Communications Security Establishment Legal Services Unit of the Department of Justice | Unité des services juridiques du Centre de la sécurité des télécommunications du ministère de la Justice |
 | Criminal Intelligence Program of the R.C.M.P. | Programme des renseignements criminels de la GRC |
+| Designated Proceedings Section of the Courts Administration Service | Section des instances désignées du Service administratif des tribunaux judiciaires |
 | Foreign and Defence Policy Secretariat of the Privy Council Office | Secrétariat de la politique étrangère et de la défense du Bureau du Conseil privé |
 | Intelligence Assessment Secretariat of the Privy Council Office | Secrétariat de l’évaluation du renseignement du Bureau du Conseil privé |
 | Internal Inquiry into the Actions of Canadian Officials in Relation to Abdullah Almalki, Ahmad Abou-Elmaati and Muayyed Nureddin | Enquête interne sur les actions des responsables canadiens relativement à Abdullah Almalki, Ahmad Abou-Elmaati et Muayyed Nureddin |
@@ -955,6 +956,7 @@ Unless this Act provides otherwise, a person who commits an offence under this A
 - 2019, c. 13, s. 70
 - SOR/2023-204, s. 1
 - 2024, c. 16, s. 55
+- SOR/2026-229, s. 1
 
 </details>
 

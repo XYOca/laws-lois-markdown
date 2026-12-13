@@ -694,36 +694,9 @@ Where a corporation commits an offence under this Act, any officer, director or 
 
 </details>
 
-### 12 Ticket offences
+### 12
 
-(1) The Governor in Council may make regulations designating any offence under this Act as an offence in respect of which
-
-- (a) any person appointed as an inspector may issue and serve a summons by completing a ticket in the prescribed form, signing it and
-  - (i) delivering it to the accused at the time the offence is alleged to have been committed, or
-  - (ii) mailing it to the accused at the accused’s latest known address, and
-
-- (b) the information may be laid after the ticket is delivered or mailed,
-
-and any regulations made under this section shall establish a procedure for voluntarily entering a plea of guilty and paying a fine in respect of each offence to which the regulations relate and shall prescribe the amount of the fine to be paid in respect of each such offence.
-
-**Fines**
-
-(2) A fine prescribed by regulations made under subsection (1) in respect of an offence may be lower for a first offence than for a subsequent offence, but in no case shall it be greater than one thousand dollars.
-
-**Failure to respond to ticket**
-
-(3) Where a person to whom a ticket is delivered or mailed does not enter a plea within the prescribed time, a justice shall examine the information referred to in subsection (1) and
-
-- (a) if the information is complete and regular on its face, the justice shall enter a conviction in the person’s absence and impose a fine of the prescribed amount; or
-
-- (b) if the information is not complete and regular on its face, the justice shall quash the proceedings.
-
-<details>
-<summary>Historical Note</summary>
-
-- 1989, c. 17, s. 6
-
-</details>
+[Repealed, 1992, c. 47, s. 84 (Sch., s. 14)]
 
 ### 13 Forfeiture of radio apparatus
 
@@ -1242,12 +1215,6 @@ Radio licences, technical construction and operating certificates and radio oper
 
 
 ## AMENDMENTS NOT IN FORCE
-
-### — 1992, c. 47, s. 84 (Sch., s. 14)
-
-### 14 1989, c. 17, s. 6
-
-Section 12 is repealed.
 
 ### — 2002, c. 7, s. 233
 

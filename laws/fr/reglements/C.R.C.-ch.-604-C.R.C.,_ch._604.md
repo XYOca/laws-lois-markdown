@@ -1115,3 +1115,14 @@ Les marchandises classées dans les positions 98.04 ou 98.26 de la liste des dis
 
 
 ## ANNEXES I, II ET III
+
+
+## MODIFICATIONS NON EN VIGUEUR
+
+### — DORS/2026-240, art. 1
+
+### 1
+
+(1) La *Liste des marchandises d’importation contrôlée*[^] est modifiée par adjonction, après l’article 195, de ce qui suit :
+
+(2) L’article 196 de la même liste est abrogé.

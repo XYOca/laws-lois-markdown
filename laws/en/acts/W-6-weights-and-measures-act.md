@@ -1571,6 +1571,10 @@ Where a trader has in his possession any device that is not marked as prescribed
 - SOR/2021-84, s. 1
 - SOR/2021-84, s. 2
 - SOR/2021-84, s. 3
+- SOR/2026-244, s. 1
+- SOR/2026-244, s. 2
+- SOR/2026-244, s. 3
+- SOR/2026-244, s. 4
 
 </details>
 

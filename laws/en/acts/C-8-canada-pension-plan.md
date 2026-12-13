@@ -6181,30 +6181,30 @@ and subtracting from the total so obtained
 
 **Determination of rate — 1st case**
 
-(11.07) If neither A nor D is greater than 4.95% and A is greater than D, the contribution rate for employees and employers for each year after the October 1 date referred to in subsection (11.05) is A plus C.
+(11.07) If neither A nor D is greater than 4.75% and A is greater than D, the contribution rate for employees and employers for each year after the October 1 date referred to in subsection (11.05) is A plus C.
 
 **Determination of rate — 2nd case**
 
-(11.08) If A is greater than 4.95%, D is less than or equal to 4.95% and the percentage determined by the formula
+(11.08) If A is greater than 4.75%, D is less than or equal to 4.75% and the percentage determined by the formula
 
 ```
-1/2(A - D)
+1 ÷ 2(A − D)
 ```
 
 
 is less than or equal to 0.1%, then the contribution rate for employees and employers for each year after the October 1 date referred to in subsection (11.05) is the rate determined by the formula
 
 ```
-4.95% + 1/2(A - 4.95%) + C
+4.75% + 1 ÷ 2(A − 4.75%) + C
 ```
 
 
 **Determination of rate — 3rd case**
 
-(11.09) If A is greater than 4.95%, D is less than or equal to 4.95% and the percentage determined by the formula
+(11.09) If A is greater than 4.75%, D is less than or equal to 4.75% and the percentage determined by the formula
 
 ```
-1/2(A - D)
+1 ÷ 2(A − D)
 ```
 
 
@@ -6213,14 +6213,14 @@ is greater than 0.1%, then the contribution rate for employees and employers is
 - (a) for the first year after the October 1 date referred to in subsection (11.05), the rate determined by the formula
 
 ```
-4.95% + 1/6(A - 4.95%) + C
+4.75% + 1 ÷ 6(A − 4.75%) + C
 ```
 
 
 - (b) for the next year, the rate determined by the formula
 
 ```
-4.95% + 1/3(A - 4.95%) + C
+4.75% + 1 ÷ 3(A − 4.75%) + C
 ```
 
   and
@@ -6228,7 +6228,7 @@ is greater than 0.1%, then the contribution rate for employees and employers is
 - (c) for each subsequent year, the rate determined by the formula
 
 ```
-4.95% + 1/2(A - 4.95%) + C
+4.75% + 1 ÷ 2(A − 4.75%) + C
 ```
 
 
@@ -6364,6 +6364,7 @@ D + 1/2(A - D) + C
 <summary>Historical Note</summary>
 
 - R.S., 1985, c. 30 (2nd Supp.), s. 56; 1991, c. 44, s. 27; 1997, c. 40, s. 94; 2007, c. 11, s. 12; 2009, c. 31, s. 41; 2016, c. 14, s. 50; 2018, c. 12, s. 401
+- 2026, c. 22, s. 41
 
 </details>
 
@@ -6577,12 +6578,15 @@ in respect of persons employed by Her Majesty in right of Canada in employment d
 | 2000 | 3.9 | 3.9 | 7.8 |
 | 2001 | 4.3 | 4.3 | 8.6 |
 | 2002 | 4.7 | 4.7 | 9.4 |
-| 2003 and each subsequent year | 4.95 | 4.95 | 9.9 |
+| 2003 to 2026 | 4.95 | 4.95 | 9.9 |
+| 2027 and each subsequent year | 4.75 | 4.75 | 9.5 |
 
 <details>
 <summary>Historical Note</summary>
 
 - R.S., 1985, c. 30 (2nd Supp.), s. 60; 1991, c. 44, s. 28; SOR/91-455; 1997, c. 40, s. 98; 2016, c. 14, ss. 54, 55
+- 2026, c. 22, s. 42
+- 2026, c. 22, s. 43
 
 </details>
 
@@ -6889,24 +6893,3 @@ The following definitions apply in sections 63 and 64.
 ### 44 Non-application — subsection 114(2) of *Canada Pension Plan*
 
 (1) Subsection 114(2) of the *Canada Pension Plan* does not apply in respect of the amendments to that Act contained in this Division.
-
-
-## AMENDMENTS NOT IN FORCE
-
-### — 2026, c. 22, s. 41
-
-### 41
-
-Subsections 113.1(11.07) to (11.09) of the *Canada Pension Plan* are replaced by the following:
-
-### — 2026, c. 22, s. 42
-
-### 42
-
-Schedule 1 to the Act is amended by replacing “2003 and each subsequent year” in the column under the heading “Year” with “2003 to 2026”.
-
-### — 2026, c. 22, s. 43
-
-### 43
-
-Schedule 1 to the Act is amended by adding the following at the end of that Schedule:

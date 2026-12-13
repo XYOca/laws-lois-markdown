@@ -147,15 +147,15 @@ A Commodity Board shall provide the Agency with such information concerning fede
 |  | Column 1 | Column 2 |
 | Item | Province | Pounds of Turkey |
 | --- | --- | --- |
-| 1 | Ontario | 189,107,711 |
-| 2 | Quebec | 78,813,702 |
-| 3 | Nova Scotia | 9,730,874 |
-| 4 | New Brunswick | 7,751,702 |
-| 5 | Manitoba | 31,039,638 |
-| 6 | British Columbia | 42,355,591 |
-| 7 | Saskatchewan | 11,594,386 |
-| 8 | Alberta | 31,924,918 |
-| TOTAL |  | 402,318,522 |
+| 1 | Ontario | 196,136,286 |
+| 2 | Quebec | 79,898,441 |
+| 3 | Nova Scotia | 9,839,994 |
+| 4 | New Brunswick | 7,838,741 |
+| 5 | Manitoba | 31,322,414 |
+| 6 | British Columbia | 42,851,464 |
+| 7 | Saskatchewan | 11,723,222 |
+| 8 | Alberta | 32,620,787 |
+| TOTAL |  | 412,231,349 |
 
 <details>
 <summary>Historical Note</summary>
@@ -185,5 +185,6 @@ A Commodity Board shall provide the Agency with such information concerning fede
 - SOR/2026-65, s. 1
 - SOR/2026-105, s. 1
 - SOR/2026-181, s. 1
+- SOR/2026-248, s. 1
 
 </details>

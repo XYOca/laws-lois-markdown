@@ -352,3 +352,9 @@ Subject to these Regulations, the quantity of eggs that a producer is authorized
 ### 1
 
 Schedule 2 to the *Canadian Egg Marketing Agency Quota Regulations, 1986*[^] is replaced by the Schedule 2 set out in the schedule to these Regulations.
+
+### — SOR/2026-236, s. 1
+
+### 1
+
+Schedule 2 to the *Canadian Egg Marketing Agency Quota Regulations, 1986*[^] is replaced by the Schedule 2 set out in the schedule to these Regulations.

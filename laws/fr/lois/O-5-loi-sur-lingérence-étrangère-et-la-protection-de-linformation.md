@@ -939,6 +939,7 @@ Sauf disposition contraire de la présente loi, la personne qui commet une infra
 | Intelligence Assessment Secretariat of the Privy Council Office | Secrétariat de l’évaluation du renseignement du Bureau du Conseil privé |
 | National Security and Intelligence Review Agency Secretariat | Secrétariat de l’Office de surveillance des activités en matière de sécurité nationale et de renseignement |
 | Secretariat of the National Security and Intelligence Committee of Parliamentarians | Secrétariat du Comité des parlementaires sur la sécurité nationale et le renseignement |
+| Designated Proceedings Section of the Courts Administration Service | Section des instances désignées du Service administratif des tribunaux judiciaires |
 | Canadian Security Intelligence Service | Service canadien du renseignement de sécurité |
 | R.C.M.P. Security Service | Service de sécurité de la GRC |
 | Communications Security Establishment Legal Services Unit of the Department of Justice | Unité des services juridiques du Centre de la sécurité des télécommunications du ministère de la Justice |
@@ -952,6 +953,7 @@ Sauf disposition contraire de la présente loi, la personne qui commet une infra
 - 2019, ch. 13, art. 70
 - DORS/2023-204, art. 1
 - 2024, ch. 16, art. 55
+- DORS/2026-229, art. 1
 
 </details>
 

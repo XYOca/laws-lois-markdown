@@ -1,6 +1,6 @@
 # Federal Acts
 
-_973 documents_
+_975 documents_
 
 | # | Title | Description |
 | --- | --- | --- |
@@ -219,6 +219,7 @@ _973 documents_
 | C-33.7 | [College of Patent Agents and Trademark Agents Act](C-33.7-college-of-patent-agents-and-trademark-agents-act.md) | An Act to establish the College of Patent Agents and Trademark Agents |
 | C-34 | [Competition Act](C-34-competition-act.md) | An Act to provide for the general regulation of trade and commerce in respect of conspiracies, trade practices and mergers affecting competition |
 | C-34.6 | [Commercial Arbitration Act](C-34.6-commercial-arbitration-act.md) | An Act relating to commercial arbitration |
+| C-34.7 | [Commissioner for Modern Treaty Implementation Act](C-34.7-commissioner-for-modern-treaty-implementation-act.md) | An Act respecting the Commissioner for Modern Treaty Implementation |
 | C-35.3 | [Communications Security Establishment Act](C-35.3-communications-security-establishment-act.md) | An Act to establish the Communications Security Establishment |
 | C-36 | [Companies’ Creditors Arrangement Act](C-36-companies-creditors-arrangement-act.md) | An Act to facilitate compromises and arrangements between companies and their creditors |
 | C-36.4 | [Competition Tribunal Act](C-36.4-competition-tribunal-act.md) | An Act to establish the Competition Tribunal and to amend the Combines Investigation Act and the Bank Act and other Acts in consequence thereof |
@@ -550,6 +551,7 @@ _973 documents_
 | K-9.5 | [Kyoto Protocol Implementation Act](K-9.5-kyoto-protocol-implementation-act.md) | An Act to ensure Canada meets its global climate change obligations under the Kyoto Protocol |
 | L-1 | [Labour Adjustment Benefits Act](L-1-labour-adjustment-benefits-act.md) | An Act to provide for the payment of benefits to laid-off employees |
 | L-10 | [Livestock Feed Assistance Act](L-10-livestock-feed-assistance-act.md) | An Act to provide assistance to livestock feeders in Eastern Canada, British Columbia, Yukon, the Northwest Territories and Nunavut |
+| L-11.5 | [Living Donor Recognition Medal Act](L-11.5-living-donor-recognition-medal-act.md) | An Act respecting the establishment and award of a Living Donor Recognition Medal |
 | L-12.4 | [Lobbying Act](L-12.4-lobbying-act.md) | An Act respecting lobbying |
 | L-2 | [Canada Labour Code](L-2-canada-labour-code.md) | An Act to consolidate certain statutes respecting labour |
 | L-4 | [Fair Wages and Hours of Labour Act](L-4-fair-wages-and-hours-of-labour-act.md) | An Act respecting fair wages and hours of labour in relation to public works and contracts |

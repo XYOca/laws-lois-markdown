@@ -16336,15 +16336,18 @@ Les sociétés d’État prévues pour l’application des paragraphes 27(2) et 
 
 - i) Monnaie royale canadienne;
 
-- j) VIA Rail Canada Inc;
+- j) VIA Rail Canada Inc.;
 
-- k) Project Deliver II Ltd.
+- k) Project Deliver II Ltd.;
+
+- l) Gestion Maisons Canada inc.
 
 <details>
 <summary>Historical Note</summary>
 
 - [NOTE : Les dispositions d’application ne sont pas incluses dans la présente codification; voir les lois et règlements modificatifs appropriés.]
 - DORS/84-744, art. 1; DORS/85-175, art. 1; DORS/86-1092, art. 18; 1991, ch. 10, art. 19; DORS/91-174, art. 1; DORS/91-557, art. 1; DORS/91-603, art. 1; DORS/94-405, art. 1; DORS/94-686, art. 39(F); DORS/97-28, art. 1; 2001, ch. 22, art. 22; DORS/2003-397, art. 1; DORS/2018-160, art. 1
+- DORS/2026-228, art. 1
 
 </details>
 
@@ -26168,11 +26171,3 @@ Dans la présente annexe, **valeur résiduelle** signifie la valeur estimative d
 ### 99
 
 (1) L’alinéa 103(6)d.1) du même règlement est remplacé par ce qui suit :
-
-### — DORS/2026-228, art. 1
-
-### 1
-
-(1) L’article 7100 du *Règlement de l’impôt sur le revenu*[^] est modifié par adjonction, après l’alinéa k) de ce qui suit :
-
-(2) Le paragraphe (1) entre en vigueur à la date de sa publication dans la *Gazette du Canada*.

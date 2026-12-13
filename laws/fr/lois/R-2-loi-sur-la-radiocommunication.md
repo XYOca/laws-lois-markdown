@@ -651,34 +651,9 @@ En cas de perpétration par une personne morale d’une infraction à la présen
 
 </details>
 
-### 12 Contravention
+### 12
 
-(1) Le gouverneur en conseil peut, par règlement, déterminer, parmi les infractions à la présente loi, celles pour lesquelles :
-
-- a) d’une part, l’inspecteur peut, pour valoir citation, remplir et signer le formulaire réglementaire de contravention et le remettre au prévenu lors de leur prétendue perpétration ou le lui signifier par la poste, à sa dernière adresse connue;
-
-- b) d’autre part, la dénonciation peut être déposée après la remise ou la signification du formulaire.
-
-Le règlement d’application du présent article fixe pour chaque infraction, d’une part, les modalités permettant au prévenu de plaider coupable et d’acquitter l’amende prévue et, d’autre part, le montant de celle-ci.
-
-**Amendes en cas de récidive**
-
-(2) Le montant des amendes prévues par règlement d’application du présent article peut être plus élevé en cas de récidive, sans jamais toutefois dépasser mille dollars par infraction.
-
-**Défaut**
-
-(3) Si la personne qui reçoit le formulaire de contravention n’y donne pas suite dans le délai réglementaire, le juge, après examen de la dénonciation :
-
-- a) si celle-ci est complète et régulière, la déclare coupable en son absence et lui impose l’amende réglementaire;
-
-- b) sinon, met fin aux procédures.
-
-<details>
-<summary>Historical Note</summary>
-
-- 1989, ch. 17, art. 6
-
-</details>
+[Abrogé, 1992, ch. 47, art. 84 (ann., art. 14)]
 
 ### 13 Confiscation
 
@@ -1193,12 +1168,6 @@ Les licences radio, les certificats techniques de construction et de fonctionnem
 
 
 ## MODIFICATIONS NON EN VIGUEUR
-
-### — 1992, ch. 47, art. 84 (ann., art. 14)
-
-### 14 1989, ch. 17, art. 6
-
-L’article 12 est abrogé.
 
 ### — 2002, ch. 7, art. 233
 

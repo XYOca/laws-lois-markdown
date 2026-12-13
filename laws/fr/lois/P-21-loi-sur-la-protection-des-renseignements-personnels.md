@@ -1978,6 +1978,7 @@ La présente loi lie Sa Majesté du chef du Canada.
 | College of Immigration and Citizenship Consultants | Collège des consultants en immigration et en citoyenneté |
 | Royal Canadian Mounted Police External Review Committee | Comité externe d’examen de la Gendarmerie royale du Canada |
 | Military Grievances External Review Committee | Comité externe d’examen des griefs militaires |
+| Office of the Commissioner for Modern Treaty Implementation | Commissariat à la mise en oeuvre des traités modernes |
 | Office of the Privacy Commissioner | Commissariat à la protection de la vie privée |
 | Office of the Information Commissioner | Commissariat à l’information |
 | Office of the Public Sector Integrity Commissioner | Commissariat à l’intégrité du secteur public |
@@ -2075,6 +2076,7 @@ La présente loi lie Sa Majesté du chef du Canada.
 - 2024, ch. 20, art. 217
 - 2024, ch. 33, art. 17
 - DORS/2024-185, art. 1
+- 2026, ch. 27, art. 39
 
 </details>
 

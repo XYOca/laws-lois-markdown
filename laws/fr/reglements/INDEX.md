@@ -1,6 +1,6 @@
 # Règlements fédéraux
 
-_4904 documents_
+_4916 documents_
 
 | # | Title | Description |
 | --- | --- | --- |
@@ -2234,6 +2234,8 @@ _4904 documents_
 | DORS/2026-202 | [DORS-2026-202-DORS-2026-202](DORS-2026-202-DORS-2026-202.md) | Règlement sur la banque de données concernant les délinquants sexuels à risque élevé (infractions sexuelles visant les enfants) |
 | DORS/2026-204 | [DORS-2026-204-DORS-2026-204](DORS-2026-204-DORS-2026-204.md) | Décret de remise visant des questions d’admissibilité au Régime canadien de soins dentaires |
 | DORS/2026-226 | [DORS-2026-226-DORS-2026-226](DORS-2026-226-DORS-2026-226.md) | Règlement sur l’ajustement annuel des pensions et allocations |
+| DORS/2026-239 | [DORS-2026-239-DORS-2026-239](DORS-2026-239-DORS-2026-239.md) | Décret de remboursement de la surtaxe sur certaines conserves de légumes |
+| DORS/2026-242 | [DORS-2026-242-DORS-2026-242](DORS-2026-242-DORS-2026-242.md) | Règlement modifiant le Règlement sur les mammifères marins (distance d’approche des épaulards résidents du sud) |
 | DORS/2026-34 | [DORS-2026-34-DORS-2026-34](DORS-2026-34-DORS-2026-34.md) | Décret de remise de la surtaxe sur les marchandises dérivées de l’acier |
 | DORS/2026-4 | [DORS-2026-4-DORS-2026-4](DORS-2026-4-DORS-2026-4.md) | Arrêté visant l’habitat essentiel du méné à grandes écailles (Macrhybopsis storeriana) populations des Grands Lacs et du haut Saint-Laurent |
 | DORS/2026-48 | [DORS-2026-48-DORS-2026-48](DORS-2026-48-DORS-2026-48.md) | Décret prolongeant la période de validité du Règlement sur le blocage des biens de dirigeants étrangers corrompus (Tunisie) |
@@ -4487,7 +4489,17 @@ _4904 documents_
 | TR/2026-57 | [TR-2026-57-TR-2026-57](TR-2026-57-TR-2026-57.md) | Décret transférant du Secrétariat du Conseil du Trésor à Services partagés Canada la responsabilité à l’égard du Secteur de la transformation de la gestion financière et de la Division des solutions de planification des ressources de l’entreprise |
 | TR/2026-60 | [TR-2026-60-TR-2026-60](TR-2026-60-TR-2026-60.md) | Décret accusant réception de l’évaluation faite conformément au paragraphe 23(1) de la Loi sur les espèces en péril (Bar rayé) |
 | TR/2026-61 | [TR-2026-61-TR-2026-61](TR-2026-61-TR-2026-61.md) | Décret concernant la liste des espèces en péril (décision de ne pas inscrire le bar rayé) |
+| TR/2026-63 | [TR-2026-63-TR-2026-63](TR-2026-63-TR-2026-63.md) | Décret nommant le ministre de l’Infrastructure et des Collectivités à titre de ministre de tutelle de La Société des ponts fédéraux Limitée pour l’application de la Loi sur la gestion des finances publiques |
+| TR/2026-64 | [TR-2026-64-TR-2026-64](TR-2026-64-TR-2026-64.md) | Décret transférant du ministre des Transports au ministre de l’Infrastructure et des Collectivités les attributions à l’égard de la Loi concernant la « Buffalo and Fort Erie Public Bridge Company » |
+| TR/2026-65 | [TR-2026-65-TR-2026-65](TR-2026-65-TR-2026-65.md) | Décret transférant du ministre des Transports au ministre de l’Infrastructure et des Collectivités les attributions à l’égard de la Loi sur l’ouvrage de franchissement du détroit de Northumberland |
+| TR/2026-66 | [TR-2026-66-TR-2026-66](TR-2026-66-TR-2026-66.md) | Décret transférant du ministre des Transports au ministre de l’Infrastructure et des Collectivités les attributions à l’égard de certains accords touchant le pont Victoria |
+| TR/2026-67 | [TR-2026-67-TR-2026-67](TR-2026-67-TR-2026-67.md) | Décret transférant du ministère des Travaux publics et des Services gouvernementaux au ministère du Logement, de l’Infrastructure et des Collectivités la responsabilité à l’égard de l’unité opérationnelle du projet du pont de l’Est |
+| TR/2026-68 | [TR-2026-68-TR-2026-68](TR-2026-68-TR-2026-68.md) | Décret transférant du ministère des Travaux publics et des Services gouvernementaux au ministère du Logement, de l’Infrastructure et des Collectivités la responsabilité à l’égard de l’unité opérationnelle du projet du pont Alexandra |
+| TR/2026-69 | [TR-2026-69-TR-2026-69](TR-2026-69-TR-2026-69.md) | Décret transférant du ministère de l’Emploi et du Développement social au ministère du Patrimoine canadien la responsabilité à l’égard du Secrétariat fédéral de lutte contre le racisme |
 | TR/2026-7 | [TR-2026-7-TR-2026-7](TR-2026-7-TR-2026-7.md) | Décret de remise des frais payés ou à payer pour l’acquisition du statut de résident permanent (Afghanistan) |
+| TR/2026-70 | [TR-2026-70-TR-2026-70](TR-2026-70-TR-2026-70.md) | Décret de remise visant des dettes liées aux retards dans la réévaluation des prestations d’invalidité du Régime de pensions du Canada |
+| TR/2026-71 | [TR-2026-71-TR-2026-71](TR-2026-71-TR-2026-71.md) | Décret chargeant le ministre d’État (Sports) de l’application de la Loi sur l’activité physique et le sport |
+| TR/2026-73 | [TR-2026-73-TR-2026-73](TR-2026-73-TR-2026-73.md) | Proclamation donnant avis que l’Accord sur la sécurité sociale entre le Canada et la République argentine entrera en vigueur le 1^er^ décembre 2026 |
 | TR/2026-8 | [TR-2026-8-TR-2026-8](TR-2026-8-TR-2026-8.md) | Décret de remise des frais payés ou à payer pour l’acquisition du statut de résident permanent et pour l’examen d’une demande de parrainage relative aux regroupements familiaux (Soudan) |
 | TR/2026-9 | [TR-2026-9-TR-2026-9](TR-2026-9-TR-2026-9.md) | Décret de remise des frais payés ou à payer pour l’acquisition du statut de résident permanent (certains ressortissants étrangers) |
 | TR/76-31 | [Décret sur les indemnités relatives au gel des tarifs ferroviaires](TR-76-31-décret-sur-les-indemnités-relatives-au-gel-des-tarifs-ferroviaires.md) | Décret approuvant les conditions concernant les indemnités allouées aux compagnies de location de véhicules de transport routier, aux compagnies ferroviaires indépendantes ainsi qu’aux compagnies de transport par eau |

@@ -6057,41 +6057,41 @@ Le ministre peut, par don, legs ou autre mode de libéralités, acquérir des bi
 
 (11.06) Dans les calculs visés aux paragraphes (11.07) à (11.11), l’élément :
 
-**Détermination du taux : 1^er^ cas**
+**Détermination du taux : 1^er^ cas**
 
-(11.07) Si ni A ni D n’est supérieur à 4,95 pour cent et que A est supérieur à D, le taux de cotisation des employés et des employeurs pour chaque année subséquente au 1^er^ octobre visé au paragraphe (11.05) est égal à la somme de A et C.
+(11.07) Si ni A ni D n’est supérieur à 4,75 pour cent et que A est supérieur à D, le taux de cotisation des employés et des employeurs pour chaque année subséquente au 1^er^ octobre visé au paragraphe (11.05) est égal à la somme de A et C.
 
-**Détermination du taux : 2^e^ cas**
+**Détermination du taux : 2^e^ cas**
 
-(11.08) Si A est supérieur et D inférieur ou égal à 4,95 pour cent et que le pourcentage qui représente la moitié de la différence entre A et D est inférieur ou égal à 0,1 pour cent, le taux de cotisation des employés et des employeurs pour chacune des années subséquentes au 1^er^ octobre visé au paragraphe (11.05) est déterminé selon la formule suivante :
-
-```
-4,95 % + 1/2(A - 4,95 %) + C
-```
-
-
-**Détermination du taux : 3^e^ cas**
-
-(11.09) Si A est supérieur et D inférieur ou égal à 4,95 pour cent et que le pourcentage qui représente la moitié de la différence entre A et D est supérieur à 0,1 pour cent, le taux de cotisation des employés et des employeurs est déterminé :
-
-- a) pour la première année suivant le 1^er^ octobre visé au paragraphe (11.05), selon la formule suivante :
+(11.08) Si A est supérieur et D inférieur ou égal à 4,75 pour cent et que le pourcentage qui représente la moitié de la différence entre A et D est inférieur ou égal à 0,1 pour cent, le taux de cotisation des employés et des employeurs pour chacune des années subséquentes au 1^er^ octobre visé au paragraphe (11.05) est déterminé selon la formule suivante :
 
 ```
-4,95 % + 1/6(A - 4,95 %) + C
+4,75 % + 1 ÷ 2(A − 4,75 %) + C
 ```
 
 
-- b) pour l’année suivante, selon la formule suivante :
+**Détermination du taux : 3^e^ cas**
+
+(11.09) Si A est supérieur et D inférieur ou égal à 4,75 pour cent et que le pourcentage qui représente la moitié de la différence entre A et D est supérieur à 0,1 pour cent, le taux de cotisation des employés et des employeurs est déterminé :
+
+- a) pour la première année suivant le 1^er^ octobre visé au paragraphe (11.05), selon la formule suivante :
 
 ```
-4,95 % + 1/3(A - 4,95 %) + C
+4,75 % + 1 ÷ 6(A − 4,75 %) + C
 ```
 
 
-- c) pour chaque année subséquente, selon la formule suivante :
+- b) pour l’année suivante, selon la formule suivante :
 
 ```
-4,95 % + 1/2(A - 4,95 %) + C
+4,75 % + 1 ÷ 3(A − 4,75 %) + C
+```
+
+
+- c) pour chaque année subséquente, selon la formule suivante :
+
+```
+4,75 % + 1 ÷ 2(A − 4,75 %) + C
 ```
 
 
@@ -6219,6 +6219,7 @@ D + 1/2(A - D) + C
 <summary>Historical Note</summary>
 
 - L.R. (1985), ch. 30 (2^e^ suppl.), art. 56; 1991, ch. 44, art. 27; 1997, ch. 40, art. 94; 2007, ch. 11, art. 12; 2009, ch. 31, art. 41; 2016, ch. 14, art. 50; 2018, ch. 12, art. 401
+- 2026, ch. 22, art. 41
 
 </details>
 
@@ -6432,12 +6433,15 @@ ce texte législatif est réputé, même s’il ne le déclare pas expressément
 | 2000 | 3,9 | 3,9 | 7,8 |
 | 2001 | 4,3 | 4,3 | 8,6 |
 | 2002 | 4,7 | 4,7 | 9,4 |
-| 2003 et chaque année subséquente | 4,95 | 4,95 | 9,9 |
+| 2003 à 2026 | 4,95 | 4,95 | 9,9 |
+| 2027 et chaque année subséquente | 4,75 | 4,75 | 9,5 |
 
 <details>
 <summary>Historical Note</summary>
 
 - L.R. (1985), ch. 30 (2^e^ suppl.), art. 60; 1991, ch. 44, art. 28; DORS/91-455; 1997, ch. 40, art. 98; 2016, ch. 14, art. 54 et 55
+- 2026, ch. 22, art. 42
+- 2026, ch. 22, art. 43
 
 </details>
 
@@ -6744,24 +6748,3 @@ Les définitions qui suivent s’appliquent aux articles 63 et 64.
 ### 44 Non-application du paragraphe 114(2) du *Régime de pensions du Canada*
 
 (1) Le paragraphe 114(2) du *Régime de pensions du Canada* ne s’applique pas aux modifications qui sont apportées à cette loi par la présente section.
-
-
-## MODIFICATIONS NON EN VIGUEUR
-
-### — 2026, ch. 22, art. 41
-
-### 41
-
-Les paragraphes 113.1(11.07) à (11.09) du *Régime de pensions du Canada* sont remplacés par ce qui suit :
-
-### — 2026, ch. 22, art. 42
-
-### 42
-
-Dans la colonne intitulée « Année » de l’annexe 1 de la même loi, « 2003 et chaque année subséquente » est remplacé par « 2003 à 2026 ».
-
-### — 2026, ch. 22, art. 43
-
-### 43
-
-L’annexe 1 de la même loi est modifiée par adjonction, à la fin de cette annexe, de ce qui suit :

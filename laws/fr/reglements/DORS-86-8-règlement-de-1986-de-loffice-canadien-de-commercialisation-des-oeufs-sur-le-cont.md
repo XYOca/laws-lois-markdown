@@ -352,3 +352,9 @@ Sous réserve des autres dispositions du présent règlement, le nombre d’oeuf
 ### 1
 
 L’annexe 2 du *Règlement de 1986 de l’Office canadien de commercialisation des oeufs sur le contingentement*[^] est remplacée par l’annexe 2 figurant à l’annexe du présent règlement.
+
+### — DORS/2026-236, art. 1
+
+### 1
+
+L’annexe 2 du *Règlement de 1986 de l’Office canadien de commercialisation des oeufs sur le contingentement*[^] est remplacée par l’annexe 2 figurant à l’annexe du présent règlement.

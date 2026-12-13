@@ -3422,6 +3422,7 @@ Le ministre peut utiliser des moyens électroniques pour créer, communiquer, re
 - 2024, ch. 16, art. 114
 - 2024, ch. 33, art. 18
 - 2026, ch. 3, art. 526
+- 2026, ch. 27, art. 40
 
 </details>
 

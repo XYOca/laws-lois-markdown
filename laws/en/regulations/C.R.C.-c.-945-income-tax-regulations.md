@@ -16423,15 +16423,18 @@ For the purposes of subsections 27(2) and (3), the definition **private corporat
 
 - (i) Royal Canadian Mint;
 
-- (j) VIA Rail Canada Inc; and
+- (j) VIA Rail Canada Inc.;
 
-- (k) Project Deliver II Ltd.
+- (k) Project Deliver II Ltd.; and
+
+- (l) Build Canada Homes Holdings Inc.
 
 <details>
 <summary>Historical Note</summary>
 
 - [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 - SOR/84-744, s. 1; SOR/85-175, s. 1; SOR/86-1092, s. 18; 1991, c. 10, s. 19; SOR/91-174, s. 1; SOR/91-557, s. 1; SOR/91-603, s. 1; SOR/94-405, s. 1; SOR/94-686, s. 39(F); SOR/97-28, s. 1; 2001, c. 22, s. 22; SOR/2003-397, s. 1; SOR/2018-160, s. 1
+- SOR/2026-228, s. 1
 
 </details>
 
@@ -26325,9 +26328,3 @@ In this Schedule, **residual value** means the estimated value of the property i
 ### 99
 
 (1) Paragraph 103(6)(d.1) of the Regulations is replaced by the following:
-
-### — SOR/2026-228, s. 1(1)
-
-### 1
-
-(1) Section 7100 of the *Income Tax Regulations*[^] is amended by striking out “and” the end of paragraph (j), by adding “and” at the end of paragraph (k) and by adding the following after paragraph (k):

@@ -5481,6 +5481,7 @@ Est visé par la présente définition tout ensemble de dispositifs connectés o
 | Centre de la sécurité des télécommunicationsCommunications Security Establishment | Le ministre de la Défense nationale |
 | Comité externe d’examen de la Gendarmerie royale du CanadaRoyal Canadian Mounted Police External Review Committee | Le ministre de la Sécurité publique et de la Protection civile |
 | Comité externe d’examen des griefs militairesMilitary Grievances External Review Committee | Le ministre de la Défense nationale |
+| Commissariat à la mise en oeuvre des traités modernesOffice of the Commissioner for Modern Treaty Implementation | Le ministre des Relations Couronne-Autochtones |
 | Commissariat à l’intégrité du secteur publicOffice of the Public Sector Integrity Commissioner | Le président du Conseil du Trésor |
 | Commissariat au lobbyingOffice of the Commissioner of Lobbying | Le président du Conseil du Trésor |
 | Commissariat aux langues officiellesOffice of the Commissioner of Official Languages | Le leader du gouvernement à la Chambre des communes |
@@ -5561,6 +5562,7 @@ Est visé par la présente définition tout ensemble de dispositifs connectés o
 - DORS/2025-128
 - DORS/2025-129
 - DORS/2025-130
+- 2026, ch. 27, art. 37
 
 </details>
 
@@ -5645,6 +5647,7 @@ Est visé par la présente définition tout ensemble de dispositifs connectés o
 | Office of the Superintendent of Bankruptcy | Bureau du surintendant des faillites |
 | Royal Canadian Mounted Police External Review Committee | Comité externe d’examen de la Gendarmerie royale du Canada |
 | Military Grievances External Review Committee | Comité externe d’examen des griefs militaires |
+| Office of the Commissioner for Modern Treaty Implementation | Commissariat à la mise en oeuvre des traités modernes |
 | Office of the Public Sector Integrity Commissioner | Commissariat à l’intégrité du secteur public |
 | Office of the Commissioner of Lobbying | Commissariat au lobbying |
 | Office of the Commissioner of Official Languages | Commissariat aux langues officielles |
@@ -5699,6 +5702,7 @@ Est visé par la présente définition tout ensemble de dispositifs connectés o
 - 2024, ch. 15, art. 212
 - 2024, ch. 15, art. 331
 - 2024, ch. 33, art. 16
+- 2026, ch. 27, art. 38
 
 </details>
 

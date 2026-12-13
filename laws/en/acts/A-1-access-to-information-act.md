@@ -3766,6 +3766,7 @@ This Act is binding on Her Majesty in right of Canada.
 | Office of the Administrator of the Ship-source Oil Pollution Fund | Bureau de l’administrateur de la Caisse d’indemnisation des dommages dus à la pollution par les hydrocarbures causée par les navires |
 | Office of the Auditor General of Canada | Bureau du vérificateur général du Canada |
 | Office of the Chief Electoral Officer | Bureau du directeur général des élections |
+| Office of the Commissioner for Modern Treaty Implementation | Commissariat à la mise en oeuvre des traités modernes |
 | Office of the Commissioner of Lobbying | Commissariat au lobbying |
 | Office of the Commissioner of Official Languages | Commissariat aux langues officielles |
 | Office of the Correctional Investigator of Canada | Bureau de l’enquêteur correctionnel du Canada |
@@ -3834,6 +3835,7 @@ This Act is binding on Her Majesty in right of Canada.
 - 2024, c. 20, s. 217
 - 2024, c. 33, s. 14
 - SOR/2024-184, s. 1
+- 2026, c. 27, s. 36
 
 </details>
 

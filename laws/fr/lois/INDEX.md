@@ -1,6 +1,6 @@
 # Lois fédérales
 
-_973 documents_
+_975 documents_
 
 | # | Title | Description |
 | --- | --- | --- |
@@ -219,6 +219,7 @@ _973 documents_
 | C-33.7 | [Loi sur le Collège des agents de brevets et des agents de marques de commerce](C-33.7-loi-sur-le-collège-des-agents-de-brevets-et-des-agents-de-marques-de-commerce.md) | Loi constituant le Collège des agents de brevets et des agents de marques de commerce |
 | C-34 | [Loi sur la concurrence](C-34-loi-sur-la-concurrence.md) | Loi portant réglementation générale du commerce en matière de complots, de pratiques commerciales et de fusionnements qui touchent à la concurrence |
 | C-34.6 | [Loi sur l’arbitrage commercial](C-34.6-loi-sur-larbitrage-commercial.md) | Loi concernant l’arbitrage commercial |
+| C-34.7 | [Loi sur le commissaire à la mise en œuvre des traités modernes](C-34.7-loi-sur-le-commissaire-à-la-mise-en-œuvre-des-traités-modernes.md) | Loi concernant le commissaire à la mise en oeuvre des traités modernes |
 | C-35.3 | [Loi sur le Centre de la sécurité des télécommunications](C-35.3-loi-sur-le-centre-de-la-sécurité-des-télécommunications.md) | Loi constituant le Centre de la sécurité des télécommunications |
 | C-36 | [Loi sur les arrangements avec les créanciers des compagnies](C-36-loi-sur-les-arrangements-avec-les-créanciers-des-compagnies.md) | Loi facilitant les transactions et arrangements entre les compagnies et leurs créanciers |
 | C-36.4 | [Loi sur le Tribunal de la concurrence](C-36.4-loi-sur-le-tribunal-de-la-concurrence.md) | Loi constituant le Tribunal de la concurrence, modifiant la Loi relative aux enquêtes sur les coalitions et la Loi sur les banques et apportant des modifications corrélatives à d’autres lois |
@@ -550,6 +551,7 @@ _973 documents_
 | K-9.5 | [Loi de mise en oeuvre du Protocole de Kyoto](K-9.5-loi-de-mise-en-oeuvre-du-protocole-de-kyoto.md) | Loi visant à assurer le respect des engagements du Canada en matière de changements climatiques en vertu du Protocole de Kyoto |
 | L-1 | [Loi sur les prestations d’adaptation pour les travailleurs](L-1-loi-sur-les-prestations-dadaptation-pour-les-travailleurs.md) | Loi prévoyant le versement de prestations aux employés mis à pied |
 | L-10 | [Loi sur l’aide à l’alimentation des animaux de ferme](L-10-loi-sur-laide-à-lalimentation-des-animaux-de-ferme.md) | Loi accordant une aide aux éleveurs d’animaux de ferme de l’Est du Canada, de la Colombie-Britannique, du Yukon, des Territoires du Nord-Ouest et du Nunavut |
+| L-11.5 | [Loi sur la médaille de reconnaissance pour les donneurs vivants](L-11.5-loi-sur-la-médaille-de-reconnaissance-pour-les-donneurs-vivants.md) | Loi prévoyant la création et l’attribution d’une médaille de reconnaissance pour les donneurs vivants |
 | L-12.4 | [Loi sur le lobbying](L-12.4-loi-sur-le-lobbying.md) | Loi concernant le lobbying |
 | L-2 | [Code canadien du travail](L-2-code-canadien-du-travail.md) | Loi assemblant diverses lois relatives au travail |
 | L-4 | [Loi sur les justes salaires et les heures de travail](L-4-loi-sur-les-justes-salaires-et-les-heures-de-travail.md) | Loi sur les justes salaires et les heures de travail pour les ouvrages et contrats publics |

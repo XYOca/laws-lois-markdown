@@ -1115,3 +1115,14 @@ Goods that are classified under heading No. 98.04 or 98.26 in the List of Tarif
 
 
 ## APPENDICES I, II AND III
+
+
+## AMENDMENTS NOT IN FORCE
+
+### — SOR/2026-240, s. 1
+
+### 1
+
+(1) The *Import Control List*[^] is amended by adding the following after item 195:
+
+(2) Item 196 of this List is repealed.

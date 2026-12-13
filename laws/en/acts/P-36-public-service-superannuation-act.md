@@ -3459,6 +3459,7 @@ The Minister may use electronic means to create, communicate, make available, co
 - 2024, c. 16, s. 114
 - 2024, c. 33, s. 18
 - 2026, c. 3, s. 526
+- 2026, c. 27, s. 40
 
 </details>
 

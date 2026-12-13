@@ -1,6 +1,6 @@
 # Federal Regulations
 
-_4904 documents_
+_4916 documents_
 
 | # | Title | Description |
 | --- | --- | --- |
@@ -1418,7 +1418,17 @@ _4904 documents_
 | SI/2026-57 | [SI-2026-57-SI-2026-57](SI-2026-57-SI-2026-57.md) | Order Transferring from the Treasury Board Secretariat to Shared Services Canada the Control and Supervision of the Financial Management Transformation Sector and the Enterprise Resource Planning Solutions Division |
 | SI/2026-60 | [SI-2026-60-SI-2026-60](SI-2026-60-SI-2026-60.md) | Order Acknowledging Receipt of the Assessment Done Under Subsection 23(1) of the Species at Risk Act (Striped Bass) |
 | SI/2026-61 | [SI-2026-61-SI-2026-61](SI-2026-61-SI-2026-61.md) | List of Wildlife Species at Risk (Decision Not to Add the Striped Bass) Order |
+| SI/2026-63 | [SI-2026-63-SI-2026-63](SI-2026-63-SI-2026-63.md) | Order Designating the Minister of Infrastructure and Communities as the Appropriate Minister for The Federal Bridge Corporation Limited for the Purposes of the Financial Administration Act |
+| SI/2026-64 | [SI-2026-64-SI-2026-64](SI-2026-64-SI-2026-64.md) | Order Transferring from the Minister of Transport to the Minister of Infrastructure and Communities the Powers, Duties and Functions Under An Act respecting the Buffalo and Fort Erie Public Bridge Company |
+| SI/2026-65 | [SI-2026-65-SI-2026-65](SI-2026-65-SI-2026-65.md) | Order Transferring from the Minister of Transport to the Minister of Infrastructure and Communities the Powers, Duties and Functions Under the Northumberland Strait Crossing Act |
+| SI/2026-66 | [SI-2026-66-SI-2026-66](SI-2026-66-SI-2026-66.md) | Order Transferring from the Minister of Transport to the Minister of Infrastructure and Communities the Powers, Duties and Functions Under Certain Agreements Relating to the Victoria Bridge |
+| SI/2026-67 | [SI-2026-67-SI-2026-67](SI-2026-67-SI-2026-67.md) | Order Transferring from the Department of Public Works and Government Services to the Department of Housing, Infrastructure and Communities the Control and Supervision of the Eastern Bridge Project Business Unit |
+| SI/2026-68 | [SI-2026-68-SI-2026-68](SI-2026-68-SI-2026-68.md) | Order Transferring from the Department of Public Works and Government Services to the Department of Housing, Infrastructure and Communities the Control and Supervision of the Alexandra Bridge Project Business Unit |
+| SI/2026-69 | [SI-2026-69-SI-2026-69](SI-2026-69-SI-2026-69.md) | Order Transferring from the Department of Employment and Social Development to the Department of Canadian Heritage the Control and Supervision of the Federal Anti-Racism Secretariat |
 | SI/2026-7 | [SI-2026-7-SI-2026-7](SI-2026-7-SI-2026-7.md) | Fee Paid or Payable for the Acquisition of Permanent Resident Status (Afghanistan) Remission Order |
+| SI/2026-70 | [SI-2026-70-SI-2026-70](SI-2026-70-SI-2026-70.md) | Remission Order to Remit Debts in Respect of Canada Pension Plan Disability Benefits Reassessment Delays |
+| SI/2026-71 | [SI-2026-71-SI-2026-71](SI-2026-71-SI-2026-71.md) | Order Designating the Minister of State (Sport) as the Minister for the Purposes of the Physical Activity and Sport Act |
+| SI/2026-73 | [SI-2026-73-SI-2026-73](SI-2026-73-SI-2026-73.md) | Proclamation Giving Notice that the Agreement on Social Security Between Canada and the Argentine Republic is in Force as of December 1, 2026 |
 | SI/2026-8 | [SI-2026-8-SI-2026-8](SI-2026-8-SI-2026-8.md) | Fees Paid or Payable for the Acquisition of Permanent Resident Status and for the Processing of a Sponsorship Application for Family Classes (Sudan) Remission Order |
 | SI/2026-9 | [SI-2026-9-SI-2026-9](SI-2026-9-SI-2026-9.md) | Fee Paid or Payable for the Acquisition of Permanent Resident Status (Certain Foreign Nationals) Remission Order |
 | SI/76-31 | [Rail Rate Freeze Compensatory Payments Order](SI-76-31-rail-rate-freeze-compensatory-payments-order.md) | Order Prescribing Terms and Conditions Respecting Compensatory Payments for For-Hire Highway Transportation Companies, Non-Federally Regulated Railway Companies and Water Transportation Companies |
@@ -3492,6 +3502,8 @@ _4904 documents_
 | SOR/2026-202 | [SOR-2026-202-SOR-2026-202](SOR-2026-202-SOR-2026-202.md) | High Risk Child Sex Offender Database Regulations |
 | SOR/2026-204 | [SOR-2026-204-SOR-2026-204](SOR-2026-204-SOR-2026-204.md) | Remission Order in Respect of Canadian Dental Care Plan Eligibility Issues |
 | SOR/2026-226 | [SOR-2026-226-SOR-2026-226](SOR-2026-226-SOR-2026-226.md) | Pensions and Allowances Annual Adjustment Regulations |
+| SOR/2026-239 | [SOR-2026-239-SOR-2026-239](SOR-2026-239-SOR-2026-239.md) | Certain Canned Vegetable Goods Surtax Refund Order |
+| SOR/2026-242 | [SOR-2026-242-SOR-2026-242](SOR-2026-242-SOR-2026-242.md) | Regulations Amending the Marine Mammal Regulations (Southern Resident Killer Whale Approach Distance) |
 | SOR/2026-34 | [SOR-2026-34-SOR-2026-34](SOR-2026-34-SOR-2026-34.md) | Steel Derivative Goods Surtax Remission Order |
 | SOR/2026-4 | [SOR-2026-4-SOR-2026-4](SOR-2026-4-SOR-2026-4.md) | Critical Habitat of the Silver Chub (Macrhybopsis storeriana) Great Lakes – Upper St. Lawrence Populations Order |
 | SOR/2026-48 | [SOR-2026-48-SOR-2026-48](SOR-2026-48-SOR-2026-48.md) | Order Extending the Application of the Freezing Assets of Corrupt Foreign Officials (Tunisia) Regulations |

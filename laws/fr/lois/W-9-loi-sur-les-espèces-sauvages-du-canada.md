@@ -1242,64 +1242,6 @@ Lorsqu’une infraction à la présente loi est qualifiée de contravention en v
 
 </details>
 
-## Contraventions
+### 19
 
-### 19 Procédure
-
-(1) En plus des modes prévus au *Code criminel*, la poursuite des infractions précisées par règlement peut être intentée de la façon suivante :
-
-- a) l’agent de la faune remplit les deux parties — sommation et dénonciation — du formulaire de contravention;
-
-- b) il remet la sommation à l’accusé ou la lui envoie par la poste à sa dernière adresse connue;
-
-- c) auparavant, ou le plus tôt possible, il dépose la dénonciation auprès du tribunal compétent.
-
-**Teneur du formulaire de contravention**
-
-(2) Les deux parties du formulaire de contravention comportent les éléments suivants :
-
-- a) description de l’infraction et indication du lieu et du moment où elle aurait été commise;
-
-- b) document, signé par l’agent de la faune, dans lequel il déclare avoir des motifs raisonnables de croire que l’accusé a commis l’infraction;
-
-- c) indication du montant de l’amende réglementaire pour l’infraction, ainsi que mention du mode et du délai de paiement;
-
-- d) avertissement précisant que, en cas de paiement de l’amende dans le délai fixé, une déclaration de culpabilité sera inscrite au dossier de l’accusé;
-
-- e) mention du fait que, en cas de plaidoyer de non-culpabilité ou de non-paiement de l’amende dans le délai fixé, l’accusé est tenu de comparaître au tribunal, au jour et à l’heure indiqués.
-
-**Préavis de confiscation**
-
-(3) En cas de poursuite par remise d’un formulaire de contravention, l’agent de la faune est tenu de remettre à l’accusé un avis précisant que, sur paiement de l’amende réglementaire dans le délai fixé, les objets saisis, ou le produit de leur aliénation, seront immédiatement confisqués au profit de Sa Majesté.
-
-**Effet du paiement**
-
-(4) Lorsque, après réception de la sommation, l’accusé paie l’amende réglementaire dans le délai fixé :
-
-- a) d’une part, le paiement constitue un plaidoyer de culpabilité à l’égard de l’infraction et une déclaration de culpabilité est inscrite à son dossier, aucune autre poursuite ne pouvant dès lors être intentée contre lui à cet égard;
-
-- b) d’autre part, malgré l’article 11.3, les objets saisis entre ses mains en rapport avec l’infraction, ou le produit de leur aliénation, sont confisqués au profit de Sa Majesté du chef du Canada ou d’une province, selon que l’agent de la faune saisissant est un fonctionnaire de l’administration publique fédérale ou un fonctionnaire de la province en question.
-
-**Règlements**
-
-(5) Le gouverneur en conseil peut, par règlement, déterminer :
-
-- a) les infractions visées par le présent article ainsi que leur désignation dans le formulaire de contravention;
-
-- b) le montant de l’amende afférente, jusqu’à concurrence de 1 000 $.
-
-<details>
-<summary>Historical Note</summary>
-
-- 1994, ch. 23, art. 15; 2003, ch. 22, art. 224(A)
-
-</details>
-
-
-## MODIFICATIONS NON EN VIGUEUR
-
-### — 1992, ch. 47, art. 84 (ann.), telle que modifiée par 1994, ch. 23, art. 16
-
-### 16
-
-L’article 19 et l’intertitre le précédant sont abrogés.
+[Abrogé, 1992, ch. 47, art. 84 (ann., art. 16)]

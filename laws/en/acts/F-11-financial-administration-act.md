@@ -5574,6 +5574,7 @@ A document purporting to be a copy of an entry in the records of the Treasury Bo
 | Office of the Auditor GeneralBureau du vérificateur général | Minister of Finance |
 | Office of the Chief Electoral OfficerBureau du directeur général des élections | Leader of the Government in the House of Commons |
 | Office of the Commissioner for Federal Judicial AffairsBureau du commissaire à la magistrature fédérale | Minister of Justice |
+| Office of the Commissioner for Modern Treaty ImplementationCommissariat à la mise en oeuvre des traités modernes | Minister of Crown-Indigenous Relations |
 | Office of the Commissioner of LobbyingCommissariat au lobbying | President of the Treasury Board |
 | Office of the Commissioner of Official LanguagesCommissariat aux langues officielles | Leader of the Government in the House of Commons |
 | Office of the Correctional Investigator of CanadaBureau de l’enquêteur correctionnel du Canada | Minister of Public Safety and Emergency Preparedness |
@@ -5645,6 +5646,7 @@ A document purporting to be a copy of an entry in the records of the Treasury Bo
 - SOR/2025-128
 - SOR/2025-129
 - SOR/2025-130
+- 2026, c. 27, s. 37
 
 </details>
 
@@ -5745,6 +5747,7 @@ A document purporting to be a copy of an entry in the records of the Treasury Bo
 | National Farm Products Council | Conseil national des produits agricoles |
 | Office of the Chief Electoral Officer | Bureau du directeur général des élections |
 | Office of the Commissioner for Federal Judicial Affairs | Bureau du commissaire à la magistrature fédérale |
+| Office of the Commissioner for Modern Treaty Implementation | Commissariat à la mise en oeuvre des traités modernes |
 | Office of the Commissioner of Lobbying | Commissariat au lobbying |
 | Office of the Commissioner of Official Languages | Commissariat aux langues officielles |
 | Office of the Director of Public Prosecutions | Bureau du directeur des poursuites pénales |
@@ -5783,6 +5786,7 @@ A document purporting to be a copy of an entry in the records of the Treasury Bo
 - 2024, c. 15, s. 212
 - 2024, c. 15, s. 331
 - 2024, c. 33, s. 16
+- 2026, c. 27, s. 38
 
 </details>
 

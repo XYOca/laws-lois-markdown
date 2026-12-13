@@ -1541,6 +1541,10 @@ Le commerçant qui a en sa possession un instrument qui ne porte pas la marque r
 - DORS/2021-84, art. 1
 - DORS/2021-84, art. 2
 - DORS/2021-84, art. 3
+- DORS/2026-244, art. 1
+- DORS/2026-244, art. 2
+- DORS/2026-244, art. 3
+- DORS/2026-244, art. 4
 
 </details>
 
